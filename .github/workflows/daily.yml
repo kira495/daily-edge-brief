@@ -46,6 +46,6 @@ jobs:
         run: |
           git config user.name "edgebrief-bot"
           git config user.email "bot@edgebrief"
-          git add reports/ LATEST.md .edgebrief_state.db
+          git add -f reports/ LATEST.md .edgebrief_state.db
           git diff --cached --quiet || git commit -m "Daily Edge Brief — $(date -u +%Y-%m-%d)"
           git push
