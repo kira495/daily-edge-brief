@@ -104,7 +104,7 @@ email:
 # ── Optional: Telegram delivery ───────────────────────
 # Set secrets TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
 telegram:
-  enabled: false
+  enabled: true
 
 # ── Source tuning (optional) ──────────────────────────
 sources:
