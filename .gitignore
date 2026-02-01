@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.edgebrief_state.db
+.env
+*.egg-info/
+dist/
+build/

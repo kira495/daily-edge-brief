@@ -1,0 +1,114 @@
+# Daily Edge Brief — Configuration
+# Adjust topics, sources, and behavior here.
+
+# ── Topics & Keywords ──────────────────────────────────
+topics:
+  ai:
+    keywords:
+      - LLM
+      - transformer
+      - diffusion model
+      - reinforcement learning
+      - reasoning
+      - AI safety
+      - mechanistic interpretability
+      - RLHF
+      - mixture of experts
+      - neural scaling
+      - code generation
+      - multimodal
+      - agents
+      - world model
+    negative_keywords:
+      - prompt engineering course
+      - affiliate
+      - sponsored
+
+  crypto:
+    keywords:
+      - DeFi
+      - zero knowledge
+      - ZK proof
+      - MEV
+      - rollup
+      - restaking
+      - bridge exploit
+      - on-chain analytics
+      - protocol revenue
+      - stablecoin
+      - L2
+      - Ethereum
+      - Solana
+      - Bitcoin
+    negative_keywords:
+      - airdrop farming
+      - memecoin
+      - shill
+      - pump
+
+  markets:
+    keywords:
+      - macro
+      - Fed
+      - rates
+      - earnings
+      - IPO
+      - venture capital
+      - semiconductor
+      - supply chain
+      - treasury
+      - yield curve
+      - M&A
+      - antitrust
+      - regulation
+    negative_keywords:
+      - clickbait
+      - rumor
+
+# ── Watchlist (optional) ──────────────────────────────
+watchlist:
+  tickers: [NVDA, TSMC, MSFT, GOOG, AAPL, META]
+  coins: [BTC, ETH, SOL]
+  themes:
+    - AI infrastructure
+    - on-chain derivatives
+    - open-source LLMs
+    - robotics
+    - nuclear energy
+
+# ── Intensity ─────────────────────────────────────────
+# light   → TL;DR only, max 3 items per section
+# standard → full brief, max 5 items per section  (default)
+# deep    → extended brief, max 8 items per section, extra Deep Cuts
+intensity: standard
+
+# ── Output ────────────────────────────────────────────
+output:
+  path: reports
+  format: markdown          # markdown | html | both
+  latest_symlink: LATEST.md
+
+# ── Optional: LLM for better summaries ────────────────
+# Set env vars OPENAI_API_KEY or ANTHROPIC_API_KEY.
+# If neither exists, extractive summaries are used (still useful).
+llm:
+  provider: auto            # auto | openai | anthropic | none
+  model: auto               # auto picks a cheap/fast model
+  max_tokens_per_item: 200
+
+# ── Optional: Email delivery ──────────────────────────
+# Set secrets SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, EMAIL_TO
+email:
+  enabled: false
+
+# ── Optional: Telegram delivery ───────────────────────
+# Set secrets TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+telegram:
+  enabled: false
+
+# ── Source tuning (optional) ──────────────────────────
+sources:
+  allowlist: []   # if non-empty, ONLY these domains are used
+  denylist:       # always excluded
+    - medium.com
+    - seekingalpha.com

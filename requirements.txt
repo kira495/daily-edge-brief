@@ -1,0 +1,13 @@
+# Core (all free, no API keys needed)
+feedparser>=6.0
+pyyaml>=6.0
+duckduckgo-search>=6.0
+
+# Optional: better HTML rendering
+markdown>=3.5
+
+# Optional: LLM-powered summaries (pick one or neither)
+# openai>=1.0
+# anthropic>=0.30
+
+# Optional: Telegram already works via stdlib urllib

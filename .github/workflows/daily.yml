@@ -1,0 +1,51 @@
+name: Daily Edge Brief
+
+on:
+  schedule:
+    # 08:00 Dubai time (UTC+4) = 04:00 UTC. No DST in UAE.
+    - cron: "0 4 * * *"
+  workflow_dispatch: # Allow manual triggers
+
+permissions:
+  contents: write
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily brief
+        env:
+          # Optional — set these as repo secrets for LLM summaries
+          OPENAI_API_KEY:    ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Optional — Telegram delivery
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID:   ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Optional — email
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_TO:  ${{ secrets.EMAIL_TO }}
+        run: python -m edgebrief run --daily -v
+
+      - name: Commit reports
+        run: |
+          git config user.name "edgebrief-bot"
+          git config user.email "bot@edgebrief"
+          git add reports/ LATEST.md .edgebrief_state.db
+          git diff --cached --quiet || git commit -m "Daily Edge Brief — $(date -u +%Y-%m-%d)"
+          git push
