@@ -2,239 +2,239 @@
 
 ## TL;DR
 
-- The development of autonomous web agents, powered by Large Language Models (LLMs) and reinforcement learning (RL), represents a significant step towards general-purpose AI assistants. [LLM]
-- Agentic Reinforcement Learning (Agentic RL) has achieved notable success in enabling agents to perform complex reasoning and tool use. [Reasoning]
-- We introduce UEval, a benchmark to evaluate unified models, i.e., models capable of generating both images and text. [LLM] [Reasoning] [Multimodal]
-- Reasoning-oriented Large Language Models (LLMs) have achieved remarkable progress with Chain-of-Thought (CoT) prompting, yet they remain fundamentally limited by a blind self-thinking paradigm: performing extensive internal reasoning even when critic [LLM] [Reasoning]
-- Test-time scaling has been widely adopted to enhance the capabilities of Large Language Model (LLM) agents in software engineering (SWE) tasks. [LLM] [Scaling]
-- Artificial Intelligence (AI) has been on the rise in many domains, including numerous safety-critical applications. [DeFi]
+- arXiv:2601.22297v1 Announce Type: new Abstract: The reasoning abilities of large language models (LLMs) have been substantially improved by reinforcement learning with verifiable rewards (RLVR). [LLM] [Reasoning]
+- arXiv:2601.22536v1 Announce Type: new Abstract: Sampling-based decoding underlies complex reasoning in large language models (LLMs), where decoding strategies critically shape model behavior. [LLM] [Reasoning]
+- arXiv:2601.22491v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has emerged as a powerful paradigm for training intelligent agents. 
+- arXiv:2601.22692v1 Announce Type: new Abstract: The development of large language models (LLMs) is costly and has significant commercial value. [LLM] [Open Source]
+- Targeted adversarial attacks on closed-source multimodal large language models (MLLMs) have been increasingly explored under black-box transfer, yet prior methods are predominantly sample-specific and offer limited reusability across inputs. [LLM] [Multimodal]
+- Wireless ethical hacking relies heavily on skilled practitioners manually interpreting reconnaissance results and executing complex, time-sensitive sequences of commands to identify vulnerable targets, capture authentication handshakes, and assess pa [Security]
 
 ## AI Research
 
-### 1. DynaWeb: Model-Based Reinforcement Learning of Web Agents
+### 1. Prepare Reasoning Language Models for Multi-Agent Debate with Self-Debate Reinforcement Learning
 
-**Summary:** The development of autonomous web agents, powered by Large Language Models (LLMs) and reinforcement learning (RL), represents a significant step towards general-purpose AI assistants.
+**Summary:** arXiv:2601.22297v1 Announce Type: new Abstract: The reasoning abilities of large language models (LLMs) have been substantially improved by reinforcement learning with verifiable rewards (RLVR).
 
-**Why it matters:** However, training these agents is severely hampered by the challenges of interacting with the live internet, which is inefficient, costly, and fraught with risks.
+**Why it matters:** At test time, collaborative reasoning through Multi-Agent Debate (MAD) has emerged as a promising approach for enhancing LLM performance.
 
-**Link:** [http://arxiv.org/abs/2601.22149v1](http://arxiv.org/abs/2601.22149v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Exploring Reasoning Reward Model for Agents
-
-**Summary:** Agentic Reinforcement Learning (Agentic RL) has achieved notable success in enabling agents to perform complex reasoning and tool use.
-
-**Why it matters:** However, most methods still relies on sparse outcome-based reward for training.
-
-**Link:** [http://arxiv.org/abs/2601.22154v1](http://arxiv.org/abs/2601.22154v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. UEval: A Benchmark for Unified Multimodal Generation
-
-**Summary:** We introduce UEval, a benchmark to evaluate unified models, i.e., models capable of generating both images and text.
-
-**Why it matters:** UEval comprises 1,000 expert-curated questions that require both images and text in the model output, sourced from 8 real-world tasks.
-
-**Link:** [http://arxiv.org/abs/2601.22155v1](http://arxiv.org/abs/2601.22155v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. Reasoning While Asking: Transforming Reasoning Large Language Models from Passive Solvers to Proactive Inquirers
-
-**Summary:** Reasoning-oriented Large Language Models (LLMs) have achieved remarkable progress with Chain-of-Thought (CoT) prompting, yet they remain fundamentally limited by a blind self-thinking paradigm: performing extensive internal reasoning even when critic
-
-**Why it matters:** We propose Proactive Interactive Reasoning (PIR), a new reasoning paradigm that transforms LLMs from passive solvers into proactive inquirers that interleave reasoning with clarification.
-
-**Link:** [http://arxiv.org/abs/2601.22139v1](http://arxiv.org/abs/2601.22139v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22297](https://arxiv.org/abs/2601.22297) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. SWE-Replay: Efficient Test-Time Scaling for Software Engineering Agents
+### 2. Decoding in Geometry: Alleviating Embedding-Space Crowding for Complex Reasoning
 
-**Summary:** Test-time scaling has been widely adopted to enhance the capabilities of Large Language Model (LLM) agents in software engineering (SWE) tasks.
+**Summary:** arXiv:2601.22536v1 Announce Type: new Abstract: Sampling-based decoding underlies complex reasoning in large language models (LLMs), where decoding strategies critically shape model behavior.
 
-**Why it matters:** However, the standard approach of repeatedly sampling trajectories from scratch is computationally expensive.
+**Why it matters:** Temperature- and truncation-based methods reshape the next-token distribution through global probability reweighting or thresholding to balance the quality-diversity tradeoff.
 
-**Link:** [http://arxiv.org/abs/2601.22129v1](http://arxiv.org/abs/2601.22129v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22536](https://arxiv.org/abs/2601.22536) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. SSL: Sweet Spot Learning for Differentiated Guidance in Agentic Optimization
+
+**Summary:** arXiv:2601.22491v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has emerged as a powerful paradigm for training intelligent agents.
+
+**Why it matters:** However, existing methods typically employ binary rewards that fail to capture quality differences among trajectories achieving identical outcomes, thereby overlooking potential diversity within the s
+
+**Link:** [https://arxiv.org/abs/2601.22491](https://arxiv.org/abs/2601.22491) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. FNF: Functional Network Fingerprint for Large Language Models
+
+**Summary:** arXiv:2601.22692v1 Announce Type: new Abstract: The development of large language models (LLMs) is costly and has significant commercial value.
+
+**Why it matters:** Consequently, preventing unauthorized appropriation of open-source LLMs and protecting developers' intellectual property rights have become critical challenges.
+
+**Link:** [https://arxiv.org/abs/2601.22692](https://arxiv.org/abs/2601.22692) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
+
+
+### 5. Make Anything Match Your Target: Universal Adversarial Perturbations against Closed-Source MLLMs via Multi-Crop Routed Meta Optimization
+
+**Summary:** Targeted adversarial attacks on closed-source multimodal large language models (MLLMs) have been increasingly explored under black-box transfer, yet prior methods are predominantly sample-specific and offer limited reusability across inputs.
+
+**Why it matters:** We instead study a more stringent setting, Universal Targeted Transferable Adversarial Attacks (UTTAA), where a single perturbation must consistently steer arbitrary inputs toward a specified target a
+
+**Link:** [http://arxiv.org/abs/2601.23179v1](http://arxiv.org/abs/2601.23179v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Defining Operational Conditions for Safety-Critical AI-Based Systems from Data
+### 1. WiFiPenTester: Advancing Wireless Ethical Hacking with Governed GenAI
 
-**Summary:** Artificial Intelligence (AI) has been on the rise in many domains, including numerous safety-critical applications.
+**Summary:** Wireless ethical hacking relies heavily on skilled practitioners manually interpreting reconnaissance results and executing complex, time-sensitive sequences of commands to identify vulnerable targets, capture authentication handshakes, and assess pa
 
-**Why it matters:** However, for complex systems found in the real world, or when data already exist, defining the underlying environmental conditions is extremely challenging.
+**Why it matters:** To help address these limitations, we propose WiFiPenTester, an experimental, governed, and reproducible system f
 
-**Link:** [http://arxiv.org/abs/2601.22118v1](http://arxiv.org/abs/2601.22118v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2601.23092v1](http://arxiv.org/abs/2601.23092v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 2. Persuasive Privacy
+
+**Summary:** We propose a novel framework for measuring privacy from a Bayesian game-theoretic perspective.
+
+**Why it matters:** This framework enables the creation of new, purpose-driven privacy definitions that are rigorously justified, while also allowing for the assessment of existing privacy guarantees through game theory.
+
+**Link:** [http://arxiv.org/abs/2601.22945v1](http://arxiv.org/abs/2601.22945v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Secure Group Key Agreement on Cyber-Physical System Buses
+### 3. Assessing the Real-World Impact of Post-Quantum Cryptography on WPA-Enterprise Networks
 
-**Summary:** Cyber-Physical Systems (CPSs) rely on distributed embedded devices that often must communicate securely over buses.
+**Summary:** The advent of large-scale quantum computers poses a significant threat to contemporary network security protocols, including Wi-Fi Protected Access (WPA)-Enterprise authentication.
 
-**Why it matters:** Ensuring message integrity and authenticity on these buses typically requires group-shared keys for Message Authentication Codes (MACs).
+**Why it matters:** To mitigate this threat, the adoption of Post-Quantum Cryptography (PQC) is critical.
 
-**Link:** [http://arxiv.org/abs/2601.21966v1](http://arxiv.org/abs/2601.21966v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2601.22892v1](http://arxiv.org/abs/2601.22892v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 3. Authenticated encryption for space telemetry
-
-**Summary:** We explore how command stack protection requirements outlined in NASA-STD-1006A can be satisfied within the context of emergency space telemetry.
-
-**Why it matters:** Proposed implementation of lightweight authenticated encryption offers strong security without sacrificing performance in resource-constrained environments.
-
-**Link:** [http://arxiv.org/abs/2601.21657v1](http://arxiv.org/abs/2601.21657v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Open Source` `Regulation`
 
 
-### 4. Virtualization-based Penetration Testing Study for Detecting Accessibility Abuse Vulnerabilities in Banking Apps in East and Southeast Asia
+### 4. Norway sovereign wealth fund’s indirect bitcoin exposure grew 149% in 2025 to 9,573 BTC: K33
 
-**Summary:** Android banking applications have revolutionized financial management by allowing users to perform various financial activities through mobile devices.
+**Summary:** Strategy accounts for 81% of NBIM's $837M indirect bitcoin exposure, with additional holdings in MARA, Metaplanet, Coinbase, and Block.
 
-**Why it matters:** However, this convenience has attracted cybercriminals who exploit security vulnerabilities to access sensitive financial data.
+**Why it matters:** New development in norway sovereign wealth fund’s indirect bitcoin exposure grew 149% in 2025 to 9,573 btc.
 
-**Link:** [http://arxiv.org/abs/2601.21258v1](http://arxiv.org/abs/2601.21258v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/387827/norway-sovereign-wealth-fund-indirect-bitcoin-exposure-9573-btc-k33?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/387827/norway-sovereign-wealth-fund-indirect-bitcoin-exposure-9573-btc-k33?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED
 
 
-### 5. Solana DeFi platform Step Finance investigating $29 million treasury wallet compromise
+### 5. As global “Bye America” investors ditch US risk, Bitcoin is finally ready to be the macro alternative
 
-**Summary:** The attack sent Step Finance's native STEP token plummeting more than 60% as the protocol enlists security firms to investigate the incident.
+**Summary:** The “Bye America” trade has a habit of returning when markets stop debating whether the US is still the safest house on the block and start debating the price of living in it.
 
-**Why it matters:** New development in solana defi platform step finance investigating $29 million treasury wallet compromise.
+**Why it matters:** Over the past week, that debate has shown up in the dollar.
 
-**Link:** [https://www.theblock.co/post/387919/solana-defi-platform-step-finance-investigating-29-million-treasury-wallet-compromise?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/387919/solana-defi-platform-step-finance-investigating-29-million-treasury-wallet-compromise?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/the-bye-america-trade-is-back-and-bitcoin-is-catching-the-draft/](https://cryptoslate.com/the-bye-america-trade-is-back-and-bitcoin-is-catching-the-draft/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. SMOG: Scalable Meta-Learning for Multi-Objective Bayesian Optimization
+### 1. Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erd\H{o}s Problems
 
-**Summary:** Multi-objective optimization aims to solve problems with competing objectives, often with only black-box access to a problem and a limited budget of measurements.
+**Summary:** arXiv:2601.22401v1 Announce Type: new Abstract: We present a case study in semi-autonomous mathematics discovery, using Gemini to systematically evaluate 700 conjectures labeled 'Open' in Bloom's Erd{o}s Problems database.
 
-**Why it matters:** In many applications, historical data from related optimization tasks is available, creating an opportunity for meta-learning to accelerate the optimization.
+**Why it matters:** We employ a hybrid methodology: AI-driven natural language verification to narrow the search space, followed by human expert evaluation to gauge correctness and novelty.
 
-**Link:** [http://arxiv.org/abs/2601.22131v1](http://arxiv.org/abs/2601.22131v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22401](https://arxiv.org/abs/2601.22401) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. 2026.05: The Chip Fly in the AI Ointment
-
-**Summary:** The best Stratechery content from the week of January 26, 2026, including tech's looming chip problem, what Meta is doing and why, and disappearing PLA generals and "De-Risking".
-
-**Why it matters:** New development in 2026.05.
-
-**Link:** [https://stratechery.com/2026/the-chip-fly-in-the-ai-ointment/](https://stratechery.com/2026/the-chip-fly-in-the-ai-ointment/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Diverse Approaches to Optimal Execution Schedule Generation
+### 2. FedAdaVR: Adaptive Variance Reduction for Robust Federated Learning under Limited Client Participation
 
-**Summary:** We present the first application of MAP-Elites, a quality-diversity algorithm, to trade execution.
+**Summary:** arXiv:2601.22204v1 Announce Type: new Abstract: Federated learning (FL) encounters substantial challenges due to heterogeneity, leading to gradient noise, client drift, and partial client participation errors, the last of which is the most pervasive 
 
-**Why it matters:** Rather than searching for a single optimal policy, MAP-Elites generates a diverse portfolio of regime-specialist strategies indexed by liquidity and volatility conditions.
+**Why it matters:** In this paper, we propose FedAdaVR, a novel FL algorithm aimed at solving heterogeneity issues caused by sporadic client participation by incorporating an adaptive optimiser with a variance
 
-**Link:** [http://arxiv.org/abs/2601.22113v1](http://arxiv.org/abs/2601.22113v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22204](https://arxiv.org/abs/2601.22204) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. Physics Informed Reconstruction of Four-Dimensional Atmospheric Wind Fields Using Multi-UAS Swarm Observations in a Synthetic Turbulent Environment
+### 3. WED-Net: A Weather-Effect Disentanglement Network with Causal Augmentation for Urban Flow Prediction
 
-**Summary:** Accurate reconstruction of atmospheric wind fields is essential for applications such as weather forecasting, hazard prediction, and wind energy assessment, yet conventional instruments leave spatio-temporal gaps within the lower atmospheric boundary
+**Summary:** arXiv:2601.22586v1 Announce Type: new Abstract: Urban spatio-temporal prediction under extreme conditions (e.g., heavy rain) is challenging due to event rarity and dynamics.
 
-**Why it matters:** Unmanned aircraft systems (UAS) provide flexible in situ measurements, but individual platforms sample wind only along their flight trajectories, limiting full wind-field recovery.
+**Why it matters:** Existing data-driven approaches that incorporate weather as auxiliary input often rely on coarse-grained descriptors and lack dedicated mechanisms to capture fine-grained spatio-temporal effects.
 
-**Link:** [http://arxiv.org/abs/2601.22111v1](http://arxiv.org/abs/2601.22111v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22586](https://arxiv.org/abs/2601.22586) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Moltbook is the most interesting place on the internet right now
+### 4. Task-Uniform Convergence and Backward Transfer in Federated Domain-Incremental Learning with Partial Participation
 
-**Summary:** The hottest project in AI right now is Clawdbot, renamed to Moltbot, renamed to OpenClaw.
+**Summary:** arXiv:2601.22274v1 Announce Type: new Abstract: Real-world federated systems seldom operate on static data: input distributions drift while privacy rules forbid raw-data sharing.
 
-**Why it matters:** It's an open source implementation of the digital personal assistant pattern, built by Peter Steinberger to integrate with the messaging system of your choice.
+**Why it matters:** We study this setting as Federated Domain-Incremental Learning (FDIL), where (i) clients are heterogeneous, (ii) tasks arrive sequentially with shifting domains, yet (iii) the label space remains fixe
 
-**Link:** [https://simonwillison.net/2026/Jan/30/moltbook/#atom-everything](https://simonwillison.net/2026/Jan/30/moltbook/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2601.22274](https://arxiv.org/abs/2601.22274) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Open Source`
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Agnostic Language Identification and Generation
+
+**Summary:** Recent works on language identification and generation have established tight statistical rates at which these tasks can be achieved.
+
+**Why it matters:** These works typically operate under a strong realizability assumption: that the input data is drawn from an unknown distribution necessarily supported on some language in a given collection.
+
+**Link:** [http://arxiv.org/abs/2601.23258v1](http://arxiv.org/abs/2601.23258v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Vision-DeepResearch: Incentivizing DeepResearch Capability in Multimodal Large Language Models
+### 1. Probing the Trajectories of Reasoning Traces in Large Language Models
 
-**Summary:** Multimodal large language models (MLLMs) have achieved remarkable success across a broad range of vision tasks.
+**Summary:** Large language models (LLMs) increasingly solve difficult problems by producing "reasoning traces" before emitting a final response.
 
-**Why it matters:** However, constrained by the capacity of their internal world knowledge, prior work has proposed augmenting MLLMs by ``reasoning-then-tool-call'' for visual and textual search engines to obtain substan
+**Why it matters:** However, it remains unclear how accuracy and decision commitment evolve along a reasoning trajectory, and whether intermediate trace segments provide answer-relevant information beyond generic length 
 
-**Link:** [http://arxiv.org/abs/2601.22060v1](http://arxiv.org/abs/2601.22060v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2601.23163v1](http://arxiv.org/abs/2601.23163v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
-
-
-### 2. A Federated and Parameter-Efficient Framework for Large Language Model Training in Medicine
-
-**Summary:** Large language models (LLMs) have demonstrated strong performance on medical benchmarks, including question answering and diagnosis.
-
-**Why it matters:** To enable their use in clinical settings, LLMs are typically further adapted through continued pretraining or post-training using clinical data.
-
-**Link:** [http://arxiv.org/abs/2601.22124v1](http://arxiv.org/abs/2601.22124v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. RedSage: A Cybersecurity Generalist LLM
+### 2. Darwinian Memory: A Training-Free Self-Regulating Memory System for GUI Agent Evolution
 
-**Summary:** Cybersecurity operations demand assistant LLMs that support diverse workflows without exposing sensitive data.
+**Summary:** arXiv:2601.22528v1 Announce Type: new Abstract: Multimodal Large Language Model (MLLM) agents facilitate Graphical User Interface (GUI) automation but struggle with long-horizon, cross-application tasks due to limited context windows.
 
-**Why it matters:** Existing solutions either rely on proprietary APIs with privacy risks or on open models lacking domain adaptation.
+**Why it matters:** While memory systems provide a viable solution, existing paradigms struggle to adapt to dynamic GUI environments, suffering from a granularity mismatch between high-level intent and low-level executio
 
-**Link:** [http://arxiv.org/abs/2601.22159v1](http://arxiv.org/abs/2601.22159v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22528](https://arxiv.org/abs/2601.22528) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Hybrid Linear Attention Done Right: Efficient Distillation and Effective Architectures for Extremely Long Contexts
-
-**Summary:** Hybrid Transformer architectures, which combine softmax attention blocks and recurrent neural networks (RNNs), have shown a desirable performance-throughput tradeoff for long-context modeling, but their adoption and studies are hindered by the prohib
-
-**Why it matters:** Some recent studies have shown that pre-trained softmax attention blocks can be converted into RNN blocks through parameter transfer and knowledge distillation.
-
-**Link:** [http://arxiv.org/abs/2601.22156v1](http://arxiv.org/abs/2601.22156v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 5. StepShield: When, Not Whether to Intervene on Rogue Agents
+### 3. PerfGuard: A Performance-Aware Agent for Visual Content Generation
 
-**Summary:** Existing agent safety benchmarks report binary accuracy, conflating early intervention with post-mortem analysis.
+**Summary:** arXiv:2601.22571v1 Announce Type: new Abstract: The advancement of Large Language Model (LLM)-powered agents has enabled automated task processing through reasoning and tool invocation capabilities.
 
-**Why it matters:** A detector that flags a violation at step 8 enables intervention; one that reports it at step 48 provides only forensic value.
+**Why it matters:** However, existing frameworks often operate under the idealized assumption that tool executions are invariably successful, relying solely on textual descriptions that fail to distinguish precise perfor
 
-**Link:** [http://arxiv.org/abs/2601.22136v1](http://arxiv.org/abs/2601.22136v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2601.22571](https://arxiv.org/abs/2601.22571) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Learn More with Less: Uncertainty Consistency Guided Query Selection for RLVR
+
+**Summary:** arXiv:2601.22595v1 Announce Type: new Abstract: Large Language Models (LLMs) have recently improved mathematical reasoning through Reinforcement Learning with Verifiable Reward (RLVR).
+
+**Why it matters:** However, existing RLVR algorithms require large query budgets, making annotation costly.
+
+**Link:** [https://arxiv.org/abs/2601.22595](https://arxiv.org/abs/2601.22595) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 5. TSPO: Breaking the Double Homogenization Dilemma in Multi-turn Search Policy Optimization
+
+**Summary:** arXiv:2601.22776v1 Announce Type: new Abstract: Multi-turn tool-integrated reasoning enables Large Language Models (LLMs) to solve complex tasks through iterative information retrieval.
+
+**Why it matters:** However, current reinforcement learning (RL) frameworks for search-augmented reasoning predominantly rely on sparse outcome-level rewards, leading to a "Double Homogenization Dilemma." This manifests 
+
+**Link:** [https://arxiv.org/abs/2601.22776](https://arxiv.org/abs/2601.22776) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
