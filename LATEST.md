@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-03
+# Daily Edge Brief — 2026-02-04
 
 ## TL;DR
 
-- arXiv:2602.00007v1 Announce Type: new Abstract: Large Language Models (LLMs) augmented with Knowledge Graphs (KGs) have advanced complex question answering, yet they often remain susceptible to failure when their initial high-level reasoning plan is  [LLM] [Reasoning]
-- arXiv:2602.00009v1 Announce Type: new Abstract: Electronic health record (EHR) systems present clinicians with vast repositories of clinical information, creating a significant cognitive burden where critical details are easily overlooked. [LLM]
-- Rapid advancements in large language models (LLMs) have sparked the question whether these models possess some form of consciousness. [LLM]
-- Methods for controlling large language models (LLMs), including local weight fine-tuning, LoRA-based adaptation, and activation-based interventions, are often studied in isolation, obscuring their connections and making comparison difficult. [LLM]
-- As large language models (LLMs) generate increasingly human-like text, watermarking offers a promising solution for reliable attribution beyond mere detection. [LLM]
-- arXiv:2602.00059v1 Announce Type: new Abstract: Optimizing discrete executable text such as prompts and code has recently been framed as a gradient-based process, effectively translating backpropagation concepts to the semantic space. 
+- arXiv:2602.03094v1 Announce Type: new Abstract: Modern Large Language Models (LLMs) have shown rapid improvements in reasoning capabilities, driven largely by reinforcement learning (RL) with verifiable rewards. [LLM] [Reasoning]
+- arXiv:2602.02497v1 Announce Type: new Abstract: As Large Language Models (LLMs) achieve significant breakthroughs in complex reasoning tasks, evaluating their proficiency in science, technology, engineering, and mathematics (STEM) has become a primar [LLM] [Reasoning]
+- Large Language Models (LLMs) that can continually improve beyond their training budgets are able to solve increasingly difficult problems by adapting at test time, a property we refer to as extrapolation. [LLM] [Reasoning]
+- arXiv:2602.02545v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has demonstrated remarkable success in enhancing the reasoning capabilities of Large Language Models (LLMs). [LLM] [Reasoning]
+- arXiv:2602.02555v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves LLM reasoning, yet growing evidence indicates an exploration ceiling: it often reweights existing solution traces rather than discovering n [LLM] [Reasoning]
+- Human interventions are a common source of data in autonomous systems during testing. [DeFi]
 
 ## AI Research
 
-### 1. PPoGA: Predictive Plan-on-Graph with Action for Knowledge Graph Question Answering
+### 1. Test-time Recursive Thinking: Self-Improvement without External Feedback
 
-**Summary:** arXiv:2602.00007v1 Announce Type: new Abstract: Large Language Models (LLMs) augmented with Knowledge Graphs (KGs) have advanced complex question answering, yet they often remain susceptible to failure when their initial high-level reasoning plan is 
+**Summary:** arXiv:2602.03094v1 Announce Type: new Abstract: Modern Large Language Models (LLMs) have shown rapid improvements in reasoning capabilities, driven largely by reinforcement learning (RL) with verifiable rewards.
 
-**Why it matters:** This limitation, analogous to cognitive functional fixedness, prevents agents from restructuring their approach, leading them to pursue unworkable solutions.
+**Why it matters:** Here, we ask whether these LLMs can self-improve without the need for additional training.
 
-**Link:** [https://arxiv.org/abs/2602.00007](https://arxiv.org/abs/2602.00007) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.03094](https://arxiv.org/abs/2602.03094) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Unlocking Electronic Health Records: A Hybrid Graph RAG Approach to Safe Clinical AI for Patient QA
+### 2. STEMVerse: A Dual-Axis Diagnostic Framework for STEM Reasoning in Large Language Models
 
-**Summary:** arXiv:2602.00009v1 Announce Type: new Abstract: Electronic health record (EHR) systems present clinicians with vast repositories of clinical information, creating a significant cognitive burden where critical details are easily overlooked.
+**Summary:** arXiv:2602.02497v1 Announce Type: new Abstract: As Large Language Models (LLMs) achieve significant breakthroughs in complex reasoning tasks, evaluating their proficiency in science, technology, engineering, and mathematics (STEM) has become a primar
 
-**Why it matters:** While Large Language Models (LLMs) offer transformative potential for data processing, they face significant limitations in clinical settings, particularly regarding context grounding and hallucinatio
+**Why it matters:** However, current evaluation paradigms often treat benchmarks as isolated "silos," offering only monolithic aggregate scores that neglect the intricacies of both academic specialization and cognitive d
 
-**Link:** [https://arxiv.org/abs/2602.00009](https://arxiv.org/abs/2602.00009) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.02497](https://arxiv.org/abs/2602.02497) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models
-
-**Summary:** Rapid advancements in large language models (LLMs) have sparked the question whether these models possess some form of consciousness.
-
-**Why it matters:** To tackle this challenge, Butlin et al.
-
-**Link:** [http://arxiv.org/abs/2602.02467v1](http://arxiv.org/abs/2602.02467v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
+### 3. Reasoning Cache: Continual Improvement Over Long Horizons via Short-Horizon RL
 
-**Summary:** Methods for controlling large language models (LLMs), including local weight fine-tuning, LoRA-based adaptation, and activation-based interventions, are often studied in isolation, obscuring their connections and making comparison difficult.
+**Summary:** Large Language Models (LLMs) that can continually improve beyond their training budgets are able to solve increasingly difficult problems by adapting at test time, a property we refer to as extrapolation.
 
-**Why it matters:** In this work, we present a unified view that frames these interventions as dynamic weight updates induced by a control signal, placing them within a single conceptual framework.
+**Why it matters:** However, standard reinforcement learning (RL) operates over fixed problem distributions and training budgets, which limits extrapolation amidst distribution shift at test time.
 
-**Link:** [http://arxiv.org/abs/2602.02343v1](http://arxiv.org/abs/2602.02343v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.03773v1](http://arxiv.org/abs/2602.03773v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. WorldCup Sampling for Multi-bit LLM Watermarking
+### 4. Beyond Alignment: Expanding Reasoning Capacity via Manifold-Reshaping Policy Optimization
 
-**Summary:** As large language models (LLMs) generate increasingly human-like text, watermarking offers a promising solution for reliable attribution beyond mere detection.
+**Summary:** arXiv:2602.02545v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has demonstrated remarkable success in enhancing the reasoning capabilities of Large Language Models (LLMs).
 
-**Why it matters:** While multi-bit watermarking enables richer provenance encoding, existing methods largely extend zero-bit schemes through seed-driven steering, leading to indirect information flow, limited effective 
+**Why it matters:** However, recent studies question whether RL genuinely expands reasoning capacity or merely aligns existing latent capabilities, arguing that exploration remains confined within the pre-trained model's
 
-**Link:** [http://arxiv.org/abs/2602.01752v1](http://arxiv.org/abs/2602.01752v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.02545](https://arxiv.org/abs/2602.02545) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards
+
+**Summary:** arXiv:2602.02555v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) improves LLM reasoning, yet growing evidence indicates an exploration ceiling: it often reweights existing solution traces rather than discovering n
+
+**Why it matters:** We address this limitation with PSN-RLVR, which perturbs policy parameters before rollout generation to induce temporally consistent, trajectory-level exploration that b
+
+**Link:** [https://arxiv.org/abs/2602.02555](https://arxiv.org/abs/2602.02555) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. TextBFGS: Quasi-Newton Optimization for Discrete Executable Text via Gradient-Operator Retrieval
+### 1. Robust Intervention Learning from Emergency Stop Interventions
 
-**Summary:** arXiv:2602.00059v1 Announce Type: new Abstract: Optimizing discrete executable text such as prompts and code has recently been framed as a gradient-based process, effectively translating backpropagation concepts to the semantic space.
+**Summary:** Human interventions are a common source of data in autonomous systems during testing.
 
-**Why it matters:** However, existing methods predominantly operate as first-order optimizers akin to Stochastic Gradient Descent, which are suffering from slow convergence and instability because they neglect the semant
+**Why it matters:** These interventions provide an important signal about where the current policy needs improvement, but are often noisy and incomplete.
 
-**Link:** [https://arxiv.org/abs/2602.00059](https://arxiv.org/abs/2602.00059) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. When Feasibility of Fairness Audits Relies on Willingness to Share Data: Examining User Acceptance of Multi-Party Computation Protocols for Fairness Monitoring
-
-**Summary:** Fairness monitoring is critical for detecting algorithmic bias, as mandated by the EU AI Act.
-
-**Why it matters:** Since such monitoring requires sensitive user data (e.g., ethnicity), the AI Act permits its processing only with strict privacy measures, such as multi-party computation (MPC), in compliance with the
-
-**Link:** [http://arxiv.org/abs/2602.01846v1](http://arxiv.org/abs/2602.01846v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. POET: Protocol Optimization via Eligibility Tuning
-
-**Summary:** arXiv:2602.00370v1 Announce Type: new Abstract: Eligibility criteria (EC) are essential for clinical trial design, yet drafting them remains a time-intensive and cognitively demanding task for clinicians.
-
-**Why it matters:** Existing automated approaches often fall at two extremes either requiring highly structured inputs, such as predefined entities to generate specific criteria, or relying on end-to-end systems that pro
-
-**Link:** [https://arxiv.org/abs/2602.00370](https://arxiv.org/abs/2602.00370) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.03825v1](http://arxiv.org/abs/2602.03825v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Secure Multi-User Linearly-Separable Distributed Computing
+### 2. Y Combinator opens stablecoin funding option for startups starting Spring 2026
 
-**Summary:** The introduction of the new multi-user linearly-separable distributed computing framework, has recently revealed how a parallel treatment of users can yield large parallelization gains with relatively low computation and communication costs.
+**Summary:** YC's Nemil Dalal told The Block that funding will be in USDC across major blockchain networks, including Ethereum, Base, and Solana.
 
-**Why it matters:** These gains stem from a new approach that converts the computing problem into a sparse matrix factorization problem; a matrix $F$ that describes the users' requests, is decomposed as \(F = DE\), where
+**Why it matters:** New development in y combinator opens stablecoin funding option for startups starting spring 2026.
 
-**Link:** [http://arxiv.org/abs/2602.02489v1](http://arxiv.org/abs/2602.02489v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/388230/y-combinator-stablecoin-funding?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388230/y-combinator-stablecoin-funding?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+**Confidence:** MED
 
 
-### 5. Multi-party Computation Protocols for Post-Market Fairness Monitoring in Algorithmic Hiring: From Legal Requirements to Computational Designs
+### 3. Manifold Random Features
 
-**Summary:** Post-market fairness monitoring is now mandated to ensure fairness and accountability for high-risk employment AI systems under emerging regulations such as the EU AI Act.
+**Summary:** We present a new paradigm for creating random features to approximate bi-variate functions (in particular, kernels) defined on general manifolds.
 
-**Why it matters:** However, effective fairness monitoring often requires access to sensitive personal data, which is subject to strict legal protections under data protection law.
+**Why it matters:** This new mechanism of Manifold Random Features (MRFs) leverages discretization of the manifold and the recently introduced technique of Graph Random Features (GRFs) to learn continuous fields on manif
 
-**Link:** [http://arxiv.org/abs/2602.01837v1](http://arxiv.org/abs/2602.01837v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.03797v1](http://arxiv.org/abs/2602.03797v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Vitalik Buterin reevaluates Ethereum’s rollup-centric roadmap, arguing L2s decentralized ‘far slower’ while base layer advanced
+
+**Summary:** Buterin previously championed a "rollup-centric" roadmap that would scale Ethereum through a network of branded shards.
+
+**Why it matters:** New development in vitalik buterin reevaluates ethereum’s rollup-centric roadmap, arguing l2s decentralized ‘far slower’ while base layer advanced.
+
+**Link:** [https://www.theblock.co/post/388285/vitalik-buterin-reevaluates-rollup-centric-roadmap-arguing-l2s-decentralized-far-slower-while-ethereum-base-layer-advanced?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388285/vitalik-buterin-reevaluates-rollup-centric-roadmap-arguing-l2s-decentralized-far-slower-while-ethereum-base-layer-advanced?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Epstein files reveal Bitcoin’s secret war as Ripple insiders expose a decade of explosive hidden industry sabotage
+
+**Summary:** A decade-old email is reviving questions about whether projects like Ripple posed a threat to Bitcoin’s development or merely served as competitors that some BTC backers sought to exclude.
+
+**Why it matters:** The email, dated July 31, 2014, appears to show Austin Hill, then described as Blockstream’s chief executive, telling the late Jeffrey Epstein and other recipients that [&#8230;] The post <a href="htt
+
+**Link:** [https://cryptoslate.com/epstein-files-reveal-bitcoins-secret-war-as-ripple-insiders-expose-a-decade-of-explosive-hidden-industry-sabotage/](https://cryptoslate.com/epstein-files-reveal-bitcoins-secret-war-as-ripple-insiders-expose-a-decade-of-explosive-hidden-industry-sabotage/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Trust Region Continual Learning as an Implicit Meta-Learner
+### 1. CADENT: Gated Hybrid Distillation for Sample-Efficient Transfer in Reinforcement Learning
 
-**Summary:** Continual learning aims to acquire tasks sequentially without catastrophic forgetting, yet standard strategies face a core tradeoff: regularization-based methods (e.g., EWC) can overconstrain updates when task optima are weakly overlapping, while rep
+**Summary:** arXiv:2602.02532v1 Announce Type: new Abstract: Transfer learning promises to reduce the high sample complexity of deep reinforcement learning (RL), yet existing methods struggle with domain shift between source and target environments.
 
-**Why it matters:** We study a hybrid perspective: trust region continual learning that combines generative replay with a Fisher-metric trust region constraint.
+**Why it matters:** Policy distillation provides powerful tactical guidance but fails to transfer long-term strategic knowledge, while automaton-based methods capture task structure but lack fine-grained action guidance.
 
-**Link:** [http://arxiv.org/abs/2602.02417v1](http://arxiv.org/abs/2602.02417v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Diagnosing the Reliability of LLM-as-a-Judge via Item Response Theory
-
-**Summary:** arXiv:2602.00521v1 Announce Type: new Abstract: While LLM-as-a-Judge is widely used in automated evaluation, existing validation practices primarily operate at the level of observed outputs, offering limited insight into whether LLM judges themselves
-
-**Why it matters:** To address this limitation, we introduce a two-phase diagnostic framework for assessing reliability of LLM-as-a-Judge, grounded in Item Response Theory (IRT).
-
-**Link:** [https://arxiv.org/abs/2602.00521](https://arxiv.org/abs/2602.00521) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Uncovering Latent Communication Patterns in Brain Networks via Adaptive Flow Routing
-
-**Summary:** arXiv:2602.00561v1 Announce Type: new Abstract: Unraveling how macroscopic cognitive phenotypes emerge from microscopic neuronal connectivity remains one of the core pursuits of neuroscience.
-
-**Why it matters:** To this end, researchers typically leverage multi-modal information from structural connectivity (SC) and functional connectivity (FC) to complete downstream tasks.
-
-**Link:** [https://arxiv.org/abs/2602.00561](https://arxiv.org/abs/2602.00561) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.02532](https://arxiv.org/abs/2602.02532) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. HumanX: Toward Agile and Generalizable Humanoid Interaction Skills from Human Videos
+### 2. Cyber Insurance, Audit, and Policy: Review, Analysis and Recommendations
 
-**Summary:** Enabling humanoid robots to perform agile and adaptive interactive tasks has long been a core challenge in robotics.
+**Summary:** Cyber insurance, which protects insured organizations against financial losses from cyberattacks and data breaches, can be difficult and expensive to obtain for many organizations.
 
-**Why it matters:** Current approaches are bottlenecked by either the scarcity of realistic interaction data or the need for meticulous, task-specific reward engineering, which limits their scalability.
+**Why it matters:** These difficulties stem from insurers difficulty in understanding and accurately assessing the risks that they are undertaking.
 
-**Link:** [http://arxiv.org/abs/2602.02473v1](http://arxiv.org/abs/2602.02473v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.03127v1](http://arxiv.org/abs/2602.03127v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 5. QuietPrint: Protecting 3D Printers Against Acoustic Side-Channel Attacks
+### 3. Hypersonic Flow Control: Generalized Deep Reinforcement Learning for Hypersonic Intake Unstart Control under Uncertainty
 
-**Summary:** The 3D printing market has experienced significant growth in recent years, with an estimated revenue of 15 billion USD for 2025.
+**Summary:** arXiv:2602.02531v1 Announce Type: new Abstract: The hypersonic unstart phenomenon poses a major challenge to reliable air-breathing propulsion at Mach 5 and above, where strong shock-boundary-layer interactions and rapid pressure fluctuations can des
 
-**Why it matters:** Cyber-attacks targeting the 3D printing process whether through the machine itself, the supply chain, or the fabricated components are becoming increasingly common.
+**Why it matters:** Here, we demonstrate a deep reinforcement learning (DRL)- based active flow control strategy to control unstart in a canonical two-dimensional hypersonic inlet at Mach 5 and Reynolds number $5 10^6$.
 
-**Link:** [http://arxiv.org/abs/2602.02198v1](http://arxiv.org/abs/2602.02198v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.02531](https://arxiv.org/abs/2602.02531) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 4. mopri - An Analysis Framework for Unveiling Privacy Violations in Mobile Apps
+
+**Summary:** Everyday services of society increasingly rely on mobile applications, resulting in a conflicting situation between the possibility of participation on the one side and user privacy and digital freedom on the other.
+
+**Why it matters:** In order to protect users' rights to informational self-determination, regulatory approaches for the collection and processing of personal data have been developed, such as the EU's GDPR.
+
+**Link:** [http://arxiv.org/abs/2602.03671v1](http://arxiv.org/abs/2602.03671v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Reading Between the Code Lines: On the Use of Self-Admitted Technical Debt for Security Analysis
+
+**Summary:** Static Analysis Tools (SATs) are central to security engineering activities, as they enable early identification of code weaknesses without requiring execution.
+
+**Why it matters:** However, their effectiveness is often limited by high false-positive rates and incomplete coverage of vulnerability classes.
+
+**Link:** [http://arxiv.org/abs/2602.03470v1](http://arxiv.org/abs/2602.03470v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
 ## Deep Cuts
 
-### 1. KEPO: Knowledge-Enhanced Preference Optimization for Reinforcement Learning with Reasoning
+### 1. Where Norms and References Collide: Evaluating LLMs on Normative Reasoning
 
-**Summary:** arXiv:2602.00400v1 Announce Type: new Abstract: Reinforcement learning (RL) has emerged as a promising paradigm for inducing explicit reasoning behaviors in large language and vision-language models.
+**Summary:** arXiv:2602.02975v1 Announce Type: new Abstract: Embodied agents, such as robots, will need to interact in situated environments where successful communication often depends on reasoning over social norms: shared expectations that constrain what actio
 
-**Why it matters:** However, reasoning-oriented RL post-training remains fundamentally challenging due to sparse trajectory-level rewards, leading to ambiguous credit assignment and severe exploration failures that can t
+**Why it matters:** A key capability in such settings is norm-based reference resolution (NBRR), where interpreting referential expressions requires inferring implicit normative expectations grounded in physical and soci
 
-**Link:** [https://arxiv.org/abs/2602.00400](https://arxiv.org/abs/2602.00400) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.02975](https://arxiv.org/abs/2602.02975) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 2. OGD4All: A Framework for Accessible Interaction with Geospatial Open Government Data Based on Large Language Models
-
-**Summary:** arXiv:2602.00012v1 Announce Type: new Abstract: We present OGD4All, a transparent, auditable, and reproducible framework based on Large Language Models (LLMs) to enhance citizens' interaction with geospatial Open Government Data (OGD).
-
-**Why it matters:** The system combines semantic data retrieval, agentic reasoning for iterative code generation, and secure sandboxed execution that produces verifiable multimodal outputs.
-
-**Link:** [https://arxiv.org/abs/2602.00012](https://arxiv.org/abs/2602.00012) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
 
 
-### 3. ECCO: Evidence-Driven Causal Reasoning for Compiler Optimization
+### 2. UniGeM: Unifying Data Mixing and Selection via Geometric Exploration and Mining
 
-**Summary:** arXiv:2602.00087v1 Announce Type: new Abstract: Compiler auto-tuning faces a dichotomy between traditional black-box search methods, which lack semantic guidance, and recent Large Language Model (LLM) approaches, which often suffer from superficial p
+**Summary:** The scaling of Large Language Models (LLMs) is increasingly limited by data quality.
 
-**Why it matters:** In this paper, we introduce ECCO, a framework that bridges interpretable reasoning with combinatorial search.
+**Why it matters:** Most methods handle data mixing and sample selection separately, which can break the structure in code corpora.
 
-**Link:** [https://arxiv.org/abs/2602.00087](https://arxiv.org/abs/2602.00087) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.03772v1](http://arxiv.org/abs/2602.03772v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 4. ALIGN: Aligned Delegation with Performance Guarantees for Multi-Agent LLM Reasoning
+### 3. Beyond Tokens: Semantic-Aware Speculative Decoding for Efficient Inference by Probing Internal States
 
-**Summary:** arXiv:2602.00127v1 Announce Type: new Abstract: LLMs often underperform on complex reasoning tasks when relying on a single generation-and-selection pipeline.
+**Summary:** Large Language Models (LLMs) achieve strong performance across many tasks but suffer from high inference latency due to autoregressive decoding.
 
-**Why it matters:** Inference-time ensemble methods can improve performance by sampling diverse reasoning paths or aggregating multiple candidate answers, but they typically treat candidates independently and provide no 
+**Why it matters:** The issue is exacerbated in Large Reasoning Models (LRMs), which generate lengthy chains of thought.
 
-**Link:** [https://arxiv.org/abs/2602.00127](https://arxiv.org/abs/2602.00127) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.03708v1](http://arxiv.org/abs/2602.03708v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. G-MemLLM: Gated Latent Memory Augmentation for Long-Context Reasoning in Large Language Models
+### 4. What Drives Length of Stay After Elective Spine Surgery? Insights from a Decade of Predictive Modeling
 
-**Summary:** arXiv:2602.00015v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities in natural language understanding, yet they remain constrained by the finite capacity of their context windows and the inherent dif
+**Summary:** arXiv:2602.02517v1 Announce Type: new Abstract: Objective: Predicting length of stay after elective spine surgery is essential for optimizing patient outcomes and hospital resource use.
 
-**Why it matters:** While existing methods utilize context compression or recurrent tokens, they often suffer from ``context rot'' or the dilution of information over long horizons.
+**Why it matters:** This systematic review synthesizes computational methods used to predict length of stay in this patient population, highlighting model performance and key predictors.
 
-**Link:** [https://arxiv.org/abs/2602.00015](https://arxiv.org/abs/2602.00015) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.02517](https://arxiv.org/abs/2602.02517) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
+
+
+### 5. GraphDancer: Training LLMs to Explore and Reason over Graphs via Curriculum Reinforcement Learning
+
+**Summary:** arXiv:2602.02518v1 Announce Type: new Abstract: Large language models (LLMs) increasingly rely on external knowledge to improve factuality, yet many real-world knowledge sources are organized as heterogeneous graphs rather than plain text.
+
+**Why it matters:** Reasoning over such graph-structured knowledge poses two key challenges: (1) navigating structured, schema-defined relations requires precise function calls rather than similarity-based retrieval, and
+
+**Link:** [https://arxiv.org/abs/2602.02518](https://arxiv.org/abs/2602.02518) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-03. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-04. Items are ranked by automated relevance scoring; verify before acting.*
