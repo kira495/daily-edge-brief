@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-05
+# Daily Edge Brief — 2026-02-06
 
 ## TL;DR
 
-- arXiv:2602.04496v1 Announce Type: new Abstract: Expert-level scientific reasoning remains challenging for large language models, particularly on benchmarks such as Humanity's Last Exam (HLE), where rigid tool pipelines, brittle multi-agent coordinati [LLM] [Reasoning] [Scaling]
-- arXiv:2602.04290v1 Announce Type: new Abstract: Reinforcement Learning (RL) has emerged as a pivotal mechanism for enhancing the complex reasoning capabilities of Multimodal Large Language Models (MLLMs). [LLM] [Reasoning] [Multimodal]
-- arXiv:2602.03950v1 Announce Type: new Abstract: Mathematical problem solving is a fundamental benchmark for assessing the reasoning capabilities of artificial intelligence and a gateway to applications in education, science, and engineering where rel [LLM] [Reasoning]
-- arXiv:2602.04634v1 Announce Type: new Abstract: Recent advancements in Large Language Models (LLMs) have largely focused on depth scaling, where a single agent solves long-horizon problems with multi-turn reasoning and tool use. [LLM] [Reasoning] [Scaling]
-- arXiv:2602.04254v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong coding capabilities but still struggle to solve competitive programming problems correctly in a single attempt. [LLM] [DeFi] [Scaling]
-- Block space on the blockchain is scarce and must be allocated efficiently through block building. 
+- arXiv:2602.04918v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently prioritize conflicting in-context information over pre-existing parametric memory, a phenomenon often termed sycophancy or compliance. [LLM] [Regulation]
+- arXiv:2602.04919v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated impressive reasoning capabilities, but their substantial size often demands significant computational resources. [LLM] [Reasoning]
+- arXiv:2602.04925v1 Announce Type: new Abstract: The internalization of chain-of-thought processes into hidden states has emerged as a highly efficient paradigm for scaling test-time compute. [LLM] [Reasoning] [Scaling]
+- Agentic systems solve complex tasks by coordinating multiple agents that iteratively reason, invoke tools, and exchange intermediate results. [Reasoning]
+- As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings. [LLM] [Reasoning]
+- Digital sovereignty has emerged as a central concern for modern software-intensive systems, driven by the dominance of non-sovereign cloud infrastructures, the rapid adoption of Generative AI, and increasingly stringent regulatory requirements. [Scaling] [Regulation]
 
 ## AI Research
 
-### 1. ReThinker: Scientific Reasoning by Rethinking with Guided Reflection and Confidence Control
+### 1. Simulated Adoption: Decoupling Magnitude and Direction in LLM In-Context Conflict Resolution
 
-**Summary:** arXiv:2602.04496v1 Announce Type: new Abstract: Expert-level scientific reasoning remains challenging for large language models, particularly on benchmarks such as Humanity's Last Exam (HLE), where rigid tool pipelines, brittle multi-agent coordinati
+**Summary:** arXiv:2602.04918v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently prioritize conflicting in-context information over pre-existing parametric memory, a phenomenon often termed sycophancy or compliance.
 
-**Why it matters:** We introduce ReThinker, a confidence-aware agentic framework that orchestrates retrieval, tool use, and multi-agent reasoning through a stage-wise Solver-Critic-Selector architecture.
+**Why it matters:** However, the mechanistic realization of this behavior remains obscure, specifically how the model resolves these knowledge conflicts through compliance, and whether this suppression arises from signal
 
-**Link:** [https://arxiv.org/abs/2602.04496](https://arxiv.org/abs/2602.04496) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04918](https://arxiv.org/abs/2602.04918) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 2. Guided Verifier: Collaborative Multimodal Reasoning via Dynamic Process Supervision
-
-**Summary:** arXiv:2602.04290v1 Announce Type: new Abstract: Reinforcement Learning (RL) has emerged as a pivotal mechanism for enhancing the complex reasoning capabilities of Multimodal Large Language Models (MLLMs).
-
-**Why it matters:** However, prevailing paradigms typically rely on solitary rollout strategies where the model works alone.
-
-**Link:** [https://arxiv.org/abs/2602.04290](https://arxiv.org/abs/2602.04290) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. Enhancing Mathematical Problem Solving in LLMs through Execution-Driven Reasoning Augmentation
+### 2. Gradually Compacting Large Language Models for Reasoning Like a Boiling Frog
 
-**Summary:** arXiv:2602.03950v1 Announce Type: new Abstract: Mathematical problem solving is a fundamental benchmark for assessing the reasoning capabilities of artificial intelligence and a gateway to applications in education, science, and engineering where rel
+**Summary:** arXiv:2602.04919v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated impressive reasoning capabilities, but their substantial size often demands significant computational resources.
 
-**Why it matters:** Although recent advances in multi-agent LLM-based systems have enhanced their mathematical reasoning capabilities, they still lack a reliably revisable representation of the reasoning process.
+**Why it matters:** To reduce resource consumption and accelerate inference, it is essential to eliminate redundant parameters without compromising performance.
 
-**Link:** [https://arxiv.org/abs/2602.03950](https://arxiv.org/abs/2602.03950) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04919](https://arxiv.org/abs/2602.04919) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. WideSeek-R1: Exploring Width Scaling for Broad Information Seeking via Multi-Agent Reinforcement Learning
+### 3. Internalizing LLM Reasoning via Discovery and Replay of Latent Actions
 
-**Summary:** arXiv:2602.04634v1 Announce Type: new Abstract: Recent advancements in Large Language Models (LLMs) have largely focused on depth scaling, where a single agent solves long-horizon problems with multi-turn reasoning and tool use.
+**Summary:** arXiv:2602.04925v1 Announce Type: new Abstract: The internalization of chain-of-thought processes into hidden states has emerged as a highly efficient paradigm for scaling test-time compute.
 
-**Why it matters:** However, as tasks grow broader, the key bottleneck shifts from individual competence to organizational capability.
+**Why it matters:** However, existing activation steering methods rely on static control vectors that fail to adapt to the non-stationary evolution of complex reasoning tasks.
 
-**Link:** [https://arxiv.org/abs/2602.04634](https://arxiv.org/abs/2602.04634) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04925](https://arxiv.org/abs/2602.04925) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
 
 
-### 5. Scaling Agentic Verifier for Competitive Coding
+### 4. Learning to Share: Selective Memory for Efficient Parallel Agentic Systems
 
-**Summary:** arXiv:2602.04254v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong coding capabilities but still struggle to solve competitive programming problems correctly in a single attempt.
+**Summary:** Agentic systems solve complex tasks by coordinating multiple agents that iteratively reason, invoke tools, and exchange intermediate results.
 
-**Why it matters:** Execution-based re-ranking offers a promising test-time scaling strategy, yet existing methods are constrained by either difficult test case generation or inefficient random input sampling.
+**Why it matters:** To improve robustness and solution quality, recent approaches deploy multiple agent teams running in parallel to explore diverse reasoning trajectories.
 
-**Link:** [https://arxiv.org/abs/2602.04254](https://arxiv.org/abs/2602.04254) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.05965v1](http://arxiv.org/abs/2602.05965v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models
+
+**Summary:** As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings.
+
+**Why it matters:** However, they are prone to faithfulness hallucinations, especially in intermediate reasoning steps.
+
+**Link:** [http://arxiv.org/abs/2602.05897v1](http://arxiv.org/abs/2602.05897v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Boost+: Equitable, Incentive-Compatible Block Building
+### 1. Sovereign-by-Design A Reference Architecture for AI and Blockchain Enabled Systems
 
-**Summary:** Block space on the blockchain is scarce and must be allocated efficiently through block building.
+**Summary:** Digital sovereignty has emerged as a central concern for modern software-intensive systems, driven by the dominance of non-sovereign cloud infrastructures, the rapid adoption of Generative AI, and increasingly stringent regulatory requirements.
 
-**Why it matters:** However, Ethereum's current block-building ecosystem, MEV-Boost, has become highly centralized due to integration, which distorts competition, reduces blockspace efficiency, and obscures MEV flow tran
+**Why it matters:** While existing initiatives address governance, compliance, and security in isolation, they provide limited guidance on how sovereignty can be operationalized at the architectural level.
 
-**Link:** [http://arxiv.org/abs/2602.04007v1](http://arxiv.org/abs/2602.04007v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.05486v1](http://arxiv.org/abs/2602.05486v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. DeXposure-FM: A Time-series, Graph Foundation Model for Credit Exposures and Stability on Decentralized Financial Networks
-
-**Summary:** arXiv:2602.03981v1 Announce Type: new Abstract: Credit exposure in Decentralized Finance (DeFi) is often implicit and token-mediated, creating a dense web of inter-protocol dependencies.
-
-**Why it matters:** Thus, a shock to one token may result in significant and uncontrolled contagion effects.
-
-**Link:** [https://arxiv.org/abs/2602.03981](https://arxiv.org/abs/2602.03981) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
 
 
-### 3. Availability Attacks Without an Adversary: Evidence from Enterprise LANs
+### 2. LTRAS: A Linkable Threshold Ring Adaptor Signature Scheme for Efficient and Private Cross-Chain Transactions
 
-**Summary:** Denial-of-Service (DoS) conditions in enterprise networks are commonly attributed to malicious actors.
+**Summary:** Despite the advantages of decentralization and immutability, blockchain technology faces significant scalability and throughput limitations, which has prompted the exploration of off-chain solutions like payment channels.
 
-**Why it matters:** However, availability can also be compromised by benign non-malicious insider behavior.
+**Why it matters:** Adaptor signatures have been considered a promising primitive for constructing such channels due to their support for atomicity, offering an alternative to traditional hash-timelock contracts.
 
-**Link:** [http://arxiv.org/abs/2602.04216v1](http://arxiv.org/abs/2602.04216v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.05431v1](http://arxiv.org/abs/2602.05431v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Digital Twins & ZeroConf AI: Structuring Automated Intelligent Pipelines for Industrial Applications
+### 3. XRP defiant amid Bitcoin collapse as a massive institutional migration quietly shifts billions into Ripple
 
-**Summary:** arXiv:2602.04385v1 Announce Type: new Abstract: The increasing complexity of Cyber-Physical Systems (CPS), particularly in the industrial domain, has amplified the challenges associated with the effective integration of Artificial Intelligence (AI) a
+**Summary:** Bitcoin, Ethereum, and XRP have all retreated to deep cycle lows, dragging the broader crypto market back to valuation levels not seen since late 2024, according to CryptoSlate's data.
 
-**Why it matters:** Fragmentation across IoT and IIoT technologies, manifested through diverse communication protocols, data formats and device capabilities, creates a substantial gap between low-level physical layers an
+**Why it matters:** While price action across the board appears uniformly grim, with BTC heading below $70,000 and XRP recently trading around $1.35, sentiment toward the Ripple-linked token is [&#8230;] The post <a href
 
-**Link:** [https://arxiv.org/abs/2602.04385](https://arxiv.org/abs/2602.04385) | Source: cs.AI updates on arXiv.org
+**Link:** [https://cryptoslate.com/xrp-defies-the-bitcoin-collapse-as-a-massive-institutional-migration-quietly-shifts-billions-into-ripple/](https://cryptoslate.com/xrp-defies-the-bitcoin-collapse-as-a-massive-institutional-migration-quietly-shifts-billions-into-ripple/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Ethereum fees are plummeting so fast that Vitalik Buterin says most Layer 2 chains now lack purpose
+### 4. Bitcoin faces a brutal irony as the Treasury refuses to save BTC from its own political success
 
-**Summary:** Ethereum was cheaper than expected in 2020, and rollup decentralization was slower than promised in 2021.
+**Summary:** Treasury Secretary Scott Bessent told Congress he has no authority to bail out Bitcoin.
 
-**Why it matters:** Those two realities are forced the ecosystem to rewrite what &#8220;a layer-2&#8221; is for.
+**Why it matters:** The exchange came during a Senate Banking Committee hearing, when Senator Brad Sherman asked whether the Treasury could intervene to support cryptocurrency prices.
 
-**Link:** [https://cryptoslate.com/ethereum-fees-are-plummeting-so-fast-that-vitalik-buterin-says-most-layer-2-chains-now-lack-purpose/](https://cryptoslate.com/ethereum-fees-are-plummeting-so-fast-that-vitalik-buterin-says-most-layer-2-chains-now-lack-purpose/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/bitcoin-faces-a-brutal-irony-as-the-treasury-refuses-to-save-the-asset-from-its-own-political-success/](https://cryptoslate.com/bitcoin-faces-a-brutal-irony-as-the-treasury-refuses-to-save-the-asset-from-its-own-political-success/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Regulation`
+
+
+### 5. GNSS SpAmming: a spoofing-based GNSS denial-of-service attack
+
+**Summary:** GNSSs are vulnerable to attacks of two kinds: jamming (i.e.
+
+**Why it matters:** denying access to the signal) and spoofing (i.e.
+
+**Link:** [http://arxiv.org/abs/2602.05517v1](http://arxiv.org/abs/2602.05517v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. A Human-Centered Privacy Approach (HCP) to AI
+### 1. FHAIM: Fully Homomorphic AIM For Private Synthetic Data Generation
 
-**Summary:** As the paradigm of Human-Centered AI (HCAI) gains prominence, its benefits to society are accompanied by significant ethical concerns, one of which is the protection of individual privacy.
+**Summary:** Data is the lifeblood of AI, yet much of the most valuable data remains locked in silos due to privacy and regulations.
 
-**Why it matters:** This chapter provides a comprehensive overview of privacy within HCAI, proposing a human-centered privacy (HCP) framework, providing integrated solution from technology, ethics, and human factors pers
+**Why it matters:** As a result, AI remains heavily underutilized in many of the most important domains, including healthcare, education, and finance.
 
-**Link:** [http://arxiv.org/abs/2602.04616v1](http://arxiv.org/abs/2602.04616v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.05838v1](http://arxiv.org/abs/2602.05838v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Blockchain Federated Learning for Sustainable Retail: Reducing Waste through Collaborative Demand Forecasting
-
-**Summary:** Effective demand forecasting is crucial for reducing food waste.
-
-**Why it matters:** However, data privacy concerns often hinder collaboration among retailers, limiting the potential for improved predictive accuracy.
-
-**Link:** [http://arxiv.org/abs/2602.04384v1](http://arxiv.org/abs/2602.04384v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Robust Generalizable Heterogeneous Legal Link Prediction
+### 2. Clifford Kolmogorov-Arnold Networks
 
-**Summary:** Recent work has applied link prediction to large heterogeneous legal citation networks {with rich meta-features}.
+**Summary:** We introduce Clifford Kolmogorov-Arnold Network (ClKAN), a flexible and efficient architecture for function approximation in arbitrary Clifford algebra spaces.
 
-**Why it matters:** We find that this approach can be improved by including edge dropout and feature concatenation for the learning of more robust representations, which reduces error rates by up to 45%.
+**Why it matters:** We propose the use of Randomized Quasi Monte Carlo grid generation as a solution to the exponential scaling associated with higher dimensional algebras.
 
-**Link:** [http://arxiv.org/abs/2602.04812v1](http://arxiv.org/abs/2602.04812v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.05977v1](http://arxiv.org/abs/2602.05977v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. NeuroPareto: Calibrated Acquisition for Costly Many-Goal Search in Vast Parameter Spaces
+### 3. Deep Learning for Contextualized NetFlow-Based Network Intrusion Detection: Methods, Data, Evaluation and Deployment
 
-**Summary:** arXiv:2602.03901v1 Announce Type: new Abstract: The pursuit of optimal trade-offs in high-dimensional search spaces under stringent computational constraints poses a fundamental challenge for contemporary multi-objective optimization.
+**Summary:** Network Intrusion Detection Systems (NIDS) have progressively shifted from signature-based techniques toward machine learning and, more recently, deep learning methods.
 
-**Why it matters:** We develop NeuroPareto, a cohesive architecture that integrates rank-centric filtering, uncertainty disentanglement, and history-conditioned acquisition strategies to navigate complex objective landsc
+**Why it matters:** Meanwhile, the widespread adoption of encryption has reduced payload visibility, weakening inspection pipelines that depend on plaintext content and increasing reliance on flow-level telemetry such as
 
-**Link:** [https://arxiv.org/abs/2602.03901](https://arxiv.org/abs/2602.03901) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.05594v1](http://arxiv.org/abs/2602.05594v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Apple Earnings, Supply Chain Speculation, China and Industrial Design
+### 4. Quantifying the Knowledge Proximity Between Academic and Industry Research: An Entity and Semantic Perspective
 
-**Summary:** Apple's earnings could have been higher but the company couldn't get enough chips; then, once again a new design meant higher sales in China.
+**Summary:** arXiv:2602.05211v1 Announce Type: new Abstract: The academia and industry are characterized by a reciprocal shaping and dynamic feedback mechanism.
 
-**Why it matters:** New development in apple earnings, supply chain speculation, china and industrial design.
+**Why it matters:** Despite distinct institutional logics, they have adapted closely in collaborative publishing and talent mobility, demonstrating tension between institutional divergence and intensive collaboration.
 
-**Link:** [https://stratechery.com/2026/apple-earnings-supply-chain-speculation-china-and-industrial-design/](https://stratechery.com/2026/apple-earnings-supply-chain-speculation-china-and-industrial-design/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2602.05211](https://arxiv.org/abs/2602.05211) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Constrained Group Relative Policy Optimization
+
+**Summary:** While Group Relative Policy Optimization (GRPO) has emerged as a scalable framework for critic-free policy learning, extending it to settings with explicit behavioral constraints remains underexplored.
+
+**Why it matters:** We introduce Constrained GRPO, a Lagrangian-based extension of GRPO for constrained policy optimization.
+
+**Link:** [http://arxiv.org/abs/2602.05863v1](http://arxiv.org/abs/2602.05863v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Multi-Head LatentMoE and Head Parallel: Communication-Efficient and Deterministic MoE Parallelism
+### 1. DFPO: Scaling Value Modeling via Distributional Flow towards Robust and Generalizable LLM Post-Training
 
-**Summary:** Large language models have transformed many applications but remain expensive to train.
+**Summary:** Training reinforcement learning (RL) systems in real-world environments remains challenging due to noisy supervision and poor out-of-domain (OOD) generalization, especially in LLM post-training.
 
-**Why it matters:** Sparse Mixture of Experts (MoE) addresses this through conditional computation, with Expert Parallel (EP) as the standard distributed training method.
+**Why it matters:** Recent distributional RL methods improve robustness by modeling values with multiple quantile points, but they still learn each quantile independently as a scalar.
 
-**Link:** [http://arxiv.org/abs/2602.04870v1](http://arxiv.org/abs/2602.04870v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.05890v1](http://arxiv.org/abs/2602.05890v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 2. Knowledge Model Prompting Increases LLM Performance on Planning Tasks
+### 2. Scaling In-Context Online Learning Capability of LLMs via Cross-Episode Meta-RL
 
-**Summary:** arXiv:2602.03900v1 Announce Type: new Abstract: Large Language Models (LLM) can struggle with reasoning ability and planning tasks.
+**Summary:** arXiv:2602.04089v1 Announce Type: new Abstract: Large language models (LLMs) achieve strong performance when all task-relevant information is available upfront, as in static prediction and instruction-following problems.
 
-**Why it matters:** Many prompting techniques have been developed to assist with LLM reasoning, notably Chain-of-Thought (CoT); however, these techniques, too, have come under scrutiny as LLMs' ability to reason at all h
+**Why it matters:** However, many real-world decision-making tasks are inherently online: crucial information must be acquired through interaction, feedback is delayed, and effective behavior requires balancing informati
 
-**Link:** [https://arxiv.org/abs/2602.03900](https://arxiv.org/abs/2602.03900) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04089](https://arxiv.org/abs/2602.04089) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Empirical-MCTS: Continuous Agent Evolution via Dual-Experience Monte Carlo Tree Search
-
-**Summary:** arXiv:2602.04248v1 Announce Type: new Abstract: Inference-time scaling strategies, particularly Monte Carlo Tree Search (MCTS), have significantly enhanced the reasoning capabilities of Large Language Models (LLMs).
-
-**Why it matters:** However, current approaches remain predominantly stateless, discarding successful reasoning patterns after each problem instance and failing to mimic the empirical accumulation of wisdom characteristi
-
-**Link:** [https://arxiv.org/abs/2602.04248](https://arxiv.org/abs/2602.04248) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Scaling`
 
 
-### 4. GOPO: Policy Optimization using Ranked Rewards
+### 3. OMG-Agent: Toward Robust Missing Modality Generation with Decoupled Coarse-to-Fine Agentic Workflows
 
-**Summary:** arXiv:2602.03876v1 Announce Type: new Abstract: Standard reinforcement learning from human feedback (RLHF) trains a reward model on pairwise preference data and then uses it for policy optimization.
+**Summary:** arXiv:2602.04144v1 Announce Type: new Abstract: Data incompleteness severely impedes the reliability of multimodal systems.
 
-**Why it matters:** However, while reward models are optimized to capture relative preferences, existing policy optimization techniques rely on absolute reward magnitudes during training.
+**Why it matters:** Existing reconstruction methods face distinct bottlenecks: conventional parametric/generative models are prone to hallucinations due to over-reliance on internal memory, while retrieval-augmented fram
 
-**Link:** [https://arxiv.org/abs/2602.03876](https://arxiv.org/abs/2602.03876) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04144](https://arxiv.org/abs/2602.04144) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 5. CoLT: Reasoning with Chain of Latent Tool Calls
+### 4. Agent-Omit: Training Efficient LLM Agents for Adaptive Thought and Observation Omission via Agentic Reinforcement Learning
 
-**Summary:** arXiv:2602.04246v1 Announce Type: new Abstract: Chain-of-Thought (CoT) is a critical technique in enhancing the reasoning ability of Large Language Models (LLMs), and latent reasoning methods have been proposed to accelerate the inefficient token-lev
+**Summary:** arXiv:2602.04284v1 Announce Type: new Abstract: Managing agent thought and observation during multi-turn agent-environment interactions is an emerging strategy to improve agent efficiency.
 
-**Why it matters:** We notice that existing latent reasoning methods generally require model structure augmentation and exhaustive training, limiting their broader applicability.
+**Why it matters:** However, existing studies treat the entire interaction trajectories equally, overlooking the thought necessity and observation utility varies across turns.
 
-**Link:** [https://arxiv.org/abs/2602.04246](https://arxiv.org/abs/2602.04246) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.04284](https://arxiv.org/abs/2602.04284) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents
+
+**Summary:** arXiv:2602.04326v1 Announce Type: new Abstract: Embodied agents operating in multi-agent, partially observable, and decentralized environments must plan and act despite pervasive uncertainty about hidden objects and collaborators' intentions.
+
+**Why it matters:** Recent advances in applying Large Language Models (LLMs) to embodied agents have addressed many long-standing challenges, such as high-level goal decomposition and online adaptation.
+
+**Link:** [https://arxiv.org/abs/2602.04326](https://arxiv.org/abs/2602.04326) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-05. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-06. Items are ranked by automated relevance scoring; verify before acting.*
