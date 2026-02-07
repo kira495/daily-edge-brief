@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-06
+# Daily Edge Brief — 2026-02-07
 
 ## TL;DR
 
-- arXiv:2602.04918v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently prioritize conflicting in-context information over pre-existing parametric memory, a phenomenon often termed sycophancy or compliance. [LLM] [Regulation]
-- arXiv:2602.04919v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated impressive reasoning capabilities, but their substantial size often demands significant computational resources. [LLM] [Reasoning]
-- arXiv:2602.04925v1 Announce Type: new Abstract: The internalization of chain-of-thought processes into hidden states has emerged as a highly efficient paradigm for scaling test-time compute. [LLM] [Reasoning] [Scaling]
-- Agentic systems solve complex tasks by coordinating multiple agents that iteratively reason, invoke tools, and exchange intermediate results. [Reasoning]
-- As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings. [LLM] [Reasoning]
-- Digital sovereignty has emerged as a central concern for modern software-intensive systems, driven by the dominance of non-sovereign cloud infrastructures, the rapid adoption of Generative AI, and increasingly stringent regulatory requirements. [Scaling] [Regulation]
+- arXiv:2602.05297v1 Announce Type: new Abstract: MOOC recommendation systems have received increasing attention to help learners navigate and select preferred learning content. [DeFi]
+- arXiv:2602.05115v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated in interactive environments to test their social intelligence. [LLM]
+- arXiv:2602.05059v1 Announce Type: new Abstract: Large Language Models are increasingly used by students to explore advanced material in computer science, including graph theory. [LLM]
+- arXiv:2602.05088v1 Announce Type: new Abstract: Millions now use leading generative AI chatbots for psychological support. [Open Source]
+- arXiv:2602.05113v1 Announce Type: new Abstract: Whose values should AI systems learn? 
+- A wallet attributed to President Donald Trump's World Liberty Financial, which is managed by his sons, withdrew approximately 173 wrapped Bitcoin from Aave V3 on Feb. 
 
 ## AI Research
 
-### 1. Simulated Adoption: Decoupling Magnitude and Direction in LLM In-Context Conflict Resolution
+### 1. Aspect-Aware MOOC Recommendation in a Heterogeneous Network
 
-**Summary:** arXiv:2602.04918v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently prioritize conflicting in-context information over pre-existing parametric memory, a phenomenon often termed sycophancy or compliance.
+**Summary:** arXiv:2602.05297v1 Announce Type: new Abstract: MOOC recommendation systems have received increasing attention to help learners navigate and select preferred learning content.
 
-**Why it matters:** However, the mechanistic realization of this behavior remains obscure, specifically how the model resolves these knowledge conflicts through compliance, and whether this suppression arises from signal
+**Why it matters:** Traditional methods such as collaborative filtering and content-based filtering suffer from data sparsity and over-specialization.
 
-**Link:** [https://arxiv.org/abs/2602.04918](https://arxiv.org/abs/2602.04918) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Gradually Compacting Large Language Models for Reasoning Like a Boiling Frog
-
-**Summary:** arXiv:2602.04919v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated impressive reasoning capabilities, but their substantial size often demands significant computational resources.
-
-**Why it matters:** To reduce resource consumption and accelerate inference, it is essential to eliminate redundant parameters without compromising performance.
-
-**Link:** [https://arxiv.org/abs/2602.04919](https://arxiv.org/abs/2602.04919) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Internalizing LLM Reasoning via Discovery and Replay of Latent Actions
-
-**Summary:** arXiv:2602.04925v1 Announce Type: new Abstract: The internalization of chain-of-thought processes into hidden states has emerged as a highly efficient paradigm for scaling test-time compute.
-
-**Why it matters:** However, existing activation steering methods rely on static control vectors that fail to adapt to the non-stationary evolution of complex reasoning tasks.
-
-**Link:** [https://arxiv.org/abs/2602.04925](https://arxiv.org/abs/2602.04925) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 4. Learning to Share: Selective Memory for Efficient Parallel Agentic Systems
-
-**Summary:** Agentic systems solve complex tasks by coordinating multiple agents that iteratively reason, invoke tools, and exchange intermediate results.
-
-**Why it matters:** To improve robustness and solution quality, recent approaches deploy multiple agent teams running in parallel to explore diverse reasoning trajectories.
-
-**Link:** [http://arxiv.org/abs/2602.05965v1](http://arxiv.org/abs/2602.05965v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models
-
-**Summary:** As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings.
-
-**Why it matters:** However, they are prone to faithfulness hallucinations, especially in intermediate reasoning steps.
-
-**Link:** [http://arxiv.org/abs/2602.05897v1](http://arxiv.org/abs/2602.05897v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-## Crypto / Web3
-
-### 1. Sovereign-by-Design A Reference Architecture for AI and Blockchain Enabled Systems
-
-**Summary:** Digital sovereignty has emerged as a central concern for modern software-intensive systems, driven by the dominance of non-sovereign cloud infrastructures, the rapid adoption of Generative AI, and increasingly stringent regulatory requirements.
-
-**Why it matters:** While existing initiatives address governance, compliance, and security in isolation, they provide limited guidance on how sovereignty can be operationalized at the architectural level.
-
-**Link:** [http://arxiv.org/abs/2602.05486v1](http://arxiv.org/abs/2602.05486v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 2. LTRAS: A Linkable Threshold Ring Adaptor Signature Scheme for Efficient and Private Cross-Chain Transactions
-
-**Summary:** Despite the advantages of decentralization and immutability, blockchain technology faces significant scalability and throughput limitations, which has prompted the exploration of off-chain solutions like payment channels.
-
-**Why it matters:** Adaptor signatures have been considered a promising primitive for constructing such channels due to their support for atomicity, offering an alternative to traditional hash-timelock contracts.
-
-**Link:** [http://arxiv.org/abs/2602.05431v1](http://arxiv.org/abs/2602.05431v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. XRP defiant amid Bitcoin collapse as a massive institutional migration quietly shifts billions into Ripple
-
-**Summary:** Bitcoin, Ethereum, and XRP have all retreated to deep cycle lows, dragging the broader crypto market back to valuation levels not seen since late 2024, according to CryptoSlate's data.
-
-**Why it matters:** While price action across the board appears uniformly grim, with BTC heading below $70,000 and XRP recently trading around $1.35, sentiment toward the Ripple-linked token is [&#8230;] The post <a href
-
-**Link:** [https://cryptoslate.com/xrp-defies-the-bitcoin-collapse-as-a-massive-institutional-migration-quietly-shifts-billions-into-ripple/](https://cryptoslate.com/xrp-defies-the-bitcoin-collapse-as-a-massive-institutional-migration-quietly-shifts-billions-into-ripple/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2602.05297](https://arxiv.org/abs/2602.05297) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Bitcoin faces a brutal irony as the Treasury refuses to save BTC from its own political success
+### 2. SocialVeil: Probing Social Intelligence of Language Agents under Communication Barriers
 
-**Summary:** Treasury Secretary Scott Bessent told Congress he has no authority to bail out Bitcoin.
+**Summary:** arXiv:2602.05115v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated in interactive environments to test their social intelligence.
 
-**Why it matters:** The exchange came during a Senate Banking Committee hearing, when Senator Brad Sherman asked whether the Treasury could intervene to support cryptocurrency prices.
+**Why it matters:** However, existing benchmarks often assume idealized communication between agents, limiting our ability to diagnose whether LLMs can maintain and repair interactions in more realistic, imperfect settin
 
-**Link:** [https://cryptoslate.com/bitcoin-faces-a-brutal-irony-as-the-treasury-refuses-to-save-the-asset-from-its-own-political-success/](https://cryptoslate.com/bitcoin-faces-a-brutal-irony-as-the-treasury-refuses-to-save-the-asset-from-its-own-political-success/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Regulation`
-
-
-### 5. GNSS SpAmming: a spoofing-based GNSS denial-of-service attack
-
-**Summary:** GNSSs are vulnerable to attacks of two kinds: jamming (i.e.
-
-**Why it matters:** denying access to the signal) and spoofing (i.e.
-
-**Link:** [http://arxiv.org/abs/2602.05517v1](http://arxiv.org/abs/2602.05517v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-## Markets / Tech / Finance
-
-### 1. FHAIM: Fully Homomorphic AIM For Private Synthetic Data Generation
-
-**Summary:** Data is the lifeblood of AI, yet much of the most valuable data remains locked in silos due to privacy and regulations.
-
-**Why it matters:** As a result, AI remains heavily underutilized in many of the most important domains, including healthcare, education, and finance.
-
-**Link:** [http://arxiv.org/abs/2602.05838v1](http://arxiv.org/abs/2602.05838v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Clifford Kolmogorov-Arnold Networks
-
-**Summary:** We introduce Clifford Kolmogorov-Arnold Network (ClKAN), a flexible and efficient architecture for function approximation in arbitrary Clifford algebra spaces.
-
-**Why it matters:** We propose the use of Randomized Quasi Monte Carlo grid generation as a solution to the exponential scaling associated with higher dimensional algebras.
-
-**Link:** [http://arxiv.org/abs/2602.05977v1](http://arxiv.org/abs/2602.05977v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Deep Learning for Contextualized NetFlow-Based Network Intrusion Detection: Methods, Data, Evaluation and Deployment
-
-**Summary:** Network Intrusion Detection Systems (NIDS) have progressively shifted from signature-based techniques toward machine learning and, more recently, deep learning methods.
-
-**Why it matters:** Meanwhile, the widespread adoption of encryption has reduced payload visibility, weakening inspection pipelines that depend on plaintext content and increasing reliance on flow-level telemetry such as
-
-**Link:** [http://arxiv.org/abs/2602.05594v1](http://arxiv.org/abs/2602.05594v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Quantifying the Knowledge Proximity Between Academic and Industry Research: An Entity and Semantic Perspective
-
-**Summary:** arXiv:2602.05211v1 Announce Type: new Abstract: The academia and industry are characterized by a reciprocal shaping and dynamic feedback mechanism.
-
-**Why it matters:** Despite distinct institutional logics, they have adapted closely in collaborative publishing and talent mobility, demonstrating tension between institutional divergence and intensive collaboration.
-
-**Link:** [https://arxiv.org/abs/2602.05211](https://arxiv.org/abs/2602.05211) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Constrained Group Relative Policy Optimization
-
-**Summary:** While Group Relative Policy Optimization (GRPO) has emerged as a scalable framework for critic-free policy learning, extending it to settings with explicit behavioral constraints remains underexplored.
-
-**Why it matters:** We introduce Constrained GRPO, a Lagrangian-based extension of GRPO for constrained policy optimization.
-
-**Link:** [http://arxiv.org/abs/2602.05863v1](http://arxiv.org/abs/2602.05863v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-## Deep Cuts
-
-### 1. DFPO: Scaling Value Modeling via Distributional Flow towards Robust and Generalizable LLM Post-Training
-
-**Summary:** Training reinforcement learning (RL) systems in real-world environments remains challenging due to noisy supervision and poor out-of-domain (OOD) generalization, especially in LLM post-training.
-
-**Why it matters:** Recent distributional RL methods improve robustness by modeling values with multiple quantile points, but they still learn each quantile independently as a scalar.
-
-**Link:** [http://arxiv.org/abs/2602.05890v1](http://arxiv.org/abs/2602.05890v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 2. Scaling In-Context Online Learning Capability of LLMs via Cross-Episode Meta-RL
-
-**Summary:** arXiv:2602.04089v1 Announce Type: new Abstract: Large language models (LLMs) achieve strong performance when all task-relevant information is available upfront, as in static prediction and instruction-following problems.
-
-**Why it matters:** However, many real-world decision-making tasks are inherently online: crucial information must be acquired through interaction, feedback is delayed, and effective behavior requires balancing informati
-
-**Link:** [https://arxiv.org/abs/2602.04089](https://arxiv.org/abs/2602.04089) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Scaling`
-
-
-### 3. OMG-Agent: Toward Robust Missing Modality Generation with Decoupled Coarse-to-Fine Agentic Workflows
-
-**Summary:** arXiv:2602.04144v1 Announce Type: new Abstract: Data incompleteness severely impedes the reliability of multimodal systems.
-
-**Why it matters:** Existing reconstruction methods face distinct bottlenecks: conventional parametric/generative models are prone to hallucinations due to over-reliance on internal memory, while retrieval-augmented fram
-
-**Link:** [https://arxiv.org/abs/2602.04144](https://arxiv.org/abs/2602.04144) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
-### 4. Agent-Omit: Training Efficient LLM Agents for Adaptive Thought and Observation Omission via Agentic Reinforcement Learning
-
-**Summary:** arXiv:2602.04284v1 Announce Type: new Abstract: Managing agent thought and observation during multi-turn agent-environment interactions is an emerging strategy to improve agent efficiency.
-
-**Why it matters:** However, existing studies treat the entire interaction trajectories equally, overlooking the thought necessity and observation utility varies across turns.
-
-**Link:** [https://arxiv.org/abs/2602.04284](https://arxiv.org/abs/2602.04284) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.05115](https://arxiv.org/abs/2602.05115) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning for Embodied Agents
+### 3. Evaluating Large Language Models on Solved and Unsolved Problems in Graph Theory: Implications for Computing Education
 
-**Summary:** arXiv:2602.04326v1 Announce Type: new Abstract: Embodied agents operating in multi-agent, partially observable, and decentralized environments must plan and act despite pervasive uncertainty about hidden objects and collaborators' intentions.
+**Summary:** arXiv:2602.05059v1 Announce Type: new Abstract: Large Language Models are increasingly used by students to explore advanced material in computer science, including graph theory.
 
-**Why it matters:** Recent advances in applying Large Language Models (LLMs) to embodied agents have addressed many long-standing challenges, such as high-level goal decomposition and online adaptation.
+**Why it matters:** As these tools become integrated into undergraduate and graduate coursework, it is important to understand how reliably they support mathematically rigorous thinking.
 
-**Link:** [https://arxiv.org/abs/2602.04326](https://arxiv.org/abs/2602.04326) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.05059](https://arxiv.org/abs/2602.05059) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. VERA-MH: Reliability and Validity of an Open-Source AI Safety Evaluation in Mental Health
+
+**Summary:** arXiv:2602.05088v1 Announce Type: new Abstract: Millions now use leading generative AI chatbots for psychological support.
+
+**Why it matters:** Despite the promise related to availability and scale, the single most pressing question in AI for mental health is whether these tools are safe.
+
+**Link:** [https://arxiv.org/abs/2602.05088](https://arxiv.org/abs/2602.05088) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Open Source`
+
+
+### 5. Democratic Preference Alignment via Sortition-Weighted RLHF
+
+**Summary:** arXiv:2602.05113v1 Announce Type: new Abstract: Whose values should AI systems learn?
+
+**Why it matters:** Preference based alignment methods like RLHF derive their training signal from human raters, yet these rater pools are typically convenience samples that systematically over represent some demographic
+
+**Link:** [https://arxiv.org/abs/2602.05113](https://arxiv.org/abs/2602.05113) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Crypto / Web3
+
+### 1. Is President Trump selling Bitcoin? WLFI pays off Aave debt with WBTC to avoid liquidation but risk remains
+
+**Summary:** A wallet attributed to President Donald Trump's World Liberty Financial, which is managed by his sons, withdrew approximately 173 wrapped Bitcoin from Aave V3 on Feb.
+
+**Why it matters:** 5 and sold them to repay $11.75 million in stablecoin debt.
+
+**Link:** [https://cryptoslate.com/president-trumps-wlfi-sold-bitcoin-to-pay-off-aave-debt-and-avoid-liquidation-as-btc-price-sinks/](https://cryptoslate.com/president-trumps-wlfi-sold-bitcoin-to-pay-off-aave-debt-and-avoid-liquidation-as-btc-price-sinks/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 2. Bithumb mistakenly sends bitcoin to users, causing ‘temporarily fluctuation’ in BTC price on exchange
+
+**Summary:** Some recipients reportedly sold the coins before the exchange's "internal control system and promptly restricted transactions."
+
+**Why it matters:** New development in bithumb mistakenly sends bitcoin to users, causing ‘temporarily fluctuation’ in btc price on exchange.
+
+**Link:** [https://www.theblock.co/post/388850/bithumb-mistakenly-sends-bitcoin-to-some-users-causing-temporarily-fluctuation-in-btc-price-on-exchange?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388850/bithumb-mistakenly-sends-bitcoin-to-some-users-causing-temporarily-fluctuation-in-btc-price-on-exchange?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. XRP, TRX, and BNB Slide Amid Broader Crypto Volatility as SONAMI Accelerates Layer 2 Development on Solana
+
+**Summary:** The cryptocurrency market has entered a renewed phase of volatility, with major digital assets including XRP, TRX, and BNB experiencing notable price corrections alongside broader market weakness.
+
+**Why it matters:** The downturn reflects a combination of macroeconomic pressure, reduced speculative activity, and ongoing reassessment of long-term network fundamentals across leading blockchain ecosystems.
+
+**Link:** [https://cryptoslate.com/xrp-trx-and-bnb-slide-amid-broader-crypto-volatility-as-sonami-accelerates-layer-2-development-on-solana/](https://cryptoslate.com/xrp-trx-and-bnb-slide-amid-broader-crypto-volatility-as-sonami-accelerates-layer-2-development-on-solana/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Traders dump $4.3 billion BTC on Binance as exchange sells more Bitcoin than other exchanges combined
+
+**Summary:** Binance moved 42.8% of total spot volume over the past week but absorbed 79.7% of net selling pressure across five major exchanges, according to data from Traderview.
+
+**Why it matters:** The imbalance raises the question of whether a venue needs to handle &#8220;most of the market&#8221; to set prices for the whole market.
+
+**Link:** [https://cryptoslate.com/traders-dump-4-3-billion-btc-on-binance-as-exchange-sells-more-bitcoin-than-other-exchanges-combined/](https://cryptoslate.com/traders-dump-4-3-billion-btc-on-binance-as-exchange-sells-more-bitcoin-than-other-exchanges-combined/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. ENS Labs scraps Namechain L2, shifts ENSv2 fully to Ethereum mainnet
+
+**Summary:** ENS Labs is canceling the launch of the Namechain Layer 2, which began development in 2024 to support the forthcoming ENSv2 update.
+
+**Why it matters:** New development in ens labs scraps namechain l2, shifts ensv2 fully to ethereum mainnet.
+
+**Link:** [https://www.theblock.co/post/388932/ens-labs-scraps-namechain-l2-shifts-ensv2-fully-ethereum-mainnet?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388932/ens-labs-scraps-namechain-l2-shifts-ensv2-fully-ethereum-mainnet?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. Learning Event-Based Shooter Models from Virtual Reality Experiments
+
+**Summary:** Virtual reality (VR) has emerged as a powerful tool for evaluating school security measures in high-risk scenarios such as school shootings, offering experimental control and high behavioral fidelity.
+
+**Why it matters:** However, assessing new interventions in VR requires recruiting new participant cohorts for each condition, making large-scale or iterative evaluation difficult.
+
+**Link:** [http://arxiv.org/abs/2602.06023v1](http://arxiv.org/abs/2602.06023v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Toward Quantum-Safe Software Engineering: A Vision for Post-Quantum Cryptography Migration
+
+**Summary:** The quantum threat to cybersecurity has accelerated the standardization of Post-Quantum Cryptography (PQC).
+
+**Why it matters:** Migrating legacy software to these quantum-safe algorithms is not a simple library swap, but a new software engineering challenge: existing vulnerability detection, refactoring, and testing tools are 
+
+**Link:** [http://arxiv.org/abs/2602.05759v1](http://arxiv.org/abs/2602.05759v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 3. Fast Private Adaptive Query Answering for Large Data Domains
+
+**Summary:** Privately releasing marginals of a tabular dataset is a foundational problem in differential privacy.
+
+**Why it matters:** However, state-of-the-art mechanisms suffer from a computational bottleneck when marginal estimates are reconstructed from noisy measurements.
+
+**Link:** [http://arxiv.org/abs/2602.05674v1](http://arxiv.org/abs/2602.05674v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. 2026.06: SaaSmageddon and the Super Bowl
+
+**Summary:** The best Stratechery content from the week of February 2, 2025, including the future of software, SaaSmageddon and Super Bowl ads, and madness in basketball and football.
+
+**Why it matters:** New development in 2026.06.
+
+**Link:** [https://stratechery.com/2026/saasmageddon-and-the-super-bowl/](https://stratechery.com/2026/saasmageddon-and-the-super-bowl/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. Bitcoin slide to $60k puts treasuries $10B underwater as one major firm braces for a $27B disaster
+
+**Summary:** Bitcoin's (BTC) slide to as low as $60,233 overnight, before recovering somewhat to $65,443, has left most of the largest pure-play Bitcoin treasury companies deeply underwater on their holdings, with combined unrealized losses approaching $10 billio
+
+**Why it matters:** The reckoning hits hardest at the top.
+
+**Link:** [https://cryptoslate.com/as-bitcoin-sinks-to-60k-btc-treasury-companies-go-10-billion-underwater-and-one-major-firm-is-bracing-for-a-27-billion-disaster/](https://cryptoslate.com/as-bitcoin-sinks-to-60k-btc-treasury-companies-go-10-billion-underwater-and-one-major-firm-is-bracing-for-a-27-billion-disaster/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+## Deep Cuts
+
+### 1. HugRAG: Hierarchical Causal Knowledge Graph Design for RAG
+
+**Summary:** arXiv:2602.05143v1 Announce Type: new Abstract: Retrieval augmented generation (RAG) has enhanced large language models by enabling access to external knowledge, with graph-based RAG emerging as a powerful paradigm for structured retrieval and reason
+
+**Why it matters:** However, existing graph-based methods often over-rely on surface-level node matching and lack explicit causal modeling, leading to unfaithful or spurious answers.
+
+**Link:** [https://arxiv.org/abs/2602.05143](https://arxiv.org/abs/2602.05143) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. Automatic Cognitive Task Generation for In-Situ Evaluation of Embodied Agents
+
+**Summary:** arXiv:2602.05249v1 Announce Type: new Abstract: As general intelligent agents are poised for widespread deployment in diverse households, evaluation tailored to each unique unseen 3D environment has become a critical prerequisite.
+
+**Why it matters:** However, existing benchmarks suffer from severe data contamination and a lack of scene specificity, inadequate for assessing agent capabilities in unseen settings.
+
+**Link:** [https://arxiv.org/abs/2602.05249](https://arxiv.org/abs/2602.05249) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 3. PieArena: Frontier Language Agents Achieve MBA-Level Negotiation Performance and Reveal Novel Behavioral Differences
+
+**Summary:** arXiv:2602.05302v1 Announce Type: new Abstract: We present an in-depth evaluation of LLMs' ability to negotiate, a central business task that requires strategic reasoning, theory of mind, and economic value creation.
+
+**Why it matters:** To do so, we introduce PieArena, a large-scale negotiation benchmark grounded in multi-agent interactions over realistic scenarios drawn from an MBA negotiation course at an elite business school.
+
+**Link:** [https://arxiv.org/abs/2602.05302](https://arxiv.org/abs/2602.05302) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. ProAct: Agentic Lookahead in Interactive Environments
+
+**Summary:** arXiv:2602.05327v1 Announce Type: new Abstract: Existing Large Language Model (LLM) agents struggle in interactive environments requiring long-horizon planning, primarily due to compounding errors when simulating future states.
+
+**Why it matters:** To address this, we propose ProAct, a framework that enables agents to internalize accurate lookahead reasoning through a two-stage training paradigm.
+
+**Link:** [https://arxiv.org/abs/2602.05327](https://arxiv.org/abs/2602.05327) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. PATHWAYS: Evaluating Investigation and Context Discovery in AI Web Agents
+
+**Summary:** arXiv:2602.05354v1 Announce Type: new Abstract: We introduce PATHWAYS, a benchmark of 250 multi-step decision tasks that test whether web-based agents can discover and correctly use hidden contextual information.
+
+**Why it matters:** Across both closed and open models, agents typically navigate to relevant pages but retrieve decisive hidden evidence in only a small fraction of cases.
+
+**Link:** [https://arxiv.org/abs/2602.05354](https://arxiv.org/abs/2602.05354) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-06. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-07. Items are ranked by automated relevance scoring; verify before acting.*
