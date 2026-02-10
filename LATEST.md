@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-09
+# Daily Edge Brief — 2026-02-10
 
 ## TL;DR
 
-- Reinforcement Learning from Human Feedback (RLHF) remains indispensable for aligning large language models (LLMs) in subjective domains. [LLM] [Reasoning]
-- Recent progress in ML and LLMs has improved vulnerability detection, and recent datasets have reduced label noise and unrelated code changes. [LLM] [Reasoning] [Security]
-- arXiv:2602.06291v1 Announce Type: new Abstract: Recent progress in reasoning models suggests that generating plausible attempts for research-level mathematics may be within reach, but verification remains a bottleneck, consuming scarce expert time. [Reasoning] [DeFi]
-- Being able to simulate the outcomes of actions in varied environments will revolutionize the development of generalist agents at scale. [DeFi] [Robotics]
-- Large Language Models (LLMs) often show reduced performance, cultural alignment, and safety robustness in non-English languages, partly because English dominates both pre-training data and human preference alignment datasets. [LLM]
-- Over the last years, Ethereum has evolved into a public platform that safeguards the savings of hundreds of millions of people and secures more than $650 billion in assets, placing it among the top 25 stock exchanges worldwide in market capitalizatio [Regulation]
+- arXiv:2602.07559v1 Announce Type: new Abstract: Training language models to solve complex mathematical problems benefits from curriculum learning progressively training on simpler subproblems. [LLM] [Reasoning]
+- The rapid evolution of GUI-enabled agents has rendered traditional CAPTCHAs obsolete. [LLM] [Reasoning] [Regulation] [Multimodal]
+- arXiv:2602.07414v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate human behavior in social settings such as legal mediation, negotiation, and dispute resolution. [LLM]
+- arXiv:2602.07543v1 Announce Type: new Abstract: Material synthesis planning (MSP) remains a fundamental and underexplored bottleneck in AI-driven materials discovery, as it requires not only identifying suitable precursor materials but also designing [LLM]
+- arXiv:2602.07061v1 Announce Type: new Abstract: We present TACIT (Transformation-Aware Capturing of Implicit Thought), a diffusion-based transformer for interpretable visual reasoning. [Reasoning]
+- A big challenge posed in blockchain centric platforms is achieving scalability while also preserving user privacy. [ZK] [Scaling]
 
 ## AI Research
 
-### 1. R-Align: Enhancing Generative Reward Models through Rationale-Centric Meta-Judging
+### 1. VERIFY-RL: Verifiable Recursive Decomposition for Reinforcement Learning in Mathematical Reasoning
 
-**Summary:** Reinforcement Learning from Human Feedback (RLHF) remains indispensable for aligning large language models (LLMs) in subjective domains.
+**Summary:** arXiv:2602.07559v1 Announce Type: new Abstract: Training language models to solve complex mathematical problems benefits from curriculum learning progressively training on simpler subproblems.
 
-**Why it matters:** To enhance robustness, recent work shifts toward Generative Reward Models (GenRMs) that generate rationales before predicting preferences.
+**Why it matters:** However, existing decomposition methods are often heuristic, offering no guarantees that subproblems are simpler, that solving them aids the parent task, or that their relationships are mathematically
 
-**Link:** [http://arxiv.org/abs/2602.06763v1](http://arxiv.org/abs/2602.06763v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.07559](https://arxiv.org/abs/2602.07559) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Beyond Function-Level Analysis: Context-Aware Reasoning for Inter-Procedural Vulnerability Detection
+### 2. Next-Gen CAPTCHAs: Leveraging the Cognitive Gap for Scalable and Diverse GUI-Agent Defense
 
-**Summary:** Recent progress in ML and LLMs has improved vulnerability detection, and recent datasets have reduced label noise and unrelated code changes.
+**Summary:** The rapid evolution of GUI-enabled agents has rendered traditional CAPTCHAs obsolete.
 
-**Why it matters:** However, most existing approaches still operate at the function level, where models are asked to predict whether a single function is vulnerable without inter-procedural context.
+**Why it matters:** While previous benchmarks like OpenCaptchaWorld established a baseline for evaluating multimodal agents, recent advancements in reasoning-heavy models, such as Gemini3-Pro-High and GPT-5.2-Xhigh have 
 
-**Link:** [http://arxiv.org/abs/2602.06751v1](http://arxiv.org/abs/2602.06751v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.09012v1](http://arxiv.org/abs/2602.09012v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
-
-
-### 3. Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation of Research-Level Math
-
-**Summary:** arXiv:2602.06291v1 Announce Type: new Abstract: Recent progress in reasoning models suggests that generating plausible attempts for research-level mathematics may be within reach, but verification remains a bottleneck, consuming scarce expert time.
-
-**Why it matters:** We hypothesize that a meaningful solution should contain enough method-level information that, when applied to a neighborhood of related questions, it should yield better downstream performance than i
-
-**Link:** [https://arxiv.org/abs/2602.06291](https://arxiv.org/abs/2602.06291) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation` `Multimodal`
 
 
-### 4. DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos
+### 3. Can LLMs Truly Embody Human Personality? Analyzing AI and Human Behavior Alignment in Dispute Resolution
 
-**Summary:** Being able to simulate the outcomes of actions in varied environments will revolutionize the development of generalist agents at scale.
+**Summary:** arXiv:2602.07414v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to simulate human behavior in social settings such as legal mediation, negotiation, and dispute resolution.
 
-**Why it matters:** However, modeling these world dynamics, especially for dexterous robotics tasks, poses significant challenges due to limited data coverage and scarce action labels.
+**Why it matters:** However, it remains unclear whether these simulations reproduce the personality-behavior patterns observed in humans.
 
-**Link:** [http://arxiv.org/abs/2602.06949v1](http://arxiv.org/abs/2602.06949v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 5. compar:IA: The French Government's LLM arena to collect French-language human prompts and preference data
-
-**Summary:** Large Language Models (LLMs) often show reduced performance, cultural alignment, and safety robustness in non-English languages, partly because English dominates both pre-training data and human preference alignment datasets.
-
-**Why it matters:** Training methods like Reinforcement Learning from Human Feedback (RLHF) and Direct Preference Optimization (DPO) require human preference data, which remains scarce and largely non-public for many lan
-
-**Link:** [http://arxiv.org/abs/2602.06669v1](http://arxiv.org/abs/2602.06669v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.07414](https://arxiv.org/abs/2602.07414) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 4. MSP-LLM: A Unified Large Language Model Framework for Complete Material Synthesis Planning
+
+**Summary:** arXiv:2602.07543v1 Announce Type: new Abstract: Material synthesis planning (MSP) remains a fundamental and underexplored bottleneck in AI-driven materials discovery, as it requires not only identifying suitable precursor materials but also designing
+
+**Why it matters:** Although several AI-based approaches have been proposed to address isolated subtasks of MSP, a unified methodology for solving the entire MSP task has yet to be established.
+
+**Link:** [https://arxiv.org/abs/2602.07543](https://arxiv.org/abs/2602.07543) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. TACIT: Transformation-Aware Capturing of Implicit Thought
+
+**Summary:** arXiv:2602.07061v1 Announce Type: new Abstract: We present TACIT (Transformation-Aware Capturing of Implicit Thought), a diffusion-based transformer for interpretable visual reasoning.
+
+**Why it matters:** Unlike language-based reasoning systems, TACIT operates entirely in pixel space using rectified flow, enabling direct visualization of the reasoning process at each inference step.
+
+**Link:** [https://arxiv.org/abs/2602.07061](https://arxiv.org/abs/2602.07061) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
 ## Crypto / Web3
 
-### 1. Wonderboom -- Efficient, and Censorship-Resilient Signature Aggregation for Million Scale Consensus
+### 1. ZK-Rollup for Hyperledger Fabric: Architecture and Performance Evaluation
 
-**Summary:** Over the last years, Ethereum has evolved into a public platform that safeguards the savings of hundreds of millions of people and secures more than $650 billion in assets, placing it among the top 25 stock exchanges worldwide in market capitalizatio
+**Summary:** A big challenge posed in blockchain centric platforms is achieving scalability while also preserving user privacy.
 
-**Why it matters:** As such, the performance and security of the Ethereum blockchain are not only of theoretical interest, but also carry significant global economic implications.
+**Why it matters:** This report details the design, implementation and evaluation of a Layer-2 scaling solution for Hyperledger Fabric using Zero Knowledge Rollups (ZK Rollups).
 
-**Link:** [http://arxiv.org/abs/2602.06655v1](http://arxiv.org/abs/2602.06655v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.08870v1](http://arxiv.org/abs/2602.08870v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. PANC: Prior-Aware Normalized Cut for Object Segmentation
-
-**Summary:** Fully unsupervised segmentation pipelines naively seek the most salient object, should this be present.
-
-**Why it matters:** As a result, most of the methods reported in the literature deliver non-deterministic partitions that are sensitive to initialization, seed order, and threshold heuristics.
-
-**Link:** [http://arxiv.org/abs/2602.06912v1](http://arxiv.org/abs/2602.06912v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `ZK` `Scaling`
 
 
-### 3. CoinShares says only 10,200 BTC face real quantum risk, pushing back on ‘overblown’ estimates
+### 2. GitSearch: Enhancing Community Notes Generation with Gap-Informed Targeted Search
 
-**Summary:** CoinShares said quantum computers would have to become 100,000 times more powerful, which could take a decade of scientific progress, to break Bitcoin.
+**Summary:** Community-based moderation offers a scalable alternative to centralized fact-checking, yet it faces significant structural challenges, and existing AI-based methods fail in "cold start" scenarios.
 
-**Why it matters:** New development in coinshares says only 10,200 btc face real quantum risk, pushing back on ‘overblown’ estimates.
+**Why it matters:** To tackle these challenges, we introduce GitSearch (Gap-Informed Targeted Search), a framework that treats human-perceived quality gaps, such as missing context, etc., as first-class signals.
 
-**Link:** [https://www.theblock.co/post/388969/coinshares-says-only-10200-btc-face-real-quantum-risk-pushing-back-on-overblown-estimates?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388969/coinshares-says-only-10200-btc-face-real-quantum-risk-pushing-back-on-overblown-estimates?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2602.08945v1](http://arxiv.org/abs/2602.08945v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Bitcoin rockets over 15% to get above $70,000 but options markets are now pricing in a scary new floor
-
-**Summary:** Bitcoin ripped from $60,000 to above $70,000 in less than 24 hours, erasing most of a brutal 14% drawdown that had tested every bottom-calling thesis in the market.
-
-**Why it matters:** The speed of the reversal, 12% in a single session and 17% off the intraday low, was violent enough to feel like a capitulation resolved.
-
-**Link:** [https://cryptoslate.com/bitcoin-rocketed-15-to-get-back-above-70000-but-the-options-market-is-currently-pricing-in-a-terrifying-new-floor/](https://cryptoslate.com/bitcoin-rocketed-15-to-get-back-above-70000-but-the-options-market-is-currently-pricing-in-a-terrifying-new-floor/) | Source: CryptoSlate
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. ‘Bad news is already priced in’: Bitwise CIO sees possible exhaustion as bitcoin logs steepest two-week drop since June 2022
+### 3. Bitcoin miner Cango sells 4,451 BTC to strengthen balance sheet, back AI push with $305 million proceeds
 
-**Summary:** Bitwise CIO Matt Hougan says the sell-off reflects cycle dynamics and macro risk-off forces — not a repeat of 2022’s systemic collapse.
+**Summary:** Cango sold 4,451 BTC for about $305 million to repay a bitcoin-backed loan and support its AI infrastructure push.
 
-**Why it matters:** New development in ‘bad news is already priced in’.
+**Why it matters:** New development in bitcoin miner cango sells 4,451 btc to strengthen balance sheet, back ai push with $305 million proceeds.
 
-**Link:** [https://www.theblock.co/post/388874/bad-news-is-already-priced-in-bitwise-cio-sees-possible-exhaustion-as-bitcoin-logs-steepest-two-week-drop-since-june-2022?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/388874/bad-news-is-already-priced-in-bitwise-cio-sees-possible-exhaustion-as-bitcoin-logs-steepest-two-week-drop-since-june-2022?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/389022/bitcoin-miner-cango-sells-4451-btc-to-strengthen-balance-sheet-back-ai-push-with-305-million-proceeds?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/389022/bitcoin-miner-cango-sells-4451-btc-to-strengthen-balance-sheet-back-ai-push-with-305-million-proceeds?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 4. Adaptive Scaffolding for Cognitive Engagement in an Intelligent Tutoring System
+
+**Summary:** arXiv:2602.07308v1 Announce Type: new Abstract: The ICAP framework defines four cognitive engagement levels: Passive, Active, Constructive, and Interactive, where increased cognitive engagement can yield improved learning.
+
+**Why it matters:** However, personalizing learning activities that elicit the optimal level of cognitive engagement remains a key challenge in intelligent tutoring systems (ITS).
+
+**Link:** [https://arxiv.org/abs/2602.07308](https://arxiv.org/abs/2602.07308) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Universal Coefficients and Mayer-Vietoris Sequence for Groupoid Homology
+
+**Summary:** We study homology of ample groupoids via the compactly supported Moore complex of the nerve.
+
+**Why it matters:** Let $A$ be a topological abelian group.
+
+**Link:** [http://arxiv.org/abs/2602.08998v1](http://arxiv.org/abs/2602.08998v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. $f$-FUM: Federated Unlearning via min--max and $f$-divergence
+### 1. RIFLE: Robust Distillation-based FL for Deep Model Deployment on Resource-Constrained IoT Networks
 
-**Summary:** arXiv:2602.06187v1 Announce Type: new Abstract: Federated Learning (FL) has emerged as a powerful paradigm for collaborative machine learning across decentralized data sources, preserving privacy by keeping data local.
+**Summary:** Federated learning (FL) is a decentralized learning paradigm widely adopted in resource-constrained Internet of Things (IoT) environments.
 
-**Why it matters:** However, increasing legal and ethical demands, such as the "right to be forgotten", and the need to mitigate data poisoning attacks have underscored the urgent necessity for principled data unlearning
+**Why it matters:** These devices, typically relying on TinyML models, collaboratively train global models by sharing gradients with a central server while preserving data privacy.
 
-**Link:** [https://arxiv.org/abs/2602.06187](https://arxiv.org/abs/2602.06187) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.08446v1](http://arxiv.org/abs/2602.08446v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 2. Reciprocal Latent Fields for Precomputed Sound Propagation
-
-**Summary:** Realistic sound propagation is essential for immersion in a virtual scene, yet physically accurate wave-based simulations remain computationally prohibitive for real-time applications.
-
-**Why it matters:** Wave coding methods address this limitation by precomputing and compressing impulse responses of a given scene into a set of scalar acoustic parameters, which can reach unmanageable sizes in large env
-
-**Link:** [http://arxiv.org/abs/2602.06937v1](http://arxiv.org/abs/2602.06937v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Sample Complexity of Causal Identification with Temporal Heterogeneity
+### 2. Beyond Pooling: Matching for Robust Generalization under Data Heterogeneity
 
-**Summary:** Recovering a unique causal graph from observational data is an ill-posed problem because multiple generating mechanisms can lead to the same observational distribution.
+**Summary:** arXiv:2602.07154v1 Announce Type: new Abstract: Pooling heterogeneous datasets across domains is a common strategy in representation learning, but naive pooling can amplify distributional asymmetries and yield biased estimators, especially in setting
 
-**Why it matters:** This problem becomes solvable only by exploiting specific structural or distributional assumptions.
+**Why it matters:** We propose a matching framework that selects samples relative to an adaptive centroid and iteratively refines the representation distribution.
 
-**Link:** [http://arxiv.org/abs/2602.06899v1](http://arxiv.org/abs/2602.06899v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.07154](https://arxiv.org/abs/2602.07154) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 4. Pragmatic Curiosity: A Hybrid Learning-Optimization Paradigm via Active Inference
-
-**Summary:** arXiv:2602.06104v1 Announce Type: new Abstract: Many engineering and scientific workflows depend on expensive black-box evaluations, requiring decision-making that simultaneously improves performance and reduces uncertainty.
-
-**Why it matters:** Bayesian optimization (BO) and Bayesian experimental design (BED) offer powerful yet largely separate treatments of goal-seeking and information-seeking, providing limited guidance for hybrid settings
-
-**Link:** [https://arxiv.org/abs/2602.06104](https://arxiv.org/abs/2602.06104) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Swap Regret Minimization Through Response-Based Approachability
+### 3. Beyond Accuracy: Risk-Sensitive Evaluation of Hallucinated Medical Advice
 
-**Summary:** arXiv:2602.06264v1 Announce Type: new Abstract: We consider the problem of minimizing different notions of swap regret in online optimization.
+**Summary:** arXiv:2602.07319v1 Announce Type: new Abstract: Large language models are increasingly being used in patient-facing medical question answering, where hallucinated outputs can vary widely in potential harm.
 
-**Why it matters:** These forms of regret are tightly connected to correlated equilibrium concepts in games, and have been more recently shown to guarantee non-manipulability against strategic adversaries.
+**Why it matters:** However, existing hallucination standards and evaluation metrics focus primarily on factual correctness, treating all errors as equally severe.
 
-**Link:** [https://arxiv.org/abs/2602.06264](https://arxiv.org/abs/2602.06264) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.07319](https://arxiv.org/abs/2602.07319) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Advantages of Domain Knowledge Injection for Legal Document Summarization: A Case Study on Summarizing Indian Court Judgments in English and Hindi
+
+**Summary:** arXiv:2602.07382v1 Announce Type: new Abstract: Summarizing Indian legal court judgments is a complex task not only due to the intricate language and unstructured nature of the legal texts, but also since a large section of the Indian population does
+
+**Why it matters:** In this study, we aim to improve the summarization of Indian legal text to generate summaries in both English and Hindi (the most widel
+
+**Link:** [https://arxiv.org/abs/2602.07382](https://arxiv.org/abs/2602.07382) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Empirical Evaluation of SMOTE in Android Malware Detection with Machine Learning: Challenges and Performance in CICMalDroid 2020
+
+**Summary:** Malware, malicious software designed to damage computer systems and perpetrate scams, is proliferating at an alarming rate, with thousands of new threats emerging daily.
+
+**Why it matters:** Android devices, prevalent in smartphones, smartwatches, tablets, and IoTs, represent a vast attack surface, making malware detection crucial.
+
+**Link:** [http://arxiv.org/abs/2602.08744v1](http://arxiv.org/abs/2602.08744v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Do LLMs Act Like Rational Agents? Measuring Belief Coherence in Probabilistic Decision Making
+### 1. Learning Nonlinear Systems In-Context: From Synthetic Data to Real-World Motor Control
 
-**Summary:** arXiv:2602.06286v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as agents in high-stakes domains where optimal actions depend on both uncertainty about the world and consideration of utilities of different outco
+**Summary:** arXiv:2602.07173v1 Announce Type: new Abstract: LLMs have shown strong in-context learning (ICL) abilities, but have not yet been extended to signal processing systems.
 
-**Why it matters:** We study whether LLMs are rational utility maximizers with coherent beliefs and stable preferences.
+**Why it matters:** Inspired by their design, we have proposed for the first time ICL using transformer models applicable to motor feedforward control, a critical task where classical PI and physics-based methods struggl
 
-**Link:** [https://arxiv.org/abs/2602.06286](https://arxiv.org/abs/2602.06286) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Unlocking Noisy Real-World Corpora for Foundation Model Pre-Training via Quality-Aware Tokenization
-
-**Summary:** arXiv:2602.06394v1 Announce Type: new Abstract: Current tokenization methods process sequential data without accounting for signal quality, limiting their effectiveness on noisy real-world corpora.
-
-**Why it matters:** We present QA-Token (Quality-Aware Tokenization), which incorporates data reliability directly into vocabulary construction.
-
-**Link:** [https://arxiv.org/abs/2602.06394](https://arxiv.org/abs/2602.06394) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. AgentCPM-Explore: Realizing Long-Horizon Deep Exploration for Edge-Scale Agents
-
-**Summary:** arXiv:2602.06485v1 Announce Type: new Abstract: While Large Language Model (LLM)-based agents have shown remarkable potential for solving complex tasks, existing systems remain heavily reliant on large-scale models, leaving the capabilities of edge-s
-
-**Why it matters:** In this paper, we present the first systematic study on training agentic models at the 4B-parameter scale.
-
-**Link:** [https://arxiv.org/abs/2602.06485](https://arxiv.org/abs/2602.06485) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.07173](https://arxiv.org/abs/2602.07173) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Compressing LLMs with MoP: Mixture of Pruners
+### 2. iGRPO: Self-Feedback-Driven LLM Reasoning
 
-**Summary:** arXiv:2602.06127v1 Announce Type: new Abstract: The high computational demands of Large Language Models (LLMs) motivate methods that reduce parameter count and accelerate inference.
+**Summary:** Large Language Models (LLMs) have shown promise in solving complex mathematical problems, yet they still fall short of producing accurate and consistent solutions.
 
-**Why it matters:** In response, model pruning emerges as an effective strategy, yet current methods typically focus on a single dimension-depth or width.
+**Why it matters:** Reinforcement Learning (RL) is a framework for aligning these models with task-specific rewards, improving overall quality and reliability.
 
-**Link:** [https://arxiv.org/abs/2602.06127](https://arxiv.org/abs/2602.06127) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.09000v1](http://arxiv.org/abs/2602.09000v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents
+
+**Summary:** Understanding an agent's goals helps explain and predict its behaviour, yet there is no established methodology for reliably attributing goals to agentic systems.
+
+**Why it matters:** We propose a framework for evaluating goal-directedness that integrates behavioural evaluation with interpretability-based analyses of models' internal representations.
+
+**Link:** [http://arxiv.org/abs/2602.08964v1](http://arxiv.org/abs/2602.08964v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Relevance-aware Multi-context Contrastive Decoding for Retrieval-augmented Visual Question Answering
+### 4. VGAS: Value-Guided Action-Chunk Selection for Few-Shot Vision-Language-Action Adaptation
 
-**Summary:** arXiv:2602.06050v1 Announce Type: new Abstract: Despite the remarkable capabilities of Large Vision Language Models (LVLMs), they still lack detailed knowledge about specific entities.
+**Summary:** arXiv:2602.07399v1 Announce Type: new Abstract: Vision--Language--Action (VLA) models bridge multimodal reasoning with physical control, but adapting them to new tasks with scarce demonstrations remains unreliable.
 
-**Why it matters:** Retrieval-augmented Generation (RAG) is a widely adopted solution that enhances LVLMs by providing additional contexts from an external Knowledge Base.
+**Why it matters:** While fine-tuned VLA policies often produce semantically plausible trajectories, failures often arise from unresolved geometric ambiguities, where near-miss action candidates lead to divergent executi
 
-**Link:** [https://arxiv.org/abs/2602.06050](https://arxiv.org/abs/2602.06050) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.07399](https://arxiv.org/abs/2602.07399) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+
+
+### 5. When Is Enough Not Enough? Illusory Completion in Search Agents
+
+**Summary:** arXiv:2602.07549v1 Announce Type: new Abstract: Recent search agents leverage multi-turn reasoning and search tools to achieve strong performance on multi-hop and long-horizon benchmarks.
+
+**Why it matters:** Yet it remains unclear whether they reliably reason across all requirements by tracking, verifying, and maintaining multiple conditions in these questions.
+
+**Link:** [https://arxiv.org/abs/2602.07549](https://arxiv.org/abs/2602.07549) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-09. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-10. Items are ranked by automated relevance scoring; verify before acting.*
