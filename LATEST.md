@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-11
+# Daily Edge Brief — 2026-02-12
 
 ## TL;DR
 
-- Human problem-solving is never the repetition of a single mindset, by which we mean a distinct mode of cognitive processing. [LLM] [Reasoning]
-- Reinforcement learning has become a cornerstone technique for developing reasoning models in complex tasks, ranging from mathematical problem-solving to imaginary reasoning. [Reasoning]
-- arXiv:2602.09336v1 Announce Type: new Abstract: Standard Operating Procedures (SOPs) are critical for enterprise operations, yet existing language models struggle with SOP understanding and cross-domain generalization. [LLM] [Reasoning]
-- arXiv:2602.09372v1 Announce Type: new Abstract: Large Language Model agents demonstrate potential in solving real-world problems via tools, yet generalist intelligence is bottlenecked by scarce high-quality, long-horizon data. [LLM] [Scaling]
-- arXiv:2602.09538v1 Announce Type: new Abstract: Multi-objective alignment aims to align LLM responses with multiple human preference objectives. [LLM]
-- Unlike Ethereum, which was conceived as a general-purpose smart-contract platform, Bitcoin was designed primarily as a transaction ledger for its native currency, which limits programmability for conditional applications. [DeFi]
+- arXiv:2602.10177v1 Announce Type: new Abstract: Recent advances in foundational models have yielded reasoning systems capable of achieving a gold-medal standard at the International Mathematical Olympiad. [Reasoning] [DeFi]
+- Reinforcement learning (RL) based post-training for explicit chain-of-thought (e.g., GRPO) improves the reasoning ability of multimodal large-scale reasoning models (MLRMs). [Reasoning] [Multimodal]
+- arXiv:2602.10485v1 Announce Type: new Abstract: Qualitative Numerical Planning (QNP) serves as an important abstraction model for generalized planning (GP), which aims to compute general plans that solve multiple instances at once. [LLM]
+- arXiv:2602.10635v1 Announce Type: new Abstract: To develop socially intelligent AI, existing approaches typically model human behavioral dimensions (e.g., affective, cognitive, or social attributes) in isolation. [Reasoning]
+- arXiv:2602.10133v1 Announce Type: cross Abstract: Despite the growing capabilities of autonomous agents powered by large language models (LLMs), their adoption in high-stakes domains remains limited. [LLM] [DeFi] [Regulation]
+- arXiv:2602.10231v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) assigns a single scalar advantage to all tokens in a completion. 
 
 ## AI Research
 
-### 1. Chain of Mindset: Reasoning with Adaptive Cognitive Modes
+### 1. Towards Autonomous Mathematics Research
 
-**Summary:** Human problem-solving is never the repetition of a single mindset, by which we mean a distinct mode of cognitive processing.
+**Summary:** arXiv:2602.10177v1 Announce Type: new Abstract: Recent advances in foundational models have yielded reasoning systems capable of achieving a gold-medal standard at the International Mathematical Olympiad.
 
-**Why it matters:** When tackling a specific task, we do not rely on a single mindset; instead, we integrate multiple mindsets within the single solution process.
+**Why it matters:** The transition from competition-level problem-solving to professional research, however, requires navigating vast literature and constructing long-horizon proofs.
 
-**Link:** [http://arxiv.org/abs/2602.10063v1](http://arxiv.org/abs/2602.10063v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. ADORA: Training Reasoning Models with Dynamic Advantage Estimation on Reinforcement Learning
-
-**Summary:** Reinforcement learning has become a cornerstone technique for developing reasoning models in complex tasks, ranging from mathematical problem-solving to imaginary reasoning.
-
-**Why it matters:** The optimization of these models typically relies on policy gradient methods, whose efficacy hinges on the accurate estimation of an advantage function.
-
-**Link:** [http://arxiv.org/abs/2602.10019v1](http://arxiv.org/abs/2602.10019v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. FM SO.P: A Progressive Task Mixture Framework with Automatic Evaluation for Cross-Domain SOP Understanding
-
-**Summary:** arXiv:2602.09336v1 Announce Type: new Abstract: Standard Operating Procedures (SOPs) are critical for enterprise operations, yet existing language models struggle with SOP understanding and cross-domain generalization.
-
-**Why it matters:** Current methods fail because joint training cannot differentiate between reasoning capabilities that SOP requires: terminology precision, sequential ordering, and constraint reasoning.
-
-**Link:** [https://arxiv.org/abs/2602.09336](https://arxiv.org/abs/2602.09336) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. AgentSkiller: Scaling Generalist Agent Intelligence through Semantically Integrated Cross-Domain Data Synthesis
-
-**Summary:** arXiv:2602.09372v1 Announce Type: new Abstract: Large Language Model agents demonstrate potential in solving real-world problems via tools, yet generalist intelligence is bottlenecked by scarce high-quality, long-horizon data.
-
-**Why it matters:** Existing methods collect privacy-constrained API logs or generate scripted interactions lacking diversity, which struggle to produce data requisite for scaling capabilities.
-
-**Link:** [https://arxiv.org/abs/2602.09372](https://arxiv.org/abs/2602.09372) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 5. UniARM: Towards a Unified Autoregressive Reward Model for Multi-Objective Test-Time Alignment
-
-**Summary:** arXiv:2602.09538v1 Announce Type: new Abstract: Multi-objective alignment aims to align LLM responses with multiple human preference objectives.
-
-**Why it matters:** Among existing methods, guiding the generation of frozen LLMs through autoregressive reward models (ARMs) to accomplish multi-objective test-time alignment is a low-cost solution.
-
-**Link:** [https://arxiv.org/abs/2602.09538](https://arxiv.org/abs/2602.09538) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-## Crypto / Web3
-
-### 1. From Multi-sig to DLCs: Modern Oracle Designs on Bitcoin
-
-**Summary:** Unlike Ethereum, which was conceived as a general-purpose smart-contract platform, Bitcoin was designed primarily as a transaction ledger for its native currency, which limits programmability for conditional applications.
-
-**Why it matters:** This constraint is particularly evident when considering oracles, mechanisms that enable Bitcoin contracts to depend on exogenous events.
-
-**Link:** [http://arxiv.org/abs/2602.09822v1](http://arxiv.org/abs/2602.09822v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. When Handshakes Tell the Truth: Detecting Web Bad Bots via TLS Fingerprints
-
-**Summary:** Automated traffic continued to surpass human-generated traffic on the web, and a rising proportion of this automation was explicitly malicious.
-
-**Why it matters:** Evasive bots could pretend to be real users, even solve Captchas and mimic human interaction patterns.
-
-**Link:** [http://arxiv.org/abs/2602.09606v1](http://arxiv.org/abs/2602.09606v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Importance inversion transfer identifies shared principles for cross-domain learning
-
-**Summary:** arXiv:2602.09116v1 Announce Type: new Abstract: The capacity to transfer knowledge across scientific domains relies on shared organizational principles.
-
-**Why it matters:** However, existing transfer-learning methodologies often fail to bridge radically heterogeneous systems, particularly under severe data scarcity or stochastic noise.
-
-**Link:** [https://arxiv.org/abs/2602.09116](https://arxiv.org/abs/2602.09116) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Ripple Custody just unlocked Ethereum and Solana staking, and institutions may finally get XRP yield without messy validator risk
-
-**Summary:** Ripple has enabled staking for Ethereum and Solana within its institutional custody business, expanding beyond safekeeping to include asset servicing features that large investors increasingly consider standard.
-
-**Why it matters:** The new capability, delivered through a partnership with staking infrastructure provider Figment, enables Ripple Custody clients to offer staking on major proof-of-stake networks without setting up va
-
-**Link:** [https://cryptoslate.com/ripple-custody-just-unlocked-ethereum-and-solana-staking-and-institutions-may-finally-get-xrp-yield-without-messy-validator-risk/](https://cryptoslate.com/ripple-custody-just-unlocked-ethereum-and-solana-staking-and-institutions-may-finally-get-xrp-yield-without-messy-validator-risk/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 5. PiTPM: Partially Interactive Signatures for Multi-Device TPM Operations
-
-**Summary:** Trusted Platform Module (TPM) 2.0 devices provide efficient hardware-based cryptographic security through tamper-resistant key storage and computation, making them ideal building blocks for multi-party signature schemes in distributed systems.
-
-**Why it matters:** However, existing TPM-based multi-signature constructions suffer from a fundamental limitation, they require interactive protocols where all participants must coordinate during the commitment phase, b
-
-**Link:** [http://arxiv.org/abs/2602.09707v1](http://arxiv.org/abs/2602.09707v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. Faster Rates For Federated Variational Inequalities
-
-**Summary:** arXiv:2602.09164v1 Announce Type: new Abstract: In this paper, we study federated optimization for solving stochastic variational inequalities (VIs), a problem that has attracted growing attention in recent years.
-
-**Why it matters:** Despite substantial progress, a significant gap remains between existing convergence rates and the state-of-the-art bounds known for federated convex optimization.
-
-**Link:** [https://arxiv.org/abs/2602.09164](https://arxiv.org/abs/2602.09164) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Amazon Earnings, CapEx Concerns, Commodity AI
-
-**Summary:** Amazon's massive CapEx increase makes me much more nervous than Google's, but it is understandable.
-
-**Why it matters:** New development in amazon earnings, capex concerns, commodity ai.
-
-**Link:** [https://stratechery.com/2026/amazon-earnings-capex-concerns-commodity-ai/](https://stratechery.com/2026/amazon-earnings-capex-concerns-commodity-ai/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 3. Weighted Wasserstein Barycenter of Gaussian Processes for exotic Bayesian Optimization tasks
-
-**Summary:** arXiv:2602.09181v1 Announce Type: new Abstract: Exploiting the analogy between Gaussian Distributions and Gaussian Processes' posterior, we present how the weighted Wasserstein Barycenter of Gaussian Processes (W2BGP) can be used to unify, under a co
-
-**Why it matters:** Specifically, collaborative/federated BO, (synchronous) batch BO, and multi-fidelity BO are considered in this paper.
-
-**Link:** [https://arxiv.org/abs/2602.09181](https://arxiv.org/abs/2602.09181) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security` `Rates`
-
-
-### 4. Overview of the TREC 2025 RAGTIME Track
-
-**Summary:** The principal goal of the RAG TREC Instrument for Multilingual Evaluation (RAGTIME) track at TREC is to study report generation from multilingual source documents.
-
-**Why it matters:** The track has created a document collection containing Arabic, Chinese, English, and Russian news stories.
-
-**Link:** [http://arxiv.org/abs/2602.10024v1](http://arxiv.org/abs/2602.10024v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Gold Holds Above $5,000 as US Data Bolsters Case for Rate Cuts
-
-**Summary:** Gold rose modestly &mdash; consolidating gains above $5,000 an ounce &mdash; after weak retail sales in the US supported the case for the Federal Reserve to cut interest rates.
-
-**Why it matters:** New development in gold holds above $5,000 as us data bolsters case for rate cuts.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-02-10/gold-edges-higher-as-us-data-bolsters-case-for-more-rate-cuts](https://www.bloomberg.com/news/articles/2026-02-10/gold-edges-higher-as-us-data-bolsters-case-for-more-rate-cuts) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Deep Cuts
-
-### 1. Comprehensive Comparison of RAG Methods Across Multi-Domain Conversational QA
-
-**Summary:** arXiv:2602.09552v1 Announce Type: new Abstract: Conversational question answering increasingly relies on retrieval-augmented generation (RAG) to ground large language models (LLMs) in external knowledge.
-
-**Why it matters:** Yet, most existing studies evaluate RAG methods in isolation and primarily focus on single-turn settings.
-
-**Link:** [https://arxiv.org/abs/2602.09552](https://arxiv.org/abs/2602.09552) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Enhanced Graph Transformer with Serialized Graph Tokens
-
-**Summary:** arXiv:2602.09065v1 Announce Type: new Abstract: Transformers have demonstrated success in graph learning, particularly for node-level tasks.
-
-**Why it matters:** However, existing methods encounter an information bottleneck when generating graph-level representations.
-
-**Link:** [https://arxiv.org/abs/2602.09065](https://arxiv.org/abs/2602.09065) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Step-resolved data attribution for looped transformers
-
-**Summary:** We study how individual training examples shape the internal computation of looped transformers, where a shared block is applied for $τ$ recurrent iterations to enable latent reasoning.
-
-**Why it matters:** Existing training-data influence estimators such as TracIn yield a single scalar score that aggregates over all loop iterations, obscuring when during the recurrent computation a training example matt
-
-**Link:** [http://arxiv.org/abs/2602.10097v1](http://arxiv.org/abs/2602.10097v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.10177](https://arxiv.org/abs/2602.10177) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning` `DeFi`
 
 
-### 4. Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning
+### 2. Safety Recovery in Reasoning Models Is Only a Few Early Steering Steps Away
 
-**Summary:** Recent advances in large language model (LLM) have empowered autonomous agents to perform complex tasks that require multi-turn interactions with tools and environments.
+**Summary:** Reinforcement learning (RL) based post-training for explicit chain-of-thought (e.g., GRPO) improves the reasoning ability of multimodal large-scale reasoning models (MLRMs).
 
-**Why it matters:** However, scaling such agent training is limited by the lack of diverse and reliable environments.
+**Why it matters:** But recent evidence shows that it can simultaneously degrade safety alignment and increase jailbreak success rates.
 
-**Link:** [http://arxiv.org/abs/2602.10090v1](http://arxiv.org/abs/2602.10090v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.11096v1](http://arxiv.org/abs/2602.11096v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
-### 5. CODE-SHARP: Continuous Open-ended Discovery and Evolution of Skills as Hierarchical Reward Programs
+### 3. Abstraction Generation for Generalized Planning with Pretrained Large Language Models
 
-**Summary:** Developing agents capable of open-endedly discovering and learning novel skills is a grand challenge in Artificial Intelligence.
+**Summary:** arXiv:2602.10485v1 Announce Type: new Abstract: Qualitative Numerical Planning (QNP) serves as an important abstraction model for generalized planning (GP), which aims to compute general plans that solve multiple instances at once.
 
-**Why it matters:** While reinforcement learning offers a powerful framework for training agents to master complex skills, it typically relies on hand-designed reward functions.
+**Why it matters:** Recent works show that large language models (LLMs) can function as generalized planners.
 
-**Link:** [http://arxiv.org/abs/2602.10085v1](http://arxiv.org/abs/2602.10085v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.10485](https://arxiv.org/abs/2602.10485) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization
+
+**Summary:** arXiv:2602.10635v1 Announce Type: new Abstract: To develop socially intelligent AI, existing approaches typically model human behavioral dimensions (e.g., affective, cognitive, or social attributes) in isolation.
+
+**Why it matters:** Although useful, task-specific modeling often increases training costs and limits generalization across behavioral settings.
+
+**Link:** [https://arxiv.org/abs/2602.10635](https://arxiv.org/abs/2602.10635) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. AgentTrace: A Structured Logging Framework for Agent System Observability
+
+**Summary:** arXiv:2602.10133v1 Announce Type: cross Abstract: Despite the growing capabilities of autonomous agents powered by large language models (LLMs), their adoption in high-stakes domains remains limited.
+
+**Why it matters:** A key barrier is security: the inherently nondeterministic behavior of LLM agents defies static auditing approaches that have historically underpinned software assurance.
+
+**Link:** [https://arxiv.org/abs/2602.10133](https://arxiv.org/abs/2602.10133) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+
+
+## Crypto / Web3
+
+### 1. Blockwise Advantage Estimation for Multi-Objective RL with Verifiable Rewards
+
+**Summary:** arXiv:2602.10231v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) assigns a single scalar advantage to all tokens in a completion.
+
+**Why it matters:** For structured generations with explicit segments and objectives, this couples unrelated reward signals across segments, leading to objective interference and misattributed credit.
+
+**Link:** [https://arxiv.org/abs/2602.10231](https://arxiv.org/abs/2602.10231) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
+### 2. Architecting Trust: A Framework for Secure IoT Systems Through Trusted Execution and Semantic Middleware
+
+**Summary:** The Internet of Things (IoT) security landscape requires the architectural solutions that can address the technical and operational challenges across the heterogeneous environments.
+
+**Why it matters:** The IoT systems operate in different conditions, and security issues continue to increase.
+
+**Link:** [http://arxiv.org/abs/2602.10762v1](http://arxiv.org/abs/2602.10762v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Resilient Alerting Protocols for Blockchains
+
+**Summary:** Smart contracts are stateful programs deployed on blockchains; they secure over a trillion dollars in transaction value per year.
+
+**Why it matters:** High-stakes smart contracts often rely on timely alerts about external events, but prior work has not analyzed their resilience to an attacker suppressing alerts via bribery.
+
+**Link:** [http://arxiv.org/abs/2602.10892v1](http://arxiv.org/abs/2602.10892v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Privacy-Utility Tradeoffs in Quantum Information Processing
+
+**Summary:** When sensitive information is encoded in data, it is important to ensure the privacy of information when attempting to learn useful information from the data.
+
+**Why it matters:** There is a natural tradeoff whereby increasing privacy requirements may decrease the utility of a learning protocol.
+
+**Link:** [http://arxiv.org/abs/2602.10510v1](http://arxiv.org/abs/2602.10510v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. XRP Ledger just flipped Solana in RWA tokenization value and the holder count reveals why
+
+**Summary:** The XRP Ledger (XRPL) has overtaken Solana on one closely watched metric over the past month, flipping it in real-world asset tokenization, excluding stablecoins.
+
+**Why it matters:** Data from RWA.xyz indicate that the Ledger has approximately $1.756 billion in total on-chain real-world asset value, excluding stablecoins, compared with approximately $1.682 billion for Solana.
+
+**Link:** [https://cryptoslate.com/xrp-ledger-surpasses-solana-in-rwa-tokenization-value/](https://cryptoslate.com/xrp-ledger-surpasses-solana-in-rwa-tokenization-value/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. YOR: Your Own Mobile Manipulator for Generalizable Robotics
+
+**Summary:** Recent advances in robot learning have generated significant interest in capable platforms that may eventually approach human-level competence.
+
+**Why it matters:** This interest, combined with the commoditization of actuators, has propelled growth in low-cost robotic platforms.
+
+**Link:** [http://arxiv.org/abs/2602.11150v1](http://arxiv.org/abs/2602.11150v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Open Source` `Robotics`
+
+
+### 2. CryptoCatch: Cryptomining Hidden Nowhere
+
+**Summary:** Cryptomining poses significant security risks, yet traditional detection methods like blacklists and Deep Packet Inspection (DPI) are often ineffective against encrypted mining traffic and suffer from high false positive rates.
+
+**Why it matters:** In this paper, we propose a practical encrypted cryptomining traffic detection mechanism.
+
+**Link:** [http://arxiv.org/abs/2602.10573v1](http://arxiv.org/abs/2602.10573v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. LCIP: Loss-Controlled Inverse Projection of High-Dimensional Image Data
+
+**Summary:** Projections (or dimensionality reduction) methods $P$ aim to map high-dimensional data to typically 2D scatterplots for visual exploration.
+
+**Why it matters:** Inverse projection methods $P^{-1}$ aim to map this 2D space to the data space to support tasks such as data augmentation, classifier analysis, and data imputation.
+
+**Link:** [http://arxiv.org/abs/2602.11141v1](http://arxiv.org/abs/2602.11141v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Renet: Principled and Efficient Relaxation for the Elastic Net via Dynamic Objective Selection
+
+**Summary:** We introduce Renet, a principled generalization of the Relaxed Lasso to the Elastic Net family of estimators.
+
+**Why it matters:** While, on the one hand, $_1$-regularization is a standard tool for variable selection in high-dimensional regimes and, on the other hand, the $_2$ penalty provides stability and solution uniqueness th
+
+**Link:** [http://arxiv.org/abs/2602.11107v1](http://arxiv.org/abs/2602.11107v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. SecureScan: An AI-Driven Multi-Layer Framework for Malware and Phishing Detection Using Logistic Regression and Threat Intelligence Integration
+
+**Summary:** The growing sophistication of modern malware and phishing campaigns has diminished the effectiveness of traditional signature-based intrusion detection systems.
+
+**Why it matters:** This work presents SecureScan, an AI-driven, triple-layer detection framework that integrates logistic regression-based classification, heuristic analysis, and external threat intelligence via the Vir
+
+**Link:** [http://arxiv.org/abs/2602.10750v1](http://arxiv.org/abs/2602.10750v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+## Deep Cuts
+
+### 1. Reverse-Engineering Model Editing on Language Models
+
+**Summary:** arXiv:2602.10134v1 Announce Type: cross Abstract: Large language models (LLMs) are pretrained on corpora containing trillions of tokens and, therefore, inevitably memorize sensitive information.
+
+**Why it matters:** Locate-then-edit methods, as a mainstream paradigm of model editing, offer a promising solution by modifying model parameters without retraining.
+
+**Link:** [https://arxiv.org/abs/2602.10134](https://arxiv.org/abs/2602.10134) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 2. ELROND: Exploring and decomposing intrinsic capabilities of diffusion models
+
+**Summary:** arXiv:2602.10216v1 Announce Type: new Abstract: A single text prompt passed to a diffusion model often yields a wide range of visual outputs determined solely by stochastic process, leaving users with no direct control over which specific semantic va
+
+**Why it matters:** While existing unsupervised methods attempt to analyze these variations via output features, they omit the underlying generative process.
+
+**Link:** [https://arxiv.org/abs/2602.10216](https://arxiv.org/abs/2602.10216) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Internalizing Meta-Experience into Memory for Guided Reinforcement Learning in Large Language Models
+
+**Summary:** arXiv:2602.10224v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as an effective approach for enhancing the reasoning capabilities of Large Language Models (LLMs).
+
+**Why it matters:** Despite its efficacy, RLVR faces a meta-learning bottleneck: it lacks mechanisms for error attribution and experience internalization intrinsic to the human learning cycle beyond practice and verifica
+
+**Link:** [https://arxiv.org/abs/2602.10224](https://arxiv.org/abs/2602.10224) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Canvas-of-Thought: Grounding Reasoning via Mutable Structured States
+
+**Summary:** arXiv:2602.10494v1 Announce Type: new Abstract: While Chain-of-Thought (CoT) prompting has significantly advanced the reasoning capabilities of Multimodal Large Language Models (MLLMs), relying solely on linear text sequences remains a bottleneck for
+
+**Why it matters:** We observe that even when auxiliary visual elements are interleaved, they are often treated as static snapshots within a one-dimensional, unstructured reasoning chain.
+
+**Link:** [https://arxiv.org/abs/2602.10494](https://arxiv.org/abs/2602.10494) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 5. From Circuits to Dynamics: Understanding and Stabilizing Failure in 3D Diffusion Transformers
+
+**Summary:** Reliable surface completion from sparse point clouds underpins many applications spanning content creation and robotics.
+
+**Why it matters:** While 3D diffusion transformers attain state-of-the-art results on this task, we uncover that they exhibit a catastrophic mode of failure: arbitrarily small on-surface perturbations to the input point
+
+**Link:** [http://arxiv.org/abs/2602.11130v1](http://arxiv.org/abs/2602.11130v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-12. Items are ranked by automated relevance scoring; verify before acting.*
