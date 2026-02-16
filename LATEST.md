@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-15
+# Daily Edge Brief — 2026-02-16
 
 ## TL;DR
 
-- Gemini 3 Deep Think New from Google. [LLM]
-- Explaining observed phenomena through symbolic, interpretable formulas is a fundamental goal of science. [LLM] [Reasoning]
-- Data mixing -- determining the ratios of data from different domains -- is a first-order concern for training language models (LMs). [LLM]
-- Neuromorphic vision systems based on spiking neural networks (SNNs) offer ultra-low-power perception for event-based and frame-based cameras, yet catastrophic forgetting remains a critical barrier to deployment in continually evolving environments. 
-- Supervised fine-tuning (SFT) is computationally efficient but often yields inferior generalization compared to reinforcement learning (RL). [LLM] [DeFi]
-- Launching Interop 2026 Jake Archibald reports on Interop 2026, the initiative between Apple, Google, Igalia, Microsoft, and Mozilla to collaborate on ensuring a targeted set of web platform features reach cross-browser parity over the course of the y [Security]
+- arXiv:2602.12380v1 Announce Type: new Abstract: Accurate forecasting of Bitcoin (BTC) has always been a challenge because decentralized markets are non-linear, highly volatile, and have temporal irregularities. 
+- arXiv:2602.12642v1 Announce Type: new Abstract: Reward-maximizing RL methods enhance the reasoning performance of LLMs, but often reduce the diversity among outputs. [LLM] [Reasoning]
+- arXiv:2602.12342v1 Announce Type: new Abstract: How can we train agents to navigate uncertainty over long horizons? [LLM]
+- arXiv:2602.12517v1 Announce Type: new Abstract: The intersection of Mean Field Games (MFGs) and Reinforcement Learning (RL) has fostered a growing family of algorithms designed to solve large-scale multi-agent systems. [Regulation]
+- arXiv:2602.12526v1 Announce Type: new Abstract: Chain-of-Thought (CoT) has significantly enhanced the reasoning capabilities of Large Language Models (LLMs), especially when combined with reinforcement learning (RL) based post-training methods. [LLM] [Reasoning]
+- We present CryptoChoreo, a choreography language for the specification of cryptographic protocols. [DeFi]
 
 ## AI Research
 
-### 1. Gemini 3 Deep Think
+### 1. TFT-ACB-XML: Decision-Level Integration of Customized Temporal Fusion Transformer and Attention-BiLSTM with XGBoost Meta-Learner for BTC Price Forecasting
 
-**Summary:** Gemini 3 Deep Think New from Google.
+**Summary:** arXiv:2602.12380v1 Announce Type: new Abstract: Accurate forecasting of Bitcoin (BTC) has always been a challenge because decentralized markets are non-linear, highly volatile, and have temporal irregularities.
 
-**Why it matters:** They say it's "built to push the frontier of intelligence and solve modern challenges across science, research, and engineering".
+**Why it matters:** Existing deep learning models often struggle with interpretability and generalization across diverse market conditions.
 
-**Link:** [https://simonwillison.net/2026/Feb/12/gemini-3-deep-think/#atom-everything](https://simonwillison.net/2026/Feb/12/gemini-3-deep-think/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2602.12380](https://arxiv.org/abs/2602.12380) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 2. Think like a Scientist: Physics-guided LLM Agent for Equation Discovery
+### 2. Beyond Normalization: Rethinking the Partition Function as a Difficulty Scheduler for RLVR
 
-**Summary:** Explaining observed phenomena through symbolic, interpretable formulas is a fundamental goal of science.
+**Summary:** arXiv:2602.12642v1 Announce Type: new Abstract: Reward-maximizing RL methods enhance the reasoning performance of LLMs, but often reduce the diversity among outputs.
 
-**Why it matters:** Recently, large language models (LLMs) have emerged as promising tools for symbolic equation discovery, owing to their broad domain knowledge and strong reasoning capabilities.
+**Why it matters:** Recent works address this issue by adopting GFlowNets, training LLMs to match a target distribution while jointly learning its partition function.
 
-**Link:** [http://arxiv.org/abs/2602.12259v1](http://arxiv.org/abs/2602.12259v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.12642](https://arxiv.org/abs/2602.12642) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Olmix: A Framework for Data Mixing Throughout LM Development
+### 3. Intrinsic Credit Assignment for Long Horizon Interaction
 
-**Summary:** Data mixing -- determining the ratios of data from different domains -- is a first-order concern for training language models (LMs).
+**Summary:** arXiv:2602.12342v1 Announce Type: new Abstract: How can we train agents to navigate uncertainty over long horizons?
 
-**Why it matters:** While existing mixing methods show promise, they fall short when applied during real-world LM development.
+**Why it matters:** In this work, we propose {}Belief-RL, which leverages a language model's own intrinsic beliefs to reward intermediate progress.
 
-**Link:** [http://arxiv.org/abs/2602.12237v1](http://arxiv.org/abs/2602.12237v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.12342](https://arxiv.org/abs/2602.12342) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Energy-Aware Spike Budgeting for Continual Learning in Spiking Neural Networks for Neuromorphic Vision
+### 4. Bench-MFG: A Benchmark Suite for Learning in Stationary Mean Field Games
 
-**Summary:** Neuromorphic vision systems based on spiking neural networks (SNNs) offer ultra-low-power perception for event-based and frame-based cameras, yet catastrophic forgetting remains a critical barrier to deployment in continually evolving environments.
+**Summary:** arXiv:2602.12517v1 Announce Type: new Abstract: The intersection of Mean Field Games (MFGs) and Reinforcement Learning (RL) has fostered a growing family of algorithms designed to solve large-scale multi-agent systems.
 
-**Why it matters:** Existing continual learning methods, developed primarily for artificial neural networks, seldom jointly optimize accuracy and energy efficiency, with particularly limited exploration on event-based da
+**Why it matters:** However, the field currently lacks a standardized evaluation protocol, forcing researchers to rely on bespoke, isolated, and often simplistic environments.
 
-**Link:** [http://arxiv.org/abs/2602.12236v1](http://arxiv.org/abs/2602.12236v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Towards On-Policy SFT: Distribution Discriminant Theory and its Applications in LLM Training
-
-**Summary:** Supervised fine-tuning (SFT) is computationally efficient but often yields inferior generalization compared to reinforcement learning (RL).
-
-**Why it matters:** This gap is primarily driven by RL's use of on-policy data.
-
-**Link:** [http://arxiv.org/abs/2602.12222v1](http://arxiv.org/abs/2602.12222v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-## Crypto / Web3
-
-### 1. Launching Interop 2026
-
-**Summary:** Launching Interop 2026 Jake Archibald reports on Interop 2026, the initiative between Apple, Google, Igalia, Microsoft, and Mozilla to collaborate on ensuring a targeted set of web platform features reach cross-browser parity over the course of the y
-
-**Why it matters:** I hadn't realized how influential and successful the Interop series has been.
-
-**Link:** [https://simonwillison.net/2026/Feb/15/interop-2026/#atom-everything](https://simonwillison.net/2026/Feb/15/interop-2026/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Early Bitcoin bottom signals are starting to flash as BTC is still down $20k as stocks rip
-
-**Summary:** Bitcoin bottom signals: ETF outflows, miner stress, and why a 2026 recession looks like the outlier Bitcoin could be approaching a cycle low as spot Bitcoin ETF flows keep leaking and miner economics stay tight, even while recession talk dominates th
-
-**Why it matters:** The key point: a 2026 recession or stock-market crash still looks like the [&#8230;] The post Ear
-
-**Link:** [https://cryptoslate.com/bitcoin-is-near-to-the-market-bottom-as-new-macro-data-points-toward-an-unlikely-2026-recession/](https://cryptoslate.com/bitcoin-is-near-to-the-market-bottom-as-new-macro-data-points-toward-an-unlikely-2026-recession/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. CFTC’s 35-seat crypto “war room” changes the SEC fight — here’s what’s at stake
-
-**Summary:** CFTC Chair forms a new Innovation Advisory Committee packed with crypto, exchange, and prediction-market CEOs Most crypto traders barely think about the Commodity Futures Trading Commission until something breaks, a lawsuit hits, or a Bitcoin futures
-
-**Why it matters:** In the popular mental map of US regulation, the SEC is the one staring at [&#8230;] The post <a href="https://cryptoslate.com/cftc-chair-forms-a-new-innovation-advisory-committee-packed-with-crypto-ex
-
-**Link:** [https://cryptoslate.com/cftc-chair-forms-a-new-innovation-advisory-committee-packed-with-crypto-exchange-and-prediction-market-ceos/](https://cryptoslate.com/cftc-chair-forms-a-new-innovation-advisory-committee-packed-with-crypto-exchange-and-prediction-market-ceos/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2602.12517](https://arxiv.org/abs/2602.12517) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Semiconductor | Definition, Examples, Types, Uses, Materials…
+### 5. Constraint-Rectified Training for Efficient Chain-of-Thought
 
-**Summary:** 3 days ago · semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an …
+**Summary:** arXiv:2602.12526v1 Announce Type: new Abstract: Chain-of-Thought (CoT) has significantly enhanced the reasoning capabilities of Large Language Models (LLMs), especially when combined with reinforcement learning (RL) based post-training methods.
 
-**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials….
+**Why it matters:** While longer reasoning traces can improve answer quality and unlock abilities such as self-correction, they also incur high inference costs and often introduce redundant steps, known as overthinking.
 
-**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2602.12526](https://arxiv.org/abs/2602.12526) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+## Crypto / Web3
+
+### 1. Cryptographic Choreographies
+
+**Summary:** We present CryptoChoreo, a choreography language for the specification of cryptographic protocols.
+
+**Why it matters:** Choreographies can be regarded as an extension of Alice-and-Bob notation, providing an intuitive high-level view of the protocol as a whole (rather than specifying each protocol role in isolation).
+
+**Link:** [http://arxiv.org/abs/2602.12967v1](http://arxiv.org/abs/2602.12967v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Tomasz Stanczak to step down as Ethereum Foundation co-executive director, Bastian Aue to take interim role
+### 2. Bitcoin shorts just hit their most extreme level in years as BTC defiantly holds above $70k
 
-**Summary:** Tomasz Stanczak will step down at the end of February, with Bastian Aue taking over alongside Hsiao-Wei Wang.
+**Summary:** Bitcoin derivative traders are increasingly positioning for further downside rather than a clean bounce as the leading cryptocurrency continues to trade in a tight range below $70,000.
 
-**Why it matters:** New development in tomasz stanczak to step down as ethereum foundation co-executive director, bastian aue to take interim role.
+**Why it matters:** According to CryptoSlate's data, BTC price bottomed at $65,092 during the last 24 hours but has since recovered to $66,947 as of press time.
 
-**Link:** [https://www.theblock.co/post/389875/tomasz-stanczak-to-step-down-as-ethereum-foundation-co-executive-director-bastian-aue-to-take-interim-role?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/389875/tomasz-stanczak-to-step-down-as-ethereum-foundation-co-executive-director-bastian-aue-to-take-interim-role?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-has-three-paths-next-and-derivatives-traders-are-loading-up-on-the-one-that-hurts-the-most-people/](https://cryptoslate.com/bitcoin-has-three-paths-next-and-derivatives-traders-are-loading-up-on-the-one-that-hurts-the-most-people/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Bitcoin is at risk of a talent drain because AI just created 1.3 million jobs
+
+**Summary:** Within a span of weeks in early 2026, a cluster of senior crypto operators announced they were stepping back or switching domains.
+
+**Why it matters:** Akshay BD, who spent five years building Solana's ecosystem, posted a &#8220;life update&#8221; saying he was &#8220;grateful to pass the torch.&#8221; Anthony Rose, a zkSync executive, announced he w
+
+**Link:** [https://cryptoslate.com/crypto-enters-a-16-day-danger-zone-as-top-crypto-operators-rotate-into-ai/](https://cryptoslate.com/crypto-enters-a-16-day-danger-zone-as-top-crypto-operators-rotate-into-ai/) | Source: CryptoSlate
 
 **Confidence:** MED
+
+
+### 4. Bitcoin refuses to lose $70,000 this weekend. Was my $49k bottom call wrong?
+
+**Summary:** Bitcoin is holding its ground this weekend.
+
+**Why it matters:** After Friday’s soft CPI rally, price keeps leaning into the same overhead zone around $70,300, and bids keep showing up above $65,000.
+
+**Link:** [https://cryptoslate.com/bitcoin-refuses-to-lose-70000-this-weekend-was-my-49k-bottom-call-wrong/](https://cryptoslate.com/bitcoin-refuses-to-lose-70000-this-weekend-was-my-49k-bottom-call-wrong/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. 去中心化金融（DeFi）是什么，如何运作？ - 知乎
+
+**Summary:** defi主要分类与代表项目 由上可知，在defi的发展过程中，是先实现可以交易 金融单位token 去中心化链上打包（makerdao的dai，ETH的ERC-20等等），再到Uniswap的自动做市商（AMM）实现去中心 …
+
+**Why it matters:** New development in 去中心化金融（defi）是什么，如何运作？ - 知乎.
+
+**Link:** [https://www.zhihu.com/question/1936151427828385785](https://www.zhihu.com/question/1936151427828385785) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Quoting Anthropic
+### 1. AstRL: Analog and Mixed-Signal Circuit Synthesis with Deep Reinforcement Learning
 
-**Summary:** Claude Code was made available to the general public in May 2025.
+**Summary:** arXiv:2602.12402v1 Announce Type: new Abstract: Analog and mixed-signal (AMS) integrated circuits (ICs) lie at the core of modern computing and communications systems.
 
-**Why it matters:** Today, Claude Code’s run-rate revenue has grown to over $2.5 billion; this figure has more than doubled since the beginning of 2026.
+**Why it matters:** However, despite the continued rise in design complexity, advances in AMS automation remain limited.
 
-**Link:** [https://simonwillison.net/2026/Feb/12/anthropic/#atom-everything](https://simonwillison.net/2026/Feb/12/anthropic/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Reading list 02/14/26
-
-**Summary:** Welcome to the reading list, a weekly list of news and links related to buildings, infrastructure, and industrial technology.
-
-**Why it matters:** New development in reading list 02/14/26.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-021426](https://www.construction-physics.com/p/reading-list-021426) | Source: Construction Physics
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Trends in US Construction Productivity
-
-**Summary:** (This is a chapter of a longer report I&#8217;m working on that summarizes and expands the last several years of my work on construction productivity.
-
-**Why it matters:** New development in trends in us construction productivity.
-
-**Link:** [https://www.construction-physics.com/p/trends-in-us-construction-productivity](https://www.construction-physics.com/p/trends-in-us-construction-productivity) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2602.12402](https://arxiv.org/abs/2602.12402) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Robotics | MIT News | Massachusetts Institute of Techn…
+### 2. High-dimensional Level Set Estimation with Trust Regions and Double Acquisition Functions
 
-**Summary:** 5 days ago · MIT researchers “speak objects into existence” using AI and robotics The speech-to-reality system combines …
+**Summary:** arXiv:2602.12391v1 Announce Type: new Abstract: Level set estimation (LSE) classifies whether an unknown function's value exceeds a specified threshold for given inputs, a fundamental problem in many real-world applications.
 
-**Why it matters:** New development in robotics | mit news | massachusetts institute of techn….
+**Why it matters:** In active learning settings with limited initial data, we aim to iteratively acquire informative points to construct an accurate classifier for this task.
 
-**Link:** [https://news.mit.edu/topic/robotics](https://news.mit.edu/topic/robotics) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2602.12391](https://arxiv.org/abs/2602.12391) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED
 
 
-### 5. Robotics News & Articles - IEEE Spectrum
+### 3. RBCorr: Response Bias Correction in Language Models
 
-**Summary:** 3 days ago · The latest developments in consumer robots, humanoids, drones, and automation
+**Summary:** arXiv:2602.12445v1 Announce Type: new Abstract: Language models (LMs) are known to be prone to response biases, which present as option preference biases in fixed-response questions.
 
-**Why it matters:** New development in robotics news & articles - ieee spectrum.
+**Why it matters:** It is therefore imperative to develop low-cost and effective response bias correction methods to improve LM performance and enable more accurate evaluations of model abilities.
 
-**Link:** [https://spectrum.ieee.org/topic/robotics/](https://spectrum.ieee.org/topic/robotics/) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2602.12445](https://arxiv.org/abs/2602.12445) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Towards a Diagnostic and Predictive Evaluation Methodology for Sequence Labeling Tasks
+
+**Summary:** arXiv:2602.12759v1 Announce Type: new Abstract: Standard evaluation in NLP typically indicates that system A is better on average than system B, but it provides little info on how to improve performance and, what is worse, it should not come as a sur
+
+**Why it matters:** We propose an evaluation methodology for sequence labeling tasks grounded on error analysis that provides both quantitative and qualitative information on where systems must be improved and pre
+
+**Link:** [https://arxiv.org/abs/2602.12759](https://arxiv.org/abs/2602.12759) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Energy-Aware Reinforcement Learning for Robotic Manipulation of Articulated Components in Infrastructure Operation and Maintenance
+
+**Summary:** arXiv:2602.12288v1 Announce Type: cross Abstract: With the growth of intelligent civil infrastructure and smart cities, operation and maintenance (O&amp;M) increasingly requires safe, efficient, and energy-conscious robotic manipulation of articulate
+
+**Why it matters:** However, existing robotic approaches either focus primarily on grasping or target object-specific articulated manipulation, and they rarely incorporate explicit actuation en
+
+**Link:** [https://arxiv.org/abs/2602.12288](https://arxiv.org/abs/2602.12288) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling` `Robotics`
 
 
 ## Deep Cuts
 
-### 1. Self-Supervised Learning via Flow-Guided Neural Operator on Time-Series Data
+### 1. Know More, Know Clearer: A Meta-Cognitive Framework for Knowledge Augmentation in Large Language Models
 
-**Summary:** Self-supervised learning (SSL) is a powerful paradigm for learning from unlabeled time-series data.
+**Summary:** arXiv:2602.12996v1 Announce Type: new Abstract: Knowledge augmentation has significantly enhanced the performance of Large Language Models (LLMs) in knowledge-intensive tasks.
 
-**Why it matters:** However, popular methods such as masked autoencoders (MAEs) rely on reconstructing inputs from a fixed, predetermined masking ratio.
+**Why it matters:** However, existing methods typically operate on the simplistic premise that model performance equates with internal knowledge, overlooking the knowledge-confidence gaps that lead to overconfident error
 
-**Link:** [http://arxiv.org/abs/2602.12267v1](http://arxiv.org/abs/2602.12267v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Community Concealment from Unsupervised Graph Learning-Based Clustering
-
-**Summary:** Graph neural networks (GNNs) are designed to use attributed graphs to learn representations.
-
-**Why it matters:** Such representations are beneficial in the unsupervised learning of clusters and community detection.
-
-**Link:** [http://arxiv.org/abs/2602.12250v1](http://arxiv.org/abs/2602.12250v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Learning to Forget Attention: Memory Consolidation for Adaptive Compute Reduction
-
-**Summary:** Hybrid architectures combining state-space models with attention have achieved strong efficiency-quality tradeoffs, yet existing approaches either apply attention uniformly or learn static sparse patterns.
-
-**Why it matters:** This misses a key opportunity: attention demand should decrease over time as recurring patterns become familiar.
-
-**Link:** [http://arxiv.org/abs/2602.12204v1](http://arxiv.org/abs/2602.12204v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.12996](https://arxiv.org/abs/2602.12996) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. WaveFormer: Wavelet Embedding Transformer for Biomedical Signals
+### 2. SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks
 
-**Summary:** Biomedical signal classification presents unique challenges due to long sequences, complex temporal dynamics, and multi-scale frequency patterns that are poorly captured by standard transformer architectures.
+**Summary:** arXiv:2602.12670v1 Announce Type: new Abstract: Agent Skills are structured packages of procedural knowledge that augment LLM agents at inference time.
 
-**Why it matters:** We propose WaveFormer, a transformer architecture that integrates wavelet decomposition at two critical stages: embedding construction, where multi-channel Discrete Wavelet Transform (DWT) extracts fr
+**Why it matters:** Despite rapid adoption, there is no standard way to measure whether they actually help.
 
-**Link:** [http://arxiv.org/abs/2602.12189v1](http://arxiv.org/abs/2602.12189v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.12670](https://arxiv.org/abs/2602.12670) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. WebClipper: Efficient Evolution of Web Agents with Graph-based Trajectory Pruning
+
+**Summary:** arXiv:2602.12852v1 Announce Type: new Abstract: Deep Research systems based on web agents have shown strong potential in solving complex information-seeking tasks, yet their search efficiency remains underexplored.
+
+**Why it matters:** We observe that many state-of-the-art open-source web agents rely on long tool-call trajectories with cyclic reasoning loops and exploration of unproductive branches.
+
+**Link:** [https://arxiv.org/abs/2602.12852](https://arxiv.org/abs/2602.12852) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `Open Source`
+
+
+### 4. Retrieval-Augmented Self-Taught Reasoning Model with Adaptive Chain-of-Thought for ASR Named Entity Correction
+
+**Summary:** arXiv:2602.12287v1 Announce Type: cross Abstract: End-to-end automatic speech recognition (ASR) systems frequently misrecognize domain-specific phrases like named entities, which can cause catastrophic failures in downstream tasks.
+
+**Why it matters:** A new family of named entity correction methods based on large language models (LLMs) has recently emerged.
+
+**Link:** [https://arxiv.org/abs/2602.12287](https://arxiv.org/abs/2602.12287) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
+
+
+### 5. Regularized Meta-Learning for Improved Generalization
+
+**Summary:** arXiv:2602.12469v1 Announce Type: new Abstract: Deep ensemble methods often improve predictive performance, yet they suffer from three practical limitations: redundancy among base models that inflates computational cost and degrades conditioning, uns
+
+**Why it matters:** We propose a regularized meta-learning framework that addresses these challenges through a four-stage pipeline combining redundancy-aware projection, statistical me
+
+**Link:** [https://arxiv.org/abs/2602.12469](https://arxiv.org/abs/2602.12469) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Detecting Overflow in Compressed Token Representations for Retrieval-Augmented Generation
-
-**Summary:** Efficient long-context processing remains a crucial challenge for contemporary large language models (LLMs), especially in resource-constrained environments.
-
-**Why it matters:** Soft compression architectures promise to extend effective context length by replacing long token sequences with smaller sets of learned compressed tokens.
-
-**Link:** [http://arxiv.org/abs/2602.12235v1](http://arxiv.org/abs/2602.12235v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-16. Items are ranked by automated relevance scoring; verify before acting.*
