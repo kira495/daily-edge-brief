@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-19
+# Daily Edge Brief — 2026-02-20
 
 ## TL;DR
 
-- Large language models (LLMs) often struggle to learn from corrective feedback within a conversational context. [LLM]
-- arXiv:2602.16050v1 Announce Type: new Abstract: Background: Large language models have demonstrated strong performance on general medical examinations, but subspecialty clinical reasoning remains challenging due to rapidly evolving guidelines and nua [LLM] [Reasoning]
-- arXiv:2602.16105v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly deployed in applications that interact with the physical world, such as navigation, robotics, or mapping, making robust geospatial reasoning a critical capa [LLM] [Reasoning] [Robotics]
-- arXiv:2602.15857v1 Announce Type: new Abstract: The analysis of public opinion from multiple heterogeneous sources presents significant challenges due to structural differences, semantic variations, and platform-specific biases. [LLM] [Reasoning]
-- We introduce MetaDOAR, a lightweight meta-controller that augments the Double Oracle / PSRO paradigm with a learned, partition-aware filtering layer and Q-value caching to enable scalable multi-agent reinforcement learning on very large cyber-network [Regulation]
-- Zero-knowledge proof generation imposes stringent timing and reliability constraints on blockchain systems. [Regulation]
+- arXiv:2602.17038v1 Announce Type: new Abstract: Reinforcement learning (RL) has equipped LLM agents with a strong ability to solve complex tasks. [LLM]
+- arXiv:2602.16740v1 Announce Type: new Abstract: In mechanistic interpretability, recent work scrutinizes transformer "circuits" - sparse, mono or multi layer sub computations, that may reflect human understandable functions. [LLM]
+- arXiv:2602.16802v1 Announce Type: new Abstract: While Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong effectiveness in reasoning tasks, it cannot be directly applied to non-verifiable domains lacking ground-truth verifiers, suc [LLM] [Reasoning]
+- Reinforcement learning (RL) is widely used to improve large language models on reasoning tasks, and asynchronous RL training is attractive because it increases end-to-end throughput. [LLM] [Reasoning]
+- The proliferation of Large Language Models (LLMs) necessitates efficient mechanisms to distinguish machine-generated content from human text. [LLM]
+- arXiv:2602.16843v1 Announce Type: new Abstract: Evaluating factual consistency is essential for reliable text summarization, particularly in high-stakes domains such as healthcare and news. 
 
 ## AI Research
 
-### 1. Learning to Learn from Language Feedback with Social Meta-Learning
+### 1. Phase-Aware Mixture of Experts for Agentic Reinforcement Learning
 
-**Summary:** Large language models (LLMs) often struggle to learn from corrective feedback within a conversational context.
+**Summary:** arXiv:2602.17038v1 Announce Type: new Abstract: Reinforcement learning (RL) has equipped LLM agents with a strong ability to solve complex tasks.
 
-**Why it matters:** They are rarely proactive in soliciting this feedback, even when faced with ambiguity, which can make their dialogues feel static, one-sided, and lacking the adaptive qualities of human conversation.
+**Why it matters:** However, existing RL methods normally use a single policy network, causing simplicity bias where simple tasks occupy most parameters and dominate gradient updates, leaving insufficient capacity for co
 
-**Link:** [http://arxiv.org/abs/2602.16488v1](http://arxiv.org/abs/2602.16488v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.17038](https://arxiv.org/abs/2602.17038) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Evidence-Grounded Subspecialty Reasoning: Evaluating a Curated Clinical Intelligence Layer on the 2025 Endocrinology Board-Style Examination
+### 2. Quantifying LLM Attention-Head Stability: Implications for Circuit Universality
 
-**Summary:** arXiv:2602.16050v1 Announce Type: new Abstract: Background: Large language models have demonstrated strong performance on general medical examinations, but subspecialty clinical reasoning remains challenging due to rapidly evolving guidelines and nua
+**Summary:** arXiv:2602.16740v1 Announce Type: new Abstract: In mechanistic interpretability, recent work scrutinizes transformer "circuits" - sparse, mono or multi layer sub computations, that may reflect human understandable functions.
 
-**Why it matters:** Methods: We evaluated January Mirror, an evidence-grounded clinical reasoning system, against frontier LLMs (GPT-5, GPT-5.2, Gemini-3-Pro) on a 120-question endocrinology board-style examination.
+**Why it matters:** Yet, these network circuits are rarely acid-tested for their stability across different instances of the same deep learning architecture.
 
-**Link:** [https://arxiv.org/abs/2602.16050](https://arxiv.org/abs/2602.16050) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.16740](https://arxiv.org/abs/2602.16740) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. GPSBench: Do Large Language Models Understand GPS Coordinates?
-
-**Summary:** arXiv:2602.16105v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly deployed in applications that interact with the physical world, such as navigation, robotics, or mapping, making robust geospatial reasoning a critical capa
-
-**Why it matters:** Despite that, LLMs' ability to reason about GPS coordinates and real-world geography remains underexplored.
-
-**Link:** [https://arxiv.org/abs/2602.16105](https://arxiv.org/abs/2602.16105) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Multi-source Heterogeneous Public Opinion Analysis via Collaborative Reasoning and Adaptive Fusion: A Systematically Integrated Approach
+### 3. References Improve LLM Alignment in Non-Verifiable Domains
 
-**Summary:** arXiv:2602.15857v1 Announce Type: new Abstract: The analysis of public opinion from multiple heterogeneous sources presents significant challenges due to structural differences, semantic variations, and platform-specific biases.
+**Summary:** arXiv:2602.16802v1 Announce Type: new Abstract: While Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong effectiveness in reasoning tasks, it cannot be directly applied to non-verifiable domains lacking ground-truth verifiers, suc
 
-**Why it matters:** This paper introduces a novel Collaborative Reasoning and Adaptive Fusion (CRAF) framework that systematically integrates traditional feature-based methods with large language models (LLMs) through a 
+**Why it matters:** In this work, we investigate whether reference-guided LLM-evaluators can bridge this gap by serving as soft "verifiers".
 
-**Link:** [https://arxiv.org/abs/2602.15857](https://arxiv.org/abs/2602.15857) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.16802](https://arxiv.org/abs/2602.16802) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. A Scalable Approach to Solving Simulation-Based Network Security Games
+### 4. Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs
 
-**Summary:** We introduce MetaDOAR, a lightweight meta-controller that augments the Double Oracle / PSRO paradigm with a learned, partition-aware filtering layer and Q-value caching to enable scalable multi-agent reinforcement learning on very large cyber-network
+**Summary:** Reinforcement learning (RL) is widely used to improve large language models on reasoning tasks, and asynchronous RL training is attractive because it increases end-to-end throughput.
 
-**Why it matters:** MetaDOAR learns a compact state projection from per node structural embeddings to rapidly score and select a small subset of devices (a top-k partition) on which a conventional low-level actor perform
+**Why it matters:** However, for widely adopted critic-free policy-gradient methods such as REINFORCE and GRPO, high asynchrony makes the policy-gradient estimator markedly $higher variance$: training on stale rollouts c
 
-**Link:** [http://arxiv.org/abs/2602.16564v1](http://arxiv.org/abs/2602.16564v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2602.17616v1](http://arxiv.org/abs/2602.17616v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Towards Anytime-Valid Statistical Watermarking
+
+**Summary:** The proliferation of Large Language Models (LLMs) necessitates efficient mechanisms to distinguish machine-generated content from human text.
+
+**Why it matters:** While statistical watermarking has emerged as a promising solution, existing methods suffer from two critical limitations: the lack of a principled approach for selecting sampling distributions and th
+
+**Link:** [http://arxiv.org/abs/2602.17608v1](http://arxiv.org/abs/2602.17608v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. push0: Scalable and Fault-Tolerant Orchestration for Zero-Knowledge Proof Generation
+### 1. BanglaSummEval: Reference-Free Factual Consistency Evaluation for Bangla Summarization
 
-**Summary:** Zero-knowledge proof generation imposes stringent timing and reliability constraints on blockchain systems.
+**Summary:** arXiv:2602.16843v1 Announce Type: new Abstract: Evaluating factual consistency is essential for reliable text summarization, particularly in high-stakes domains such as healthcare and news.
 
-**Why it matters:** For ZK-rollups, delayed proofs cause finality lag and economic loss; for Ethereum's emerging L1 zkEVM, proofs must complete within the 12-second slot window to enable stateless validation.
+**Why it matters:** However, most existing evaluation metrics overlook Bangla, a widely spoken yet under-resourced language, and often depend on reference summaries.
 
-**Link:** [http://arxiv.org/abs/2602.16338v1](http://arxiv.org/abs/2602.16338v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.16843](https://arxiv.org/abs/2602.16843) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Phase-Based Bit Commitment Protocol
-
-**Summary:** With the rise of artificial intelligence and machine learning, a new wave of private information is being flushed into applications.
-
-**Why it matters:** This development raises privacy concerns, as private datasets can be stolen or abused for non-authorized purposes.
-
-**Link:** [http://arxiv.org/abs/2602.16489v1](http://arxiv.org/abs/2602.16489v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
-### 3. Weak Zero-Knowledge and One-Way Functions
+### 2. Diverse Word Choices, Same Reference: Annotating Lexically-Rich Cross-Document Coreference
 
-**Summary:** We study the implications of the existence of weak Zero-Knowledge (ZK) protocols for worst-case hard languages.
+**Summary:** arXiv:2602.17424v1 Announce Type: new Abstract: Cross-document coreference resolution (CDCR) identifies and links mentions of the same entities and events across related documents, enabling content analysis that aggregates information at the level of
 
-**Why it matters:** These are protocols that have completeness, soundness, and zero-knowledge errors (denoted $ε_c$, $ε_s$, and $ε_z$, respectively) that might not be negligible.
+**Why it matters:** However, existing datasets primarily focus on event resolution and employ a narrow definition of coreference, which limits their effectiveness in analyzing diverse and polarized news coverage where wo
 
-**Link:** [http://arxiv.org/abs/2602.16156v1](http://arxiv.org/abs/2602.16156v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `ZK`
-
-
-### 4. Managing Credible Anonymous Identities in Web 3.0 Services: A Scalable On-Chain Admission Framework with Recursive Proof Aggregation
-
-**Summary:** Open Web 3.0 platforms increasingly operate as service ecosystems (e.g., DeFi, DAOs, and decentralized social applications) where admission control and account provisioning must be delivered as an always-on service under bursty demand.
-
-**Why it matters:** Service operators face a fundamental tension: enforcing Sybil resistance (one-person-one-account) while preserving user privacy, yet keeping on-chain verification cost and admission latency predictabl
-
-**Link:** [http://arxiv.org/abs/2602.16130v1](http://arxiv.org/abs/2602.16130v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.17424](https://arxiv.org/abs/2602.17424) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Goldman Sachs CEO David Solomon reveals he owns ‘very little’ amount of bitcoin
+### 3. Coin selection by Random Draw according to the Boltzmann distribution
 
-**Summary:** This is the first time Solomon has said he owns the cryptocurrency, something he previusly said could be "a store of value case."
+**Summary:** Coin selection refers to the problem of choosing a set of tokens to fund a transaction in token-based payment systems such as, e.g., cryptocurrencies or central bank digital currencies (CBDCs).
 
-**Why it matters:** New development in goldman sachs ceo david solomon reveals he owns ‘very little’ amount of bitcoin.
+**Why it matters:** In this paper, we propose the Boltzmann Draw that is a probabilistic algorithm inspired by the principles of statistical physics.
 
-**Link:** [https://www.theblock.co/post/390390/goldman-sachs-ceo-david-solomon-reveals-he-owns-very-little-amount-of-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/390390/goldman-sachs-ceo-david-solomon-reveals-he-owns-very-little-amount-of-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2602.17490v1](http://arxiv.org/abs/2602.17490v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. An order-oriented approach to scoring hesitant fuzzy elements
+
+**Summary:** arXiv:2602.16827v1 Announce Type: new Abstract: Traditional scoring approaches on hesitant fuzzy sets often lack a formal base in order theory.
+
+**Why it matters:** This paper proposes a unified framework, where each score is explicitly defined with respect to a given order.
+
+**Link:** [https://arxiv.org/abs/2602.16827](https://arxiv.org/abs/2602.16827) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Multi-Round Human-AI Collaboration with User-Specified Requirements
+
+**Summary:** As humans increasingly rely on multiround conversational AI for high stakes decisions, principled frameworks are needed to ensure such interactions reliably improve decision quality.
+
+**Why it matters:** We adopt a human centric view governed by two principles: counterfactual harm, ensuring the AI does not undermine human strengths, and complementarity, ensuring it adds value where the human is prone 
+
+**Link:** [http://arxiv.org/abs/2602.17646v1](http://arxiv.org/abs/2602.17646v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Factorization Machine with Quadratic-Optimization Annealing for RNA Inverse Folding and Evaluation of Binary-Integer Encoding and Nucleotide Assignment
+### 1. Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery
 
-**Summary:** The RNA inverse folding problem aims to identify nucleotide sequences that preferentially adopt a given target secondary structure.
+**Summary:** In many real-world settings, such as environmental monitoring, disaster response, or public health, with costly and difficult data collection and dynamic environments, strategically sampling from unobserved regions is essential for efficiently uncove
 
-**Why it matters:** While various heuristic and machine learning-based approaches have been proposed, many require a large number of sequence evaluations, which limits their applicability when experimental validation is 
+**Why it matters:** Yet, sparse and biased geospatial ground truth limits the applicability of existing learning-based methods, such as reinforcement learning.
 
-**Link:** [http://arxiv.org/abs/2602.16643v1](http://arxiv.org/abs/2602.16643v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Geometry-Aware Uncertainty Quantification via Conformal Prediction on Manifolds
-
-**Summary:** arXiv:2602.16015v1 Announce Type: new Abstract: Conformal prediction provides distribution-free coverage guaranties for regression; yet existing methods assume Euclidean output spaces and produce prediction regions that are poorly calibrated when res
-
-**Why it matters:** We propose adaptive geodesic conformal prediction, a framework that replaces Euclidean residuals with geodesic nonconformity scores and normalizes them by a cross-validated difficulty estimator to han
-
-**Link:** [https://arxiv.org/abs/2602.16015](https://arxiv.org/abs/2602.16015) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17605v1](http://arxiv.org/abs/2602.17605v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Federated Graph AGI for Cross-Border Insider Threat Intelligence in Government Financial Schemes
+### 2. PEACE 2.0: Grounded Explanations and Counter-Speech for Combating Hate Expressions
 
-**Summary:** Cross-border insider threats pose a critical challenge to government financial schemes, particularly when dealing with distributed, privacy-sensitive data across multiple jurisdictions.
+**Summary:** The increasing volume of hate speech on online platforms poses significant societal challenges.
 
-**Why it matters:** Existing approaches face fundamental limitations: they cannot effectively share intelligence across borders due to privacy constraints, lack reasoning capabilities to understand complex multi-step att
+**Why it matters:** While the Natural Language Processing community has developed effective methods to automatically detect the presence of hate speech, responses to it, called counter-speech, are still an open challenge
 
-**Link:** [http://arxiv.org/abs/2602.16109v1](http://arxiv.org/abs/2602.16109v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Scaling`
-
-
-### 4. Feature-based morphological analysis of shape graph data
-
-**Summary:** arXiv:2602.16120v1 Announce Type: new Abstract: This paper introduces and demonstrates a computational pipeline for the statistical analysis of shape graph datasets, namely geometric networks embedded in 2D or 3D spaces.
-
-**Why it matters:** Unlike traditional abstract graphs, our purpose is not only to retrieve and distinguish variations in the connectivity structure of the data but also geometric differences of the network branches.
-
-**Link:** [https://arxiv.org/abs/2602.16120](https://arxiv.org/abs/2602.16120) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17467v1](http://arxiv.org/abs/2602.17467v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. From Transcripts to AI Agents: Knowledge Extraction, RAG Integration, and Robust Evaluation of Conversational AI Assistants
+### 3. A Hybrid Federated Learning Based Ensemble Approach for Lung Disease Diagnosis Leveraging Fusion of SWIN Transformer and CNN
 
-**Summary:** arXiv:2602.15859v1 Announce Type: new Abstract: Building reliable conversational AI assistants for customer-facing industries remains challenging due to noisy conversational data, fragmented knowledge, and the requirement for accurate human hand-off 
+**Summary:** The significant advancements in computational power cre- ate a vast opportunity for using Artificial Intelligence in different ap- plications of healthcare and medical science.
 
-**Why it matters:** This paper presents an end-to-end framework for constructing and evaluating a conversational AI assistant directly from historical call transcripts.
+**Why it matters:** A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis Leveraging a Combination of SWIN Transformer and CNN is the combination of cutting-edge technology of AI and Federated Learning.
 
-**Link:** [https://arxiv.org/abs/2602.15859](https://arxiv.org/abs/2602.15859) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17566v1](http://arxiv.org/abs/2602.17566v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Contextuality from Single-State Representations: An Information-Theoretic Principle for Adaptive Intelligence
+
+**Summary:** arXiv:2602.16716v1 Announce Type: new Abstract: Adaptive systems often operate across multiple contexts while reusing a fixed internal state space due to constraints on memory, representation, or physical resources.
+
+**Why it matters:** Such single-state reuse is ubiquitous in natural and artificial intelligence, yet its fundamental representational consequences remain poorly understood.
+
+**Link:** [https://arxiv.org/abs/2602.16716](https://arxiv.org/abs/2602.16716) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. What Makes a Good Doctor Response? An Analysis on a Romanian Telemedicine Platform
+
+**Summary:** arXiv:2602.17194v1 Announce Type: new Abstract: Text-based telemedicine has become a common mode of care, requiring clinicians to deliver medical advice clearly and effectively in writing.
+
+**Why it matters:** As platforms increasingly rely on patient ratings and feedback, clinicians face growing pressure to maintain satisfaction scores, even though these evaluations often reflect communication quality more
+
+**Link:** [https://arxiv.org/abs/2602.17194](https://arxiv.org/abs/2602.17194) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. The Perplexity Paradox: Why Code Compresses Better Than Math in LLM Prompts
+### 1. Retrieval Augmented (Knowledge Graph), and Large Language Model-Driven Design Structure Matrix (DSM) Generation of Cyber-Physical Systems
 
-**Summary:** arXiv:2602.15843v1 Announce Type: cross Abstract: In "Compress or Route?" (Johnson, 2026), we found that code generation tolerates aggressive prompt compression (r >= 0.6) while chain-of-thought reasoning degrades gradually.
+**Summary:** arXiv:2602.16715v1 Announce Type: new Abstract: We explore the potential of Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Graph-based RAG (GraphRAG) for generating Design Structure Matrices (DSMs).
 
-**Why it matters:** That study was limited to HumanEval (164 problems), left the "perplexity paradox" mechanism unvalidated, and provided no adaptive algorithm.
+**Why it matters:** We test these methods on two distinct use cases -- a power screwdriver and a CubeSat with known architectural references -- evaluating their performance on two key tasks: determining relationships bet
 
-**Link:** [https://arxiv.org/abs/2602.15843](https://arxiv.org/abs/2602.15843) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.16715](https://arxiv.org/abs/2602.16715) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. BamaER: A Behavior-Aware Memory-Augmented Model for Exercise Recommendation
-
-**Summary:** arXiv:2602.15879v1 Announce Type: new Abstract: Exercise recommendation focuses on personalized exercise selection conditioned on students' learning history, personal interests, and other individualized characteristics.
-
-**Why it matters:** Despite notable progress, most existing methods represent student learning solely as exercise sequences, overlooking rich behavioral interaction information.
-
-**Link:** [https://arxiv.org/abs/2602.15879](https://arxiv.org/abs/2602.15879) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. MolCrystalFlow: Molecular Crystal Structure Prediction via Flow Matching
+### 2. AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks
 
-**Summary:** arXiv:2602.16020v1 Announce Type: new Abstract: Molecular crystal structure prediction represents a grand challenge in computational chemistry due to large sizes of constituent molecules and complex intra- and intermolecular interactions.
+**Summary:** arXiv:2602.16901v1 Announce Type: new Abstract: LLM agents are increasingly deployed in long-horizon, complex environments to solve challenging problems, but this expansion exposes them to long-horizon attacks that exploit multi-turn user-agent-envir
 
-**Why it matters:** While generative modeling has revolutionized structure discovery for molecules, inorganic solids, and metal-organic frameworks, extending such approaches to fully periodic molecular crystals is still 
+**Why it matters:** To measure agent vulnerabilities to such risks, we present AgentLAB, the first benchmark dedicated to evaluating LLM agent susceptibility to adaptive, long-horizon attacks
 
-**Link:** [https://arxiv.org/abs/2602.16020](https://arxiv.org/abs/2602.16020) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.16901](https://arxiv.org/abs/2602.16901) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. MoE-Spec: Expert Budgeting for Efficient Speculative Decoding
-
-**Summary:** arXiv:2602.16052v1 Announce Type: new Abstract: Speculative decoding accelerates Large Language Model (LLM) inference by verifying multiple drafted tokens in parallel.
-
-**Why it matters:** However, for Mixture-of-Experts (MoE) models, this parallelism introduces a severe bottleneck: large draft trees activate many unique experts, significantly increasing memory pressure and diminishing 
-
-**Link:** [https://arxiv.org/abs/2602.16052](https://arxiv.org/abs/2602.16052) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 5. Playing With AI: How Do State-Of-The-Art Large Language Models Perform in the 1977 Text-Based Adventure Game Zork?
+### 3. A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets
 
-**Summary:** arXiv:2602.15867v1 Announce Type: new Abstract: In this positioning paper, we evaluate the problem-solving and reasoning capabilities of contemporary Large Language Models (LLMs) through their performance in Zork, the seminal text-based adventure gam
+**Summary:** arXiv:2602.16735v1 Announce Type: new Abstract: This paper proposes a few-shot classification framework based on Large Language Models (LLMs) to predict whether the next day will have spikes in real-time electricity prices.
 
-**Why it matters:** The game's dialogue-based structure provides a controlled environment for assessing how LLM-based chatbots interpret natural language descriptions and generate appropriate action sequences to succeed 
+**Why it matters:** The approach aggregates system state information, including electricity demand, renewable generation, weather forecasts, and recent electricity prices, into a set of statistical features that are form
 
-**Link:** [https://arxiv.org/abs/2602.15867](https://arxiv.org/abs/2602.15867) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.16735](https://arxiv.org/abs/2602.16735) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Rates`
+
+
+### 4. Training Large Reasoning Models Efficiently via Progressive Thought Encoding
+
+**Summary:** arXiv:2602.16839v1 Announce Type: new Abstract: Large reasoning models (LRMs) excel on complex problems but face a critical barrier to efficiency: reinforcement learning (RL) training requires long rollouts for outcome-based rewards, where autoregres
+
+**Why it matters:** While sliding-window cache strategies can bound memory, they disrupt long-context reasoning and degrade performance.
+
+**Link:** [https://arxiv.org/abs/2602.16839](https://arxiv.org/abs/2602.16839) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. KLong: Training LLM Agent for Extremely Long-horizon Tasks
+
+**Summary:** This paper introduces KLong, an open-source LLM agent trained to solve extremely long-horizon tasks.
+
+**Why it matters:** The principle is to first cold-start the model via trajectory-splitting SFT, then scale it via progressive RL training.
+
+**Link:** [http://arxiv.org/abs/2602.17547v1](http://arxiv.org/abs/2602.17547v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-20. Items are ranked by automated relevance scoring; verify before acting.*
