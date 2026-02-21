@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-20
+# Daily Edge Brief — 2026-02-21
 
 ## TL;DR
 
-- arXiv:2602.17038v1 Announce Type: new Abstract: Reinforcement learning (RL) has equipped LLM agents with a strong ability to solve complex tasks. [LLM]
-- arXiv:2602.16740v1 Announce Type: new Abstract: In mechanistic interpretability, recent work scrutinizes transformer "circuits" - sparse, mono or multi layer sub computations, that may reflect human understandable functions. [LLM]
-- arXiv:2602.16802v1 Announce Type: new Abstract: While Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong effectiveness in reasoning tasks, it cannot be directly applied to non-verifiable domains lacking ground-truth verifiers, suc [LLM] [Reasoning]
-- Reinforcement learning (RL) is widely used to improve large language models on reasoning tasks, and asynchronous RL training is attractive because it increases end-to-end throughput. [LLM] [Reasoning]
-- The proliferation of Large Language Models (LLMs) necessitates efficient mechanisms to distinguish machine-generated content from human text. [LLM]
-- arXiv:2602.16843v1 Announce Type: new Abstract: Evaluating factual consistency is essential for reliable text summarization, particularly in high-stakes domains such as healthcare and news. 
+- Reward modeling is a core component of modern alignment pipelines including RLHF and RLAIF, underpinning policy optimization methods including PPO and TRPO. 
+- Modern offline Reinforcement Learning (RL) methods find performant actor-critics, however, fine-tuning these actor-critics online with value-based RL algorithms typically causes immediate drops in performance. 
+- Current speech LLMs largely perform implicit ASR: on tasks solvable from a transcript, they are behaviorally and mechanistically equivalent to simple Whisper$$LLM cascades. [LLM]
+- Activation steering, or representation engineering, offers a lightweight approach to align large language models (LLMs) by manipulating their internal activations at inference time. [LLM]
+- Big data scenarios, where massive, heterogeneous datasets are distributed across clients, demand scalable, privacy-preserving learning methods. [Rates] [Scaling]
+- XRP is attracting institutional money and a burst of bullish positioning, even as much of the crypto industry remains stuck in a risk-off tape. 
 
 ## AI Research
 
-### 1. Phase-Aware Mixture of Experts for Agentic Reinforcement Learning
+### 1. MARS: Margin-Aware Reward-Modeling with Self-Refinement
 
-**Summary:** arXiv:2602.17038v1 Announce Type: new Abstract: Reinforcement learning (RL) has equipped LLM agents with a strong ability to solve complex tasks.
+**Summary:** Reward modeling is a core component of modern alignment pipelines including RLHF and RLAIF, underpinning policy optimization methods including PPO and TRPO.
 
-**Why it matters:** However, existing RL methods normally use a single policy network, causing simplicity bias where simple tasks occupy most parameters and dominate gradient updates, leaving insufficient capacity for co
+**Why it matters:** However, training reliable reward models relies heavily on human-labeled preference data, which is costly and limited, motivating the use of data augmentation.
 
-**Link:** [https://arxiv.org/abs/2602.17038](https://arxiv.org/abs/2602.17038) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17658v1](http://arxiv.org/abs/2602.17658v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. SMAC: Score-Matched Actor-Critics for Robust Offline-to-Online Transfer
+
+**Summary:** Modern offline Reinforcement Learning (RL) methods find performant actor-critics, however, fine-tuning these actor-critics online with value-based RL algorithms typically causes immediate drops in performance.
+
+**Why it matters:** We provide evidence consistent with the hypothesis that, in the loss landscape, offline maxima for prior algorithms and online maxima are separated by low-performance valleys that gradient-based fine-
+
+**Link:** [http://arxiv.org/abs/2602.17632v1](http://arxiv.org/abs/2602.17632v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. The Cascade Equivalence Hypothesis: When Do Speech LLMs Behave Like ASR$\rightarrow$LLM Pipelines?
+
+**Summary:** Current speech LLMs largely perform implicit ASR: on tasks solvable from a transcript, they are behaviorally and mechanistically equivalent to simple Whisper$$LLM cascades.
+
+**Why it matters:** We show this through matched-backbone testing across four speech LLMs and six tasks, controlling for the LLM backbone for the first time.
+
+**Link:** [http://arxiv.org/abs/2602.17598v1](http://arxiv.org/abs/2602.17598v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. ODESteer: A Unified ODE-Based Steering Framework for LLM Alignment
+
+**Summary:** Activation steering, or representation engineering, offers a lightweight approach to align large language models (LLMs) by manipulating their internal activations at inference time.
+
+**Why it matters:** However, current methods suffer from two key limitations: (i) the lack of a unified theoretical framework for guiding the design of steering directions, and (ii) an over-reliance on one-step steering 
+
+**Link:** [http://arxiv.org/abs/2602.17560v1](http://arxiv.org/abs/2602.17560v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Quantifying LLM Attention-Head Stability: Implications for Circuit Universality
+### 5. Guarding the Middle: Protecting Intermediate Representations in Federated Split Learning
 
-**Summary:** arXiv:2602.16740v1 Announce Type: new Abstract: In mechanistic interpretability, recent work scrutinizes transformer "circuits" - sparse, mono or multi layer sub computations, that may reflect human understandable functions.
+**Summary:** Big data scenarios, where massive, heterogeneous datasets are distributed across clients, demand scalable, privacy-preserving learning methods.
 
-**Why it matters:** Yet, these network circuits are rarely acid-tested for their stability across different instances of the same deep learning architecture.
+**Why it matters:** Federated learning (FL) enables decentralized training of machine learning (ML) models across clients without data centralization.
 
-**Link:** [https://arxiv.org/abs/2602.16740](https://arxiv.org/abs/2602.16740) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17614v1](http://arxiv.org/abs/2602.17614v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. References Improve LLM Alignment in Non-Verifiable Domains
-
-**Summary:** arXiv:2602.16802v1 Announce Type: new Abstract: While Reinforcement Learning with Verifiable Rewards (RLVR) has shown strong effectiveness in reasoning tasks, it cannot be directly applied to non-verifiable domains lacking ground-truth verifiers, suc
-
-**Why it matters:** In this work, we investigate whether reference-guided LLM-evaluators can bridge this gap by serving as soft "verifiers".
-
-**Link:** [https://arxiv.org/abs/2602.16802](https://arxiv.org/abs/2602.16802) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Stable Asynchrony: Variance-Controlled Off-Policy RL for LLMs
-
-**Summary:** Reinforcement learning (RL) is widely used to improve large language models on reasoning tasks, and asynchronous RL training is attractive because it increases end-to-end throughput.
-
-**Why it matters:** However, for widely adopted critic-free policy-gradient methods such as REINFORCE and GRPO, high asynchrony makes the policy-gradient estimator markedly $higher variance$: training on stale rollouts c
-
-**Link:** [http://arxiv.org/abs/2602.17616v1](http://arxiv.org/abs/2602.17616v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. Towards Anytime-Valid Statistical Watermarking
-
-**Summary:** The proliferation of Large Language Models (LLMs) necessitates efficient mechanisms to distinguish machine-generated content from human text.
-
-**Why it matters:** While statistical watermarking has emerged as a promising solution, existing methods suffer from two critical limitations: the lack of a principled approach for selecting sampling distributions and th
-
-**Link:** [http://arxiv.org/abs/2602.17608v1](http://arxiv.org/abs/2602.17608v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. BanglaSummEval: Reference-Free Factual Consistency Evaluation for Bangla Summarization
+### 1. XRP sentiment hits a 5-week high as money rotates away from Bitcoin and Ethereum
 
-**Summary:** arXiv:2602.16843v1 Announce Type: new Abstract: Evaluating factual consistency is essential for reliable text summarization, particularly in high-stakes domains such as healthcare and news.
+**Summary:** XRP is attracting institutional money and a burst of bullish positioning, even as much of the crypto industry remains stuck in a risk-off tape.
 
-**Why it matters:** However, most existing evaluation metrics overlook Bangla, a widely spoken yet under-resourced language, and often depend on reference summaries.
+**Why it matters:** According to a CoinShares report, XRP is the best-performing crypto token this year, attracting around $150 million in fresh capital, while Bitcoin and Ethereum have registered cumulative outflows of 
 
-**Link:** [https://arxiv.org/abs/2602.16843](https://arxiv.org/abs/2602.16843) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Diverse Word Choices, Same Reference: Annotating Lexically-Rich Cross-Document Coreference
-
-**Summary:** arXiv:2602.17424v1 Announce Type: new Abstract: Cross-document coreference resolution (CDCR) identifies and links mentions of the same entities and events across related documents, enabling content analysis that aggregates information at the level of
-
-**Why it matters:** However, existing datasets primarily focus on event resolution and employ a narrow definition of coreference, which limits their effectiveness in analyzing diverse and polarized news coverage where wo
-
-**Link:** [https://arxiv.org/abs/2602.17424](https://arxiv.org/abs/2602.17424) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Coin selection by Random Draw according to the Boltzmann distribution
-
-**Summary:** Coin selection refers to the problem of choosing a set of tokens to fund a transaction in token-based payment systems such as, e.g., cryptocurrencies or central bank digital currencies (CBDCs).
-
-**Why it matters:** In this paper, we propose the Boltzmann Draw that is a probabilistic algorithm inspired by the principles of statistical physics.
-
-**Link:** [http://arxiv.org/abs/2602.17490v1](http://arxiv.org/abs/2602.17490v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/xrp-sentiment-hits-a-5-week-high-as-money-rotates-away-from-bitcoin-and-ethereum/](https://cryptoslate.com/xrp-sentiment-hits-a-5-week-high-as-money-rotates-away-from-bitcoin-and-ethereum/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. An order-oriented approach to scoring hesitant fuzzy elements
+### 2. BNP Paribas taps Ethereum for new money market fund tokenization pilot
 
-**Summary:** arXiv:2602.16827v1 Announce Type: new Abstract: Traditional scoring approaches on hesitant fuzzy sets often lack a formal base in order theory.
+**Summary:** The tokenized shares were issued by the BNP Paribas’ AssetFoundryTM platform using a "permissioned access model on Ethereum."
 
-**Why it matters:** This paper proposes a unified framework, where each score is explicitly defined with respect to a given order.
+**Why it matters:** New development in bnp paribas taps ethereum for new money market fund tokenization pilot.
 
-**Link:** [https://arxiv.org/abs/2602.16827](https://arxiv.org/abs/2602.16827) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/post/390686/bnp-paribas-taps-ethereum-new-money-market-fund-tokenization-pilot?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/390686/bnp-paribas-taps-ethereum-new-money-market-fund-tokenization-pilot?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
-### 5. Multi-Round Human-AI Collaboration with User-Specified Requirements
+### 3. Vitalik Buterin is building a ‘cypherpunk principled non-ugly Ethereum’ as devs officially add FOCIL to upgrade roadmap
 
-**Summary:** As humans increasingly rely on multiround conversational AI for high stakes decisions, principled frameworks are needed to ensure such interactions reliably improve decision quality.
+**Summary:** FOCIL was officially “scheduled for inclusion” as the consensus-layer (CL) headliner for the upcoming Hegota upgrade, targeted for late 2026.
 
-**Why it matters:** We adopt a human centric view governed by two principles: counterfactual harm, ensuring the AI does not undermine human strengths, and complementarity, ensuring it adds value where the human is prone 
+**Why it matters:** New development in vitalik buterin is building a ‘cypherpunk principled non-ugly ethereum’ as devs officially add focil to upgrade roadmap.
 
-**Link:** [http://arxiv.org/abs/2602.17646v1](http://arxiv.org/abs/2602.17646v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/390682/vitalik-buterin-is-building-a-cypherpunk-principled-non-ugly-ethereum-as-devs-officially-add-focil-to-upgrade-roadmap?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/390682/vitalik-buterin-is-building-a-cypherpunk-principled-non-ugly-ethereum-as-devs-officially-add-focil-to-upgrade-roadmap?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
+
+
+### 4. Bitcoin mining difficulty jumps 15%, posting record absolute increase as hashrate rebounds after US winter storm
+
+**Summary:** Bitcoin mining difficulty jumped 14.7% to 144.4T in a record absolute increase as hashrate rebounded after U.S.
+
+**Why it matters:** winter storm curtailments.
+
+**Link:** [https://www.theblock.co/post/390599/bitcoin-mining-difficulty-jumps-15-posting-record-absolute-increase-as-hashrate-rebounds-after-us-winter-storm?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/390599/bitcoin-mining-difficulty-jumps-15-posting-record-absolute-increase-as-hashrate-rebounds-after-us-winter-storm?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. ‘We have not underperformed’: Metaplanet CEO pushes back against online criticism
+
+**Summary:** Metaplanet CEO Simon Gerovich pushed back against online criticism of the company's transparency and bitcoin strategy.
+
+**Why it matters:** New development in ‘we have not underperformed’.
+
+**Link:** [https://www.theblock.co/post/390588/metaplanet-ceo-hits-back-online-criticism?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/390588/metaplanet-ceo-hits-back-online-criticism?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Adapting Actively on the Fly: Relevance-Guided Online Meta-Learning with Latent Concepts for Geospatial Discovery
+### 1. Japan’s Comeback: Why the “Lost Decades” May Finally Be Ending
 
-**Summary:** In many real-world settings, such as environmental monitoring, disaster response, or public health, with costly and difficult data collection and dynamic environments, strategically sampling from unobserved regions is essential for efficiently uncove
+**Summary:** For more than 30 years, Japan’s economy was defined by deflation, negative interest rates, and economic stagnation.
 
-**Why it matters:** Yet, sparse and biased geospatial ground truth limits the applicability of existing learning-based methods, such as reinforcement learning.
+**Why it matters:** Now inflation has returned, corporate governance reforms are gaining traction, and investors are taking a fresh look at Japanese markets.
 
-**Link:** [http://arxiv.org/abs/2602.17605v1](http://arxiv.org/abs/2602.17605v1) | Source: arXiv
+**Link:** [https://www.bloomberg.com/news/videos/2026-02-20/has-japan-finally-broken-free-from-its-lost-decades-video](https://www.bloomberg.com/news/videos/2026-02-20/has-japan-finally-broken-free-from-its-lost-decades-video) | Source: Bloomberg Markets
 
-**Confidence:** MED
-
-
-### 2. PEACE 2.0: Grounded Explanations and Counter-Speech for Combating Hate Expressions
-
-**Summary:** The increasing volume of hate speech on online platforms poses significant societal challenges.
-
-**Why it matters:** While the Natural Language Processing community has developed effective methods to automatically detect the presence of hate speech, responses to it, called counter-speech, are still an open challenge
-
-**Link:** [http://arxiv.org/abs/2602.17467v1](http://arxiv.org/abs/2602.17467v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
-### 3. A Hybrid Federated Learning Based Ensemble Approach for Lung Disease Diagnosis Leveraging Fusion of SWIN Transformer and CNN
+### 2. Shopify Earnings, Shopify’s AI Advantages
 
-**Summary:** The significant advancements in computational power cre- ate a vast opportunity for using Artificial Intelligence in different ap- plications of healthcare and medical science.
+**Summary:** Shopify is poised to be one of the biggest winners from AI; it would behoove investors to actually understand the businesses they are selling.
 
-**Why it matters:** A Hybrid FL-Enabled Ensemble Approach For Lung Disease Diagnosis Leveraging a Combination of SWIN Transformer and CNN is the combination of cutting-edge technology of AI and Federated Learning.
+**Why it matters:** New development in shopify earnings, shopify’s ai advantages.
 
-**Link:** [http://arxiv.org/abs/2602.17566v1](http://arxiv.org/abs/2602.17566v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Contextuality from Single-State Representations: An Information-Theoretic Principle for Adaptive Intelligence
-
-**Summary:** arXiv:2602.16716v1 Announce Type: new Abstract: Adaptive systems often operate across multiple contexts while reusing a fixed internal state space due to constraints on memory, representation, or physical resources.
-
-**Why it matters:** Such single-state reuse is ubiquitous in natural and artificial intelligence, yet its fundamental representational consequences remain poorly understood.
-
-**Link:** [https://arxiv.org/abs/2602.16716](https://arxiv.org/abs/2602.16716) | Source: cs.AI updates on arXiv.org
+**Link:** [https://stratechery.com/2026/shopify-earnings-shopifys-ai-advantages/](https://stratechery.com/2026/shopify-earnings-shopifys-ai-advantages/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 5. What Makes a Good Doctor Response? An Analysis on a Romanian Telemedicine Platform
+### 3. Is the Future “AWS for Everything”?
 
-**Summary:** arXiv:2602.17194v1 Announce Type: new Abstract: Text-based telemedicine has become a common mode of care, requiring clinicians to deliver medical advice clearly and effectively in writing.
+**Summary:** A theme running through my book is the idea that efficiency improvements, and the various methods for making products cheaper over time, have historically been dependent on some degree of repetition, on running your production process over and over a
 
-**Why it matters:** As platforms increasingly rely on patient ratings and feedback, clinicians face growing pressure to maintain satisfaction scores, even though these evaluations often reflect communication quality more
+**Why it matters:** New development in is the future “aws for everything”?.
 
-**Link:** [https://arxiv.org/abs/2602.17194](https://arxiv.org/abs/2602.17194) | Source: cs.CL updates on arXiv.org
+**Link:** [https://www.construction-physics.com/p/is-the-future-aws-for-everything](https://www.construction-physics.com/p/is-the-future-aws-for-everything) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 4. CLEF HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts
+
+**Summary:** HIPE-2026 is a CLEF evaluation lab dedicated to person-place relation extraction from noisy, multilingual historical texts.
+
+**Why it matters:** Building on the HIPE-2020 and HIPE-2022 campaigns, it extends the series toward semantic relation extraction by targeting the task of identifying person--place associations in multiple languages and t
+
+**Link:** [http://arxiv.org/abs/2602.17663v1](http://arxiv.org/abs/2602.17663v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. FAMOSE: A ReAct Approach to Automated Feature Discovery
+
+**Summary:** Feature engineering remains a critical yet challenging bottleneck in machine learning, particularly for tabular data, as identifying optimal features from an exponentially large feature space traditionally demands substantial domain expertise.
+
+**Why it matters:** To address this challenge, we introduce FAMOSE (Feature AugMentation and Optimal Selection agEnt), a novel framework that leverages the ReAct paradigm to autonomously explore, generate, and refine fea
+
+**Link:** [http://arxiv.org/abs/2602.17641v1](http://arxiv.org/abs/2602.17641v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Retrieval Augmented (Knowledge Graph), and Large Language Model-Driven Design Structure Matrix (DSM) Generation of Cyber-Physical Systems
+### 1. When to Trust the Cheap Check: Weak and Strong Verification for Reasoning
 
-**Summary:** arXiv:2602.16715v1 Announce Type: new Abstract: We explore the potential of Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Graph-based RAG (GraphRAG) for generating Design Structure Matrices (DSMs).
+**Summary:** Reasoning with LLMs increasingly unfolds inside a broader verification loop.
 
-**Why it matters:** We test these methods on two distinct use cases -- a power screwdriver and a CubeSat with known architectural references -- evaluating their performance on two key tasks: determining relationships bet
+**Why it matters:** Internally, systems use cheap checks, such as self-consistency or proxy rewards, which we call weak verification.
 
-**Link:** [https://arxiv.org/abs/2602.16715](https://arxiv.org/abs/2602.16715) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17633v1](http://arxiv.org/abs/2602.17633v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing
+
+**Summary:** PDEs are central to scientific and engineering modeling, yet designing accurate numerical solvers typically requires substantial mathematical expertise and manual tuning.
+
+**Why it matters:** Recent neural network-based approaches improve flexibility but often demand high computational cost and suffer from limited interpretability.
+
+**Link:** [http://arxiv.org/abs/2602.17607v1](http://arxiv.org/abs/2602.17607v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. A.R.I.S.: Automated Recycling Identification System for E-Waste Classification Using Deep Learning
+
+**Summary:** Traditional electronic recycling processes suffer from significant resource loss due to inadequate material separation and identification capabilities, limiting material recovery.
+
+**Why it matters:** We present A.R.I.S.
+
+**Link:** [http://arxiv.org/abs/2602.17642v1](http://arxiv.org/abs/2602.17642v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Andrej Karpathy talks about "Claws"
+
+**Summary:** Andrej Karpathy talks about &quot;Claws&quot; Andrej Karpathy tweeted a mini-essay about buying a Mac Mini ("The apple store person told me they are selling like hotcakes and everyone is confused") to tinker with Claws: I'm definitely a bit sus'd to 
+
+**Why it matters:** New development in andrej karpathy talks about "claws".
+
+**Link:** [https://simonwillison.net/2026/Feb/21/claws/#atom-everything](https://simonwillison.net/2026/Feb/21/claws/#atom-everything) | Source: Simon Willison's Weblog
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. AgentLAB: Benchmarking LLM Agents against Long-Horizon Attacks
+### 5. Sink-Aware Pruning for Diffusion Language Models
 
-**Summary:** arXiv:2602.16901v1 Announce Type: new Abstract: LLM agents are increasingly deployed in long-horizon, complex environments to solve challenging problems, but this expansion exposes them to long-horizon attacks that exploit multi-turn user-agent-envir
+**Summary:** Diffusion Language Models (DLMs) incur high inference cost due to iterative denoising, motivating efficient pruning.
 
-**Why it matters:** To measure agent vulnerabilities to such risks, we present AgentLAB, the first benchmark dedicated to evaluating LLM agent susceptibility to adaptive, long-horizon attacks
+**Why it matters:** Existing pruning heuristics largely inherited from autoregressive (AR) LLMs, typically preserve attention sink tokens because AR sinks serve as stable global anchors.
 
-**Link:** [https://arxiv.org/abs/2602.16901](https://arxiv.org/abs/2602.16901) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.17664v1](http://arxiv.org/abs/2602.17664v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 3. A Few-Shot LLM Framework for Extreme Day Classification in Electricity Markets
-
-**Summary:** arXiv:2602.16735v1 Announce Type: new Abstract: This paper proposes a few-shot classification framework based on Large Language Models (LLMs) to predict whether the next day will have spikes in real-time electricity prices.
-
-**Why it matters:** The approach aggregates system state information, including electricity demand, renewable generation, weather forecasts, and recent electricity prices, into a set of statistical features that are form
-
-**Link:** [https://arxiv.org/abs/2602.16735](https://arxiv.org/abs/2602.16735) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Rates`
-
-
-### 4. Training Large Reasoning Models Efficiently via Progressive Thought Encoding
-
-**Summary:** arXiv:2602.16839v1 Announce Type: new Abstract: Large reasoning models (LRMs) excel on complex problems but face a critical barrier to efficiency: reinforcement learning (RL) training requires long rollouts for outcome-based rewards, where autoregres
-
-**Why it matters:** While sliding-window cache strategies can bound memory, they disrupt long-context reasoning and degrade performance.
-
-**Link:** [https://arxiv.org/abs/2602.16839](https://arxiv.org/abs/2602.16839) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. KLong: Training LLM Agent for Extremely Long-horizon Tasks
-
-**Summary:** This paper introduces KLong, an open-source LLM agent trained to solve extremely long-horizon tasks.
-
-**Why it matters:** The principle is to first cold-start the model via trajectory-splitting SFT, then scale it via progressive RL training.
-
-**Link:** [http://arxiv.org/abs/2602.17547v1](http://arxiv.org/abs/2602.17547v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-20. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-21. Items are ranked by automated relevance scoring; verify before acting.*
