@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-02-26
+# Daily Edge Brief — 2026-02-27
 
 ## TL;DR
 
-- arXiv:2602.21628v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a prevailing paradigm for enhancing reasoning in Multimodal Large Language Models (MLLMs). [LLM] [Reasoning] [Security] [Multimodal]
-- arXiv:2602.21857v1 Announce Type: new Abstract: Complex claim verification requires decomposing sentences into verifiable subclaims, yet existing methods struggle to align decomposition quality with verification performance. [Reasoning]
-- arXiv:2602.21320v1 Announce Type: new Abstract: Large language models (LLMs) are becoming the foundation for autonomous agents that can use tools to solve complex tasks. [LLM]
-- arXiv:2602.21420v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has become the leading paradigm for enhancing reasoning in Large Language Models (LLMs). [LLM] [Reasoning]
-- Reinforcement Learning from Human Feedback (RLHF) plays a significant role in aligning Large Language Models (LLMs) with human preferences. [LLM]
-- As mobile networks transition to 5G infrastructure, ensuring robust security becomes more important due to the complex architecture and expanded attack surface. [Scaling] [Regulation]
+- arXiv:2602.22465v1 Announce Type: new Abstract: Large language models are increasingly applied to operational decision-making where the underlying structure is constrained optimization. [LLM] [Reasoning]
+- arXiv:2602.22583v1 Announce Type: new Abstract: Example-based guidance is widely used to improve mathematical reasoning at inference time, yet its effectiveness is highly unstable across problems and models-even when the guidance is correct and probl [Reasoning]
+- arXiv:2602.22296v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has improved the reasoning abilities of large language models (LLMs) on mathematics and programming tasks, but standard approaches that optimize sin [LLM] [Reasoning] [DeFi]
+- arXiv:2602.22697v1 Announce Type: new Abstract: The rapid evolution of Large Language Models (LLMs) has accelerated the transition from conversational chatbots to general agents. [LLM]
+- A dataset server must often distribute the same large payload to many clients, incurring massive communication costs. 
+- In open Federated Learning (FL) environments where no central authority exists, ensuring collaboration fairness relies on decentralized reward settlement, yet the prohibitive cost of permissionless blockchains directly clashes with the high-frequency [Rates]
 
 ## AI Research
 
-### 1. RuCL: Stratified Rubric-Based Curriculum Learning for Multimodal Large Language Model Reasoning
+### 1. ConstraintBench: Benchmarking LLM Constraint Reasoning on Direct Optimization
 
-**Summary:** arXiv:2602.21628v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a prevailing paradigm for enhancing reasoning in Multimodal Large Language Models (MLLMs).
+**Summary:** arXiv:2602.22465v1 Announce Type: new Abstract: Large language models are increasingly applied to operational decision-making where the underlying structure is constrained optimization.
 
-**Why it matters:** However, relying solely on outcome supervision risks reward hacking, where models learn spurious reasoning patterns to satisfy final answer checks.
+**Why it matters:** Existing benchmarks evaluate whether LLMs can formulate optimization problems as solver code, but leave open a complementary question.
 
-**Link:** [https://arxiv.org/abs/2602.21628](https://arxiv.org/abs/2602.21628) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Multimodal`
-
-
-### 2. Distill and Align Decomposition for Enhanced Claim Verification
-
-**Summary:** arXiv:2602.21857v1 Announce Type: new Abstract: Complex claim verification requires decomposing sentences into verifiable subclaims, yet existing methods struggle to align decomposition quality with verification performance.
-
-**Why it matters:** We propose a reinforcement learning (RL) approach that jointly optimizes decomposition quality and verifier alignment using Group Relative Policy Optimization (GRPO).
-
-**Link:** [https://arxiv.org/abs/2602.21857](https://arxiv.org/abs/2602.21857) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. Tool-R0: Self-Evolving LLM Agents for Tool-Learning from Zero Data
-
-**Summary:** arXiv:2602.21320v1 Announce Type: new Abstract: Large language models (LLMs) are becoming the foundation for autonomous agents that can use tools to solve complex tasks.
-
-**Why it matters:** Reinforcement learning (RL) has emerged as a common approach for injecting such agentic capabilities, but typically under tightly controlled training setups.
-
-**Link:** [https://arxiv.org/abs/2602.21320](https://arxiv.org/abs/2602.21320) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Overconfident Errors Need Stronger Correction: Asymmetric Confidence Penalties for Reinforcement Learning
-
-**Summary:** arXiv:2602.21420v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has become the leading paradigm for enhancing reasoning in Large Language Models (LLMs).
-
-**Why it matters:** However, standard RLVR algorithms suffer from a well-documented pathology: while they improve Pass@1 accuracy through sharpened sampling, they simultaneously narrow the model's reasoning boundary and 
-
-**Link:** [https://arxiv.org/abs/2602.21420](https://arxiv.org/abs/2602.21420) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.22465](https://arxiv.org/abs/2602.22465) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Provable Last-Iterate Convergence for Multi-Objective Safe LLM Alignment via Optimistic Primal-Dual
+### 2. Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance
 
-**Summary:** Reinforcement Learning from Human Feedback (RLHF) plays a significant role in aligning Large Language Models (LLMs) with human preferences.
+**Summary:** arXiv:2602.22583v1 Announce Type: new Abstract: Example-based guidance is widely used to improve mathematical reasoning at inference time, yet its effectiveness is highly unstable across problems and models-even when the guidance is correct and probl
 
-**Why it matters:** While RLHF with expected reward constraints can be formulated as a primal-dual optimization problem, standard primal-dual methods only guarantee convergence with a distributional policy where the sadd
+**Why it matters:** We show that this instability arises from a previously underexplored gap between strategy usage-whether a reasoning strategy appears in successful solutions-and strategy executability-whether the stra
 
-**Link:** [http://arxiv.org/abs/2602.22146v1](http://arxiv.org/abs/2602.22146v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.22583](https://arxiv.org/abs/2602.22583) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. UpSkill: Mutual Information Skill Learning for Structured Response Diversity in LLMs
+
+**Summary:** arXiv:2602.22296v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has improved the reasoning abilities of large language models (LLMs) on mathematics and programming tasks, but standard approaches that optimize sin
+
+**Why it matters:** We introduce UpSkill, a training time method that adapts Mutual Information Skill Learnin
+
+**Link:** [https://arxiv.org/abs/2602.22296](https://arxiv.org/abs/2602.22296) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 4. Reinforcing Real-world Service Agents: Balancing Utility and Cost in Task-oriented Dialogue
+
+**Summary:** arXiv:2602.22697v1 Announce Type: new Abstract: The rapid evolution of Large Language Models (LLMs) has accelerated the transition from conversational chatbots to general agents.
+
+**Why it matters:** However, effectively balancing empathetic communication with budget-aware decision-making remains an open challenge.
+
+**Link:** [https://arxiv.org/abs/2602.22697](https://arxiv.org/abs/2602.22697) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-## Crypto / Web3
+### 5. A Dataset is Worth 1 MB
 
-### 1. MulCovFuzz: A Multi-Component Coverage-Guided Greybox Fuzzer for 5G Protocol Testing
+**Summary:** A dataset server must often distribute the same large payload to many clients, incurring massive communication costs.
 
-**Summary:** As mobile networks transition to 5G infrastructure, ensuring robust security becomes more important due to the complex architecture and expanded attack surface.
+**Why it matters:** Since clients frequently operate on diverse hardware and software frameworks, transmitting a pre-trained model is often infeasible; instead, agents require raw data to train their own task-specific mo
 
-**Why it matters:** Traditional security testing approaches for 5G networks rely on black-box fuzzing techniques, which are limited by their inability to observe internal program state and coverage information.
-
-**Link:** [http://arxiv.org/abs/2602.21794v1](http://arxiv.org/abs/2602.21794v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 2. TM-RUGPULL: A Temporary Sound, Multimodal Dataset for Early Detection of RUG Pulls Across the Tokenized Ecosystem
-
-**Summary:** Rug-pull attacks pose a systemic threat across the blockchain ecosystem, yet research into early detection is hindered by the lack of scientific-grade datasets.
-
-**Why it matters:** Existing resources often suffer from temporal data leakage, narrow modality, and ambiguous labeling, particularly outside DeFi contexts.
-
-**Link:** [http://arxiv.org/abs/2602.21529v1](http://arxiv.org/abs/2602.21529v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
-
-
-### 3. Bitcoin, Ethereum and Solana rally as analysts flag pause in ‘10 a.m. dump’ after Jane Street lawsuit
-
-**Summary:** The rally marks one of the strongest single-day rebounds in weeks, snapping a steady slide that had pushed bitcoin down sharply from its October highs.
-
-**Why it matters:** New development in bitcoin, ethereum and solana rally as analysts flag pause in ‘10 a.m. dump’ after jane street lawsuit.
-
-**Link:** [https://www.theblock.co/post/391353/bitcoin-ethereum-solana-rally-analysts-flag-pause-dump-jane-street-lawsuit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/391353/bitcoin-ethereum-solana-rally-analysts-flag-pause-dump-jane-street-lawsuit?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2602.23358v1](http://arxiv.org/abs/2602.23358v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Bitcoin reveals a rare bullish cycle bottom signal before bouncing as futures bears tighten their grip
+## Crypto / Web3
 
-**Summary:** Bitcoin is flashing its most oversold signal on record amid its continued price struggles in this current macroeconomic environment and persistent exchange-traded fund (ETF) outflows.
+### 1. SettleFL: Trustless and Scalable Reward Settlement Protocol for Federated Learning on Permissionless Blockchains (Extended version)
 
-**Why it matters:** According to CryptoSlate data, BTC's price dipped to around $62,700 over the last 24 hours, while its weekly relative strength index (RSI) printed roughly 25.7.
+**Summary:** In open Federated Learning (FL) environments where no central authority exists, ensuring collaboration fairness relies on decentralized reward settlement, yet the prohibitive cost of permissionless blockchains directly clashes with the high-frequency
 
-**Link:** [https://cryptoslate.com/bitcoin-just-hit-its-most-oversold-weekly-level-ever-but-one-detail-says-the-pain-may-not-be-done/](https://cryptoslate.com/bitcoin-just-hit-its-most-oversold-weekly-level-ever-but-one-detail-says-the-pain-may-not-be-done/) | Source: CryptoSlate
+**Why it matters:** Existing solutions either compromise decentralization or suffer from scalability bottlenecks due to linear on-chain costs.
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. Bitcoin miners sell $348M BTC as power costs bite and the $7.4 billion treasury begins shrinking fast
-
-**Summary:** Public Bitcoin miners collectively held 115,335 BTC as of Feb.
-
-**Why it matters:** 20, worth roughly $7.4 billion at the recent price, but that treasury dropped 4.44% month-over-month, the first sustained contraction since miners began stockpiling coins as balance-sheet assets.
-
-**Link:** [https://cryptoslate.com/bitcoin-miners-sold-5359-btc-as-winter-power-costs-bite-and-their-7-4-billion-treasury-starts-shrinking-fast/](https://cryptoslate.com/bitcoin-miners-sold-5359-btc-as-winter-power-costs-bite-and-their-7-4-billion-treasury-starts-shrinking-fast/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2602.23167v1](http://arxiv.org/abs/2602.23167v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
+### 2. Early Risk Stratification of Dosing Errors in Clinical Trials Using Machine Learning
+
+**Summary:** arXiv:2602.22285v1 Announce Type: new Abstract: Objective: The objective of this study is to develop a machine learning (ML)-based framework for early risk stratification of clinical trials (CTs) according to their likelihood of exhibiting a high rat
+
+**Why it matters:** Materials and Methods: We constructed a dataset from ClinicalTrials.gov comprising 42,112 CTs.
+
+**Link:** [https://arxiv.org/abs/2602.22285](https://arxiv.org/abs/2602.22285) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Physics Informed Viscous Value Representations
+
+**Summary:** Offline goal-conditioned reinforcement learning (GCRL) learns goal-conditioned policies from static pre-collected datasets.
+
+**Why it matters:** However, accurate value estimation remains a challenge due to the limited coverage of the state-action space.
+
+**Link:** [http://arxiv.org/abs/2602.23280v1](http://arxiv.org/abs/2602.23280v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Frequency-Ordered Tokenization for Better Text Compression
+
+**Summary:** We present frequency-ordered tokenization, a simple preprocessing technique that improves lossless text compression by exploiting the power-law frequency distribution of natural language tokens (Zipf's law).
+
+**Why it matters:** The method tokenizes text with Byte Pair Encoding (BPE), reorders the vocabulary so that frequent tokens receive small integer identifiers, and encodes the result with variable-length integers before 
+
+**Link:** [http://arxiv.org/abs/2602.22958v1](http://arxiv.org/abs/2602.22958v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 5. Learning Rewards, Not Labels: Adversarial Inverse Reinforcement Learning for Machinery Fault Detection
+
+**Summary:** arXiv:2602.22297v1 Announce Type: new Abstract: Reinforcement learning (RL) offers significant promise for machinery fault detection (MFD).
+
+**Why it matters:** However, most existing RL-based MFD approaches do not fully exploit RL's sequential decision-making strengths, often treating MFD as a simple guessing game (Contextual Bandits).
+
+**Link:** [https://arxiv.org/abs/2602.22297](https://arxiv.org/abs/2602.22297) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
 ## Markets / Tech / Finance
 
-### 1. Private and Robust Contribution Evaluation in Federated Learning
+### 1. Prior Knowledge-enhanced Spatio-temporal Epidemic Forecasting
 
-**Summary:** Cross-silo federated learning allows multiple organizations to collaboratively train machine learning models without sharing raw data, but client updates can still leak sensitive information through inference attacks.
+**Summary:** arXiv:2602.22270v1 Announce Type: new Abstract: Spatio-temporal epidemic forecasting is critical for public health management, yet existing methods often struggle with insensitivity to weak epidemic signals, over-simplified spatial relations, and uns
 
-**Why it matters:** Secure aggregation protects privacy by hiding individual updates, yet it complicates contribution evaluation, which is critical for fair rewards and detecting low-quality or malicious participants.
+**Why it matters:** To address these challenges, we propose the Spatio-Temporal priOr-aware Epidemic Predictor (STOEP), a novel hybrid framework that integrates implicit spatio-temporal priors and explicit expert priors.
 
-**Link:** [http://arxiv.org/abs/2602.21721v1](http://arxiv.org/abs/2602.21721v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 2. Efficient Opportunistic Approachability
-
-**Summary:** arXiv:2602.21328v1 Announce Type: new Abstract: We study the problem of opportunistic approachability: a generalization of Blackwell approachability where the learner would like to obtain stronger guarantees (i.e., approach a smaller set) when their 
-
-**Why it matters:** Bernstein et al.
-
-**Link:** [https://arxiv.org/abs/2602.21328](https://arxiv.org/abs/2602.21328) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.22270](https://arxiv.org/abs/2602.22270) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Xbox Replaces Head of Gaming, Xbox History, Whither Xbox
+### 2. A High-Throughput AES-GCM Implementation on GPUs for Secure, Policy-Based Access to Massive Astronomical Catalogs
 
-**Summary:** Xbox has a new head, who isn't a gamer; I suspect Microsoft is doing what it should have done a decade ago: get out of the console business.
+**Summary:** The era of large astronomical surveys generates massive image catalogs requiring efficient and secure access, particularly during pre-publication periods where data confidentiality and integrity are paramount.
 
-**Why it matters:** New development in xbox replaces head of gaming, xbox history, whither xbox.
+**Why it matters:** While Findable, Accessible, Interoperable, and Reusable (FAIR) principles guide the eventual public dissemination of data, traditional security methods for restricted phases often lack granularity or 
 
-**Link:** [https://stratechery.com/2026/xbox-replaces-head-of-gaming-xbox-history-whither-xbox/](https://stratechery.com/2026/xbox-replaces-head-of-gaming-xbox-history-whither-xbox/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2602.23067v1](http://arxiv.org/abs/2602.23067v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Beyond performance-wise Contribution Evaluation in Federated Learning
+
+**Summary:** Federated learning offers a privacy-friendly collaborative learning framework, yet its success, like any joint venture, hinges on the contributions of its participants.
+
+**Why it matters:** Existing client evaluation methods predominantly focus on model performance, such as accuracy or loss, which represents only one dimension of a machine learning model's overall utility.
+
+**Link:** [http://arxiv.org/abs/2602.22470v1](http://arxiv.org/abs/2602.22470v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. A Mathematical Theory of Agency and Intelligence
+
+**Summary:** arXiv:2602.22519v1 Announce Type: new Abstract: To operate reliably under changing conditions, complex systems require feedback on how effectively they use resources, not just whether objectives are met.
+
+**Why it matters:** Current AI systems process vast information to produce sophisticated predictions, yet predictions can appear successful while the underlying interaction with the environment degrades.
+
+**Link:** [https://arxiv.org/abs/2602.22519](https://arxiv.org/abs/2602.22519) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. A Critical Look into Threshold Homomorphic Encryption for Private Average Aggregation
+### 5. MoDora: Tree-Based Semi-Structured Document Analysis System
 
-**Summary:** Threshold Homomorphic Encryption (Threshold HE) is a good fit for implementing private federated average aggregation, a key operation in Federated Learning (FL).
+**Summary:** Semi-structured documents integrate diverse interleaved data elements (e.g., tables, charts, hierarchical paragraphs) arranged in various and often irregular layouts.
 
-**Why it matters:** Despite its potential, recent studies have shown that threshold schemes available in mainstream HE libraries can introduce unexpected security vulnerabilities if an adversary has access to a restricte
+**Why it matters:** These documents are widely observed across domains and account for a large portion of real-world data.
 
-**Link:** [http://arxiv.org/abs/2602.22037v1](http://arxiv.org/abs/2602.22037v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 5. Equitable Evaluation via Elicitation
-
-**Summary:** arXiv:2602.21327v1 Announce Type: new Abstract: Individuals with similar qualifications and skills may vary in their demeanor, or outward manner: some tend toward self-promotion while others are modest to the point of omitting crucial information.
-
-**Why it matters:** Comparing the self-descriptions of equally qualified job-seekers with different self-presentation styles is therefore problematic.
-
-**Link:** [https://arxiv.org/abs/2602.21327](https://arxiv.org/abs/2602.21327) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.23061v1](http://arxiv.org/abs/2602.23061v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning
+### 1. A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring
 
-**Summary:** arXiv:2602.21534v1 Announce Type: new Abstract: Agentic reinforcement learning (ARL) has rapidly gained attention as a promising paradigm for training agents to solve complex, multi-step interactive tasks.
+**Summary:** Large language models are beginning to show steganographic capabilities.
 
-**Why it matters:** Despite encouraging early results, ARL remains highly unstable, often leading to training collapse.
+**Why it matters:** Such capabilities could allow misaligned models to evade oversight mechanisms.
 
-**Link:** [https://arxiv.org/abs/2602.21534](https://arxiv.org/abs/2602.21534) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2602.23163v1](http://arxiv.org/abs/2602.23163v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. fEDM+: A Risk-Based Fuzzy Ethical Decision Making Framework with Principle-Level Explainability and Pluralistic Validation
-
-**Summary:** arXiv:2602.21746v1 Announce Type: new Abstract: In a previous work, we introduced the fuzzy Ethical Decision-Making framework (fEDM), a risk-based ethical reasoning architecture grounded in fuzzy logic.
-
-**Why it matters:** The original model combined a fuzzy Ethical Risk Assessment module (fERA) with ethical decision rules, enabled formal structural verification through Fuzzy Petri Nets (FPNs), and validated outputs aga
-
-**Link:** [https://arxiv.org/abs/2602.21746](https://arxiv.org/abs/2602.21746) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment
+### 2. Vibe Researching as Wolf Coming: Can AI Agents with Skills Replace or Augment Social Scientists?
 
-**Summary:** arXiv:2602.21346v1 Announce Type: new Abstract: Recent advances in alignment techniques such as Supervised Fine-Tuning (SFT), Reinforcement Learning from Human Feedback (RLHF), and Direct Preference Optimization (DPO) have improved the safety of larg
+**Summary:** arXiv:2602.22401v1 Announce Type: new Abstract: AI agents -- systems that execute multi-step reasoning workflows with persistent state, tool access, and specialist skills -- represent a qualitative shift from prior automation technologies in social s
 
-**Why it matters:** However, these LLMs remain vulnerable to jailbreak attacks that disguise harmful intent through indirect or deceptive phrasing.
+**Why it matters:** Unlike chatbots that respond to isolated queries, AI agents can now read files, run code, query databases, search the web, and invoke domain-specific skills to execute entire research pipelines autono
 
-**Link:** [https://arxiv.org/abs/2602.21346](https://arxiv.org/abs/2602.21346) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2602.22401](https://arxiv.org/abs/2602.22401) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
-
-
-### 4. Scalable Multilingual Multimodal Machine Translation with Speech-Text Fusion
-
-**Summary:** arXiv:2602.21646v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have achieved notable success in enhancing translation performance by integrating multimodal information.
-
-**Why it matters:** However, existing research primarily focuses on image-guided methods, whose applicability is constrained by the scarcity of multilingual image-text pairs.
-
-**Link:** [https://arxiv.org/abs/2602.21646](https://arxiv.org/abs/2602.21646) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. SWE-Protégé: Learning to Selectively Collaborate With an Expert Unlocks Small Language Models as Software Engineering Agents
+### 3. Towards Autonomous Memory Agents
 
-**Summary:** Small language models (SLMs) offer compelling advantages in cost, latency, and adaptability, but have so far lagged behind larger models on long-horizon software engineering tasks such as SWE-bench, where they suffer from pervasive action looping and
+**Summary:** arXiv:2602.22406v1 Announce Type: new Abstract: Recent memory agents improve LLMs by extracting experiences and conversation history into an external storage.
 
-**Why it matters:** We introduce SWE-Protégé, a post-training framework that reframes software repair as an expert-protégé collaboration problem.
+**Why it matters:** This enables low-overhead context assembly and online memory update without expensive LLM training.
 
-**Link:** [http://arxiv.org/abs/2602.22124v1](http://arxiv.org/abs/2602.22124v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2602.22406](https://arxiv.org/abs/2602.22406) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Mirroring the Mind: Distilling Human-Like Metacognitive Strategies into Large Language Models
+
+**Summary:** arXiv:2602.22508v1 Announce Type: new Abstract: Large Reasoning Models (LRMs) often exhibit structural fragility in complex reasoning tasks, failing to produce correct answers even after successfully deriving valid intermediate steps.
+
+**Why it matters:** Through systematic analysis, we observe that these failures frequently stem not from a lack of reasoning capacity, but from a deficiency in self-regulatory control, where valid logic is destabilized b
+
+**Link:** [https://arxiv.org/abs/2602.22508](https://arxiv.org/abs/2602.22508) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 5. Cognitive Models and AI Algorithms Provide Templates for Designing Language Agents
+
+**Summary:** arXiv:2602.22523v1 Announce Type: new Abstract: While contemporary large language models (LLMs) are increasingly capable in isolation, there are still many difficult problems that lie beyond the abilities of a single LLM.
+
+**Why it matters:** For such tasks, there is still uncertainty about how best to take many LLMs as parts and combine them into a greater whole.
+
+**Link:** [https://arxiv.org/abs/2602.22523](https://arxiv.org/abs/2602.22523) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-26. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-02-27. Items are ranked by automated relevance scoring; verify before acting.*
