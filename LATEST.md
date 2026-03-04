@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-03
+# Daily Edge Brief — 2026-03-04
 
 ## TL;DR
 
-- arXiv:2603.00312v1 Announce Type: new Abstract: While multimodal large language models offer a promising solution to the "black box" nature of health AI by generating interpretable reasoning traces, verifying the validity of these traces remains a cr [LLM] [Reasoning] [Multimodal]
-- arXiv:2603.00176v1 Announce Type: new Abstract: Shared micromobility services such as e-scooters and bikes have become an integral part of urban transportation, yet their efficiency critically depends on effective vehicle rebalancing. [LLM] [DeFi]
-- arXiv:2603.00426v1 Announce Type: new Abstract: The automatic generation of medical reports utilizing Multimodal Large Language Models (MLLMs) frequently encounters challenges related to factual instability, which may manifest as the omission of find [LLM] [DeFi] [Multimodal]
-- General-purpose robot reward models are typically trained to predict absolute task progress from expert demonstrations, providing only local, frame-level supervision. [Scaling] [Robotics]
-- Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs) by optimizing them against factual outcomes. [LLM] [Reasoning]
-- arXiv:2603.00621v1 Announce Type: new Abstract: Research in CDCR remains fragmented due to heterogeneous dataset formats, varying annotation standards, and the predominance of the CDCR definition as the event coreference resolution (ECR). [DeFi]
+- arXiv:2603.02663v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have recently emerged as general architectures capable of reasoning over diverse modalities. [LLM] [Reasoning] [DeFi] [Multimodal]
+- arXiv:2603.02676v1 Announce Type: new Abstract: Large language models suffer from content effects in reasoning tasks, particularly in multi-lingual contexts. [LLM] [Reasoning]
+- arXiv:2603.02909v1 Announce Type: new Abstract: Document-level event argument extraction (DEAE) is essential for knowledge acquisition, aiming to extract participants of events from documents.In the zero-shot setting, existing methods employ LLMs to  [LLM]
+- The ability to conduct and learn from interaction and experience is a central challenge in robotics, offering a scalable alternative to labor-intensive human demonstrations. [Robotics]
+- arXiv:2603.02216v1 Announce Type: new Abstract: Effective information seeking in multi-turn medical dialogues is critical for accurate diagnosis, especially when dealing with incomplete information. [LLM]
+- Most quantum communication networks around the world are used for a single task: quantum key distribution. 
 
 ## AI Research
 
-### 1. How Well Do Multimodal Models Reason on ECG Signals?
+### 1. Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory
 
-**Summary:** arXiv:2603.00312v1 Announce Type: new Abstract: While multimodal large language models offer a promising solution to the "black box" nature of health AI by generating interpretable reasoning traces, verifying the validity of these traces remains a cr
+**Summary:** arXiv:2603.02663v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have recently emerged as general architectures capable of reasoning over diverse modalities.
 
-**Why it matters:** Existing evaluation methods are either unscalable, relying on manual clinician review, or superficial, utilizing proxy metrics (e.g.
+**Why it matters:** Benchmarks for MLLMs should measure their ability for cross-modal integration.
 
-**Link:** [https://arxiv.org/abs/2603.00312](https://arxiv.org/abs/2603.00312) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.02663](https://arxiv.org/abs/2603.02663) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 2. Bridging Policy and Real-World Dynamics: LLM-Augmented Rebalancing for Shared Micromobility Systems
-
-**Summary:** arXiv:2603.00176v1 Announce Type: new Abstract: Shared micromobility services such as e-scooters and bikes have become an integral part of urban transportation, yet their efficiency critically depends on effective vehicle rebalancing.
-
-**Why it matters:** Existing methods either optimize for average demand patterns or employ robust optimization and reinforcement learning to handle predefined uncertainties.
-
-**Link:** [https://arxiv.org/abs/2603.00176](https://arxiv.org/abs/2603.00176) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
 
 
-### 3. LLM-Bootstrapped Targeted Finding Guidance for Factual MLLM-based Medical Report Generation
+### 2. ITLC at SemEval-2026 Task 11: Normalization and Deterministic Parsing for Formal Reasoning in LLMs
 
-**Summary:** arXiv:2603.00426v1 Announce Type: new Abstract: The automatic generation of medical reports utilizing Multimodal Large Language Models (MLLMs) frequently encounters challenges related to factual instability, which may manifest as the omission of find
+**Summary:** arXiv:2603.02676v1 Announce Type: new Abstract: Large language models suffer from content effects in reasoning tasks, particularly in multi-lingual contexts.
 
-**Why it matters:** Current methodologies typically produce reports based directly on image features, which inherently lack a definitive factual basis.
+**Why it matters:** We introduce a novel method that reduces these biases through explicit structural abstraction that transforms syllogisms into canonical logical representations and applies deterministic parsing to det
 
-**Link:** [https://arxiv.org/abs/2603.00426](https://arxiv.org/abs/2603.00426) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
-
-
-### 4. Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons
-
-**Summary:** General-purpose robot reward models are typically trained to predict absolute task progress from expert demonstrations, providing only local, frame-level supervision.
-
-**Why it matters:** While effective for expert demonstrations, this paradigm scales poorly to large-scale robotics datasets where failed and suboptimal trajectories are abundant and assigning dense progress labels is amb
-
-**Link:** [http://arxiv.org/abs/2603.02115v1](http://arxiv.org/abs/2603.02115v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Robotics`
-
-
-### 5. LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards
-
-**Summary:** Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs) by optimizing them against factual outcomes.
-
-**Why it matters:** However, this paradigm falters in long-context scenarios, as its reliance on internal parametric knowledge is ill-suited for tasks requiring contextual grounding--the ability to find and reason over e
-
-**Link:** [http://arxiv.org/abs/2603.02146v1](http://arxiv.org/abs/2603.02146v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.02676](https://arxiv.org/abs/2603.02676) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Learning to Generate and Extract: A Multi-Agent Collaboration Framework For Zero-shot Document-level Event Arguments Extraction
+
+**Summary:** arXiv:2603.02909v1 Announce Type: new Abstract: Document-level event argument extraction (DEAE) is essential for knowledge acquisition, aiming to extract participants of events from documents.In the zero-shot setting, existing methods employ LLMs to 
+
+**Why it matters:** However, relying solely on Event-type-only prompts makes it difficult for the generated content to accurately capture the contextual and structural relationshi
+
+**Link:** [https://arxiv.org/abs/2603.02909](https://arxiv.org/abs/2603.02909) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Tether: Autonomous Functional Play with Correspondence-Driven Trajectory Warping
+
+**Summary:** The ability to conduct and learn from interaction and experience is a central challenge in robotics, offering a scalable alternative to labor-intensive human demonstrations.
+
+**Why it matters:** However, realizing such "play" requires (1) a policy robust to diverse, potentially out-of-distribution environment states, and (2) a procedure that continuously produces useful robot experience.
+
+**Link:** [http://arxiv.org/abs/2603.03278v1](http://arxiv.org/abs/2603.03278v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 5. ATPO: Adaptive Tree Policy Optimization for Multi-Turn Medical Dialogue
+
+**Summary:** arXiv:2603.02216v1 Announce Type: new Abstract: Effective information seeking in multi-turn medical dialogues is critical for accurate diagnosis, especially when dealing with incomplete information.
+
+**Why it matters:** Aligning Large Language Models (LLMs) for these interactive scenarios is challenging due to the uncertainty inherent in user-agent interactions, which we formulate as a Hierarchical Markov Decision Pr
+
+**Link:** [https://arxiv.org/abs/2603.02216](https://arxiv.org/abs/2603.02216) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Piecing Together Cross-Document Coreference Resolution Datasets: Systematic Dataset Analysis and Unification
+### 1. Toward multi-purpose quantum communication networks: from theory to protocol implementation
 
-**Summary:** arXiv:2603.00621v1 Announce Type: new Abstract: Research in CDCR remains fragmented due to heterogeneous dataset formats, varying annotation standards, and the predominance of the CDCR definition as the event coreference resolution (ECR).
+**Summary:** Most quantum communication networks around the world are used for a single task: quantum key distribution.
 
-**Why it matters:** To address these challenges, we introduce uCDCR, a unified dataset that consolidates diverse publicly available English CDCR corpora across various domains into a consistent format, which we analyze w
+**Why it matters:** In order to initiate the transition to multi-purpose quantum communication networks, we demonstrate the implementation of two different tasks on the same quantum key distribution hardware.
 
-**Link:** [https://arxiv.org/abs/2603.00621](https://arxiv.org/abs/2603.00621) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. NP-Completeness and Physical Zero-Knowledge Proof of Hotaru Beam
-
-**Summary:** Hotaru Beam is a logic puzzle which objective is to connect circles placed on a grid by drawing only lines with specified starting points and numbers of bends.
-
-**Why it matters:** A zero-knowledge proof is a communication protocol that allows one player to persuade the other that they are in possession of a certain piece of information without actually revealing it.
-
-**Link:** [http://arxiv.org/abs/2603.01393v1](http://arxiv.org/abs/2603.01393v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.02923v1](http://arxiv.org/abs/2603.02923v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Anchorage releases first USAT attestation showing $17.6 million in reserves backing Tether’s US stablecoin
+### 2. VA-DAR: A PQC-Ready, Vendor-Agnostic Deterministic Artifact Resolution for Serverless, Enumeration-Resistant Wallet Recovery
 
-**Summary:** USAT CEO Bo Hines has said Tether could become one of the top 10 buyers of U.S.
+**Summary:** Serverless wallet recovery must balance portability, usability, and privacy.
 
-**Why it matters:** Treasury bills this year as demand for stablecoins grows.
+**Why it matters:** Public registries enable decentralized lookup but naive identifier hashing leaks membership through enumeration.
 
-**Link:** [https://www.theblock.co/post/391762/anchorage-usat-reserve-17-6-million-assets-backing-tether-us-stablecoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/391762/anchorage-usat-reserve-17-6-million-assets-backing-tether-us-stablecoin?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Vitalik Buterin eyes ‘big FOCIL’ and encrypted mempools to prevent centralization in ‘block building pipeline’
-
-**Summary:** The Glamsterdam upgrade will boost Ethereum's censorship-resistance, but a proposed mechanism called ePBS could cause centralization.
-
-**Why it matters:** New development in vitalik buterin eyes ‘big focil’ and encrypted mempools to prevent centralization in ‘block building pipeline’.
-
-**Link:** [https://www.theblock.co/post/391840/vitalik-buterin-eyes-big-focil-and-encrypted-mempools-to-prevent-centralization-in-block-building-pipeline?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/391840/vitalik-buterin-eyes-big-focil-and-encrypted-mempools-to-prevent-centralization-in-block-building-pipeline?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.02690v1](http://arxiv.org/abs/2603.02690v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Michael Saylor’s Strategy buys 3,015 bitcoin for $204 million as total holdings top 720,000 BTC
+### 3. Composable Attestation: A Generalized Framework for Continuous and Incremental Trust in AI-Driven Distributed Systems
 
-**Summary:** Strategy's holdings account for more than 3.4% of the total 21 million bitcoin supply — worth around $48 billion.
+**Summary:** This paper presents composable attestation as a generalized cryptographic framework for Continuous and Incremental Trust in Distributed Systems,such as Artificial Intelligence (AI) computation, and Open Source Software (OSS) supply chain verification
 
-**Why it matters:** New development in michael saylor’s strategy buys 3,015 bitcoin for $204 million as total holdings top 720,000 btc.
+**Why it matters:** We establish a rigorous mathematical foundation which is defining core properties of such attestation systems: composability, order independence, transitivity, determinism, inclusion, and dynamic comp
 
-**Link:** [https://www.theblock.co/post/391718/michael-saylor-strategy-buys-more-bitcoin-mstr-strc?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/391718/michael-saylor-strategy-buys-more-bitcoin-mstr-strc?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.02451v1](http://arxiv.org/abs/2603.02451v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. Accurate, private, secure, federated U-statistics with higher degree
-
-**Summary:** We study the problem of computing a U-statistic with a kernel function f of degree k $$ 2, i.e., the average of some function f over all k-tuples of instances, in a federated learning setting.
-
-**Why it matters:** Ustatistics of degree 2 include several useful statistics such as Kendall's $τ$ coefficient, the Area under the Receiver-Operator Curve and the Gini mean difference.
-
-**Link:** [http://arxiv.org/abs/2603.01986v1](http://arxiv.org/abs/2603.01986v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Open Source`
 
 
-### 2. Systematic Survey on Privacy-Preserving Architectures for IoT and Vehicular Data Sharing: Techniques, Challenges, and Future Directions
+### 4. Exploiting PendingIntent Provenance Confusion to Spoof Android SDK Authentication
 
-**Summary:** The proliferation of IoT and V2X systems generates unprecedented sensitive data at the network edge, demanding privacy-preserving architectures that enable secure sharing without exposing raw information.
+**Summary:** A single authentication bypass in a partner SDK grants attackers the identity of every partner in the ecosystem -- and millions of apps use SDKs with exactly this vulnerability.
 
-**Why it matters:** Contemporary solutions face a fundamental privacy-efficiency-trust trilemma: achieving strong privacy guarantees, computational efficiency for resource-constrained devices, and decentralized trust sim
+**Why it matters:** OWASP's 2024 Mobile Top 10 ranks Inadequate Supply Chain Security as the second most critical mobile risk, explicitly identifying third-party SDKs as a primary attack vector.
 
-**Link:** [http://arxiv.org/abs/2603.01876v1](http://arxiv.org/abs/2603.01876v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.02539v1](http://arxiv.org/abs/2603.02539v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 5. Multiparty Quantum Key Agreement: Architectures, State-of-the-art, and Open Problems
+
+**Summary:** Multiparty quantum key agreement (MQKA) enables $n 3$ mutually distrustful users to establish a shared secret key through collaborative quantum protocols.
+
+**Why it matters:** In this paper, we provide a comprehensive review where we argue that MQKA is best understood as a design space organized along three orthogonal but tightly coupled axes: (1) network architecture, whic
+
+**Link:** [http://arxiv.org/abs/2603.03225v1](http://arxiv.org/abs/2603.03225v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. QQ: A Toolkit for Language Identifiers and Metadata
+## Markets / Tech / Finance
 
-**Summary:** arXiv:2603.00620v1 Announce Type: new Abstract: The growing number of languages considered in multilingual NLP, including new datasets and tasks, poses challenges regarding properly and accurately reporting which languages are used and how.
+### 1. Physics-informed post-processing of stabilized finite element solutions for transient convection-dominated problems
 
-**Why it matters:** For example, datasets often use different language identifiers; some use BCP-47 (e.g.
+**Summary:** The numerical simulation of convection-dominated transient transport phenomena poses significant computational challenges due to sharp gradients and propagating fronts across the spatiotemporal domain.
 
-**Link:** [https://arxiv.org/abs/2603.00620](https://arxiv.org/abs/2603.00620) | Source: cs.CL updates on arXiv.org
+**Why it matters:** Classical discretization methods often generate spurious oscillations, requiring advanced stabilization techniques.
 
-**Confidence:** MED
-
-
-### 4. Near-Optimal Regret for KL-Regularized Multi-Armed Bandits
-
-**Summary:** Recent studies have shown that reinforcement learning with KL-regularized objectives can enjoy faster rates of convergence or logarithmic regret, in contrast to the classical ${T}$-type regret in the unregularized setting.
-
-**Why it matters:** However, the statistical efficiency of online learning with respect to KL-regularized objectives remains far from completely characterized, even when specialized to multi-armed bandits (MABs).
-
-**Link:** [http://arxiv.org/abs/2603.02155v1](http://arxiv.org/abs/2603.02155v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.03259v1](http://arxiv.org/abs/2603.03259v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. MicroVerse: A Preliminary Exploration Toward a Micro-World Simulation
+### 2. Shape Derivative-Informed Neural Operators with Application to Risk-Averse Shape Optimization
 
-**Summary:** arXiv:2603.00585v1 Announce Type: new Abstract: Recent advances in video generation have opened new avenues for macroscopic simulation of complex dynamic systems, but their application to microscopic phenomena remains largely unexplored.
+**Summary:** Shape optimization under uncertainty (OUU) is computationally intensive for classical PDE-based methods due to the high cost of repeated sampling-based risk evaluation across many uncertainty realizations and varying geometries, while standard neural
 
-**Why it matters:** Microscale simulation holds great promise for biomedical applications such as drug discovery, organ-on-chip systems, and disease mechanism studies, while also showing potential in education and intera
+**Why it matters:** We introduce Shape-DINO, a derivative-informed neural operator framework for learning PDE solution operators on families of varying geometries, with a particular
 
-**Link:** [https://arxiv.org/abs/2603.00585](https://arxiv.org/abs/2603.00585) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.03211v1](http://arxiv.org/abs/2603.03211v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 3. Using Learning Progressions to Guide AI Feedback for Science Learning
+
+**Summary:** Generative artificial intelligence (AI) offers scalable support for formative feedback, yet most AI-generated feedback relies on task-specific rubrics authored by domain experts.
+
+**Why it matters:** While effective, rubric authoring is time-consuming and limits scalability across instructional contexts.
+
+**Link:** [http://arxiv.org/abs/2603.03249v1](http://arxiv.org/abs/2603.03249v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Characterizing and Predicting Wildfire Evacuation Behavior: A Dual-Stage ML Approach
+
+**Summary:** arXiv:2603.02223v1 Announce Type: new Abstract: Wildfire evacuation behavior is highly variable and influenced by complex interactions among household resources, preparedness, and situational cues.
+
+**Why it matters:** Using a large-scale MTurk survey of residents in California, Colorado, and Oregon, this study integrates unsupervised and supervised machine learning methods to uncover latent behavioral typologies an
+
+**Link:** [https://arxiv.org/abs/2603.02223](https://arxiv.org/abs/2603.02223) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Gravity Falls: A Comparative Analysis of Domain-Generation Algorithm (DGA) Detection Methods for Mobile Device Spearphishing
+
+**Summary:** Mobile devices are frequent targets of eCrime threat actors through SMS spearphishing (smishing) links that leverage Domain Generation Algorithms (DGA) to rotate hostile infrastructure.
+
+**Why it matters:** Despite this, DGA research and evaluation largely emphasize malware C2 and email phishing datasets, leaving limited evidence on how well detectors generalize to smishing-driven domain tactics outside 
+
+**Link:** [http://arxiv.org/abs/2603.03270v1](http://arxiv.org/abs/2603.03270v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Deep Cuts
 
-### 1. MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning
+### 1. Physics-Informed Neural Networks with Architectural Physics Embedding for Large-Scale Wave Field Reconstruction
 
-**Summary:** Recent progress in the reasoning capabilities of multimodal large language models (MLLMs) has empowered them to address more complex tasks such as scientific analysis and mathematical reasoning.
+**Summary:** arXiv:2603.02231v1 Announce Type: new Abstract: Large-scale wave field reconstruction requires precise solutions but faces challenges with computational efficiency and accuracy.
 
-**Why it matters:** Despite their promise, MLLMs' reasoning abilities across different scenarios in real life remain largely unexplored and lack standardized benchmarks for evaluation.
+**Why it matters:** The physics-based numerical methods like Finite Element Method (FEM) provide high accuracy but struggle with large-scale or high-frequency problems due to prohibitive computational costs.
 
-**Link:** [http://arxiv.org/abs/2603.02024v1](http://arxiv.org/abs/2603.02024v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.02231](https://arxiv.org/abs/2603.02231) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED
 
 
-### 2. LifeEval: A Multimodal Benchmark for Assistive AI in Egocentric Daily Life Tasks
+### 2. Adaptive Personalized Federated Learning via Multi-task Averaging of Kernel Mean Embeddings
 
-**Summary:** arXiv:2603.00490v1 Announce Type: new Abstract: The rapid progress of Multimodal Large Language Models (MLLMs) marks a significant step toward artificial general intelligence, offering great potential for augmenting human capabilities.
+**Summary:** arXiv:2603.02233v1 Announce Type: new Abstract: Personalized Federated Learning (PFL) enables a collection of agents to collaboratively learn individual models without sharing raw data.
 
-**Why it matters:** However, their ability to provide effective assistance in dynamic, real-world environments remains largely underexplored.
+**Why it matters:** We propose a new PFL approach in which each agent optimizes a weighted combination of all agents' empirical risks, with the weights learned from data rather than specified a priori.
 
-**Link:** [https://arxiv.org/abs/2603.00490](https://arxiv.org/abs/2603.00490) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.02233](https://arxiv.org/abs/2603.02233) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Graph-GRPO: Stabilizing Multi-Agent Topology Learning via Group Relative Policy Optimization
+
+**Summary:** arXiv:2603.02701v1 Announce Type: new Abstract: Optimizing communication topology is fundamental to the efficiency and effectiveness of Large Language Model (LLM)-based Multi-Agent Systems (MAS).
+
+**Why it matters:** While recent approaches utilize reinforcement learning to dynamically construct task-specific graphs, they typically rely on single-sample policy gradients with absolute rewards (e.g., binary correctn
+
+**Link:** [https://arxiv.org/abs/2603.02701](https://arxiv.org/abs/2603.02701) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. OCR or Not? Rethinking Document Information Extraction in the MLLMs Era with Real-World Large-Scale Datasets
+
+**Summary:** arXiv:2603.02789v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) enhance the potential of natural language processing.
+
+**Why it matters:** However, their actual impact on document information extraction remains unclear.
+
+**Link:** [https://arxiv.org/abs/2603.02789](https://arxiv.org/abs/2603.02789) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. EMPA: Evaluating Persona-Aligned Empathy as a Process
+### 5. AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework
 
-**Summary:** arXiv:2603.00552v1 Announce Type: new Abstract: Evaluating persona-aligned empathy in LLM-based dialogue agents remains challenging.
+**Summary:** Large Language Models (LLMs) demonstrate potentials for automating scientific code generation but face challenges in reliability, error propagation in multi-agent workflows, and evaluation in domains with ill-defined success metrics.
 
-**Why it matters:** User states are latent, feedback is sparse and difficult to verify in situ, and seemingly supportive turns can still accumulate into trajectories that drift from persona-specific needs.
+**Why it matters:** We present a Bayesian adversarial multi-agent framework specifically designed for AI for Science (AI4S) tasks in the form of a Low-code Platform (LCP).
 
-**Link:** [https://arxiv.org/abs/2603.00552](https://arxiv.org/abs/2603.00552) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.03233v1](http://arxiv.org/abs/2603.03233v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. TraceSIR: A Multi-Agent Framework for Structured Analysis and Reporting of Agentic Execution Traces
-
-**Summary:** arXiv:2603.00623v1 Announce Type: new Abstract: Agentic systems augment large language models with external tools and iterative decision making, enabling complex tasks such as deep research, function calling, and coding.
-
-**Why it matters:** However, their long and intricate execution traces make failure diagnosis and root cause analysis extremely challenging.
-
-**Link:** [https://arxiv.org/abs/2603.00623](https://arxiv.org/abs/2603.00623) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. InfoPO: Information-Driven Policy Optimization for User-Centric Agents
-
-**Summary:** arXiv:2603.00656v1 Announce Type: new Abstract: Real-world user requests to LLM agents are often underspecified.
-
-**Why it matters:** Agents must interact to acquire missing information and make correct downstream decisions.
-
-**Link:** [https://arxiv.org/abs/2603.00656](https://arxiv.org/abs/2603.00656) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-03. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-04. Items are ranked by automated relevance scoring; verify before acting.*
