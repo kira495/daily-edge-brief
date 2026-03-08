@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-07
+# Daily Edge Brief — 2026-03-08
 
 ## TL;DR
 
-- Word Sense Disambiguation (WSD) remains a key challenge in Natural Language Processing (NLP), especially when dealing with rare or domain-specific senses that are often misinterpreted. [LLM] [Reasoning]
-- AI safety via debate and reinforcement learning from AI feedback (RLAIF) are both proposed methods for scalable oversight of advanced AI systems, yet no formal framework relates them or characterizes when debate offers an advantage. 
-- Large language models sometimes produce false or misleading responses. [LLM] [Regulation]
-- Trustworthiness is a core research challenge for agentic AI systems built on Large Language Models (LLMs). [LLM]
-- AI and Law research has encountered legal interpretation in different ways, in the context of its evolving approaches and methodologies. [LLM]
-- CleanSpark produced the most bitcoin among the three miners in February, while Cango and BitFuFu combined added more than 680 BTC. [Scaling]
+- Practitioners have access to an abundance of language models and prompting strategies for solving many language modeling tasks; yet prior work shows that modeling performance is highly sensitive to both choices. [LLM]
+- To scale the solution of optimization and simulation problems, prior work has explored machine-learning surrogates that inexpensively map problem parameters to corresponding solutions. 
+- Real-time reconstruction of conditional quantum states from continuous measurement records is a fundamental requirement for quantum feedback control, yet standard stochastic master equation (SME) solvers require exact model specification, known syste 
+- The ability to interpret machine learning model decisions is critical in such domains as healthcare, where trust in model predictions is as important as their accuracy. 
+- Estimating node similarity is a fundamental task in network analysis and graph-based machine learning, with applications in clustering, community detection, classification, and recommendation. 
+- Headlines about Bitcoin ETF outflows often mix two things: Bitcoin's price move and actual share redemptions. 
 
 ## AI Research
 
-### 1. An Exploration-Analysis-Disambiguation Reasoning Framework for Word Sense Disambiguation with Low-Parameter LLMs
+### 1. Ensembling Language Models with Sequential Monte Carlo
 
-**Summary:** Word Sense Disambiguation (WSD) remains a key challenge in Natural Language Processing (NLP), especially when dealing with rare or domain-specific senses that are often misinterpreted.
+**Summary:** Practitioners have access to an abundance of language models and prompting strategies for solving many language modeling tasks; yet prior work shows that modeling performance is highly sensitive to both choices.
 
-**Why it matters:** While modern high-parameter Large Language Models (LLMs) such as GPT-4-Turbo have shown state-of-the-art WSD performance, their computational and energy demands limit scalability.
+**Why it matters:** Classical machine learning ensembling techniques offer a principled approach: aggregate predictions from multiple sources to achieve better performance than any single one.
 
-**Link:** [http://arxiv.org/abs/2603.05400v1](http://arxiv.org/abs/2603.05400v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05432v1](http://arxiv.org/abs/2603.05432v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Knowledge Divergence and the Value of Debate for Scalable Oversight
+### 2. Cheap Thrills: Effective Amortized Optimization Using Inexpensive Labels
 
-**Summary:** AI safety via debate and reinforcement learning from AI feedback (RLAIF) are both proposed methods for scalable oversight of advanced AI systems, yet no formal framework relates them or characterizes when debate offers an advantage.
+**Summary:** To scale the solution of optimization and simulation problems, prior work has explored machine-learning surrogates that inexpensively map problem parameters to corresponding solutions.
 
-**Why it matters:** We analyze this by parameterizing debate's value through the geometry of knowledge divergence between debating models.
+**Why it matters:** Commonly used approaches, including supervised and self-supervised learning with either soft or hard feasibility enforcement, face inherent challenges such as reliance on expensive, high-quality label
 
-**Link:** [http://arxiv.org/abs/2603.05293v1](http://arxiv.org/abs/2603.05293v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05495v1](http://arxiv.org/abs/2603.05495v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Censored LLMs as a Natural Testbed for Secret Knowledge Elicitation
+### 3. Kraus Constrained Sequence Learning For Quantum Trajectories from Continuous Measurement
 
-**Summary:** Large language models sometimes produce false or misleading responses.
+**Summary:** Real-time reconstruction of conditional quantum states from continuous measurement records is a fundamental requirement for quantum feedback control, yet standard stochastic master equation (SME) solvers require exact model specification, known syste
 
-**Why it matters:** Two approaches to this problem are honesty elicitation -- modifying prompts or weights so that the model answers truthfully -- and lie detection -- classifying whether a given response is false.
+**Why it matters:** While neural sequence models can fit these stochastic dynamics, the unconstrained predictors can violate physicality such as positivity or trace constraints, leading to unstable rollouts and unph
 
-**Link:** [http://arxiv.org/abs/2603.05494v1](http://arxiv.org/abs/2603.05494v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05468v1](http://arxiv.org/abs/2603.05468v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Leveraging LLM Parametric Knowledge for Fact Checking without Retrieval
-
-**Summary:** Trustworthiness is a core research challenge for agentic AI systems built on Large Language Models (LLMs).
-
-**Why it matters:** To enhance trust, natural language claims from diverse sources, including human-written text, web content, and model outputs, are commonly checked for factuality by retrieving external knowledge and u
-
-**Link:** [http://arxiv.org/abs/2603.05471v1](http://arxiv.org/abs/2603.05471v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. Legal interpretation and AI: from expert systems to argumentation and LLMs
+### 4. An interpretable prototype parts-based neural network for medical tabular data
 
-**Summary:** AI and Law research has encountered legal interpretation in different ways, in the context of its evolving approaches and methodologies.
+**Summary:** The ability to interpret machine learning model decisions is critical in such domains as healthcare, where trust in model predictions is as important as their accuracy.
 
-**Why it matters:** Research on expert system has focused on legal knowledge engineering, with the goal of ensuring that human-generated interpretations can be precisely transferred into knowledge-bases, to be consistent
+**Why it matters:** Inspired by the development of prototype parts-based deep neural networks in computer vision, we propose a new model for tabular data, specifically tailored to medical records, that requires discretiz
 
-**Link:** [http://arxiv.org/abs/2603.05392v1](http://arxiv.org/abs/2603.05392v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05423v1](http://arxiv.org/abs/2603.05423v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 5. Robust Node Affinities via Jaccard-Biased Random Walks and Rank Aggregation
+
+**Summary:** Estimating node similarity is a fundamental task in network analysis and graph-based machine learning, with applications in clustering, community detection, classification, and recommendation.
+
+**Why it matters:** We propose TopKGraphs, a method based on start-node-anchored random walks that bias transitions toward nodes with structurally similar neighborhoods, measured via Jaccard similarity.
+
+**Link:** [http://arxiv.org/abs/2603.05375v1](http://arxiv.org/abs/2603.05375v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. CleanSpark, Cango and BitFuFu produce 1,250 BTC in February as AI infrastructure ambitions grow
+### 1. $19B could “vanish” from Bitcoin ETFs without a single Bitcoin being sold
 
-**Summary:** CleanSpark produced the most bitcoin among the three miners in February, while Cango and BitFuFu combined added more than 680 BTC.
+**Summary:** Headlines about Bitcoin ETF outflows often mix two things: Bitcoin's price move and actual share redemptions.
 
-**Why it matters:** New development in cleanspark, cango and bitfufu produce 1,250 btc in february as ai infrastructure ambitions grow.
+**Why it matters:** If BTC drops, ETF AUM drops in dollars even if nobody sells a single share.
 
-**Link:** [https://www.theblock.co/post/392683/cleanspark-cango-bitfufu-produce-1250-btc-ai-infrastructure-ambitions-grow?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392683/cleanspark-cango-bitfufu-produce-1250-btc-ai-infrastructure-ambitions-grow?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Robust Single-message Shuffle Differential Privacy Protocol for Accurate Distribution Estimation
-
-**Summary:** Shuffler-based differential privacy (shuffle-DP) is a privacy paradigm providing high utility by involving a shuffler to permute noisy report from users.
-
-**Why it matters:** Existing shuffle-DP protocols mainly focus on the design of shuffler-based categorical frequency oracle (SCFO) for frequency estimation on categorical data.
-
-**Link:** [http://arxiv.org/abs/2603.05073v1](http://arxiv.org/abs/2603.05073v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/bitcoin-etf-outflows-explained-19b-aum-drop-without-selling/](https://cryptoslate.com/bitcoin-etf-outflows-explained-19b-aum-drop-without-selling/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. Bitcoin mining profit plummets to $500 per BTC as costs surge past $70k as Wall St funds miners’ AI escape hatch
+### 2. Vitalik Buterin calls for bolder experimentation in Ethereum’s app layer while preserving core principles
 
-**Summary:** Wall Street is pouring billions into public Bitcoin mining companies, but the investment thesis has little to do with the emerging industry's future.
+**Summary:** Vitalik Buterin has urged Ethereum developers to experiment more boldly at the app layer while preserving the network’s core principles.
 
-**Why it matters:** Instead, the financial institutions are treating these crypto firms as critical power-and-permitting infrastructure, a scarce asset in an artificial intelligence boom that is increasingly constrained 
+**Why it matters:** New development in vitalik buterin calls for bolder experimentation in ethereum’s app layer while preserving core principles.
 
-**Link:** [https://cryptoslate.com/bitcoin-mining-costs-has-surged-past-70000-and-wall-street-is-funding-miners-ai-escape-hatch/](https://cryptoslate.com/bitcoin-mining-costs-has-surged-past-70000-and-wall-street-is-funding-miners-ai-escape-hatch/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. Major Tether investor’s donations to UK party pushing pro-crypto policies reach $16 million
-
-**Summary:** UK is working to finalize its broader crypto rulebook, but firms like Coinbase are urging regulators to avoid restrictive stablecoin policies.
-
-**Why it matters:** New development in major tether investor’s donations to uk party pushing pro-crypto policies reach $16 million.
-
-**Link:** [https://www.theblock.co/post/392724/major-tether-investors-donations-uk-party-pro-crypto-policies-16-million?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392724/major-tether-investors-donations-uk-party-pro-crypto-policies-16-million?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/392621/vitalik-buterin-calls-for-bolder-experimentation-in-ethereums-app-layer-while-preserving-core-principles?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392621/vitalik-buterin-calls-for-bolder-experimentation-in-ethereums-app-layer-while-preserving-core-principles?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Tether invests in Utexo, a startup enabling USDT settlement on Bitcoin
+### 3. First US state-level stablecoin bill passes in Florida
 
-**Summary:** Earlier this week, Tether also invested in the sleep-technology startup Eight Sleep, at a $1.5 billion valuation.
+**Summary:** Senate Bill 314 provides a framework for payment stablecoin issuers in the state, aligning with federal GENIUS Act standards.
 
-**Why it matters:** New development in tether invests in utexo, a startup enabling usdt settlement on bitcoin.
+**Why it matters:** New development in first us state-level stablecoin bill passes in florida.
 
-**Link:** [https://www.theblock.co/post/392669/tether-invests-in-utexo-a-startup-enabling-usdt-settlement-on-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392669/tether-invests-in-utexo-a-startup-enabling-usdt-settlement-on-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/392733/first-us-state-level-stablecoin-bill-passes-in-florida?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392733/first-us-state-level-stablecoin-bill-passes-in-florida?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Elizabeth Warren blasts SEC over Justin Sun case, warns crypto bills must address Trump’s ‘crypto corruption’
+
+**Summary:** Sen.
+
+**Why it matters:** Warren slammed the SEC’s decision to drop its case against Tron founder Justin Sun after charges were dropped in a $10 million deal.
+
+**Link:** [https://www.theblock.co/post/392668/elizabeth-warren-blasts-sec-over-justin-sun-case-warns-crypto-bills-must-address-trumps-crypto-corruption?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392668/elizabeth-warren-blasts-sec-over-justin-sun-case-warns-crypto-bills-must-address-trumps-crypto-corruption?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 5. Bitcoin faces renewed ETF outflows amid war-driven volatility as price slips back below $70,000
+
+**Summary:** Fresh bitcoin ETF outflows and a tense macro backdrop point to a fragile recovery after prices previously pushed above $70,000, analysts say.
+
+**Why it matters:** New development in bitcoin faces renewed etf outflows amid war-driven volatility as price slips back below $70,000.
+
+**Link:** [https://www.theblock.co/post/392641/bitcoin-faces-renewed-etf-outflows-amid-war-driven-volatility-as-price-slips-back-below-70000?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392641/bitcoin-faces-renewed-etf-outflows-amid-war-driven-volatility-as-price-slips-back-below-70000?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. ShieldBypass: On the Persistence of Impedance Leakage Beyond EM Shielding
+### 1. Reading List 03/07/2026
 
-**Summary:** Electromagnetic (EM) shielding is widely used to suppress radiated emissions and limit passive EM side-channel leakage.
+**Summary:** Data centers disconnecting from the grid, solar PV efficiency records, repairs for the Strategic Petroleum Reserve, Ford&#8217;s EV missteps, former OpenAI CTO&#8217;s new startup.
 
-**Why it matters:** However, shielding does not address active probing, where an adversary injects external radio-frequency (RF) signals and observes the device's reflective response.
+**Why it matters:** New development in reading list 03/07/2026.
 
-**Link:** [http://arxiv.org/abs/2603.04801v1](http://arxiv.org/abs/2603.04801v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. PTOPOFL: Privacy-Preserving Personalised Federated Learning via Persistent Homology
-
-**Summary:** Federated learning (FL) faces two structural tensions: gradient sharing enables data-reconstruction attacks, while non-IID client distributions degrade aggregation quality.
-
-**Why it matters:** We introduce PTOPOFL, a framework that addresses both challenges simultaneously by replacing gradient communication with topological descriptors derived from persistent homology (PH).
-
-**Link:** [http://arxiv.org/abs/2603.04323v1](http://arxiv.org/abs/2603.04323v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. A History of Operation Breakthrough
-
-**Summary:** Many who look at the high and rising cost of housing see the problem as fundamentally one of production methods; more specifically, that homes could be built more cheaply if they were made using factories and industrialized processes, instead of asse
-
-**Why it matters:** New development in a history of operation breakthrough.
-
-**Link:** [https://www.construction-physics.com/p/a-history-of-operation-breakthrough](https://www.construction-physics.com/p/a-history-of-operation-breakthrough) | Source: Construction Physics
+**Link:** [https://www.construction-physics.com/p/reading-list-03072026](https://www.construction-physics.com/p/reading-list-03072026) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 4. 2026.10: Higher Powers and Lower Macs
+### 2. Turning Trust to Transactions: Tracking Affiliate Marketing and FTC Compliance in YouTube's Influencer Economy
 
-**Summary:** The best Stratechery content from the week of March 2, 2026, including Anthropic and the military, U.S.
+**Summary:** YouTube has evolved into a powerful platform that where creators monetize their influence through affiliate marketing, raising concerns about transparency and ethics, especially when creators fail to disclose their affiliate relationships.
 
-**Why it matters:** history and our political present, and Apple going downmarket.
+**Why it matters:** Although regulatory agencies like the US Federal Trade Commission (FTC) have issued guidelines to address these issues, non-compliance and consumer harm persist, and the extent of these problems remai
 
-**Link:** [https://stratechery.com/2026/higher-powers-and-lower-macs/](https://stratechery.com/2026/higher-powers-and-lower-macs/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2603.04383v1](http://arxiv.org/abs/2603.04383v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 3. Rising Gas Price Concerns, Fed Policymakers Cautious
+
+**Summary:** Bloomberg News Economics Editor, Michael McKee, joins Bloomberg’s David Gura and Christina Ruffini to discuss recent comments from Tom Barker of the Richmond Fed regarding the impact of rising gasoline prices on the US economy.
+
+**Why it matters:** The Federal Reserve is aware that lowering interest rates will not reduce gasoline prices and could instead fuel inflation, so they are monitoring for secondary effects on the broader economy rather t
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-03-07/rising-gas-price-concerns-fed-policymakers-cautious-video](https://www.bloomberg.com/news/videos/2026-03-07/rising-gas-price-concerns-fed-policymakers-cautious-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 4. Something feels weird about this economy
+
+**Summary:** Is it AI?
+
+**Why it matters:** Tariffs?
+
+**Link:** [https://www.noahpinion.blog/p/something-feels-weird-about-this](https://www.noahpinion.blog/p/something-feels-weird-about-this) | Source: Noahpinion
 
 **Confidence:** MED
 
 
-### 5. An Interview with Gregory Allen About Anthropic and the U.S. Government
+### 5. BitGo CEO on its $2 billion IPO, OCC national bank charter and Morgan Stanley competition
 
-**Summary:** An interview with Gregory Allen about Anthropic's dispute with the U.S.
+**Summary:** BitGo CEO Mike Belshe discusses institutional adoption of crypto, market structure, and how infrastructure companies are shaping the future of digital assets.
 
-**Why it matters:** government.
+**Why it matters:** New development in bitgo ceo on its $2 billion ipo, occ national bank charter and morgan stanley competition.
 
-**Link:** [https://stratechery.com/2026/an-interview-with-gregory-allen-about-anthropic-and-the-u-s-government/](https://stratechery.com/2026/an-interview-with-gregory-allen-about-anthropic-and-the-u-s-government/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.theblock.co/post/392712/bitgo-ceo-on-its-2-billion-ipo-occ-national-bank-charter-and-morgan-stanley-competition?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392712/bitgo-ceo-on-its-2-billion-ipo-occ-national-bank-charter-and-morgan-stanley-competition?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling` `Microstructure`
 
 
 ## Deep Cuts
 
-### 1. Latent Wasserstein Adversarial Imitation Learning
+### 1. InfoFlow KV: Information-Flow-Aware KV Recomputation for Long Context
 
-**Summary:** Imitation Learning (IL) enables agents to mimic expert behavior by learning from demonstrations.
+**Summary:** Retrieval-augmented generation (RAG) for long-context question answering is bottlenecked by inference-time prefilling over large retrieved contexts.
 
-**Why it matters:** However, traditional IL methods require large amounts of medium-to-high-quality demonstrations as well as actions of expert demonstrations, both of which are often unavailable.
+**Why it matters:** A common strategy is to precompute key-value (KV) caches for individual documents and selectively recompute a small subset of tokens to restore global causal dependencies, but existing methods rely on
 
-**Link:** [http://arxiv.org/abs/2603.05440v1](http://arxiv.org/abs/2603.05440v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. On-Policy Self-Distillation for Reasoning Compression
-
-**Summary:** Reasoning models think out loud, but much of what they say is noise.
-
-**Why it matters:** We introduce OPSDC (On-Policy Self-Distillation for Reasoning Compression), a method that teaches models to reason more concisely by distilling their own concise behavior back into themselves.
-
-**Link:** [http://arxiv.org/abs/2603.05433v1](http://arxiv.org/abs/2603.05433v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. Med-V1: Small Language Models for Zero-shot and Scalable Biomedical Evidence Attribution
-
-**Summary:** Assessing whether an article supports an assertion is essential for hallucination detection and claim verification.
-
-**Why it matters:** While large language models (LLMs) have the potential to automate this task, achieving strong performance requires frontier models such as GPT-5 that are prohibitively expensive to deploy at scale.
-
-**Link:** [http://arxiv.org/abs/2603.05308v1](http://arxiv.org/abs/2603.05308v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. SurvHTE-Bench: A Benchmark for Heterogeneous Treatment Effect Estimation in Survival Analysis
-
-**Summary:** Estimating heterogeneous treatment effects (HTEs) from right-censored survival data is critical in high-stakes applications such as precision medicine and individualized policy-making.
-
-**Why it matters:** Yet, the survival analysis setting poses unique challenges for HTE estimation due to censoring, unobserved counterfactuals, and complex identification assumptions.
-
-**Link:** [http://arxiv.org/abs/2603.05483v1](http://arxiv.org/abs/2603.05483v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05353v1](http://arxiv.org/abs/2603.05353v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. SAIL: Similarity-Aware Guidance and Inter-Caption Augmentation-based Learning for Weakly-Supervised Dense Video Captioning
+### 2. Preserving Continuous Symmetry in Discrete Spaces: Geometric-Aware Quantization for SO(3)-Equivariant GNNs
 
-**Summary:** Weakly-Supervised Dense Video Captioning aims to localize and describe events in videos trained only on caption annotations, without temporal boundaries.
+**Summary:** Equivariant Graph Neural Networks (GNNs) are essential for physically consistent molecular simulations but suffer from high computational costs and memory bottlenecks, especially with high-order representations.
 
-**Why it matters:** Prior work introduced an implicit supervision paradigm based on Gaussian masking and complementary captioning.
+**Why it matters:** While low-bit quantization offers a solution, applying it naively to rotation-sensitive features destroys the SO(3)-equivariant structure, leading to significant errors and violations of conservation 
 
-**Link:** [http://arxiv.org/abs/2603.05437v1](http://arxiv.org/abs/2603.05437v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.05343v1](http://arxiv.org/abs/2603.05343v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED
+
+
+### 3. NCTB-QA: A Large-Scale Bangla Educational Question Answering Dataset and Benchmarking Performance
+
+**Summary:** Reading comprehension systems for low-resource languages face significant challenges in handling unanswerable questions.
+
+**Why it matters:** These systems tend to produce unreliable responses when correct answers are absent from context.
+
+**Link:** [http://arxiv.org/abs/2603.05462v1](http://arxiv.org/abs/2603.05462v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. DEBISS: a Corpus of Individual, Semi-structured and Spoken Debates
+
+**Summary:** The process of debating is essential in our daily lives, whether in studying, work activities, simple everyday discussions, political debates on TV, or online discussions on social networks.
+
+**Why it matters:** The range of uses for debates is broad.
+
+**Link:** [http://arxiv.org/abs/2603.05459v1](http://arxiv.org/abs/2603.05459v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Osmosis Distillation: Model Hijacking with the Fewest Samples
+
+**Summary:** Transfer learning is devised to leverage knowledge from pre-trained models to solve new tasks with limited data and computational resources.
+
+**Why it matters:** Meanwhile, dataset distillation has emerged to synthesize a compact dataset that preserves critical information from the original large dataset.
+
+**Link:** [http://arxiv.org/abs/2603.04859v1](http://arxiv.org/abs/2603.04859v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-07. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-08. Items are ranked by automated relevance scoring; verify before acting.*
