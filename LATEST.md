@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-08
+# Daily Edge Brief — 2026-03-09
 
 ## TL;DR
 
-- Practitioners have access to an abundance of language models and prompting strategies for solving many language modeling tasks; yet prior work shows that modeling performance is highly sensitive to both choices. [LLM]
-- To scale the solution of optimization and simulation problems, prior work has explored machine-learning surrogates that inexpensively map problem parameters to corresponding solutions. 
-- Real-time reconstruction of conditional quantum states from continuous measurement records is a fundamental requirement for quantum feedback control, yet standard stochastic master equation (SME) solvers require exact model specification, known syste 
-- The ability to interpret machine learning model decisions is critical in such domains as healthcare, where trust in model predictions is as important as their accuracy. 
-- Estimating node similarity is a fundamental task in network analysis and graph-based machine learning, with applications in clustering, community detection, classification, and recommendation. 
-- Headlines about Bitcoin ETF outflows often mix two things: Bitcoin's price move and actual share redemptions. 
+- arXiv:2603.03668v1 Announce Type: cross Abstract: Solving constraints involving inductive (aka recursive) definitions is challenging. [LLM] [Reasoning] [DeFi]
+- arXiv:2603.05863v1 Announce Type: new Abstract: While Large Language Models (LLMs) have revolutionized code generation, standard "System 1" approaches, generating solutions in a single forward pass, often hit a performance ceiling when faced with com [LLM]
+- Recent advances in multimodal Retrieval-Augmented Generation (RAG) enable Large Language Models (LLMs) to analyze enterprise spreadsheet workbooks containing millions of cells, cross-sheet dependencies, and embedded visual artifacts. [LLM] [Reasoning] [Multimodal]
+- arXiv:2603.05912v1 Announce Type: new Abstract: Search-augmented LLM agents can produce deep research reports (DRRs), but verifying claim-level factuality remains challenging. [LLM]
+- arXiv:2603.06064v1 Announce Type: new Abstract: Task planning, the problem of sequencing actions to reach a goal from an initial state, is a core capability requirement for autonomous robotic systems. [LLM] [DeFi] [Open Source] [Robotics]
+- The Ethereum ecosystem, which secures over $381 billion in assets, fundamentally relies on client APIs as the sole interface between users and the blockchain. [Scaling] [Regulation]
 
 ## AI Research
 
-### 1. Ensembling Language Models with Sequential Monte Carlo
+### 1. Can LLM Aid in Solving Constraints with Inductive Definitions?
 
-**Summary:** Practitioners have access to an abundance of language models and prompting strategies for solving many language modeling tasks; yet prior work shows that modeling performance is highly sensitive to both choices.
+**Summary:** arXiv:2603.03668v1 Announce Type: cross Abstract: Solving constraints involving inductive (aka recursive) definitions is challenging.
 
-**Why it matters:** Classical machine learning ensembling techniques offer a principled approach: aggregate predictions from multiple sources to achieve better performance than any single one.
+**Why it matters:** State-of-the-art SMT/CHC solvers and first-order logic provers provide only limited support for solving such constraints, especially when they involve, e.g., abstract data types.
 
-**Link:** [http://arxiv.org/abs/2603.05432v1](http://arxiv.org/abs/2603.05432v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.03668](https://arxiv.org/abs/2603.03668) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 2. ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning
+
+**Summary:** arXiv:2603.05863v1 Announce Type: new Abstract: While Large Language Models (LLMs) have revolutionized code generation, standard "System 1" approaches, generating solutions in a single forward pass, often hit a performance ceiling when faced with com
+
+**Why it matters:** Existing iterative refinement strategies attempt to bridge this gap at inference time, yet they predominantly rely on external oracles, execution feedback, or computationally expensive prompt-response
+
+**Link:** [https://arxiv.org/abs/2603.05863](https://arxiv.org/abs/2603.05863) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Cheap Thrills: Effective Amortized Optimization Using Inexpensive Labels
+### 3. Beyond Rows to Reasoning: Agentic Retrieval for Multimodal Spreadsheet Understanding and Editing
 
-**Summary:** To scale the solution of optimization and simulation problems, prior work has explored machine-learning surrogates that inexpensively map problem parameters to corresponding solutions.
+**Summary:** Recent advances in multimodal Retrieval-Augmented Generation (RAG) enable Large Language Models (LLMs) to analyze enterprise spreadsheet workbooks containing millions of cells, cross-sheet dependencies, and embedded visual artifacts.
 
-**Why it matters:** Commonly used approaches, including supervised and self-supervised learning with either soft or hard feasibility enforcement, face inherent challenges such as reliance on expensive, high-quality label
+**Why it matters:** However, state-of-the-art approaches exclude critical context through single-pass retrieval, lose data resolution through compression, and exceed LLM context windows through naive full-context injecti
 
-**Link:** [http://arxiv.org/abs/2603.05495v1](http://arxiv.org/abs/2603.05495v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.06503v1](http://arxiv.org/abs/2603.06503v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. Kraus Constrained Sequence Learning For Quantum Trajectories from Continuous Measurement
-
-**Summary:** Real-time reconstruction of conditional quantum states from continuous measurement records is a fundamental requirement for quantum feedback control, yet standard stochastic master equation (SME) solvers require exact model specification, known syste
-
-**Why it matters:** While neural sequence models can fit these stochastic dynamics, the unconstrained predictors can violate physicality such as positivity or trace constraints, leading to unstable rollouts and unph
-
-**Link:** [http://arxiv.org/abs/2603.05468v1](http://arxiv.org/abs/2603.05468v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 4. An interpretable prototype parts-based neural network for medical tabular data
+### 4. DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality
 
-**Summary:** The ability to interpret machine learning model decisions is critical in such domains as healthcare, where trust in model predictions is as important as their accuracy.
+**Summary:** arXiv:2603.05912v1 Announce Type: new Abstract: Search-augmented LLM agents can produce deep research reports (DRRs), but verifying claim-level factuality remains challenging.
 
-**Why it matters:** Inspired by the development of prototype parts-based deep neural networks in computer vision, we propose a new model for tabular data, specifically tailored to medical records, that requires discretiz
+**Why it matters:** Existing fact-checkers are primarily designed for general-domain, factoid-style atomic claims, and there is no benchmark to test whether such verifiers transfer to DRRs.
 
-**Link:** [http://arxiv.org/abs/2603.05423v1](http://arxiv.org/abs/2603.05423v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.05912](https://arxiv.org/abs/2603.05912) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Robust Node Affinities via Jaccard-Biased Random Walks and Rank Aggregation
+### 5. Agentic LLM Planning via Step-Wise PDDL Simulation: An Empirical Characterisation
 
-**Summary:** Estimating node similarity is a fundamental task in network analysis and graph-based machine learning, with applications in clustering, community detection, classification, and recommendation.
+**Summary:** arXiv:2603.06064v1 Announce Type: new Abstract: Task planning, the problem of sequencing actions to reach a goal from an initial state, is a core capability requirement for autonomous robotic systems.
 
-**Why it matters:** We propose TopKGraphs, a method based on start-node-anchored random walks that bias transitions toward nodes with structurally similar neighborhoods, measured via Jaccard similarity.
+**Why it matters:** Whether large language models (LLMs) can serve as viable planners alongside classical symbolic methods remains an open question.
 
-**Link:** [http://arxiv.org/abs/2603.05375v1](http://arxiv.org/abs/2603.05375v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.06064](https://arxiv.org/abs/2603.06064) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Open Source` `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. $19B could “vanish” from Bitcoin ETFs without a single Bitcoin being sold
+### 1. When Specifications Meet Reality: Uncovering API Inconsistencies in Ethereum Infrastructure
 
-**Summary:** Headlines about Bitcoin ETF outflows often mix two things: Bitcoin's price move and actual share redemptions.
+**Summary:** The Ethereum ecosystem, which secures over $381 billion in assets, fundamentally relies on client APIs as the sole interface between users and the blockchain.
 
-**Why it matters:** If BTC drops, ETF AUM drops in dollars even if nobody sells a single share.
+**Why it matters:** However, these critical APIs suffer from widespread implementation inconsistencies, which can lead to financial discrepancies, degraded user experiences, and threats to network reliability.
 
-**Link:** [https://cryptoslate.com/bitcoin-etf-outflows-explained-19b-aum-drop-without-selling/](https://cryptoslate.com/bitcoin-etf-outflows-explained-19b-aum-drop-without-selling/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2603.06029v1](http://arxiv.org/abs/2603.06029v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 2. Cultural Perspectives and Expectations for Generative AI: A Global Survey Approach
+
+**Summary:** arXiv:2603.05723v1 Announce Type: new Abstract: There is a lack of empirical evidence about global attitudes around whether and how GenAI should represent cultures.
+
+**Why it matters:** This paper assesses understandings and beliefs about culture as it relates to GenAI from a large-scale global survey.
+
+**Link:** [https://arxiv.org/abs/2603.05723](https://arxiv.org/abs/2603.05723) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. ThermoCAPTCHA: Privacy-Preserving Human Verification with Farm-Resistant Traceable Tokens
+
+**Summary:** CAPTCHAs remain a critical defense against automated abuse, yet modern systems suffer from well-known limitations in usability, accessibility, and resistance to increasingly capable bots and low-cost CAPTCHA farms.
+
+**Why it matters:** Behavioral and puzzle-based mechanisms often impose cognitive burdens, collect extensive interaction data, or permit outsourcing to human solvers.
+
+**Link:** [http://arxiv.org/abs/2603.05915v1](http://arxiv.org/abs/2603.05915v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. Vitalik Buterin calls for bolder experimentation in Ethereum’s app layer while preserving core principles
+### 4. Radio-Frequency Side-Channel Analysis of a Trapped-Ion Quantum Computer
 
-**Summary:** Vitalik Buterin has urged Ethereum developers to experiment more boldly at the app layer while preserving the network’s core principles.
+**Summary:** Analogously to classical computers, quantum processors exhibit side channels that may give attackers access to potentially proprietary algorithms.
 
-**Why it matters:** New development in vitalik buterin calls for bolder experimentation in ethereum’s app layer while preserving core principles.
+**Why it matters:** We identify and exploit a previously unexplored side channel in trapped-ion quantum processors that arises from the radio-frequency (RF) signals used to modulate lasers for ion cooling, gate execution
 
-**Link:** [https://www.theblock.co/post/392621/vitalik-buterin-calls-for-bolder-experimentation-in-ethereums-app-layer-while-preserving-core-principles?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392621/vitalik-buterin-calls-for-bolder-experimentation-in-ethereums-app-layer-while-preserving-core-principles?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.06562v1](http://arxiv.org/abs/2603.06562v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. First US state-level stablecoin bill passes in Florida
-
-**Summary:** Senate Bill 314 provides a framework for payment stablecoin issuers in the state, aligning with federal GENIUS Act standards.
-
-**Why it matters:** New development in first us state-level stablecoin bill passes in florida.
-
-**Link:** [https://www.theblock.co/post/392733/first-us-state-level-stablecoin-bill-passes-in-florida?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392733/first-us-state-level-stablecoin-bill-passes-in-florida?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 4. Elizabeth Warren blasts SEC over Justin Sun case, warns crypto bills must address Trump’s ‘crypto corruption’
+### 5. Comparative Analysis of Cross-Chain Token Standards
 
-**Summary:** Sen.
+**Summary:** Cross-chain token standards enable fungible tokens that exist across multiple blockchains with a unified total supply model.
 
-**Why it matters:** Warren slammed the SEC’s decision to drop its case against Tron founder Justin Sun after charges were dropped in a $10 million deal.
+**Why it matters:** This paper presents a comprehensive comparative analysis of five leading cross-chain token standards and frameworks: the xERC20 standard (implementing ERC-7281), the Omnichain Fungible Token (OFT) sta
 
-**Link:** [https://www.theblock.co/post/392668/elizabeth-warren-blasts-sec-over-justin-sun-case-warns-crypto-bills-must-address-trumps-crypto-corruption?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392668/elizabeth-warren-blasts-sec-over-justin-sun-case-warns-crypto-bills-must-address-trumps-crypto-corruption?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 5. Bitcoin faces renewed ETF outflows amid war-driven volatility as price slips back below $70,000
-
-**Summary:** Fresh bitcoin ETF outflows and a tense macro backdrop point to a fragile recovery after prices previously pushed above $70,000, analysts say.
-
-**Why it matters:** New development in bitcoin faces renewed etf outflows amid war-driven volatility as price slips back below $70,000.
-
-**Link:** [https://www.theblock.co/post/392641/bitcoin-faces-renewed-etf-outflows-amid-war-driven-volatility-as-price-slips-back-below-70000?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392641/bitcoin-faces-renewed-etf-outflows-amid-war-driven-volatility-as-price-slips-back-below-70000?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.06388v1](http://arxiv.org/abs/2603.06388v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 03/07/2026
+### 1. Building an Ensemble LLM Semantic Tagger for UN Security Council Resolutions
 
-**Summary:** Data centers disconnecting from the grid, solar PV efficiency records, repairs for the Strategic Petroleum Reserve, Ford&#8217;s EV missteps, former OpenAI CTO&#8217;s new startup.
+**Summary:** arXiv:2603.05895v1 Announce Type: new Abstract: This paper introduces a new methodology for using LLM-based systems for accurate and efficient semantic tagging of UN Security Council resolutions.
 
-**Why it matters:** New development in reading list 03/07/2026.
+**Why it matters:** The main goal is to leverage LLM performance variability to build ensemble systems for data cleaning and semantic tagging tasks.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-03072026](https://www.construction-physics.com/p/reading-list-03072026) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2603.05895](https://arxiv.org/abs/2603.05895) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Turning Trust to Transactions: Tracking Affiliate Marketing and FTC Compliance in YouTube's Influencer Economy
-
-**Summary:** YouTube has evolved into a powerful platform that where creators monetize their influence through affiliate marketing, raising concerns about transparency and ethics, especially when creators fail to disclose their affiliate relationships.
-
-**Why it matters:** Although regulatory agencies like the US Federal Trade Commission (FTC) have issued guidelines to address these issues, non-compliance and consumer harm persist, and the extent of these problems remai
-
-**Link:** [http://arxiv.org/abs/2603.04383v1](http://arxiv.org/abs/2603.04383v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. Rising Gas Price Concerns, Fed Policymakers Cautious
+### 2. Kinetic-based regularization: Learning spatial derivatives and PDE applications
 
-**Summary:** Bloomberg News Economics Editor, Michael McKee, joins Bloomberg’s David Gura and Christina Ruffini to discuss recent comments from Tom Barker of the Richmond Fed regarding the impact of rising gasoline prices on the US economy.
+**Summary:** Accurate estimation of spatial derivatives from discrete and noisy data is central to scientific machine learning and numerical solutions of PDEs.
 
-**Why it matters:** The Federal Reserve is aware that lowering interest rates will not reduce gasoline prices and could instead fuel inflation, so they are monitoring for secondary effects on the broader economy rather t
+**Why it matters:** We extend kinetic-based regularization (KBR), a localized multidimensional kernel regression method with a single trainable parameter, to learn spatial derivatives with provable second-order accuracy 
 
-**Link:** [https://www.bloomberg.com/news/videos/2026-03-07/rising-gas-price-concerns-fed-policymakers-cautious-video](https://www.bloomberg.com/news/videos/2026-03-07/rising-gas-price-concerns-fed-policymakers-cautious-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 4. Something feels weird about this economy
-
-**Summary:** Is it AI?
-
-**Why it matters:** Tariffs?
-
-**Link:** [https://www.noahpinion.blog/p/something-feels-weird-about-this](https://www.noahpinion.blog/p/something-feels-weird-about-this) | Source: Noahpinion
-
-**Confidence:** MED
-
-
-### 5. BitGo CEO on its $2 billion IPO, OCC national bank charter and Morgan Stanley competition
-
-**Summary:** BitGo CEO Mike Belshe discusses institutional adoption of crypto, market structure, and how infrastructure companies are shaping the future of digital assets.
-
-**Why it matters:** New development in bitgo ceo on its $2 billion ipo, occ national bank charter and morgan stanley competition.
-
-**Link:** [https://www.theblock.co/post/392712/bitgo-ceo-on-its-2-billion-ipo-occ-national-bank-charter-and-morgan-stanley-competition?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/392712/bitgo-ceo-on-its-2-billion-ipo-occ-national-bank-charter-and-morgan-stanley-competition?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling` `Microstructure`
-
-
-## Deep Cuts
-
-### 1. InfoFlow KV: Information-Flow-Aware KV Recomputation for Long Context
-
-**Summary:** Retrieval-augmented generation (RAG) for long-context question answering is bottlenecked by inference-time prefilling over large retrieved contexts.
-
-**Why it matters:** A common strategy is to precompute key-value (KV) caches for individual documents and selectively recompute a small subset of tokens to restore global causal dependencies, but existing methods rely on
-
-**Link:** [http://arxiv.org/abs/2603.05353v1](http://arxiv.org/abs/2603.05353v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Preserving Continuous Symmetry in Discrete Spaces: Geometric-Aware Quantization for SO(3)-Equivariant GNNs
-
-**Summary:** Equivariant Graph Neural Networks (GNNs) are essential for physically consistent molecular simulations but suffer from high computational costs and memory bottlenecks, especially with high-order representations.
-
-**Why it matters:** While low-bit quantization offers a solution, applying it naively to rotation-sensitive features destroys the SO(3)-equivariant structure, leading to significant errors and violations of conservation 
-
-**Link:** [http://arxiv.org/abs/2603.05343v1](http://arxiv.org/abs/2603.05343v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. NCTB-QA: A Large-Scale Bangla Educational Question Answering Dataset and Benchmarking Performance
-
-**Summary:** Reading comprehension systems for low-resource languages face significant challenges in handling unanswerable questions.
-
-**Why it matters:** These systems tend to produce unreliable responses when correct answers are absent from context.
-
-**Link:** [http://arxiv.org/abs/2603.05462v1](http://arxiv.org/abs/2603.05462v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. DEBISS: a Corpus of Individual, Semi-structured and Spoken Debates
-
-**Summary:** The process of debating is essential in our daily lives, whether in studying, work activities, simple everyday discussions, political debates on TV, or online discussions on social networks.
-
-**Why it matters:** The range of uses for debates is broad.
-
-**Link:** [http://arxiv.org/abs/2603.05459v1](http://arxiv.org/abs/2603.05459v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Osmosis Distillation: Model Hijacking with the Fewest Samples
-
-**Summary:** Transfer learning is devised to leverage knowledge from pre-trained models to solve new tasks with limited data and computational resources.
-
-**Why it matters:** Meanwhile, dataset distillation has emerged to synthesize a compact dataset that preserves critical information from the original large dataset.
-
-**Link:** [http://arxiv.org/abs/2603.04859v1](http://arxiv.org/abs/2603.04859v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.06380v1](http://arxiv.org/abs/2603.06380v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
+### 3. First-Order Softmax Weighted Switching Gradient Method for Distributed Stochastic Minimax Optimization with Stochastic Constraints
+
+**Summary:** arXiv:2603.05774v1 Announce Type: new Abstract: This paper addresses the distributed stochastic minimax optimization problem subject to stochastic constraints.
+
+**Why it matters:** We propose a novel first-order Softmax-Weighted Switching Gradient method tailored for federated learning.
+
+**Link:** [https://arxiv.org/abs/2603.05774](https://arxiv.org/abs/2603.05774) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
+
+
+### 4. Semantics-Aware Caching for Concept Learning
+
+**Summary:** Concept learning is a form of supervised machine learning that operates on knowledge bases in description logics.
+
+**Why it matters:** State-of-the-art concept learners often rely on an iterative search through a countably infinite concept space.
+
+**Link:** [http://arxiv.org/abs/2603.06506v1](http://arxiv.org/abs/2603.06506v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Certified and accurate computation of function space norms of deep neural networks
+
+**Summary:** Neural network methods for PDEs require reliable error control in function space norms.
+
+**Why it matters:** However, trained neural networks can typically only be probed at a finite number of point values.
+
+**Link:** [http://arxiv.org/abs/2603.06431v1](http://arxiv.org/abs/2603.06431v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Deep Cuts
+
+### 1. MIRACL: A Diverse Meta-Reinforcement Learning for Multi-Objective Multi-Echelon Combinatorial Supply Chain Optimisation
+
+**Summary:** arXiv:2603.05760v1 Announce Type: new Abstract: Multi-objective reinforcement learning (MORL) is effective for multi-echelon combinatorial supply chain optimisation, where tasks involve high dimensionality, uncertainty, and competing objectives.
+
+**Why it matters:** However, its deployment in dynamic environments is hindered by the need for task-specific retraining and substantial computational cost.
+
+**Link:** [https://arxiv.org/abs/2603.05760](https://arxiv.org/abs/2603.05760) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. NOTAI.AI: Explainable Detection of Machine-Generated Text via Curvature and Feature Attribution
+
+**Summary:** arXiv:2603.05617v1 Announce Type: new Abstract: We present NOTAI.AI, an explainable framework for machine-generated text detection that extends Fast-DetectGPT by integrating curvature-based signals with neural and stylometric features in a supervised
+
+**Why it matters:** The system combines 17 interpretable features, including Conditional Probability Curvature, ModernBERT detector score, readability metrics, and stylometric cues, within a gradient-boosted tree (XGBoos
+
+**Link:** [https://arxiv.org/abs/2603.05617](https://arxiv.org/abs/2603.05617) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. RouteGoT: Node-Adaptive Routing for Cost-Efficient Graph of Thoughts Reasoning
+
+**Summary:** arXiv:2603.05818v1 Announce Type: new Abstract: Large Language Models (LLMs) excel at multi-step reasoning, yet increasing the structural complexity of inference does not consistently improve system-level returns.
+
+**Why it matters:** Methods such as Tree of Thoughts (ToT), Graph of Thoughts (GoT), and Adaptive Graph of Thoughts (AGoT) can boost accuracy on some benchmarks, but often introduce substantial overhead in token consumpt
+
+**Link:** [https://arxiv.org/abs/2603.05818](https://arxiv.org/abs/2603.05818) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. ROSE: Reordered SparseGPT for More Accurate One-Shot Large Language Models Pruning
+
+**Summary:** arXiv:2603.05878v1 Announce Type: new Abstract: Pruning is widely recognized as an effective method for reducing the parameters of large language models (LLMs), potentially leading to more efficient deployment and inference.
+
+**Why it matters:** One classic and prominent path of LLM one-shot pruning is to leverage second-order gradients (i.e., Hessian), represented by the pioneering work SparseGPT.
+
+**Link:** [https://arxiv.org/abs/2603.05878](https://arxiv.org/abs/2603.05878) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+
+
+### 5. MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing
+
+**Summary:** arXiv:2603.06007v1 Announce Type: new Abstract: Large language model-based (LLM-based) multi-agent systems (MAS) are increasingly used to extend agentic problem solving via role specialization and collaboration.
+
+**Why it matters:** MAS workflows can be naturally modeled as directed computation graphs, where nodes execute agents/sub-workflows and edges encode dependencies and message passing.
+
+**Link:** [https://arxiv.org/abs/2603.06007](https://arxiv.org/abs/2603.06007) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-09. Items are ranked by automated relevance scoring; verify before acting.*
