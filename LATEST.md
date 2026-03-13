@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-12
+# Daily Edge Brief — 2026-03-13
 
 ## TL;DR
 
-- Reinforcement learning (RL) finetuning has become a key technique for enhancing the reasoning abilities of large language models (LLMs). [LLM] [Reasoning] [DeFi]
-- arXiv:2603.10101v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capacity of Large Language Models (LLMs). [LLM] [Reasoning]
-- arXiv:2603.10359v1 Announce Type: new Abstract: Distilling reasoning capabilities from Large Reasoning Models (LRMs) into smaller models is typically constrained by the limitation of rejection sampling. [Reasoning]
-- arXiv:2603.10588v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in logical reasoning tasks, yet whether large language model (LLM) alignment requires fundamentally different approa [LLM] [Reasoning]
-- arXiv:2603.10009v1 Announce Type: new Abstract: Despite their sophisticated general-purpose capabilities, Large Language Models (LLMs) often fail to align with diverse individual preferences because standard post-training methods, like Reinforcement  [LLM]
-- Deep Reinforcement learning (DRL) has achieved remarkable success in domains with well-defined reward structures, such as Atari games and locomotion. [DeFi] [Robotics]
+- arXiv:2603.11277v1 Announce Type: new Abstract: The rapid proliferation of large language model (LLM)-based agentic systems raises critical concerns regarding digital sovereignty, environmental sustainability, regulatory compliance, and ethical align [LLM] [Regulation]
+- arXiv:2603.11597v1 Announce Type: new Abstract: The performance of large language models (LLMs) for supporting pathology report writing in Japanese remains unexplored. [LLM] [DeFi] [Open Source]
+- arXiv:2603.11686v1 Announce Type: new Abstract: In the absence of sense-annotated data, word sense induction (WSI) is a compelling alternative to word sense disambiguation, particularly in low-resource or domain-specific settings. [LLM]
+- Constructing scientific multimodal document reasoning datasets for foundation model training involves an inherent trade-off among scale, faithfulness, and realism. [Reasoning] [DeFi] [Multimodal]
+- arXiv:2603.11093v1 Announce Type: new Abstract: The development of high-level autonomous driving (AD) is shifting from perception-centric limitations to a more fundamental bottleneck, namely, a deficit in robust and generalizable reasoning. [LLM] [Reasoning] [DeFi] [Multimodal]
+- Recent advances in trajectory-controllable video generation have achieved remarkable progress. [DeFi]
 
 ## AI Research
 
-### 1. Dynamics-Predictive Sampling for Active RL Finetuning of Large Reasoning Models
+### 1. COMPASS: The explainable agentic framework for Sovereignty, Sustainability, Compliance, and Ethics
 
-**Summary:** Reinforcement learning (RL) finetuning has become a key technique for enhancing the reasoning abilities of large language models (LLMs).
+**Summary:** arXiv:2603.11277v1 Announce Type: new Abstract: The rapid proliferation of large language model (LLM)-based agentic systems raises critical concerns regarding digital sovereignty, environmental sustainability, regulatory compliance, and ethical align
 
-**Why it matters:** However, its effectiveness critically depends on the selection of training data.
+**Why it matters:** Whilst existing frameworks address individual dimensions in isolation, no unified architecture systematically integrates these imperatives into the decision-making processes of autonomous agents.
 
-**Link:** [http://arxiv.org/abs/2603.10887v1](http://arxiv.org/abs/2603.10887v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.11277](https://arxiv.org/abs/2603.11277) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. CLIPO: Contrastive Learning in Policy Optimization Generalizes RLVR
-
-**Summary:** arXiv:2603.10101v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capacity of Large Language Models (LLMs).
-
-**Why it matters:** However, RLVR solely relies on final answers as outcome rewards, neglecting the correctness of intermediate reasoning steps.
-
-**Link:** [https://arxiv.org/abs/2603.10101](https://arxiv.org/abs/2603.10101) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. HEAL: Hindsight Entropy-Assisted Learning for Reasoning Distillation
+### 2. Performance Evaluation of Open-Source Large Language Models for Assisting Pathology Report Writing in Japanese
 
-**Summary:** arXiv:2603.10359v1 Announce Type: new Abstract: Distilling reasoning capabilities from Large Reasoning Models (LRMs) into smaller models is typically constrained by the limitation of rejection sampling.
+**Summary:** arXiv:2603.11597v1 Announce Type: new Abstract: The performance of large language models (LLMs) for supporting pathology report writing in Japanese remains unexplored.
 
-**Why it matters:** Standard methods treat the teacher as a static filter, discarding complex "corner-case" problems where the teacher fails to explore valid solutions independently, thereby creating an artificial "Teach
+**Why it matters:** We evaluated seven open-source LLMs from three perspectives: (A) generation and information extraction of pathology diagnosis text following predefined formats, (B) correction of typographical errors 
 
-**Link:** [https://arxiv.org/abs/2603.10359](https://arxiv.org/abs/2603.10359) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11597](https://arxiv.org/abs/2603.11597) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. Does LLM Alignment Really Need Diversity? An Empirical Study of Adapting RLVR Methods for Moral Reasoning
-
-**Summary:** arXiv:2603.10588v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has achieved remarkable success in logical reasoning tasks, yet whether large language model (LLM) alignment requires fundamentally different approa
-
-**Why it matters:** Given the apparent tolerance for multiple valid responses in moral reasoning, a natural hypothesis is that alignment tasks inherently require diversity-seeking distribution-matching algorithms rather 
-
-**Link:** [https://arxiv.org/abs/2603.10588](https://arxiv.org/abs/2603.10588) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Open Source`
 
 
-### 5. Personalized Group Relative Policy Optimization for Heterogenous Preference Alignment
+### 3. In the LLM era, Word Sense Induction remains unsolved
 
-**Summary:** arXiv:2603.10009v1 Announce Type: new Abstract: Despite their sophisticated general-purpose capabilities, Large Language Models (LLMs) often fail to align with diverse individual preferences because standard post-training methods, like Reinforcement 
+**Summary:** arXiv:2603.11686v1 Announce Type: new Abstract: In the absence of sense-annotated data, word sense induction (WSI) is a compelling alternative to word sense disambiguation, particularly in low-resource or domain-specific settings.
 
-**Why it matters:** While Group Relative Policy Optimization (GRPO) is a widely adopted on-policy reinforcement learning framework, its group-based normalization implicitly assumes that all s
+**Why it matters:** In this paper, we emphasize methodological problems in current WSI evaluation.
 
-**Link:** [https://arxiv.org/abs/2603.10009](https://arxiv.org/abs/2603.10009) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11686](https://arxiv.org/abs/2603.11686) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 4. SciMDR: Benchmarking and Advancing Scientific Multimodal Document Reasoning
+
+**Summary:** Constructing scientific multimodal document reasoning datasets for foundation model training involves an inherent trade-off among scale, faithfulness, and realism.
+
+**Why it matters:** To address this challenge, we introduce the synthesize-and-reground framework, a two-stage pipeline comprising: (1) Claim-Centric QA Synthesis, which generates faithful, isolated QA pairs and reasonin
+
+**Link:** [http://arxiv.org/abs/2603.12249v1](http://arxiv.org/abs/2603.12249v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
+
+
+### 5. A Survey of Reasoning in Autonomous Driving Systems: Open Challenges and Emerging Paradigms
+
+**Summary:** arXiv:2603.11093v1 Announce Type: new Abstract: The development of high-level autonomous driving (AD) is shifting from perception-centric limitations to a more fundamental bottleneck, namely, a deficit in robust and generalizable reasoning.
+
+**Why it matters:** Although current AD systems manage structured environments, they consistently falter in long-tail scenarios and complex social interactions that require human-like judgment.
+
+**Link:** [https://arxiv.org/abs/2603.11093](https://arxiv.org/abs/2603.11093) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
+
+
 ## Crypto / Web3
 
-### 1. Contact Coverage-Guided Exploration for General-Purpose Dexterous Manipulation
+### 1. FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
 
-**Summary:** Deep Reinforcement learning (DRL) has achieved remarkable success in domains with well-defined reward structures, such as Atari games and locomotion.
+**Summary:** Recent advances in trajectory-controllable video generation have achieved remarkable progress.
 
-**Why it matters:** In contrast, dexterous manipulation lacks general-purpose reward formulations and typically depends on task-specific, handcrafted priors to guide hand-object interactions.
+**Why it matters:** Previous methods mainly use adapter-based architectures for precise motion control along predefined trajectories.
 
-**Link:** [http://arxiv.org/abs/2603.10971v1](http://arxiv.org/abs/2603.10971v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.12146v1](http://arxiv.org/abs/2603.12146v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. ECoLAD: Deployment-Oriented Evaluation for Automotive Time-Series Anomaly Detection
+### 2. WORKSWORLD: A Domain for Integrated Numeric Planning and Scheduling of Distributed Pipelined Workflows
 
-**Summary:** Time-series anomaly detectors are commonly compared on workstation-class hardware under unconstrained execution.
+**Summary:** This work pursues automated planning and scheduling of distributed data pipelines, or workflows.
 
-**Why it matters:** In-vehicle monitoring, however, requires predictable latency and stable behavior under limited CPU parallelism.
+**Why it matters:** We develop a general workflow and resource graph representation that includes both data processing and sharing components with corresponding network interfaces for scheduling.
 
-**Link:** [http://arxiv.org/abs/2603.10926v1](http://arxiv.org/abs/2603.10926v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.12214v1](http://arxiv.org/abs/2603.12214v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+
+
+### 3. STAMP: Selective Task-Aware Mechanism for Text Privacy
+
+**Summary:** We present STAMP (Selective Task-Aware Mechanism for Text Privacy), a new framework for task-aware text privatization that achieves an improved privacy-utility trade-off.
+
+**Why it matters:** STAMP selectively allocates privacy budgets across tokens by jointly considering (i) each token's importance to the downstream task (as measured via a task- or query-specific representation), and (ii)
+
+**Link:** [http://arxiv.org/abs/2603.12237v1](http://arxiv.org/abs/2603.12237v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. LuxBorrow: From Pompier to Pompjee, Tracing Borrowing in Luxembourgish
+### 4. Systematic Security Analysis of the Iridium Satellite Radio Link
 
-**Summary:** We present LuxBorrow, a borrowing-first analysis of Luxembourgish (LU) news spanning 27 years (1999-2025), covering 259,305 RTL articles and 43.7M tokens.
+**Summary:** The Iridium Low Earth Orbit (LEO) satellite constellation remains a unique provider of global communications for critical industries, governments, and private users, serving over 2.5 million active subscribers despite recent market competition.
 
-**Why it matters:** Our pipeline combines sentence-level language identification (LU/DE/FR/EN) with a token-level borrowing resolver restricted to LU sentences, using lemmatization, a collected loanword registry, and com
+**Why it matters:** In contrast to terrestrial wireless standards such as 3GPP, Iridium protocol specifications are proprietary and have not undergone rigorous, public, and systematic security evaluation.
 
-**Link:** [http://arxiv.org/abs/2603.10789v1](http://arxiv.org/abs/2603.10789v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.12062v1](http://arxiv.org/abs/2603.12062v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. A Retrieval-Augmented Language Assistant for Unmanned Aircraft Safety Assessment and Regulatory Compliance
-
-**Summary:** arXiv:2603.09999v1 Announce Type: new Abstract: This paper presents the design and validation of a retrieval-based assistant that supports safety assessment, certification activities, and regulatory compliance for unmanned aircraft systems.
-
-**Why it matters:** The work is motivated by the growing complexity of drone operations and the increasing effort required by applicants and aviation authorities to apply established assessment frameworks, including the 
-
-**Link:** [https://arxiv.org/abs/2603.09999](https://arxiv.org/abs/2603.09999) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Bio-Inspired Self-Supervised Learning for Wrist-worn IMU Signals
+### 5. Lido cleans up Earn offering, rolls outs first stablecoin vault with USDT and USDC
 
-**Summary:** Wearable accelerometers have enabled large-scale health and wellness monitoring, yet learning robust human-activity representations has been constrained by the scarcity of labeled data.
+**Summary:** Lido is consolidating its Earn offering into EarnETH and EarnUSD, the latter of which represents its first stablecoin vault.
 
-**Why it matters:** While self-supervised learning offers a potential remedy, existing approaches treat sensor streams as unstructured time series, overlooking the underlying biological structure of human movement, a fac
+**Why it matters:** New development in lido cleans up earn offering, rolls outs first stablecoin vault with usdt and usdc.
 
-**Link:** [http://arxiv.org/abs/2603.10961v1](http://arxiv.org/abs/2603.10961v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/393323/lido-stablecoin-vault?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393323/lido-stablecoin-vault?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra
+### 1. Semi-Synthetic Parallel Data for Translation Quality Estimation: A Case Study of Dataset Building for an Under-Resourced Language Pair
 
-**Summary:** Machine learning methods for identifying molecular structures from tandem mass spectra (MS/MS) have advanced rapidly, yet current approaches still exhibit significant error rates.
+**Summary:** arXiv:2603.11743v1 Announce Type: new Abstract: Quality estimation (QE) plays a crucial role in machine translation (MT) workflows, as it serves to evaluate generated outputs that have no reference translations and to determine whether human post-edi
 
-**Why it matters:** In high-stakes applications such as clinical metabolomics and environmental screening, incorrect annotations can have serious consequences, making it essential to determine when a prediction can be tr
+**Why it matters:** Yet, developing highly accurate, adaptable and reliable QE systems for under-resourced language pairs remains largely unsolved, due mainly to limited parallel corpora and to diverse language-dependent
 
-**Link:** [http://arxiv.org/abs/2603.10950v1](http://arxiv.org/abs/2603.10950v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. A neural operator for predicting vibration frequency response curves from limited data
-
-**Summary:** arXiv:2603.10149v1 Announce Type: new Abstract: In the design of engineered components, rigorous vibration testing is essential for performance validation and identification of resonant frequencies and amplitudes encountered during operation.
-
-**Why it matters:** Performing this evaluation numerically via machine learning has great potential to accelerate design iteration and make testing workflows more efficient.
-
-**Link:** [https://arxiv.org/abs/2603.10149](https://arxiv.org/abs/2603.10149) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11743](https://arxiv.org/abs/2603.11743) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Evaluation
+### 2. On the Possible Detectability of Image-in-Image Steganography
 
-**Summary:** Human uplift studies - or studies that measure AI effects on human performance relative to a status quo, typically using randomized controlled trial (RCT) methodology - are increasingly used to inform deployment, governance, and safety decisions for 
+**Summary:** This paper investigates the detectability of popular imagein-image steganography schemes [1, 2, 3, 4, 5].
 
-**Why it matters:** While the methods underlying these studies are well-established, their interaction with the distinctive properties of frontier AI systems remains underexamined, particularly when results are used to i
+**Why it matters:** In this paradigm, the payload is usually an image of the same size as the Cover image, leading to very high embedding rates.
 
-**Link:** [http://arxiv.org/abs/2603.11001v1](http://arxiv.org/abs/2603.11001v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.11876v1](http://arxiv.org/abs/2603.11876v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Automatic Attack Script Generation: a MDA Approach
+
+**Summary:** It is widely recognized that practical exercises are crucial for teaching cybersecurity in higher education.
+
+**Why it matters:** However, their setup is not only expensive, time-consuming, and prone to numerous errors, but also requires technical and programming skills to create attack contexts and scripts.
+
+**Link:** [http://arxiv.org/abs/2603.11861v1](http://arxiv.org/abs/2603.11861v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 4. Portfolio of Solving Strategies in CEGAR-based Object Packing and Scheduling for Sequential 3D Printing
+
+**Summary:** Computing power that used to be available only in supercomputers decades ago especially their parallelism is currently available in standard personal computer CPUs even in CPUs for mobile telephones.
+
+**Why it matters:** We show how to effectively utilize the computing power of modern multi-core personal computer CPU to solve the complex combinatorial problem of object arrangement and scheduling for sequential 3D prin
+
+**Link:** [http://arxiv.org/abs/2603.12224v1](http://arxiv.org/abs/2603.12224v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Actor-Accelerated Policy Dual Averaging for Reinforcement Learning in Continuous Action Spaces
+### 5. Adversarial Reinforcement Learning for Detecting False Data Injection Attacks in Vehicular Routing
 
-**Summary:** arXiv:2603.10199v1 Announce Type: new Abstract: Policy Dual Averaging (PDA) offers a principled Policy Mirror Descent (PMD) framework that more naturally admits value function approximation than standard PMD, enabling the use of approximate advantage
+**Summary:** arXiv:2603.11433v1 Announce Type: new Abstract: In modern transportation networks, adversaries can manipulate routing algorithms using false data injection attacks, such as simulating heavy traffic with multiple devices running crowdsourced navigatio
 
-**Why it matters:** However, applying PDA in continuous state and action spaces remains computationally challenging, since action selection involves solving an optimization sub-problem at each decision s
+**Why it matters:** To address these threats, we formulate a strategically zero-sum game between an attacker, who injects such perturbations, and a defender, who detects anomalies bas
 
-**Link:** [https://arxiv.org/abs/2603.10199](https://arxiv.org/abs/2603.10199) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Hardware Efficient Approximate Convolution with Tunable Error Tolerance for CNNs
-
-**Summary:** arXiv:2603.10100v1 Announce Type: new Abstract: Modern CNNs' high computational demands hinder edge deployment, as traditional ``hard'' sparsity (skipping mathematical zeros) loses effectiveness in deep layers or with smooth activations like Tanh.
-
-**Why it matters:** We propose a ``soft sparsity'' paradigm using a hardware efficient Most Significant Bit (MSB) proxy to skip negligible non-zero multiplications.
-
-**Link:** [https://arxiv.org/abs/2603.10100](https://arxiv.org/abs/2603.10100) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11433](https://arxiv.org/abs/2603.11433) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs
+### 1. Reversible Lifelong Model Editing via Semantic Routing-Based LoRA
 
-**Summary:** arXiv:2603.10521v1 Announce Type: new Abstract: Instruction hierarchy (IH) defines how LLMs prioritize system, developer, user, and tool instructions under conflict, providing a concrete, trust-ordered policy for resolving instruction conflicts.
+**Summary:** arXiv:2603.11239v1 Announce Type: new Abstract: The dynamic evolution of real-world necessitates model editing within Large Language Models.
 
-**Why it matters:** IH is key to defending against jailbreaks, system prompt extractions, and agentic prompt injections.
+**Why it matters:** While existing methods explore modular isolation or parameter-efficient strategies, they still suffer from semantic drift or knowledge forgetting due to continual updating.
 
-**Link:** [https://arxiv.org/abs/2603.10521](https://arxiv.org/abs/2603.10521) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11239](https://arxiv.org/abs/2603.11239) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Decoupling Reasoning and Confidence: Resurrecting Calibration in Reinforcement Learning from Verifiable Rewards
+### 2. The Unlearning Mirage: A Dynamic Framework for Evaluating LLM Unlearning
 
-**Summary:** arXiv:2603.09117v1 Announce Type: cross Abstract: Reinforcement Learning from Verifiable Rewards (RLVR) significantly enhances large language models (LLMs) reasoning but severely suffers from calibration degeneration, where models become excessively 
+**Summary:** arXiv:2603.11266v1 Announce Type: new Abstract: Unlearning in Large Language Models (LLMs) aims to enhance safety, mitigate biases, and comply with legal mandates, such as the right to be forgotten.
 
-**Why it matters:** Previous studies devote to directly incorporating calibration objective into existing optimization target.
+**Why it matters:** However, existing unlearning methods are brittle: minor query modifications, such as multi-hop reasoning and entity aliasing, can recover supposedly forgotten information.
 
-**Link:** [https://arxiv.org/abs/2603.09117](https://arxiv.org/abs/2603.09117) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11266](https://arxiv.org/abs/2603.11266) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Causally Grounded Mechanistic Interpretability for LLMs with Faithful Natural-Language Explanations
+### 3. AI Psychometrics: Evaluating the Psychological Reasoning of Large Language Models with Psychometric Validities
 
-**Summary:** arXiv:2603.09988v1 Announce Type: cross Abstract: Mechanistic interpretability identifies internal circuits responsible for model behaviors, yet translating these findings into human-understandable explanations remains an open problem.
+**Summary:** arXiv:2603.11279v1 Announce Type: new Abstract: The immense number of parameters and deep neural networks make large language models (LLMs) rival the complexity of human brains, which also makes them opaque ``black box'' systems that are challenging 
 
-**Why it matters:** We present a pipeline that bridges circuit-level analysis and natural language explanations by (i) identifying causally important attention heads via activation patching, (ii) generating explanations 
+**Why it matters:** AI Psychometrics is an emerging field that aims to tackle these challenges by applying psychometric methodologies to evaluate and interpret the psychological traits and processes of artificial intelli
 
-**Link:** [https://arxiv.org/abs/2603.09988](https://arxiv.org/abs/2603.09988) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11279](https://arxiv.org/abs/2603.11279) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. FinRule-Bench: A Benchmark for Joint Reasoning over Financial Tables and Principles
+
+**Summary:** arXiv:2603.11339v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly applied to financial analysis, yet their ability to audit structured financial statements under explicit accounting principles remains poorly explored.
+
+**Why it matters:** Existing benchmarks primarily evaluate question answering, numerical reasoning, or anomaly detection on synthetically corrupted data, making it unclear whether models can reliably verify or localize r
+
+**Link:** [https://arxiv.org/abs/2603.11339](https://arxiv.org/abs/2603.11339) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+
+
+### 5. Verified Multi-Agent Orchestration: A Plan-Execute-Verify-Replan Framework for Complex Query Resolution
+
+**Summary:** arXiv:2603.11445v1 Announce Type: new Abstract: We present Verified Multi-Agent Orchestration (VMAO), a framework that coordinates specialized LLM-based agents through a verification-driven iterative loop.
+
+**Why it matters:** Given a complex query, our system decomposes it into a directed acyclic graph (DAG) of sub-questions, executes them through domain-specific agents in parallel, verifies result completeness via LLM-bas
+
+**Link:** [https://arxiv.org/abs/2603.11445](https://arxiv.org/abs/2603.11445) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation
-
-**Summary:** Transformer-based large language models (LLMs) rely on key-value (KV) caching to avoid redundant computation during autoregressive inference.
-
-**Why it matters:** While this mechanism greatly improves efficiency, the cache size grows linearly with the input sequence length, quickly becoming a bottleneck for long-context tasks.
-
-**Link:** [http://arxiv.org/abs/2603.10899v1](http://arxiv.org/abs/2603.10899v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Ranking Reasoning LLMs under Test-Time Scaling
-
-**Summary:** Test-time scaling evaluates reasoning LLMs by sampling multiple outputs per prompt, but ranking models in this regime remains underexplored.
-
-**Why it matters:** We formalize dense benchmark ranking under test-time scaling and introduce Scorio, a library that implements statistical ranking methods such as paired-comparison models, item response theory (IRT) mo
-
-**Link:** [http://arxiv.org/abs/2603.10960v1](http://arxiv.org/abs/2603.10960v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-13. Items are ranked by automated relevance scoring; verify before acting.*
