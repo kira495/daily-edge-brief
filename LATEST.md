@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-13
+# Daily Edge Brief — 2026-03-14
 
 ## TL;DR
 
-- arXiv:2603.11277v1 Announce Type: new Abstract: The rapid proliferation of large language model (LLM)-based agentic systems raises critical concerns regarding digital sovereignty, environmental sustainability, regulatory compliance, and ethical align [LLM] [Regulation]
-- arXiv:2603.11597v1 Announce Type: new Abstract: The performance of large language models (LLMs) for supporting pathology report writing in Japanese remains unexplored. [LLM] [DeFi] [Open Source]
-- arXiv:2603.11686v1 Announce Type: new Abstract: In the absence of sense-annotated data, word sense induction (WSI) is a compelling alternative to word sense disambiguation, particularly in low-resource or domain-specific settings. [LLM]
-- Constructing scientific multimodal document reasoning datasets for foundation model training involves an inherent trade-off among scale, faithfulness, and realism. [Reasoning] [DeFi] [Multimodal]
-- arXiv:2603.11093v1 Announce Type: new Abstract: The development of high-level autonomous driving (AD) is shifting from perception-centric limitations to a more fundamental bottleneck, namely, a deficit in robust and generalizable reasoning. [LLM] [Reasoning] [DeFi] [Multimodal]
-- Recent advances in trajectory-controllable video generation have achieved remarkable progress. [DeFi]
+- arXiv:2603.11118v1 Announce Type: new Abstract: The superposition of arrival processes is a fundamental yet analytically intractable operation in queueing networks when inputs are general non-renewal streams. 
+- arXiv:2603.11121v1 Announce Type: new Abstract: Building design optimization often depends on physics-based simulation tools such as EnergyPlus, which, although accurate, are computationally expensive and slow. [Security]
+- arXiv:2603.11142v1 Announce Type: new Abstract: The paper explores how video models trained for classification tasks represent nuanced, hidden semantic information that may not affect the final outcome, a key challenge for Trustworthy AI models. 
+- Pretraining produces a learned parameter vector that is typically treated as a starting point for further iterative adaptation. 
+- Despite interdisciplinary research leading to larger and longer-term impact, most work remains confined to single-domain academic silos. [LLM] [Reasoning]
+- The following article is adapted from The Block’s newsletter, The Daily, which comes out on weekday afternoons. [DeFi]
 
 ## AI Research
 
-### 1. COMPASS: The explainable agentic framework for Sovereignty, Sustainability, Compliance, and Ethics
+### 1. A Learning-Based Superposition Operator for Non-Renewal Arrival Processes in Queueing Networks
 
-**Summary:** arXiv:2603.11277v1 Announce Type: new Abstract: The rapid proliferation of large language model (LLM)-based agentic systems raises critical concerns regarding digital sovereignty, environmental sustainability, regulatory compliance, and ethical align
+**Summary:** arXiv:2603.11118v1 Announce Type: new Abstract: The superposition of arrival processes is a fundamental yet analytically intractable operation in queueing networks when inputs are general non-renewal streams.
 
-**Why it matters:** Whilst existing frameworks address individual dimensions in isolation, no unified architecture systematically integrates these imperatives into the decision-making processes of autonomous agents.
+**Why it matters:** Classical methods either reduce merged flows to renewal surrogates, rely on computationally prohibitive Markovian representations, or focus solely on mean-value performance measures.
 
-**Link:** [https://arxiv.org/abs/2603.11277](https://arxiv.org/abs/2603.11277) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11118](https://arxiv.org/abs/2603.11118) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Performance Evaluation of Open-Source Large Language Models for Assisting Pathology Report Writing in Japanese
-
-**Summary:** arXiv:2603.11597v1 Announce Type: new Abstract: The performance of large language models (LLMs) for supporting pathology report writing in Japanese remains unexplored.
-
-**Why it matters:** We evaluated seven open-source LLMs from three perspectives: (A) generation and information extraction of pathology diagnosis text following predefined formats, (B) correction of typographical errors 
-
-**Link:** [https://arxiv.org/abs/2603.11597](https://arxiv.org/abs/2603.11597) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Open Source`
+**Confidence:** MED
 
 
-### 3. In the LLM era, Word Sense Induction remains unsolved
+### 2. High-resolution weather-guided surrogate modeling for data-efficient cross-location building energy prediction
 
-**Summary:** arXiv:2603.11686v1 Announce Type: new Abstract: In the absence of sense-annotated data, word sense induction (WSI) is a compelling alternative to word sense disambiguation, particularly in low-resource or domain-specific settings.
+**Summary:** arXiv:2603.11121v1 Announce Type: new Abstract: Building design optimization often depends on physics-based simulation tools such as EnergyPlus, which, although accurate, are computationally expensive and slow.
 
-**Why it matters:** In this paper, we emphasize methodological problems in current WSI evaluation.
+**Why it matters:** Surrogate models provide a faster alternative, yet most are location-specific, and even weather-informed variants require simulations from many sites to generalize to unseen locations.
 
-**Link:** [https://arxiv.org/abs/2603.11686](https://arxiv.org/abs/2603.11686) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11121](https://arxiv.org/abs/2603.11121) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. SciMDR: Benchmarking and Advancing Scientific Multimodal Document Reasoning
-
-**Summary:** Constructing scientific multimodal document reasoning datasets for foundation model training involves an inherent trade-off among scale, faithfulness, and realism.
-
-**Why it matters:** To address this challenge, we introduce the synthesize-and-reground framework, a two-stage pipeline comprising: (1) Claim-Centric QA Synthesis, which generates faithful, isolated QA pairs and reasonin
-
-**Link:** [http://arxiv.org/abs/2603.12249v1](http://arxiv.org/abs/2603.12249v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 5. A Survey of Reasoning in Autonomous Driving Systems: Open Challenges and Emerging Paradigms
+### 3. Attention Gathers, MLPs Compose: A Causal Analysis of an Action-Outcome Circuit in VideoViT
 
-**Summary:** arXiv:2603.11093v1 Announce Type: new Abstract: The development of high-level autonomous driving (AD) is shifting from perception-centric limitations to a more fundamental bottleneck, namely, a deficit in robust and generalizable reasoning.
+**Summary:** arXiv:2603.11142v1 Announce Type: new Abstract: The paper explores how video models trained for classification tasks represent nuanced, hidden semantic information that may not affect the final outcome, a key challenge for Trustworthy AI models.
 
-**Why it matters:** Although current AD systems manage structured environments, they consistently falter in long-tail scenarios and complex social interactions that require human-like judgment.
+**Why it matters:** Through Explainable and Interpretable AI methods, specifically mechanistic interpretability techniques, the internal circuit responsible for representing the action's outcome is reverse-engineered in 
 
-**Link:** [https://arxiv.org/abs/2603.11093](https://arxiv.org/abs/2603.11093) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11142](https://arxiv.org/abs/2603.11142) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
+**Confidence:** MED
+
+
+### 4. Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights
+
+**Summary:** Pretraining produces a learned parameter vector that is typically treated as a starting point for further iterative adaptation.
+
+**Why it matters:** In this work, we instead view the outcome of pretraining as a distribution over parameter vectors, whose support already contains task-specific experts.
+
+**Link:** [http://arxiv.org/abs/2603.12228v1](http://arxiv.org/abs/2603.12228v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Sparking Scientific Creativity via LLM-Driven Interdisciplinary Inspiration
+
+**Summary:** Despite interdisciplinary research leading to larger and longer-term impact, most work remains confined to single-domain academic silos.
+
+**Why it matters:** Recent AI-based approaches to scientific discovery show promise for interdisciplinary research, but many prioritize rapidly designing experiments and solutions, bypassing the exploratory, collaborativ
+
+**Link:** [http://arxiv.org/abs/2603.12226v1](http://arxiv.org/abs/2603.12226v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
+### 1. The Daily: Crypto whale loses almost $50M in DeFi swap, BlackRock’s staked Ethereum ETF sees ‘very solid’ debut, and more
 
-**Summary:** Recent advances in trajectory-controllable video generation have achieved remarkable progress.
+**Summary:** The following article is adapted from The Block’s newsletter, The Daily, which comes out on weekday afternoons.
 
-**Why it matters:** Previous methods mainly use adapter-based architectures for precise motion control along predefined trajectories.
+**Why it matters:** New development in the daily.
 
-**Link:** [http://arxiv.org/abs/2603.12146v1](http://arxiv.org/abs/2603.12146v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/393565/the-daily-crypto-whale-loses-almost-50m-in-defi-swap-blackrocks-staked-ethereum-etf-sees-very-solid-debut-and-more?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393565/the-daily-crypto-whale-loses-almost-50m-in-defi-swap-blackrocks-staked-ethereum-etf-sees-very-solid-debut-and-more?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. WORKSWORLD: A Domain for Integrated Numeric Planning and Scheduling of Distributed Pipelined Workflows
+### 2. BlackRock’s staked Ethereum ETF records over $15.5 million volume on first day
 
-**Summary:** This work pursues automated planning and scheduling of distributed data pipelines, or workflows.
+**Summary:** Bloomberg Analyst James Seyffart noted that ETHB had a 'very solid' first day, where it launched with over $100 million in assets.
 
-**Why it matters:** We develop a general workflow and resource graph representation that includes both data processing and sharing components with corresponding network interfaces for scheduling.
+**Why it matters:** New development in blackrock’s staked ethereum etf records over $15.5 million volume on first day.
 
-**Link:** [http://arxiv.org/abs/2603.12214v1](http://arxiv.org/abs/2603.12214v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 3. STAMP: Selective Task-Aware Mechanism for Text Privacy
-
-**Summary:** We present STAMP (Selective Task-Aware Mechanism for Text Privacy), a new framework for task-aware text privatization that achieves an improved privacy-utility trade-off.
-
-**Why it matters:** STAMP selectively allocates privacy budgets across tokens by jointly considering (i) each token's importance to the downstream task (as measured via a task- or query-specific representation), and (ii)
-
-**Link:** [http://arxiv.org/abs/2603.12237v1](http://arxiv.org/abs/2603.12237v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/393497/blackrock-staked-ethereum-etf-first-day?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393497/blackrock-staked-ethereum-etf-first-day?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Systematic Security Analysis of the Iridium Satellite Radio Link
+### 3. Iran war oil shock more likely to affect Bitcoin miners through BTC price than energy costs, analysts say
 
-**Summary:** The Iridium Low Earth Orbit (LEO) satellite constellation remains a unique provider of global communications for critical industries, governments, and private users, serving over 2.5 million active subscribers despite recent market competition.
+**Summary:** Hashrate Index found that about 90% of global Bitcoin hashrate operates in electricity markets largely insulated from oil prices.
 
-**Why it matters:** In contrast to terrestrial wireless standards such as 3GPP, Iridium protocol specifications are proprietary and have not undergone rigorous, public, and systematic security evaluation.
+**Why it matters:** New development in iran war oil shock more likely to affect bitcoin miners through btc price than energy costs, analysts say.
 
-**Link:** [http://arxiv.org/abs/2603.12062v1](http://arxiv.org/abs/2603.12062v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/393531/iran-war-oil-shock-more-likely-to-affect-bitcoin-miners-through-btc-price-than-energy-costs-analysts-say?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393531/iran-war-oil-shock-more-likely-to-affect-bitcoin-miners-through-btc-price-than-energy-costs-analysts-say?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Lido cleans up Earn offering, rolls outs first stablecoin vault with USDT and USDC
+### 4. Miss this warning and you too could lose 99.9% in one swap while Ethereum bots walk away with the rest
 
-**Summary:** Lido is consolidating its Earn offering into EarnETH and EarnUSD, the latter of which represents its first stablecoin vault.
+**Summary:** A crypto trader lost over $50 million in Aave-wrapped USDT on March 12 after sending a single large order through the DeFi lending protocol's swap interface and clearing a slippage warning on a mobile device.
 
-**Why it matters:** New development in lido cleans up earn offering, rolls outs first stablecoin vault with usdt and usdc.
+**Why it matters:** Data from Etherscan shows the wallet swapped $50.43 million aEthUSDT for 327.24 aEthAAVE through CoW Protocol in Ethereum block 24,643,151.
 
-**Link:** [https://www.theblock.co/post/393323/lido-stablecoin-vault?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393323/lido-stablecoin-vault?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/miss-this-warning-and-you-too-could-lose-99-9-in-one-swap-while-ethereum-bots-walk-away-with-the-rest/](https://cryptoslate.com/miss-this-warning-and-you-too-could-lose-99-9-in-one-swap-while-ethereum-bots-walk-away-with-the-rest/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Ethereum Foundation publishes mandate outlining its role as ‘one of many stewards’ of the network
+
+**Summary:** The Ethereum Foundation mandate codifies Ethereum’s core “CROPS” principles: censorship resistance, open source, privacy and security.
+
+**Why it matters:** New development in ethereum foundation publishes mandate outlining its role as ‘one of many stewards’ of the network.
+
+**Link:** [https://www.theblock.co/post/393563/ethereum-foundation-mandate-role-one-of-many-stewards-network?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393563/ethereum-foundation-mandate-role-one-of-many-stewards-network?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Open Source` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Semi-Synthetic Parallel Data for Translation Quality Estimation: A Case Study of Dataset Building for an Under-Resourced Language Pair
+### 1. Privacy in ERP Systems: Behavioral Models of Developers and Consultants
 
-**Summary:** arXiv:2603.11743v1 Announce Type: new Abstract: Quality estimation (QE) plays a crucial role in machine translation (MT) workflows, as it serves to evaluate generated outputs that have no reference translations and to determine whether human post-edi
+**Summary:** Applications like Enterprise Resource Planning (ERP) systems have become an indispensable part of the corporate digital infrastructure.
 
-**Why it matters:** Yet, developing highly accurate, adaptable and reliable QE systems for under-resourced language pairs remains largely unsolved, due mainly to limited parallel corpora and to diverse language-dependent
+**Why it matters:** These systems store sensitive data about customers, suppliers, and employees, and thus companies have to process these data in accordance with applicable regulations like the GDPR (the EU General Data
 
-**Link:** [https://arxiv.org/abs/2603.11743](https://arxiv.org/abs/2603.11743) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.12195v1](http://arxiv.org/abs/2603.12195v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 2. EmbTracker: Traceable Black-box Watermarking for Federated Language Models
+
+**Summary:** Federated Language Model (FedLM) allows a collaborative learning without sharing raw data, yet it introduces a critical vulnerability, as every untrustworthy client may leak the received functional model instance.
+
+**Why it matters:** Current watermarking schemes for FedLM often require white-box access and client-side cooperation, providing only group-level proof of ownership rather than individual traceability.
+
+**Link:** [http://arxiv.org/abs/2603.12089v1](http://arxiv.org/abs/2603.12089v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Rates`
+
+
+### 3. Oracle Earnings, Oracle’s Cloud Growth, Oracle’s Software Defense
+
+**Summary:** Oracle crushed earnings in a way that not only speaks to the secular AI wave they are riding but also to Oracle's strong position
+
+**Why it matters:** New development in oracle earnings, oracle’s cloud growth, oracle’s software defense.
+
+**Link:** [https://stratechery.com/2026/oracle-earnings-oracles-cloud-growth-oracles-software-defense/](https://stratechery.com/2026/oracle-earnings-oracles-cloud-growth-oracles-software-defense/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. The Elusive Cost Savings of the Prefabricated Home
+
+**Summary:** It&#8217;s long been believed the constantly rising costs of new home construction, and lackluster improvements in construction productivity more generally, are fundamentally a problem of production methods.
+
+**Why it matters:** New development in the elusive cost savings of the prefabricated home.
+
+**Link:** [https://www.construction-physics.com/p/the-elusive-cost-savings-of-the-prefabricated](https://www.construction-physics.com/p/the-elusive-cost-savings-of-the-prefabricated) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 2. On the Possible Detectability of Image-in-Image Steganography
+### 5. Just Use XML: Revisiting Joint Translation and Label Projection
 
-**Summary:** This paper investigates the detectability of popular imagein-image steganography schemes [1, 2, 3, 4, 5].
+**Summary:** Label projection is an effective technique for cross-lingual transfer, extending span-annotated datasets from a high-resource language to low-resource ones.
 
-**Why it matters:** In this paradigm, the payload is usually an image of the same size as the Cover image, leading to very high embedding rates.
+**Why it matters:** Most approaches perform label projection as a separate step after machine translation, and prior work that combines the two reports degraded translation quality.
 
-**Link:** [http://arxiv.org/abs/2603.11876v1](http://arxiv.org/abs/2603.11876v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Automatic Attack Script Generation: a MDA Approach
-
-**Summary:** It is widely recognized that practical exercises are crucial for teaching cybersecurity in higher education.
-
-**Why it matters:** However, their setup is not only expensive, time-consuming, and prone to numerous errors, but also requires technical and programming skills to create attack contexts and scripts.
-
-**Link:** [http://arxiv.org/abs/2603.11861v1](http://arxiv.org/abs/2603.11861v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 4. Portfolio of Solving Strategies in CEGAR-based Object Packing and Scheduling for Sequential 3D Printing
-
-**Summary:** Computing power that used to be available only in supercomputers decades ago especially their parallelism is currently available in standard personal computer CPUs even in CPUs for mobile telephones.
-
-**Why it matters:** We show how to effectively utilize the computing power of modern multi-core personal computer CPU to solve the complex combinatorial problem of object arrangement and scheduling for sequential 3D prin
-
-**Link:** [http://arxiv.org/abs/2603.12224v1](http://arxiv.org/abs/2603.12224v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Adversarial Reinforcement Learning for Detecting False Data Injection Attacks in Vehicular Routing
-
-**Summary:** arXiv:2603.11433v1 Announce Type: new Abstract: In modern transportation networks, adversaries can manipulate routing algorithms using false data injection attacks, such as simulating heavy traffic with multiple devices running crowdsourced navigatio
-
-**Why it matters:** To address these threats, we formulate a strategically zero-sum game between an attacker, who injects such perturbations, and a defender, who detects anomalies bas
-
-**Link:** [https://arxiv.org/abs/2603.11433](https://arxiv.org/abs/2603.11433) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.12021v1](http://arxiv.org/abs/2603.12021v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Reversible Lifelong Model Editing via Semantic Routing-Based LoRA
+### 1. IsoCompute Playbook: Optimally Scaling Sampling Compute for LLM RL
 
-**Summary:** arXiv:2603.11239v1 Announce Type: new Abstract: The dynamic evolution of real-world necessitates model editing within Large Language Models.
+**Summary:** While scaling laws guide compute allocation for LLM pre-training, analogous prescriptions for reinforcement learning (RL) post-training of large language models (LLMs) remain poorly understood.
 
-**Why it matters:** While existing methods explore modular isolation or parameter-efficient strategies, they still suffer from semantic drift or knowledge forgetting due to continual updating.
+**Why it matters:** We study the compute-optimal allocation of sampling compute for on-policy RL methods in LLMs, framing scaling as a compute-constrained optimization over three resources: parallel rollouts per problem,
 
-**Link:** [https://arxiv.org/abs/2603.11239](https://arxiv.org/abs/2603.11239) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.12151v1](http://arxiv.org/abs/2603.12151v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 2. The Unlearning Mirage: A Dynamic Framework for Evaluating LLM Unlearning
+### 2. EndoCoT: Scaling Endogenous Chain-of-Thought Reasoning in Diffusion Models
 
-**Summary:** arXiv:2603.11266v1 Announce Type: new Abstract: Unlearning in Large Language Models (LLMs) aims to enhance safety, mitigate biases, and comply with legal mandates, such as the right to be forgotten.
+**Summary:** Recently, Multimodal Large Language Models (MLLMs) have been widely integrated into diffusion frameworks primarily as text encoders to tackle complex tasks such as spatial reasoning.
 
-**Why it matters:** However, existing unlearning methods are brittle: minor query modifications, such as multi-hop reasoning and entity aliasing, can recover supposedly forgotten information.
+**Why it matters:** However, this paradigm suffers from two critical limitations: (i) MLLMs text encoder exhibits insufficient reasoning depth.
 
-**Link:** [https://arxiv.org/abs/2603.11266](https://arxiv.org/abs/2603.11266) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.12252v1](http://arxiv.org/abs/2603.12252v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Multimodal`
+
+
+### 3. QAQ: Bidirectional Semantic Coherence for Selecting High-Quality Synthetic Code Instructions
+
+**Summary:** Synthetic data has become essential for training code generation models, yet it introduces significant noise and hallucinations that are difficult to detect with current metrics.
+
+**Why it matters:** Existing data selection methods like Instruction-Following Difficulty (IFD) typically assess how hard a model generates an answer given a query ($A|Q$).
+
+**Link:** [http://arxiv.org/abs/2603.12165v1](http://arxiv.org/abs/2603.12165v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. TopoBench: Benchmarking LLMs on Hard Topological Reasoning
+
+**Summary:** Solving topological grid puzzles requires reasoning over global spatial invariants such as connectivity, loop closure, and region symmetry and remains challenging for even the most powerful large language models (LLMs).
+
+**Why it matters:** To study these abilities under controlled settings, we introduce TopoBench, a benchmark of six puzzle families across three difficulty levels.
+
+**Link:** [http://arxiv.org/abs/2603.12133v1](http://arxiv.org/abs/2603.12133v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. AI Psychometrics: Evaluating the Psychological Reasoning of Large Language Models with Psychometric Validities
+### 5. Task-Conditioned Routing Signatures in Sparse Mixture-of-Experts Transformers
 
-**Summary:** arXiv:2603.11279v1 Announce Type: new Abstract: The immense number of parameters and deep neural networks make large language models (LLMs) rival the complexity of human brains, which also makes them opaque ``black box'' systems that are challenging 
+**Summary:** arXiv:2603.11114v1 Announce Type: new Abstract: Sparse Mixture-of-Experts (MoE) architectures enable efficient scaling of large language models through conditional computation, yet the routing mechanisms responsible for expert selection remain poorly
 
-**Why it matters:** AI Psychometrics is an emerging field that aims to tackle these challenges by applying psychometric methodologies to evaluate and interpret the psychological traits and processes of artificial intelli
+**Why it matters:** In this work, we introduce routing signatures, a vector representation summarizing expert activation patterns across layers for a given prompt, and use them to study whether MoE routing exhibits task-
 
-**Link:** [https://arxiv.org/abs/2603.11279](https://arxiv.org/abs/2603.11279) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.11114](https://arxiv.org/abs/2603.11114) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. FinRule-Bench: A Benchmark for Joint Reasoning over Financial Tables and Principles
-
-**Summary:** arXiv:2603.11339v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly applied to financial analysis, yet their ability to audit structured financial statements under explicit accounting principles remains poorly explored.
-
-**Why it matters:** Existing benchmarks primarily evaluate question answering, numerical reasoning, or anomaly detection on synthetically corrupted data, making it unclear whether models can reliably verify or localize r
-
-**Link:** [https://arxiv.org/abs/2603.11339](https://arxiv.org/abs/2603.11339) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 5. Verified Multi-Agent Orchestration: A Plan-Execute-Verify-Replan Framework for Complex Query Resolution
-
-**Summary:** arXiv:2603.11445v1 Announce Type: new Abstract: We present Verified Multi-Agent Orchestration (VMAO), a framework that coordinates specialized LLM-based agents through a verification-driven iterative loop.
-
-**Why it matters:** Given a complex query, our system decomposes it into a directed acyclic graph (DAG) of sub-questions, executes them through domain-specific agents in parallel, verifies result completeness via LLM-bas
-
-**Link:** [https://arxiv.org/abs/2603.11445](https://arxiv.org/abs/2603.11445) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-13. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-14. Items are ranked by automated relevance scoring; verify before acting.*
