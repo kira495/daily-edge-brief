@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-15
+# Daily Edge Brief — 2026-03-16
 
 ## TL;DR
 
-- Multimodal agents offer a promising path to automating complex document-intensive workflows. [Reasoning] [Multimodal]
-- Acceleration methods for diffusion models (e.g., token merging or downsampling) typically optimize synthesis quality under reduced compute, yet often ignore discriminative capacity. 
-- Vision Transformers require significant computational resources and memory bandwidth, severely limiting their deployment on edge devices. 
-- Long-context agentic workflows have emerged as a defining use case for large language models, making attention efficiency critical for both inference speed and serving cost. [LLM] [DeFi]
-- Large language models struggle to catch errors in their own outputs when the review happens in the same session that produced them. [LLM]
-- The deal is the EF's second known OTC sale to a corporate buyer, following a 10,000 ETH sale to SharpLink Gaming in July 2025. [Regulation]
+- arXiv:2603.13131v1 Announce Type: new Abstract: Open-world embodied agents must solve long-horizon tasks where the main bottleneck is not single-step planning quality but how interaction experience is organized and evolved. [Robotics]
+- arXiv:2603.13134v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) has emerged as an effective method for training reasoning models. [Reasoning]
+- arXiv:2603.13173v1 Announce Type: new Abstract: Large Language Models (LLMs) increasingly serve as autonomous reasoning agents in decision support, scientific problem-solving, and multi-agent coordination systems. [LLM] [Reasoning]
+- arXiv:2603.12522v1 Announce Type: new Abstract: As large language models (LLMs) are deployed widely, detecting and understanding bias in their outputs is critical. [LLM]
+- arXiv:2603.12677v1 Announce Type: new Abstract: Knowledge editing (KE) aims to precisely rectify specific knowledge in Large Language Models (LLMs) without disrupting general capabilities. [LLM]
+- Apps such as Firechat and Bridgefy have been used during recent protests in Hong Kong and Iran, as they allow communication over ad-hoc wireless networks even when internet access is restricted. [Regulation]
 
 ## AI Research
 
-### 1. Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections
+### 1. Steve-Evolving: Open-World Embodied Self-Evolution via Fine-Grained Diagnosis and Dual-Track Knowledge Distillation
 
-**Summary:** Multimodal agents offer a promising path to automating complex document-intensive workflows.
+**Summary:** arXiv:2603.13131v1 Announce Type: new Abstract: Open-world embodied agents must solve long-horizon tasks where the main bottleneck is not single-step planning quality but how interaction experience is organized and evolved.
 
-**Why it matters:** Yet, a critical question remains: do these agents demonstrate genuine strategic reasoning, or merely stochastic trial-and-error search?
+**Why it matters:** To this end, we present Steve-Evolving, a non-parametric self-evolving framework that tightly couples fine-grained execution diagnosis with dual-track knowledge distillation in a closed loop.
 
-**Link:** [http://arxiv.org/abs/2603.12180v1](http://arxiv.org/abs/2603.12180v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.13131](https://arxiv.org/abs/2603.13131) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 2. BiGain: Unified Token Compression for Joint Generation and Classification
-
-**Summary:** Acceleration methods for diffusion models (e.g., token merging or downsampling) typically optimize synthesis quality under reduced compute, yet often ignore discriminative capacity.
-
-**Why it matters:** We revisit token compression with a joint objective and present BiGain, a training-free, plug-and-play framework that preserves generation quality while improving classification in accelerated diffusi
-
-**Link:** [http://arxiv.org/abs/2603.12240v1](http://arxiv.org/abs/2603.12240v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 3. HiAP: A Multi-Granular Stochastic Auto-Pruning Framework for Vision Transformers
+### 2. When Right Meets Wrong: Bilateral Context Conditioning with Reward-Confidence Correction for GRPO
 
-**Summary:** Vision Transformers require significant computational resources and memory bandwidth, severely limiting their deployment on edge devices.
+**Summary:** arXiv:2603.13134v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) has emerged as an effective method for training reasoning models.
 
-**Why it matters:** While recent structured pruning methods successfully reduce theoretical FLOPs, they typically operate at a single structural granularity and rely on complex, multi-stage pipelines with post-hoc thresh
+**Why it matters:** While it computes advantages based on group mean, GRPO treats each output as an independent sample during the optimization and overlooks a vital structural signal: the natural contrast between correct
 
-**Link:** [http://arxiv.org/abs/2603.12222v1](http://arxiv.org/abs/2603.12222v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.13134](https://arxiv.org/abs/2603.13134) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse
-
-**Summary:** Long-context agentic workflows have emerged as a defining use case for large language models, making attention efficiency critical for both inference speed and serving cost.
-
-**Why it matters:** Sparse attention addresses this challenge effectively, and DeepSeek Sparse Attention (DSA) is a representative production-grade solution: a lightweight lightning indexer selects the top-k most relevan
-
-**Link:** [http://arxiv.org/abs/2603.12201v1](http://arxiv.org/abs/2603.12201v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions
+### 3. Semantic Invariance in Agentic AI
 
-**Summary:** Large language models struggle to catch errors in their own outputs when the review happens in the same session that produced them.
+**Summary:** arXiv:2603.13173v1 Announce Type: new Abstract: Large Language Models (LLMs) increasingly serve as autonomous reasoning agents in decision support, scientific problem-solving, and multi-agent coordination systems.
 
-**Why it matters:** This paper introduces Cross-Context Review (CCR), a straightforward method where the review is conducted in a fresh session with no access to the production conversation history.
+**Why it matters:** However, deploying LLM agents in consequential applications requires assurance that their reasoning remains stable under semantically equivalent input variations, a property we term semantic invarianc
 
-**Link:** [http://arxiv.org/abs/2603.12123v1](http://arxiv.org/abs/2603.12123v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.13173](https://arxiv.org/abs/2603.13173) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. LLM BiasScope: A Real-Time Bias Analysis Platform for Comparative LLM Evaluation
+
+**Summary:** arXiv:2603.12522v1 Announce Type: new Abstract: As large language models (LLMs) are deployed widely, detecting and understanding bias in their outputs is critical.
+
+**Why it matters:** We present LLM BiasScope, a web application for side-by-side comparison of LLM outputs with real-time bias analysis.
+
+**Link:** [https://arxiv.org/abs/2603.12522](https://arxiv.org/abs/2603.12522) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. MetaKE: Meta-learning Aligned Knowledge Editing via Bi-level Optimization
+
+**Summary:** arXiv:2603.12677v1 Announce Type: new Abstract: Knowledge editing (KE) aims to precisely rectify specific knowledge in Large Language Models (LLMs) without disrupting general capabilities.
+
+**Why it matters:** State-of-the-art methods suffer from an open-loop control mismatch.
+
+**Link:** [https://arxiv.org/abs/2603.12677](https://arxiv.org/abs/2603.12677) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Ethereum Foundation sells 5,000 ETH to Tom Lee’s BitMine in $10 million OTC deal
+### 1. FoSAM: Forward Secret Messaging in Ad-Hoc Networks
 
-**Summary:** The deal is the EF's second known OTC sale to a corporate buyer, following a 10,000 ETH sale to SharpLink Gaming in July 2025.
+**Summary:** Apps such as Firechat and Bridgefy have been used during recent protests in Hong Kong and Iran, as they allow communication over ad-hoc wireless networks even when internet access is restricted.
 
-**Why it matters:** New development in ethereum foundation sells 5,000 eth to tom lee’s bitmine in $10 million otc deal.
+**Why it matters:** However, these apps do not provide sufficient protection as they do not achieve forward secrecy in unreliable networks.
 
-**Link:** [https://www.theblock.co/post/393614/ethereum-foundation-sells-5000-eth-to-tom-lees-bitmine-in-10-million-otc-deal?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393614/ethereum-foundation-sells-5000-eth-to-tom-lees-bitmine-in-10-million-otc-deal?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.12871v1](http://arxiv.org/abs/2603.12871v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 2. Singapore-based MetaComp raises $35 million in funding backed by Alibaba
+### 2. Coinbase’s $70B Bitcoin move made it look like investors were selling — but no one actually did
 
-**Summary:** The Singapore-based company provides services that bridge traditional fiat payment rails and stablecoin settlement infrastructure.
+**Summary:** Some of Bitcoin’s most trusted bottom signals rest on the simple assumption that when old coins move, something meaningful has changed.
 
-**Why it matters:** New development in singapore-based metacomp raises $35 million in funding backed by alibaba.
+**Why it matters:** Traders and analysts often interpret that as renewed selling, fresh distribution, or signs that the market hasn't bottomed.
 
-**Link:** [https://www.theblock.co/post/393509/metacomp-raises-35-million-alibaba?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393509/metacomp-raises-35-million-alibaba?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Tether’s stablecoin supremacy under threat as USDC closes the gap after market cap explosion
-
-**Summary:** A quiet shift is underway in the stablecoin hierarchy.
-
-**Why it matters:** While Tether’s USDT still dominates the digital dollar market, the gap between the two largest issuers is narrowing as USDC steadily expands its footprint and Tether’s growth shows signs of softening.
-
-**Link:** [https://cryptoslate.com/the-digital-dollar-power-balance-cracks-as-circles-growth-spurt-closes-in-on-tethers-dominance/](https://cryptoslate.com/the-digital-dollar-power-balance-cracks-as-circles-growth-spurt-closes-in-on-tethers-dominance/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/bitcoin-hodl-waves-broken-after-coinbase-68b-wallet-reshuffle/](https://cryptoslate.com/bitcoin-hodl-waves-broken-after-coinbase-68b-wallet-reshuffle/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. BlackRock’s new product just made Ethereum income impossible to ignore
+### 3. The CFTC is cracking down on the growing insider problem in prediction markets
 
-**Summary:** BlackRock's new staked Ethereum ETF (ETHB) is easy to misunderstand.
+**Summary:** On Mar.
 
-**Why it matters:** This is not the first time ETH staking has finally reached exchange-traded products, as Grayscale has already crossed that bridge.
+**Why it matters:** 12, the Commodity Futures Trading Commission (CFTC) issued a staff advisory telling exchanges to tighten surveillance on event contracts.
 
-**Link:** [https://cryptoslate.com/blackrock-may-have-just-made-ethereum-income-impossible-to-ignore/](https://cryptoslate.com/blackrock-may-have-just-made-ethereum-income-impossible-to-ignore/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/the-cftc-to-crack-down-on-the-growing-insider-problem-in-prediction-markets/](https://cryptoslate.com/the-cftc-to-crack-down-on-the-growing-insider-problem-in-prediction-markets/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 5. The Fed is readying to punish banks for holding Bitcoin as US crypto tensions boil over
+### 4. Aave and CoW Swap publish dueling post-mortems after $50 million DeFi swap disaster
 
-**Summary:** The next big Bitcoin policy fight may have nothing to do with ETFs or government legislation, but with a dry Federal Reserve capital proposal that most investors will never read.
+**Summary:** CoW Swap's post-mortem reveals that the transaction, initially submitted via a private RPC, apparently leaked to the public mempool.
 
-**Why it matters:** The landscape is simple: will big banks continue to treat Bitcoin as a balance sheet hazard, or will US capital rules begin to leave room [&#8230;] The post The Fed is readying to puni
+**Why it matters:** New development in aave and cow swap publish dueling post-mortems after $50 million defi swap disaster.
 
-**Link:** [https://cryptoslate.com/fed-capital-rules-ready-to-punish-banks-for-holding-bitcoin-as-us-crypto-tensions-boil-over/](https://cryptoslate.com/fed-capital-rules-ready-to-punish-banks-for-holding-bitcoin-as-us-crypto-tensions-boil-over/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/393621/aave-and-cow-swap-publish-dueling-post-mortems-after-50-million-defi-swap-disaster?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393621/aave-and-cow-swap-publish-dueling-post-mortems-after-50-million-defi-swap-disaster?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. IRS crypto reporting rules set stage for confusing tax season: Here’s what you need to know
+
+**Summary:** Traders involved in DeFi and have transactions and transfers between multiple wallets and exchanges will face more challenges.
+
+**Why it matters:** New development in irs crypto reporting rules set stage for confusing tax season.
+
+**Link:** [https://www.theblock.co/post/393574/irs-crypto-reporting-rules-set-stage-for-confusing-tax-season-heres-what-you-need-to-know?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393574/irs-crypto-reporting-rules-set-stage-for-confusing-tax-season-heres-what-you-need-to-know?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Quoting Craig Mod
+### 1. Competition-Aware CPC Forecasting with Near-Market Coverage
 
-**Summary:** Simply put: It’s a big mess, and no off-the-shelf accounting software does what I need.
+**Summary:** Cost-per-click (CPC) in paid search is a volatile auction outcome generated by a competitive landscape that is only partially observable from any single advertiser's history.
 
-**Why it matters:** So after years of pain, I finally sat down last week and started to build my own.
+**Why it matters:** Using Google Ads auction logs from a concentrated car-rental market (2021--2023), we forecast weekly CPC for 1,811 keyword series and approximate latent competition through complementary signals deriv
 
-**Link:** [https://simonwillison.net/2026/Mar/13/craig-mod/#atom-everything](https://simonwillison.net/2026/Mar/13/craig-mod/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2603.13059v1](http://arxiv.org/abs/2603.13059v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. 2026.11: Winners, Losers, and the Unknown
-
-**Summary:** The best Stratechery content from the week of March 9, 2026, including integration and AI, the Team Test and a basketball disgrace, and the US, China and Iran.
-
-**Why it matters:** New development in 2026.11.
-
-**Link:** [https://stratechery.com/2026/winners-losers-and-the-unknown/](https://stratechery.com/2026/winners-losers-and-the-unknown/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Microstructure`
 
 
-### 3. MALUS - Clean Room as a Service
+### 2. Convergence Rate of a Functional Learning Method for Contextual Stochastic Optimization
 
-**Summary:** MALUS - Clean Room as a Service Brutal satire on the whole vibe-porting license washing thing (previously): Finally, liberation from open source license obligations.
+**Summary:** We consider a stochastic optimization problem involving two random variables: a context variable $X$ and a dependent variable $Y$.
 
-**Why it matters:** Our proprietary AI robots independently recreate any open source project from scratch.
+**Why it matters:** The objective is to minimize the expected value of a nonlinear loss functional applied to the conditional expectation ${E}[f(X, Y,β) X]$, where $f$ is a nonlinear function and $β$ represents the decis
 
-**Link:** [https://simonwillison.net/2026/Mar/12/malus/#atom-everything](https://simonwillison.net/2026/Mar/12/malus/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Open Source` `Robotics`
-
-
-### 4. Reading List 03/14/26
-
-**Summary:** Closure of the Strait of Hormuz, banning build-to-rent homes in the US, Honda&#8217;s EV losses, Travis Kalanick&#8217;s new company, Corpus Christi&#8217;s water crisis, and more.
-
-**Why it matters:** New development in reading list 03/14/26.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-031426](https://www.construction-physics.com/p/reading-list-031426) | Source: Construction Physics
+**Link:** [http://arxiv.org/abs/2603.13048v1](http://arxiv.org/abs/2603.13048v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Custodia’s five-year fight for a Fed master account effectively ends in 7-3 appeals court loss
+### 3. ODRL Policy Comparison Through Normalisation
 
-**Summary:** The decision arrives days after the Kansas City Fed granted Kraken the first-ever crypto master account, a landmark for the crypto industry.
+**Summary:** arXiv:2603.12926v1 Announce Type: new Abstract: The ODRL language has become the standard for representing policies and regulations for digital rights.
 
-**Why it matters:** New development in custodia’s five-year fight for a fed master account effectively ends in 7-3 appeals court loss.
+**Why it matters:** However its complexity is a barrier to its usage, which has caused many related theoretical and practical works to focus on different, and not interoperable, fragments of ODRL.
 
-**Link:** [https://www.theblock.co/post/393617/custodias-five-year-fight-for-a-fed-master-account-effectively-ends-in-7-3-appeals-court-loss?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393617/custodias-five-year-fight-for-a-fed-master-account-effectively-ends-in-7-3-appeals-court-loss?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2603.12926](https://arxiv.org/abs/2603.12926) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM
+
+**Summary:** Digital Compute-in-Memory (DCiM) accelerates neural networks by reducing data movement.
+
+**Why it matters:** Approximate DCiM can further improve power-performance-area (PPA), but demands accuracy-constrained co-optimization across coupled architecture and transistor-level choices.
+
+**Link:** [http://arxiv.org/abs/2603.13042v1](http://arxiv.org/abs/2603.13042v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Federated Few-Shot Learning on Neuromorphic Hardware: An Empirical Study Across Physical Edge Nodes
+
+**Summary:** Federated learning on neuromorphic hardware remains unexplored because on-chip spike-timing-dependent plasticity (STDP) produces binary weight updates rather than the floating-point gradients assumed by standard algorithms.
+
+**Why it matters:** We build a two-node federated system with BrainChip Akida AKD1000 processors and run approximately 1,580 experimental trials across seven analysis phases.
+
+**Link:** [http://arxiv.org/abs/2603.13037v1](http://arxiv.org/abs/2603.13037v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. XSkill: Continual Learning from Experience and Skills in Multimodal Agents
+### 1. DS$^2$-Instruct: Domain-Specific Data Synthesis for Large Language Models Instruction Tuning
 
-**Summary:** Multimodal agents can now tackle complex reasoning tasks with diverse tools, yet they still suffer from inefficient tool use and inflexible orchestration in open-ended settings.
+**Summary:** Adapting Large Language Models (LLMs) to specialized domains requires high-quality instruction tuning datasets, which are expensive to create through human annotation.
 
-**Why it matters:** A central challenge is enabling such agents to continually improve without parameter updates by learning from past trajectories.
+**Why it matters:** Existing data synthesis methods focus on general-purpose tasks and fail to capture domain-specific terminology and reasoning patterns.
 
-**Link:** [http://arxiv.org/abs/2603.12056v1](http://arxiv.org/abs/2603.12056v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.12932v1](http://arxiv.org/abs/2603.12932v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Understanding LLM Behavior When Encountering User-Supplied Harmful Content in Harmless Tasks
+### 2. ToolTree: Efficient LLM Agent Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning
 
-**Summary:** Large Language Models (LLMs) are increasingly trained to align with human values, primarily focusing on task level, i.e., refusing to execute directly harmful tasks.
+**Summary:** arXiv:2603.12740v1 Announce Type: new Abstract: Large Language Model (LLM) agents are increasingly applied to complex, multi-step tasks that require interaction with diverse external tools across various domains.
 
-**Why it matters:** However, a subtle yet crucial content-level ethical question is often overlooked: when performing a seemingly benign task, will LLMs -- like morally conscious human beings -- refuse to proceed when en
+**Why it matters:** However, current LLM agent tool planning methods typically rely on greedy, reactive tool selection strategies that lack foresight and fail to account for inter-tool dependencies.
 
-**Link:** [http://arxiv.org/abs/2603.11914v1](http://arxiv.org/abs/2603.11914v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.12740](https://arxiv.org/abs/2603.12740) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Examining Reasoning LLMs-as-Judges in Non-Verifiable LLM Post-Training
+### 3. Task-Specific Knowledge Distillation via Intermediate Probes
 
-**Summary:** Reasoning LLMs-as-Judges, which can benefit from inference-time scaling, provide a promising path for extending the success of reasoning models to non-verifiable domains where the output correctness/quality cannot be directly checked.
+**Summary:** arXiv:2603.12270v1 Announce Type: cross Abstract: Knowledge distillation from large language models (LLMs) assumes that the teacher's output distribution is a high-quality training signal.
 
-**Why it matters:** However, while reasoning judges have shown better performance on static evaluation benchmarks, their effectiveness in actual policy training has not been systematically examined.
+**Why it matters:** On reasoning tasks, this assumption is frequently violated.
 
-**Link:** [http://arxiv.org/abs/2603.12246v1](http://arxiv.org/abs/2603.12246v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.12270](https://arxiv.org/abs/2603.12270) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 4. Incremental Neural Network Verification via Learned Conflicts
-
-**Summary:** Neural network verification is often used as a core component within larger analysis procedures, which generate sequences of closely related verification queries over the same network.
-
-**Why it matters:** In existing neural network verifiers, each query is typically solved independently, and information learned during previous runs is discarded, leading to repeated exploration of the same infeasible re
-
-**Link:** [http://arxiv.org/abs/2603.12232v1](http://arxiv.org/abs/2603.12232v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. RDNet: Region Proportion-Aware Dynamic Adaptive Salient Object Detection Network in Optical Remote Sensing Images
+### 4. Bases of Steerable Kernels for Equivariant CNNs: From 2D Rotations to the Lorentz Group
 
-**Summary:** Salient object detection (SOD) in remote sensing images faces significant challenges due to large variations in object sizes, the computational cost of self-attention mechanisms, and the limitations of CNN-based extractors in capturing global context
+**Summary:** arXiv:2603.12459v1 Announce Type: new Abstract: We present an alternative way of solving the steerable kernel constraint that appears in the design of steerable equivariant convolutional neural networks.
 
-**Why it matters:** Existing methods that rely on fixed convolution kernels often struggle to adapt to diverse object scales, leading to detail loss or irrelevant feature aggregation.
+**Why it matters:** We find explicit real and complex bases which are ready to use, for different symmetry groups and for feature maps of arbitrary tensor type.
 
-**Link:** [http://arxiv.org/abs/2603.12215v1](http://arxiv.org/abs/2603.12215v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.12459](https://arxiv.org/abs/2603.12459) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 5. ActTail: Global Activation Sparsity in Large Language Models
+
+**Summary:** arXiv:2603.12272v1 Announce Type: new Abstract: Activation sparsity is a promising approach for accelerating large language model (LLM) inference by reducing computation and memory movement.
+
+**Why it matters:** However, existing activation sparsity methods typically apply uniform sparsity across projections, ignoring the heterogeneous statistical properties of Transformer weights and thereby amplifying perfo
+
+**Link:** [https://arxiv.org/abs/2603.12272](https://arxiv.org/abs/2603.12272) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-16. Items are ranked by automated relevance scoring; verify before acting.*
