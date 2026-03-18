@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-17
+# Daily Edge Brief — 2026-03-18
 
 ## TL;DR
 
-- Reinforcement learning for code generation relies on verifiable rewards from unit test pass rates. [LLM] [DeFi]
-- arXiv:2603.13243v1 Announce Type: new Abstract: Diffusion large language models (dLLMs) generate text via iterative denoising but consistently underperform on multi-step reasoning. [LLM] [Reasoning]
-- arXiv:2603.13348v1 Announce Type: new Abstract: Tool use represents a critical capability for AI agents, with recent advances focusing on leveraging reinforcement learning (RL) to scale up the explicit reasoning process to achieve better performance. [Reasoning] [Scaling]
-- arXiv:2603.13258v1 Announce Type: new Abstract: While "Intent-oriented programming" (or "Vibe Coding") redefines software engineering, existing code agents remain tethered to static code snapshots. [Reasoning] [DeFi]
-- arXiv:2603.13292v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) pose critical safety challenges, as they are susceptible not only to adversarial attacks such as jailbreaking but also to inadvertently generating harmful conten [LLM] [Multimodal]
-- arXiv:2603.14027v1 Announce Type: new Abstract: Political speakers often avoid answering questions directly while maintaining the appearance of responsiveness. 
+- arXiv:2603.15724v1 Announce Type: new Abstract: Existing test-time scaling (TTS) methods for unified multimodal models (UMMs) in text-to-image (T2I) generation primarily rely on search or sampling strategies that produce only instance-level improveme [Scaling] [Multimodal]
+- arXiv:2603.15871v1 Announce Type: new Abstract: Following the pivotal success of learning strategies to win at tasks, solely by interacting with an environment without any supervision, agents have gained the ability to make sequential decisions in co 
+- arXiv:2603.15952v1 Announce Type: new Abstract: Large language models (LLMs) are capable of emulating reasoning and using tools, creating opportunities for autonomous agents that execute complex scientific tasks. [LLM] [Reasoning]
+- Adapting transformer positional encoding to meshes and graph-structured data presents significant computational challenges: exact spectral methods require cubic-complexity eigendecomposition and can inadvertently break gauge invariance through numeri 
+- We present KidsNanny, a two-stage multimodal content moderation architecture for child safety. [LLM] [Reasoning] [Multimodal]
+- arXiv:2603.15998v1 Announce Type: new Abstract: Occupations form and evolve faster than classification systems can track. [DeFi]
 
 ## AI Research
 
-### 1. Code-A1: Adversarial Evolving of Code LLM and Test LLM via Reinforcement Learning
+### 1. Meta-TTRL: A Metacognitive Framework for Self-Improving Test-Time Reinforcement Learning in Unified Multimodal Models
 
-**Summary:** Reinforcement learning for code generation relies on verifiable rewards from unit test pass rates.
+**Summary:** arXiv:2603.15724v1 Announce Type: new Abstract: Existing test-time scaling (TTS) methods for unified multimodal models (UMMs) in text-to-image (T2I) generation primarily rely on search or sampling strategies that produce only instance-level improveme
 
-**Why it matters:** Yet high-quality test suites are scarce, existing datasets offer limited coverage, and static rewards fail to adapt as models improve.
+**Why it matters:** To overcome these limitations, we propose Meta-TTRL, a metacognitive test-time reinforcement learning framework.
 
-**Link:** [http://arxiv.org/abs/2603.15611v1](http://arxiv.org/abs/2603.15611v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.15724](https://arxiv.org/abs/2603.15724) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `Scaling` `Multimodal`
 
 
-### 2. Think First, Diffuse Fast: Improving Diffusion Language Model Reasoning via Autoregressive Plan Conditioning
+### 2. Counteractive RL: Rethinking Core Principles for Efficient and Scalable Deep Reinforcement Learning
 
-**Summary:** arXiv:2603.13243v1 Announce Type: new Abstract: Diffusion large language models (dLLMs) generate text via iterative denoising but consistently underperform on multi-step reasoning.
+**Summary:** arXiv:2603.15871v1 Announce Type: new Abstract: Following the pivotal success of learning strategies to win at tasks, solely by interacting with an environment without any supervision, agents have gained the ability to make sequential decisions in co
 
-**Why it matters:** We hypothesize this gap stems from a coordination problem: AR models build coherence token-by-token, while diffusion models must coordinate all positions simultaneously.
+**Why it matters:** Yet, reinforcement learning policies face exponentially growing state spaces in high dimensional MDPs resulting in a dichotomy between computational complexity and policy success.
 
-**Link:** [https://arxiv.org/abs/2603.13243](https://arxiv.org/abs/2603.13243) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.15871](https://arxiv.org/abs/2603.15871) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Protein Design with Agent Rosetta: A Case Study for Specialized Scientific Agents
+
+**Summary:** arXiv:2603.15952v1 Announce Type: new Abstract: Large language models (LLMs) are capable of emulating reasoning and using tools, creating opportunities for autonomous agents that execute complex scientific tasks.
+
+**Why it matters:** Protein design provides a natural testbed: although machine learning (ML) methods achieve strong results, these are largely restricted to canonical amino acids and narrow objectives, leaving unfilled 
+
+**Link:** [https://arxiv.org/abs/2603.15952](https://arxiv.org/abs/2603.15952) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints
+### 4. GIST: Gauge-Invariant Spectral Transformers for Scalable Graph Neural Operators
 
-**Summary:** arXiv:2603.13348v1 Announce Type: new Abstract: Tool use represents a critical capability for AI agents, with recent advances focusing on leveraging reinforcement learning (RL) to scale up the explicit reasoning process to achieve better performance.
+**Summary:** Adapting transformer positional encoding to meshes and graph-structured data presents significant computational challenges: exact spectral methods require cubic-complexity eigendecomposition and can inadvertently break gauge invariance through numeri
 
-**Why it matters:** However, there are some key challenges for tool use in current RL-based scaling approaches: (a) direct RL training often struggles to scale up thinking length sufficiently to solve complex problems, a
+**Why it matters:** Both failure modes cause catastrophic generalization in inductive learning, where models trained with one set of numerical choices fail when encountering di
 
-**Link:** [https://arxiv.org/abs/2603.13348](https://arxiv.org/abs/2603.13348) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.16849v1](http://arxiv.org/abs/2603.16849v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Scaling`
-
-
-### 4. Your Code Agent Can Grow Alongside You with Structured Memory
-
-**Summary:** arXiv:2603.13258v1 Announce Type: new Abstract: While "Intent-oriented programming" (or "Vibe Coding") redefines software engineering, existing code agents remain tethered to static code snapshots.
-
-**Why it matters:** Consequently, they struggle to model the critical information embedded in the temporal evolution of projects, failing to leverage the "reasoning trajectories" implicit in past successful practices.
-
-**Link:** [https://arxiv.org/abs/2603.13258](https://arxiv.org/abs/2603.13258) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
+**Confidence:** MED
 
 
-### 5. Pragma-VL: Towards a Pragmatic Arbitration of Safety and Helpfulness in MLLMs
+### 5. KidsNanny: A Two-Stage Multimodal Content Moderation Pipeline Integrating Visual Classification, Object Detection, OCR, and Contextual Reasoning for Child Safety
 
-**Summary:** arXiv:2603.13292v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) pose critical safety challenges, as they are susceptible not only to adversarial attacks such as jailbreaking but also to inadvertently generating harmful conten
+**Summary:** We present KidsNanny, a two-stage multimodal content moderation architecture for child safety.
 
-**Why it matters:** While internal safety alignment via Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL) is a primary mitigation strategy, current methods often face a safety-utility trade-off: they either re
+**Why it matters:** Stage 1 combines a vision transformer (ViT) with an object detector for visual screening (11.7 ms); outputs are routed as text not raw pixels to Stage 2, which applies OCR and a text based 7B language
 
-**Link:** [https://arxiv.org/abs/2603.13292](https://arxiv.org/abs/2603.13292) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.16181v1](http://arxiv.org/abs/2603.16181v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. SemEval-2026 Task 6: CLARITY -- Unmasking Political Question Evasions
+### 1. NLP Occupational Emergence Analysis: How Occupations Form and Evolve in Real Time -- A Zero-Assumption Method Demonstrated on AI in the US Technology Workforce, 2022-2026
 
-**Summary:** arXiv:2603.14027v1 Announce Type: new Abstract: Political speakers often avoid answering questions directly while maintaining the appearance of responsiveness.
+**Summary:** arXiv:2603.15998v1 Announce Type: new Abstract: Occupations form and evolve faster than classification systems can track.
 
-**Why it matters:** Despite its importance for public discourse, such strategic evasion remains underexplored in Natural Language Processing.
+**Why it matters:** We propose that a genuine occupation is a self-reinforcing structure (a bipartite co-attractor) in which a shared professional vocabulary makes practitioners cohesive as a group, and the cohesive grou
 
-**Link:** [https://arxiv.org/abs/2603.14027](https://arxiv.org/abs/2603.14027) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Protecting Distributed Blockchain with Twin-Field Quantum Key Distribution: A Quantum Resistant Approach
-
-**Summary:** Quantum computing provides the feasible multi-layered security challenges to classical blockchain systems.
-
-**Why it matters:** Whereas, quantum-secured blockchains relied on quantum key distribution (QKD) to establish secure channels can address this potential threat.
-
-**Link:** [http://arxiv.org/abs/2603.14826v1](http://arxiv.org/abs/2603.14826v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 3. Semiconductor - Definition, Examples, Types, Uses
-
-**Summary:** Jan 6, 2026 · A semiconductor is a solid material whose electrical conductivity is intermediate between that of metals and insulators (nonmetals).
-
-**Why it matters:** In metals, many electrons are free to move at all …
-
-**Link:** [https://sciencenotes.org/semiconductor-definition-examples-types-uses/](https://sciencenotes.org/semiconductor-definition-examples-types-uses/) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2603.15998](https://arxiv.org/abs/2603.15998) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Congress has only weeks left to convince banks on crypto CLARITY Act or risk losing it to midterms
+### 2. SseRex: Practical Symbolic Execution of Solana Smart Contracts
 
-**Summary:** The President-backed effort to set broader rules for US crypto markets is nearing a political deadline in Congress as banks press lawmakers and regulators to block stablecoin companies from offering rewards that resemble interest on deposits.
+**Summary:** Solana is rapidly gaining traction among smart contract developers and users.
 
-**Why it matters:** The fight has become one of the central unresolved questions in Washington’s crypto agenda.
+**Why it matters:** However, its growing adoption has been accompanied by a series of major security incidents, which have spurred research into automated analysis techniques for Solana smart contracts.
 
-**Link:** [https://cryptoslate.com/congress-has-only-weeks-left-to-convince-banks-on-crypto-clarity-act-or-risk-losing-it-to-midterms/](https://cryptoslate.com/congress-has-only-weeks-left-to-convince-banks-on-crypto-clarity-act-or-risk-losing-it-to-midterms/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Quoting Guilherme Rambo
-
-**Summary:** Tidbit: the software-based camera indicator light in the MacBook Neo runs in the secure exclave¹ part of the chip, so it is almost as secure as the hardware indicator light.
-
-**Why it matters:** What that means in practice is that even a kernel-level exploit would not be able to turn on the camera without the light appearing on screen.
-
-**Link:** [https://simonwillison.net/2026/Mar/16/guilherme-rambo/#atom-everything](https://simonwillison.net/2026/Mar/16/guilherme-rambo/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2603.16349v1](http://arxiv.org/abs/2603.16349v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
+### 3. ASTER token rallies as privacy-preserving native blockchain powering DEX mainnets
+
+**Summary:** Aster Chain supports 50ms block times, 100,000 TPS, as well as cross-chain deposits between BNB Chain, Arbitrum, Ethereum and Solana.
+
+**Why it matters:** New development in aster token rallies as privacy-preserving native blockchain powering dex mainnets.
+
+**Link:** [https://www.theblock.co/post/393955/aster-token-privacy-preserving-blockchain-dex-mainnet?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/393955/aster-token-privacy-preserving-blockchain-dex-mainnet?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. SOMA: Unifying Parametric Human Body Models
+
+**Summary:** Parametric human body models are foundational to human reconstruction, animation, and simulation, yet they remain mutually incompatible: SMPL, SMPL-X, MHR, Anny, and related models each diverge in mesh topology, skeletal structure, shape parameteriza
+
+**Why it matters:** We present SOMA, a unified body layer that bridges these heterogeneous representations through three abstraction layers.
+
+**Link:** [http://arxiv.org/abs/2603.16858v1](http://arxiv.org/abs/2603.16858v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. ODIN-Based CPU-GPU Architecture with Replay-Driven Simulation and Emulation
+
+**Summary:** Integration of CPU and GPU technologies is a key enabler for modern AI and graphics workloads, combining control-oriented processing with massive parallel compute capability.
+
+**Why it matters:** As systems evolve toward chiplet-based architectures, pre-silicon validation of tightly coupled CPU-GPU subsystems becomes increasingly challenging due to complex validation framework setup, large des
+
+**Link:** [http://arxiv.org/abs/2603.16812v1](http://arxiv.org/abs/2603.16812v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ## Markets / Tech / Finance
 
-### 1. Demand Acceptance using Reinforcement Learning for Dynamic Vehicle Routing Problem with Emission Quota
+### 1. Cross-Scale Persistence Analysis of EM Side-Channels for Reference-Free Detection of Always-On Hardware Trojans
 
-**Summary:** arXiv:2603.13279v1 Announce Type: new Abstract: This paper introduces and formalizes the Dynamic and Stochastic Vehicle Routing Problem with Emission Quota (DS-QVRP-RR), a novel routing problems that integrates dynamic demand acceptance and routing w
+**Summary:** Always-on hardware Trojans pose a serious challenge to integrated circuit trust, as they remain active during normal operation and are difficult to detect in post-deployment settings without trusted golden references.
 
-**Why it matters:** A key contribution is a two-layer optimization framework designed to facilitate anticipatory rejections of demands and generation of new routes.
+**Why it matters:** This paper presents a reference-free detection framework based on cross-scale persistence analysis of electromagnetic (EM) side-channels, targeting always-on parasitic hardware behavior.
 
-**Link:** [https://arxiv.org/abs/2603.13279](https://arxiv.org/abs/2603.13279) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. DP-S4S: Accurate and Scalable Select-Join-Aggregate Query Processing with User-Level Differential Privacy
-
-**Summary:** Answering Select-Join-Aggregate queries with DP is a fundamental problem with important applications in various domains.
-
-**Why it matters:** The current SOTA methods ensure user-level DP (i.e., the adversary cannot infer the presence or absence of any given individual user with high confidence) and achieve instance-optimal accuracy on the 
-
-**Link:** [http://arxiv.org/abs/2603.14994v1](http://arxiv.org/abs/2603.14994v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.16058v1](http://arxiv.org/abs/2603.16058v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Learning When to Trust in Contextual Bandits
+### 2. Federated Learning for Privacy-Preserving Medical AI
 
-**Summary:** arXiv:2603.13356v1 Announce Type: new Abstract: Standard approaches to Robust Reinforcement Learning assume that feedback sources are either globally trustworthy or globally adversarial.
+**Summary:** arXiv:2603.15901v1 Announce Type: new Abstract: This dissertation investigates privacy-preserving federated learning for Alzheimer's disease classification using three-dimensional MRI data from the Alzheimer's Disease Neuroimaging Initiative (ADNI).
 
-**Why it matters:** In this paper, we challenge this assumption and we identify a more subtle failure mode.
+**Why it matters:** Existing methodologies often suffer from unrealistic data partitioning, inadequate privacy guarantees, and insufficient benchmarking, limiting their practical deployment in healthcare.
 
-**Link:** [https://arxiv.org/abs/2603.13356](https://arxiv.org/abs/2603.13356) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.15901](https://arxiv.org/abs/2603.15901) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. SAMSEM -- A Generic and Scalable Approach for IC Metal Line Segmentation
+
+**Summary:** In light of globalized hardware supply chains, the assurance of hardware components has gained significant interest, particularly in cryptographic applications and high-stakes scenarios.
+
+**Why it matters:** Identifying metal lines on scanning electron microscope (SEM) images of integrated circuits (ICs) is one essential step in verifying the absence of malicious circuitry in chips manufactured in untrust
+
+**Link:** [http://arxiv.org/abs/2603.16548v1](http://arxiv.org/abs/2603.16548v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. FedUAF: Uncertainty-Aware Fusion with Reliability-Guided Aggregation for Multimodal Federated Sentiment Analysis
+### 4. Algorithmic Trading Strategy Development and Optimisation
 
-**Summary:** arXiv:2603.13291v1 Announce Type: new Abstract: Multimodal sentiment analysis in federated learning environments faces significant challenges due to missing modalities, heterogeneous data distributions, and unreliable client updates.
+**Summary:** arXiv:2603.15848v1 Announce Type: new Abstract: The report presents with the development and optimisation of an enhanced algorithmic trading strategy through the use of historical S&amp;P 500 market data and earnings call sentiment analysis.
 
-**Why it matters:** Existing federated approaches often struggle to maintain robust performance under these practical conditions.
+**Why it matters:** The proposed strategy integrates various technical indicators such as moving averages, momentum, volatility, and FinBERT-based sentiment analysis to improve overall trades being taken.
 
-**Link:** [https://arxiv.org/abs/2603.13291](https://arxiv.org/abs/2603.13291) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.15848](https://arxiv.org/abs/2603.15848) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates` `Multimodal`
+**Confidence:** MED
 
 
-### 5. A Robust Framework for Secure Cardiovascular Risk Prediction: An Architectural Case Study of Differentially Private Federated Learning
+### 5. Evidential Domain Adaptation for Remaining Useful Life Prediction with Incomplete Degradation
 
-**Summary:** arXiv:2603.13293v1 Announce Type: new Abstract: Accurate cardiovascular risk prediction is crucial for preventive healthcare; however, the development of robust Artificial Intelligence (AI) models is hindered by the fragmentation of clinical data acr
+**Summary:** arXiv:2603.15687v1 Announce Type: new Abstract: Accurate Remaining Useful Life (RUL) prediction without labeled target domain data is a critical challenge, and domain adaptation (DA) has been widely adopted to address it by transferring knowledge fro
 
-**Why it matters:** This paper presents a comprehensive architectural case study validating the engineering robustness of FedCVR, a privacy-preserving Federated Learning framework applied to heterogeneous clinical
+**Why it matters:** Despite its success, existing DA methods struggle significantly when faced with incomplete degradation trajectories in the target domain, particularly due to the absence of late degradation st
 
-**Link:** [https://arxiv.org/abs/2603.13293](https://arxiv.org/abs/2603.13293) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.15687](https://arxiv.org/abs/2603.15687) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. HorizonMath: Measuring AI Progress Toward Mathematical Discovery with Automatic Verification
+### 1. NextMem: Towards Latent Factual Memory for LLM-based Agents
 
-**Summary:** Can AI make progress on important, unsolved mathematical problems?
+**Summary:** arXiv:2603.15634v1 Announce Type: new Abstract: Memory is critical for LLM-based agents to preserve past observations for future decision-making, where factual memory serves as its foundational part.
 
-**Why it matters:** Large language models are now capable of sophisticated mathematical and scientific reasoning, but whether they can perform novel research is still widely debated and underexplored.
+**Why it matters:** However, existing approaches to constructing factual memory face several limitations.
 
-**Link:** [http://arxiv.org/abs/2603.15617v1](http://arxiv.org/abs/2603.15617v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.15634](https://arxiv.org/abs/2603.15634) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. Amplification Effects in Test-Time Reinforcement Learning: Safety and Reasoning Vulnerabilities
+### 2. CraniMem: Cranial Inspired Gated and Bounded Memory for Agentic Systems
 
-**Summary:** Test-time training (TTT) has recently emerged as a promising method to improve the reasoning abilities of large language models (LLMs), in which the model directly learns from test data without access to labels.
+**Summary:** arXiv:2603.15642v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly deployed in long running workflows, where they must preserve user and task state across many turns.
 
-**Why it matters:** However, this reliance on test data also makes TTT methods vulnerable to harmful prompt injections.
+**Why it matters:** Many existing agent memory systems behave like external databases with ad hoc read/write rules, which can yield unstable retention, limited consolidation, and vulnerability to distractor content.
 
-**Link:** [http://arxiv.org/abs/2603.15417v1](http://arxiv.org/abs/2603.15417v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.15642](https://arxiv.org/abs/2603.15642) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
+
+
+### 3. Persona-Conditioned Risk Behavior in Large Language Models: A Simulated Gambling Study with GPT-4.1
+
+**Summary:** arXiv:2603.15831v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous agents in uncertain, sequential decision-making contexts.
+
+**Why it matters:** Yet it remains poorly understood whether the behaviors they exhibit in such environments reflect principled cognitive patterns or simply surface-level prompt mimicry.
+
+**Link:** [https://arxiv.org/abs/2603.15831](https://arxiv.org/abs/2603.15831) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. MiroThinker-1.7 & H1: Towards Heavy-Duty Research Agents via Verification
+
+**Summary:** arXiv:2603.15726v1 Announce Type: new Abstract: We present MiroThinker-1.7, a new research agent designed for complex long-horizon reasoning tasks.
+
+**Why it matters:** Building on this foundation, we further introduce MiroThinker-H1, which extends the agent with heavy-duty reasoning capabilities for more reliable multi-step problem solving.
+
+**Link:** [https://arxiv.org/abs/2603.15726](https://arxiv.org/abs/2603.15726) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Understanding Moral Reasoning Trajectories in Large Language Models: Toward Probing-Based Explainability
+
+**Summary:** arXiv:2603.16017v1 Announce Type: new Abstract: Large language models (LLMs) increasingly participate in morally sensitive decision-making, yet how they organize ethical frameworks across reasoning steps remains underexplored.
+
+**Why it matters:** We introduce moral reasoning trajectories, sequences of ethical framework invocations across intermediate reasoning steps, and analyze their dynamics across six models and three benchmarks.
+
+**Link:** [https://arxiv.org/abs/2603.16017](https://arxiv.org/abs/2603.16017) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive Third-Party Framework
-
-**Summary:** While watermarking serves as a critical mechanism for LLM provenance, existing secret-key schemes tightly couple detection with injection, requiring access to keys or provider-side scheme-specific detectors for verification.
-
-**Why it matters:** This dependency creates a fundamental barrier for real-world governance, as independent auditing becomes impossible without compromising model security or relying on the opaque claims of service provi
-
-**Link:** [http://arxiv.org/abs/2603.14968v1](http://arxiv.org/abs/2603.14968v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Benchmarking Zero-Shot Reasoning Approaches for Error Detection in Solidity Smart Contracts
-
-**Summary:** arXiv:2603.13239v1 Announce Type: new Abstract: Smart contracts play a central role in blockchain systems by encoding financial and operational logic.
-
-**Why it matters:** Still, their susceptibility to subtle security flaws poses significant risks of financial loss and erosion of trust.
-
-**Link:** [https://arxiv.org/abs/2603.13239](https://arxiv.org/abs/2603.13239) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
-
-
-### 5. Distilling Deep Reinforcement Learning into Interpretable Fuzzy Rules: An Explainable AI Framework
-
-**Summary:** arXiv:2603.13257v1 Announce Type: new Abstract: Deep Reinforcement Learning (DRL) agents achieve remarkable performance in continuous control but remain opaque, hindering deployment in safety-critical domains.
-
-**Why it matters:** Existing explainability methods either provide only local insights (SHAP, LIME) or employ over-simplified surrogates failing to capture continuous dynamics (decision trees).
-
-**Link:** [https://arxiv.org/abs/2603.13257](https://arxiv.org/abs/2603.13257) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-18. Items are ranked by automated relevance scoring; verify before acting.*
