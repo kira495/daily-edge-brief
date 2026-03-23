@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-22
+# Daily Edge Brief — 2026-03-23
 
 ## TL;DR
 
-- Understanding and generating 3D objects as compositions of meaningful parts is fundamental to human perception and reasoning. [Reasoning]
-- Binary vulnerability analysis is increasingly performed by LLM-based agents in an iterative, multi-pass manner, with the model as the core decision-maker. [LLM] [Reasoning] [Security]
-- With the growing adoption of vision-language-action models and world models in autonomous driving systems, scalable image tokenization becomes crucial as the interface for the visual modality. [Multimodal]
-- Large vision--language models (VLMs) often use a frozen vision backbone, whose image features are mapped into a large language model through a lightweight connector. [LLM]
-- Synthetic data is often perceived as a silver-bullet solution to data anonymization and privacy-preserving data publishing. 
-- Here's a mildly dystopian prompt I've been experimenting with recently: "Profile this user", accompanied by a copy of their last 1,000 comments on Hacker News. [Security]
+- arXiv:2603.19639v1 Announce Type: new Abstract: Although agentic workflows have demonstrated strong potential for solving complex tasks, existing automated generation methods remain inefficient and underperform, as they rely on predefined operator li [LLM] [Reasoning] [DeFi]
+- arXiv:2603.19461v1 Announce Type: new Abstract: Self-improving AI systems aim to reduce reliance on human engineering by learning to improve their own learning and problem-solving processes. 
+- arXiv:2603.19310v1 Announce Type: new Abstract: Training large language models (LLMs) for complex reasoning via reinforcement learning requires reward labels that specify whether the generated rollouts are correct. [LLM] [Reasoning] [DeFi]
+- Large Language Models (LLMs) achieve strong performance on many reasoning benchmarks, yet these evaluations typically focus on isolated tasks that differ from real-world usage in task-oriented dialogue (TOD). [LLM] [Reasoning]
+- arXiv:2603.19579v1 Announce Type: new Abstract: Multi-objective reinforcement learning (MORL) provides an effective solution for decision-making problems involving conflicting objectives. 
+- Formal patterns are formally specified solutions to frequently occurring distributed system problems that are generic, executable, and come with strong qualitative and/or quantitative formal guarantees. [Scaling]
 
 ## AI Research
 
-### 1. DreamPartGen: Semantically Grounded Part-Level 3D Generation via Collaborative Latent Denoising
+### 1. HyEvo: Self-Evolving Hybrid Agentic Workflows for Efficient Reasoning
 
-**Summary:** Understanding and generating 3D objects as compositions of meaningful parts is fundamental to human perception and reasoning.
+**Summary:** arXiv:2603.19639v1 Announce Type: new Abstract: Although agentic workflows have demonstrated strong potential for solving complex tasks, existing automated generation methods remain inefficient and underperform, as they rely on predefined operator li
 
-**Why it matters:** However, most text-to-3D methods overlook the semantic and functional structure of parts.
+**Why it matters:** To address these limitations, we propose HyEvo, an automated workflow-generation framework that leverages heterogeneous atom
 
-**Link:** [http://arxiv.org/abs/2603.19216v1](http://arxiv.org/abs/2603.19216v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.19639](https://arxiv.org/abs/2603.19639) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 2. Implicit Patterns in LLM-Based Binary Analysis
-
-**Summary:** Binary vulnerability analysis is increasingly performed by LLM-based agents in an iterative, multi-pass manner, with the model as the core decision-maker.
-
-**Why it matters:** However, how such systems organize exploration over hundreds of reasoning steps remains poorly understood, due to limited context windows and implicit token-level behaviors.
-
-**Link:** [http://arxiv.org/abs/2603.19138v1](http://arxiv.org/abs/2603.19138v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. DriveTok: 3D Driving Scene Tokenization for Unified Multi-View Reconstruction and Understanding
+### 2. Hyperagents
 
-**Summary:** With the growing adoption of vision-language-action models and world models in autonomous driving systems, scalable image tokenization becomes crucial as the interface for the visual modality.
+**Summary:** arXiv:2603.19461v1 Announce Type: new Abstract: Self-improving AI systems aim to reduce reliance on human engineering by learning to improve their own learning and problem-solving processes.
 
-**Why it matters:** However, most existing tokenizers are designed for monocular and 2D scenes, leading to inefficiency and inter-view inconsistency when applied to high-resolution multi-view driving scenes.
+**Why it matters:** Existing approaches to self-improvement rely on fixed, handcrafted meta-level mechanisms, fundamentally limiting how fast such systems can improve.
 
-**Link:** [http://arxiv.org/abs/2603.19219v1](http://arxiv.org/abs/2603.19219v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.19461](https://arxiv.org/abs/2603.19461) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
-### 4. Do VLMs Need Vision Transformers? Evaluating State Space Models as Vision Encoders
-
-**Summary:** Large vision--language models (VLMs) often use a frozen vision backbone, whose image features are mapped into a large language model through a lightweight connector.
-
-**Why it matters:** While transformer-based encoders are the standard visual backbone, we ask whether state space model (SSM) vision backbones can be a strong alternative.
-
-**Link:** [http://arxiv.org/abs/2603.19209v1](http://arxiv.org/abs/2603.19209v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. MIDST Challenge at SaTML 2025: Membership Inference over Diffusion-models-based Synthetic Tabular data
+### 3. MemReward: Graph-Based Experience Memory for LLM Reward Prediction with Limited Labels
 
-**Summary:** Synthetic data is often perceived as a silver-bullet solution to data anonymization and privacy-preserving data publishing.
+**Summary:** arXiv:2603.19310v1 Announce Type: new Abstract: Training large language models (LLMs) for complex reasoning via reinforcement learning requires reward labels that specify whether the generated rollouts are correct.
 
-**Why it matters:** Drawn from generative models like diffusion models, synthetic data is expected to preserve the statistical properties of the original dataset while remaining resilient to privacy attacks.
+**Why it matters:** However, obtaining reward labels at scale often requires expensive human labeling or time-consuming verification procedures; for instance, evaluating mathematical proofs demands expert review, while o
 
-**Link:** [http://arxiv.org/abs/2603.19185v1](http://arxiv.org/abs/2603.19185v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.19310](https://arxiv.org/abs/2603.19310) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 4. Reasoning Gets Harder for LLMs Inside A Dialogue
+
+**Summary:** Large Language Models (LLMs) achieve strong performance on many reasoning benchmarks, yet these evaluations typically focus on isolated tasks that differ from real-world usage in task-oriented dialogue (TOD).
+
+**Why it matters:** In this setting, LLMs must perform reasoning inherently while generating text and adhering to instructions on role, format, and style.
+
+**Link:** [http://arxiv.org/abs/2603.20133v1](http://arxiv.org/abs/2603.20133v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. PA2D-MORL: Pareto Ascent Directional Decomposition based Multi-Objective Reinforcement Learning
+
+**Summary:** arXiv:2603.19579v1 Announce Type: new Abstract: Multi-objective reinforcement learning (MORL) provides an effective solution for decision-making problems involving conflicting objectives.
+
+**Why it matters:** However, achieving high-quality approximations to the Pareto policy set remains challenging, especially in complex tasks with continuous or high-dimensional state-action space.
+
+**Link:** [https://arxiv.org/abs/2603.19579](https://arxiv.org/abs/2603.19579) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Profiling Hacker News users based on their comments
+### 1. A Theory of Composable Lingos for Protocol Dialects
 
-**Summary:** Here's a mildly dystopian prompt I've been experimenting with recently: "Profile this user", accompanied by a copy of their last 1,000 comments on Hacker News.
+**Summary:** Formal patterns are formally specified solutions to frequently occurring distributed system problems that are generic, executable, and come with strong qualitative and/or quantitative formal guarantees.
 
-**Why it matters:** Obtaining those comments is easy.
+**Why it matters:** A formal pattern is a generic system transformation which transforms a usually infinite class of systems in need of the pattern's solution into enhanced versions of such systems that solve the problem
 
-**Link:** [https://simonwillison.net/2026/Mar/21/profiling-hacker-news-users/#atom-everything](https://simonwillison.net/2026/Mar/21/profiling-hacker-news-users/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2603.19908v1](http://arxiv.org/abs/2603.19908v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. CFTC staff details how crypto firms can use digital assets as derivatives collateral in new FAQ
-
-**Summary:** The FAQ aligns the CFTC's framework with the SEC's recent haircut guidance, setting a 20% charge for bitcoin and ether and 2% for payment stablecoins.
-
-**Why it matters:** New development in cftc staff details how crypto firms can use digital assets as derivatives collateral in new faq.
-
-**Link:** [https://www.theblock.co/post/394573/cftc-staff-details-how-crypto-firms-can-use-digital-assets-as-derivatives-collateral-in-new-faq?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394573/cftc-staff-details-how-crypto-firms-can-use-digital-assets-as-derivatives-collateral-in-new-faq?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. Bitcoin mining difficulty drops 7.8% as miner exodus accelerates amid AI pivot
+### 2. HATL: Hierarchical Adaptive-Transfer Learning Framework for Sign Language Machine Translation
 
-**Summary:** Difficulty is now nearly 10% below where it started the year, despite a sharp 14.7% rebound in February after weather-related disruptions subsided.
+**Summary:** arXiv:2603.19260v1 Announce Type: cross Abstract: Sign Language Machine Translation (SLMT) aims to bridge communication between Deaf and hearing individuals.
 
-**Why it matters:** New development in bitcoin mining difficulty drops 7.8% as miner exodus accelerates amid ai pivot.
+**Why it matters:** However, its progress is constrained by scarce datasets, limited signer diversity, and large domain gaps between sign motion patterns and pretrained representations.
 
-**Link:** [https://www.theblock.co/post/394579/bitcoin-mining-difficulty-drops-7-8-as-miner-exodus-accelerates-amid-ai-pivot?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394579/bitcoin-mining-difficulty-drops-7-8-as-miner-exodus-accelerates-amid-ai-pivot?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2603.19260](https://arxiv.org/abs/2603.19260) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. ‘Replacing humans is not close’: BlockSec challenges EVMBench on AI auditing
+### 3. Kumo: A Security-Focused Serverless Cloud Simulator
 
-**Summary:** “The real question is not ‘Can AI replace humans?’ but ‘How should humans and AI work together?’” BlockSec co-founder Yajin Zhou said.
+**Summary:** Serverless computing abstracts infrastructure management but also obscures system-level behaviors that can introduce security risks.
 
-**Why it matters:** New development in ‘replacing humans is not close’.
+**Why it matters:** Prior work has shown that serverless platforms are vulnerable to attacks exploiting shared execution environments, including attacker--victim co-location and denial-of-service through resource content
 
-**Link:** [https://www.theblock.co/post/394553/ai-auditing-humans-blocksec-research-openai-paradigm-evmbench-findings?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394553/ai-auditing-humans-blocksec-research-openai-paradigm-evmbench-findings?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.19787v1](http://arxiv.org/abs/2603.19787v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
 
 
-### 5. CLARITY Act gets deadlock breakthrough that also opens the door to more Bitcoin demand
+### 4. Resolv’s USR stablecoin depegs after attacker mints 80 million unbacked tokens, extracts roughly $25 million
 
-**Summary:** The average Bitcoin retail investor who recently discovered crypto might never have considered a stablecoin that pays yield on an idle balance.
+**Summary:** Analysts traced the flaw to a privileged minting role controlled by a single externally owned account with no mint limits or oracle checks.
 
-**Why it matters:** That fight, buried inside Senate negotiations over the CLARITY Act, is about to matter to them anyway.
+**Why it matters:** New development in resolv’s usr stablecoin depegs after attacker mints 80 million unbacked tokens, extracts roughly $25 million.
 
-**Link:** [https://cryptoslate.com/clarity-act-gets-deadlock-breakthrough-that-also-opens-the-door-to-more-bitcoin-demand/](https://cryptoslate.com/clarity-act-gets-deadlock-breakthrough-that-also-opens-the-door-to-more-bitcoin-demand/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/394582/resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394582/resolvs-usr-stablecoin-depegs-after-attacker-mints-80-million-unbacked-tokens-extracts-roughly-25-million?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
+
+
+### 5. White House faces Iran war bill that is worth nearly 3 million Bitcoin
+
+**Summary:** The Pentagon has sent the White House a request for $200 billion in additional funding for the Iran war, a figure that would equal nearly 3 million Bitcoin at current market prices.
+
+**Why it matters:** At Bitcoin’s current price of about $68,600, the request converts to 2,915,451 BTC.
+
+**Link:** [https://cryptoslate.com/white-house-faces-iran-war-bill-that-is-worth-nearly-3-million-bitcoin/](https://cryptoslate.com/white-house-faces-iran-war-bill-that-is-worth-nearly-3-million-bitcoin/) | Source: CryptoSlate
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 03/21/26
+### 1. DPxFin: Adaptive Differential Privacy for Anti-Money Laundering Detection via Reputation-Weighted Federated Learning
 
-**Summary:** Damage to the Ras Laffan LNG facility, housing bubble risks, North Korea&#8217;s naval production, Bezos&#8217; $100 billion for manufacturing automation, and more.
+**Summary:** arXiv:2603.19314v1 Announce Type: new Abstract: In the modern financial system, combating money laundering is a critical challenge complicated by data privacy concerns and increasingly complex fraud transaction patterns.
 
-**Why it matters:** New development in reading list 03/21/26.
+**Why it matters:** Although federated learning (FL) is a promising problem-solving approach as it allows institutions to train their models without sharing their data, it has the drawback of being prone to privacy leaka
 
-**Link:** [https://www.construction-physics.com/p/reading-list-032126](https://www.construction-physics.com/p/reading-list-032126) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 2. How Much Computing Power is in a Data Center?
-
-**Summary:** Every day there&#8217;s some new story about the enormous amounts of investment in building AI data centers.
-
-**Why it matters:** New development in how much computing power is in a data center?.
-
-**Link:** [https://www.construction-physics.com/p/how-much-computing-power-is-in-a](https://www.construction-physics.com/p/how-much-computing-power-is-in-a) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 3. Fed rate cut chance hits zero, threatening stagflation where Bitcoin thrives as a hedge against long term inflation
-
-**Summary:** Wall Street has spent months debating when the Federal Reserve will cut interest rates.
-
-**Why it matters:** Now, traders are considering if the next move could be a hike.
-
-**Link:** [https://cryptoslate.com/fed-rate-cut-chance-hits-zero-threatening-stagflation-where-bitcoin-thrives-as-a-hedge-against-long-term-inflation/](https://cryptoslate.com/fed-rate-cut-chance-hits-zero-threatening-stagflation-where-bitcoin-thrives-as-a-hedge-against-long-term-inflation/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2603.19314](https://arxiv.org/abs/2603.19314) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. Austria Eyes €2 Billion in Budget Cuts With Risk From ‘Dumb War’
+### 2. Spelling Correction in Healthcare Query-Answer Systems: Methods, Retrieval Impact, and Empirical Evaluation
 
-**Summary:** Austria must find €1 billion to €2 billion ($1.16 billion to $2.31 billion) in budget savings as part of its consolidation efforts, with risks to the economic outlook growing from the war in Iran, said Finance Minister Markus Marterbauer.
+**Summary:** arXiv:2603.19249v1 Announce Type: new Abstract: Healthcare question-answering (QA) systems face a persistent challenge: users submit queries with spelling errors at rates substantially higher than those found in the professional documents they search
 
-**Why it matters:** New development in austria eyes €2 billion in budget cuts with risk from ‘dumb war’.
+**Why it matters:** This paper presents the first controlled study of spelling correction as a retrieval preprocessing step in healthcare QA using real consumer queries.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-03-21/austria-eyes-2-billion-in-budget-cuts-with-risk-from-dumb-war](https://www.bloomberg.com/news/articles/2026-03-21/austria-eyes-2-billion-in-budget-cuts-with-risk-from-dumb-war) | Source: Bloomberg Markets
+**Link:** [https://arxiv.org/abs/2603.19249](https://arxiv.org/abs/2603.19249) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. A Dynamic Bayesian and Machine Learning Framework for Quantitative Evaluation and Prediction of Operator Situation Awareness in Nuclear Power Plants
+
+**Summary:** arXiv:2603.19298v1 Announce Type: new Abstract: Operator situation awareness is a pivotal yet elusive determinant of human reliability in complex nuclear control environments.
+
+**Why it matters:** Existing assessment methods, such as SAGAT and SART, remain static, retrospective, and detached from the evolving cognitive dynamics that drive operational risk.
+
+**Link:** [https://arxiv.org/abs/2603.19298](https://arxiv.org/abs/2603.19298) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Save us, Digital Cronkite!
+### 4. MSNet and LS-Net: Scalable Multi-Scale Multi-Representation Networks for Time Series Classification
 
-**Summary:** Social media tore our society apart.
+**Summary:** arXiv:2603.19315v1 Announce Type: new Abstract: Time series classification (TSC) performance depends not only on architectural design but also on the diversity of input representations.
 
-**Why it matters:** Perhaps AI can put it back together.
+**Why it matters:** In this work, we propose a scalable multi-scale convolutional framework that systematically integrates structured multi-representation inputs for univariate time series.
 
-**Link:** [https://www.noahpinion.blog/p/save-us-digital-cronkite](https://www.noahpinion.blog/p/save-us-digital-cronkite) | Source: Noahpinion
+**Link:** [https://arxiv.org/abs/2603.19315](https://arxiv.org/abs/2603.19315) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 5. Federated Hyperdimensional Computing for Resource-Constrained Industrial IoT
+
+**Summary:** In the Industrial Internet of Things (IIoT) systems, edge devices often operate under strict constraints in memory, compute capability, and wireless bandwidth.
+
+**Why it matters:** These limitations challenge the deployment of advanced data analytics tasks, such as predictive and prescriptive maintenance.
+
+**Link:** [http://arxiv.org/abs/2603.20037v1](http://arxiv.org/abs/2603.20037v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. DaPT: A Dual-Path Framework for Multilingual Multi-hop Question Answering
+### 1. Utility-Guided Agent Orchestration for Efficient LLM Tool Use
 
-**Summary:** Retrieval-augmented generation (RAG) systems have made significant progress in solving complex multi-hop question answering (QA) tasks in the English scenario.
+**Summary:** arXiv:2603.19896v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents often face a fundamental tension between answer quality and execution cost.
 
-**Why it matters:** However, RAG systems inevitably face the application scenario of retrieving across multilingual corpora and queries, leaving several open challenges.
+**Why it matters:** Fixed workflows are stable but inflexible, while free-form multi-step reasoning methods such as ReAct may improve task performance at the expense of excessive tool calls, longer trajectories, higher t
 
-**Link:** [http://arxiv.org/abs/2603.19097v1](http://arxiv.org/abs/2603.19097v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. SAVeS: Steering Safety Judgments in Vision-Language Models via Semantic Cues
-
-**Summary:** Vision-language models (VLMs) are increasingly deployed in real-world and embodied settings where safety decisions depend on visual context.
-
-**Why it matters:** However, it remains unclear which visual evidence drives these judgments.
-
-**Link:** [http://arxiv.org/abs/2603.19092v1](http://arxiv.org/abs/2603.19092v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
-
-
-### 3. Hypothesis-Conditioned Query Rewriting for Decision-Useful Retrieval
-
-**Summary:** Retrieval-Augmented Generation (RAG) improves Large Language Models (LLMs) by grounding generation in external, non-parametric knowledge.
-
-**Why it matters:** However, when a task requires choosing among competing options, simply grounding generation in broadly relevant context is often insufficient to drive the final decision.
-
-**Link:** [http://arxiv.org/abs/2603.19008v1](http://arxiv.org/abs/2603.19008v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Functional Subspace Watermarking for Large Language Models
-
-**Summary:** Model watermarking utilizes internal representations to protect the ownership of large language models (LLMs).
-
-**Why it matters:** However, these features inevitably undergo complex distortions during realistic model modifications such as fine-tuning, quantization, or knowledge distillation, making reliable extraction extremely c
-
-**Link:** [http://arxiv.org/abs/2603.18793v1](http://arxiv.org/abs/2603.18793v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. FinTradeBench: A Financial Reasoning Benchmark for LLMs
-
-**Summary:** Real-world financial decision-making is a challenging problem that requires reasoning over heterogeneous signals, including company fundamentals derived from regulatory filings and trading signals computed from price dynamics.
-
-**Why it matters:** Recently, with the advancement of Large Language Models (LLMs), financial analysts have begun to use them for financial decision-making tasks.
-
-**Link:** [http://arxiv.org/abs/2603.19225v1](http://arxiv.org/abs/2603.19225v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.19896](https://arxiv.org/abs/2603.19896) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 2. On the Ability of Transformers to Verify Plans
+
+**Summary:** arXiv:2603.19954v1 Announce Type: new Abstract: Transformers have shown inconsistent success in AI planning tasks, and theoretical understanding of when generalization should be expected has been limited.
+
+**Why it matters:** We take important steps towards addressing this gap by analyzing the ability of decoder-only models to verify whether a given plan correctly solves a given planning instance.
+
+**Link:** [https://arxiv.org/abs/2603.19954](https://arxiv.org/abs/2603.19954) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. TTQ: Activation-Aware Test-Time Quantization to Accelerate LLM Inference On The Fly
+
+**Summary:** arXiv:2603.19296v1 Announce Type: new Abstract: To tackle the huge computational demand of large foundation models, activation-aware compression techniques without retraining have been introduced.
+
+**Why it matters:** However, since these methods highly rely on calibration data, domain shift issues may arise for unseen downstream tasks.
+
+**Link:** [https://arxiv.org/abs/2603.19296](https://arxiv.org/abs/2603.19296) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. The $\mathbf{Y}$-Combinator for LLMs: Solving Long-Context Rot with $λ$-Calculus
+
+**Summary:** LLMs are increasingly used as general-purpose reasoners, but long inputs remain bottlenecked by a fixed context window.
+
+**Why it matters:** Recursive Language Models (RLMs) address this by externalising the prompt and recursively solving subproblems.
+
+**Link:** [http://arxiv.org/abs/2603.20105v1](http://arxiv.org/abs/2603.20105v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. A Framework for Formalizing LLM Agent Security
+
+**Summary:** Security in LLM agents is inherently contextual.
+
+**Why it matters:** For example, the same action taken by an agent may represent legitimate behavior or a security violation depending on whose instruction led to the action, what objective is being pursued, and whether 
+
+**Link:** [http://arxiv.org/abs/2603.19469v1](http://arxiv.org/abs/2603.19469v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-23. Items are ranked by automated relevance scoring; verify before acting.*
