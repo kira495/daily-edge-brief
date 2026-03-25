@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-24
+# Daily Edge Brief — 2026-03-25
 
 ## TL;DR
 
-- arXiv:2603.20538v1 Announce Type: new Abstract: Behavior cloning is a fundamental paradigm in machine learning, enabling policy learning from expert demonstrations across robotics, autonomous driving, and generative models. [LLM] [Robotics] [Multimodal]
-- Diffusion Transformers (DiTs) power high-fidelity video world models but remain computationally expensive due to sequential denoising and costly spatio-temporal attention. 
-- Recent advances in Multimodal Large Language Models (MLLMs) have enabled automated generation of structured layouts from natural language descriptions. [LLM] [Multimodal]
-- Metacognition -- the ability to assess one's own cognitive performance -- is documented across species, with internal confidence estimates serving as a key signal for adaptive behavior. [LLM]
-- arXiv:2603.20267v1 Announce Type: new Abstract: While Large Language Models (LLMs) have advanced complex reasoning, prominent methods like the Tree of Thoughts (ToT) framework face a critical trade-off between exploration depth and computational effi [LLM] [Reasoning]
-- New technologies, such as blockchain, are designed to address various system weaknesses, particularly those related to security. [Regulation]
+- arXiv:2603.22386v1 Announce Type: new Abstract: Large language model (LLM)-based systems are becoming increasingly popular for solving tasks by constructing executable workflows that interleave LLM calls, information retrieval, tool use, code executi [LLM]
+- arXiv:2603.22307v1 Announce Type: new Abstract: Seismic full-waveform inversion is a core technology for obtaining high-resolution subsurface model parameters. 
+- arXiv:2603.22288v1 Announce Type: new Abstract: Prompting strategies affect LLM reasoning performance, but their role in chart-based QA remains underexplored. [LLM] [Reasoning]
+- If autoresearch is itself a form of research, then autoresearch can be applied to research itself. [LLM]
+- arXiv:2603.22312v1 Announce Type: new Abstract: This paper computationally investigates whether thought requires a language-like format, as posited by the Language of Thought (LoT) hypothesis. 
+- Ring-mapping protocols need a canonical byte-to-residue layer before any algebraic encryption step can begin. 
 
 ## AI Research
 
-### 1. Understanding Behavior Cloning with Action Quantization
+### 1. From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents
 
-**Summary:** arXiv:2603.20538v1 Announce Type: new Abstract: Behavior cloning is a fundamental paradigm in machine learning, enabling policy learning from expert demonstrations across robotics, autonomous driving, and generative models.
+**Summary:** arXiv:2603.22386v1 Announce Type: new Abstract: Large language model (LLM)-based systems are becoming increasingly popular for solving tasks by constructing executable workflows that interleave LLM calls, information retrieval, tool use, code executi
 
-**Why it matters:** Autoregressive models like transformer have proven remarkably effective, from large language models (LLMs) to vision-language-action systems (VLAs).
+**Why it matters:** This survey reviews recent methods for designing and optimizing such workflows, which we treat as agentic computation graphs (ACGs).
 
-**Link:** [https://arxiv.org/abs/2603.20538](https://arxiv.org/abs/2603.20538) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
-
-
-### 2. WorldCache: Content-Aware Caching for Accelerated Video World Models
-
-**Summary:** Diffusion Transformers (DiTs) power high-fidelity video world models but remain computationally expensive due to sequential denoising and costly spatio-temporal attention.
-
-**Why it matters:** Training-free feature caching accelerates inference by reusing intermediate activations across denoising steps; however, existing methods largely rely on a Zero-Order Hold assumption i.e., reusing cac
-
-**Link:** [http://arxiv.org/abs/2603.22286v1](http://arxiv.org/abs/2603.22286v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Seeing is Improving: Visual Feedback for Iterative Text Layout Refinement
-
-**Summary:** Recent advances in Multimodal Large Language Models (MLLMs) have enabled automated generation of structured layouts from natural language descriptions.
-
-**Why it matters:** Existing methods typically follow a code-only paradigm that generates code to represent layouts, which are then rendered by graphic engines to produce final images.
-
-**Link:** [http://arxiv.org/abs/2603.22187v1](http://arxiv.org/abs/2603.22187v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. Causal Evidence that Language Models use Confidence to Drive Behavior
-
-**Summary:** Metacognition -- the ability to assess one's own cognitive performance -- is documented across species, with internal confidence estimates serving as a key signal for adaptive behavior.
-
-**Why it matters:** While confidence can be extracted from Large Language Model (LLM) outputs, whether models actively use these signals to regulate behavior remains a fundamental question.
-
-**Link:** [http://arxiv.org/abs/2603.22161v1](http://arxiv.org/abs/2603.22161v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.22386](https://arxiv.org/abs/2603.22386) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Domain-Specialized Tree of Thought through Plug-and-Play Predictors
+### 2. Full waveform inversion method based on diffusion model
 
-**Summary:** arXiv:2603.20267v1 Announce Type: new Abstract: While Large Language Models (LLMs) have advanced complex reasoning, prominent methods like the Tree of Thoughts (ToT) framework face a critical trade-off between exploration depth and computational effi
+**Summary:** arXiv:2603.22307v1 Announce Type: new Abstract: Seismic full-waveform inversion is a core technology for obtaining high-resolution subsurface model parameters.
 
-**Why it matters:** Existing ToT implementations often rely on heavyweight LLM-based self-evaluation or rigid heuristics for branch pruning, making them prohibitively expensive and inflexible for broad application.
+**Why it matters:** However, its highly nonlinear characteristics and strong dependence on the initial model often lead to the inversion process getting trapped in local minima.
 
-**Link:** [https://arxiv.org/abs/2603.20267](https://arxiv.org/abs/2603.20267) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.22307](https://arxiv.org/abs/2603.22307) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Evaluating Prompting Strategies for Chart Question Answering with Large Language Models
+
+**Summary:** arXiv:2603.22288v1 Announce Type: new Abstract: Prompting strategies affect LLM reasoning performance, but their role in chart-based QA remains underexplored.
+
+**Why it matters:** We present a systematic evaluation of four widely used prompting paradigms (Zero-Shot, Few-Shot, Zero-Shot Chain-of-Thought, and Few-Shot Chain-of-Thought) across GPT-3.5, GPT-4, and GPT-4o on the Cha
+
+**Link:** [https://arxiv.org/abs/2603.22288](https://arxiv.org/abs/2603.22288) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-## Crypto / Web3
+### 4. Bilevel Autoresearch: Meta-Autoresearching Itself
 
-### 1. Albank -- a case study on the use of ethereum blockchain technology and smart contracts for secure decentralized bank application
+**Summary:** If autoresearch is itself a form of research, then autoresearch can be applied to research itself.
 
-**Summary:** New technologies, such as blockchain, are designed to address various system weaknesses, particularly those related to security.
+**Why it matters:** We take this idea literally: we use an autoresearch loop to optimize the autoresearch loop.
 
-**Why it matters:** Blockchain can enhance numerous aspects of traditional banking systems by transforming them into digital, immutable, secure, and anonymous ledger.
-
-**Link:** [http://arxiv.org/abs/2603.21894v1](http://arxiv.org/abs/2603.21894v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Bridges connecting Encryption Schemes
-
-**Summary:** The present work investigates a type of morphisms between encryption schemes, called bridges.
-
-**Why it matters:** By associating an encryption scheme to every such bridge, we define and examine their security.
-
-**Link:** [http://arxiv.org/abs/2603.21694v1](http://arxiv.org/abs/2603.21694v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 3. Connecting Distributed Ledgers: Surveying Novel Interoperability Solutions in On-chain Finance
-
-**Summary:** This paper emphasizes the critical role of interoperability in enabling efficient and secure communication for the fragmented distributed ledger ecosystem, particularly within on-chain finance.
-
-**Why it matters:** The purpose of this study is to streamline and accelerate empirical research on the intersection of cross-chain interoperability solutions and their impact within on-chain finance.
-
-**Link:** [http://arxiv.org/abs/2603.21797v1](http://arxiv.org/abs/2603.21797v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 4. ‘Ethereum is in the final stages of mini-crypto winter,’ Tom Lee says as Bitmine adds another 65,341 ETH
-
-**Summary:** Bitmine's total crypto and cash holdings currently stand at $11 billion, and the company owns around 3.9% of Ethereum's circulating supply.
-
-**Why it matters:** New development in ‘ethereum is in the final stages of mini-crypto winter,’ tom lee says as bitmine adds another 65,341 eth.
-
-**Link:** [https://www.theblock.co/post/394662/ethereum-is-in-the-final-stages-of-mini-crypto-winter-tom-lee-says-as-bitmine-adds-another-65341-eth?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394662/ethereum-is-in-the-final-stages-of-mini-crypto-winter-tom-lee-says-as-bitmine-adds-another-65341-eth?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Market swings by $3 trillion as Bitcoin price explodes upward in 5 minutes
-
-**Summary:** Bitcoin’s jump back above $70,000 on Monday morning came with unusual clarity.
-
-**Why it matters:** The move started when Donald Trump posted on Truth Social that the United States and Iran had held “very good and productive conversations” on a “complete and total resolution” of hostilities in the M
-
-**Link:** [https://cryptoslate.com/markets-reversed-over-3-trillion-this-morning-as-bitcoin-price-explodes-above-70k-in-5-minutes/](https://cryptoslate.com/markets-reversed-over-3-trillion-this-morning-as-bitcoin-price-explodes-above-70k-in-5-minutes/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. One Model, Two Markets: Bid-Aware Generative Recommendation
-
-**Summary:** Generative Recommender Systems using semantic ids, such as TIGER (Rajput et al., 2023), have emerged as a widely adopted competitive paradigm in sequential recommendation.
-
-**Why it matters:** However, existing architectures are designed solely for semantic retrieval and do not address concerns such as monetization via ad revenue and incorporation of bids for commercial retrieval.
-
-**Link:** [http://arxiv.org/abs/2603.22231v1](http://arxiv.org/abs/2603.22231v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. PARHAF, a human-authored corpus of clinical reports for fictitious patients in French
-
-**Summary:** arXiv:2603.20494v1 Announce Type: new Abstract: The development of clinical natural language processing (NLP) systems is severely hampered by the sensitive nature of medical records, which restricts data sharing under stringent privacy regulations, p
-
-**Why it matters:** To address this gap, we introduce PARHAF, a large open-source corpus of clinical documents in French.
-
-**Link:** [https://arxiv.org/abs/2603.20494](https://arxiv.org/abs/2603.20494) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Open Source` `Regulation`
-
-
-### 3. In-network Attack Detection with Federated Deep Learning in IoT Networks: Real Implementation and Analysis
-
-**Summary:** The rapid expansion of the Internet of Things (IoT) and its integration with backbone networks have heightened the risk of security breaches.
-
-**Why it matters:** Traditional centralized approaches to anomaly detection, which require transferring large volumes of data to central servers, suffer from privacy, scalability, and latency limitations.
-
-**Link:** [http://arxiv.org/abs/2603.21596v1](http://arxiv.org/abs/2603.21596v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Rates` `Regulation`
-
-
-### 4. When the Abyss Looks Back: Unveiling Evolving Dark Patterns in Cookie Consent Banners
-
-**Summary:** To comply with data protection regulations such as the EU General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA), websites widely deploy cookie consent banners to collect users' privacy preferences.
-
-**Why it matters:** In practice, however, these interfaces often embed dark patterns that undermine informed and freely given consent.
-
-**Link:** [http://arxiv.org/abs/2603.21515v1](http://arxiv.org/abs/2603.21515v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Hardening Confidential Federated Compute against Side-channel Attacks
-
-**Summary:** In this work, we identify a set of side-channels in our Confidential Federated Compute platform that a hypothetical insider could exploit to circumvent differential privacy (DP) guarantees.
-
-**Why it matters:** We show how DP can mitigate two of the side-channels, one of which has been implemented in our open-source library.
-
-**Link:** [http://arxiv.org/abs/2603.21469v1](http://arxiv.org/abs/2603.21469v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Rates` `Open Source`
-
-
-## Deep Cuts
-
-### 1. Context Cartography: Toward Structured Governance of Contextual Space in Large Language Model Systems
-
-**Summary:** arXiv:2603.20578v1 Announce Type: new Abstract: The prevailing approach to improving large language model (LLM) reasoning has centered on expanding context windows, implicitly assuming that more tokens yield better performance.
-
-**Why it matters:** However, empirical evidence - including the "lost in the middle" effect and long-distance relational degradation - demonstrates that contextual space exhibits structural gradients, salience asymmetrie
-
-**Link:** [https://arxiv.org/abs/2603.20578](https://arxiv.org/abs/2603.20578) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. Do LLM-Driven Agents Exhibit Engagement Mechanisms? Controlled Tests of Information Load, Descriptive Norms, and Popularity Cues
-
-**Summary:** arXiv:2603.20911v1 Announce Type: new Abstract: Large language models make agent-based simulation more behaviorally expressive, but they also sharpen a basic methodological tension: fluent, human-like output is not, by itself, evidence for theory.
-
-**Why it matters:** We evaluate what an LLM-driven simulation can credibly support using information engagement on social media as a test case.
-
-**Link:** [https://arxiv.org/abs/2603.20911](https://arxiv.org/abs/2603.20911) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.23420v1](http://arxiv.org/abs/2603.23420v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Hybrid Autoencoder-Isolation Forest approach for time series anomaly detection in C70XP cyclotron operation data at ARRONAX
+### 5. The Efficiency Attenuation Phenomenon: A Computational Challenge to the Language of Thought Hypothesis
 
-**Summary:** arXiv:2603.20335v1 Announce Type: new Abstract: The Interest Public Group ARRONAX's C70XP cyclotron, used for radioisotope production for medical and research applications, relies on complex and costly systems that are prone to failures, leading to o
+**Summary:** arXiv:2603.22312v1 Announce Type: new Abstract: This paper computationally investigates whether thought requires a language-like format, as posited by the Language of Thought (LoT) hypothesis.
 
-**Why it matters:** In this context, this study aims to develop a machine learning-based method for early anomaly detection, from sensor measurements over a temporal window, to enhance system performance.
+**Why it matters:** We introduce the ``AI Private Language'' thought experiment: if two artificial agents develop an efficient, inscrutable communication protocol via multi-agent reinforcement learning (MARL), and their 
 
-**Link:** [https://arxiv.org/abs/2603.20335](https://arxiv.org/abs/2603.20335) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.22312](https://arxiv.org/abs/2603.22312) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Crypto / Web3
+
+### 1. Canonical Byte-String Encoding for Finite-Ring Cryptosystems
+
+**Summary:** Ring-mapping protocols need a canonical byte-to-residue layer before any algebraic encryption step can begin.
+
+**Why it matters:** This paper isolates that layer and presents the base-m length codec, a canonical map from byte strings of length less than 2^64 to lists of residues modulo m.
+
+**Link:** [http://arxiv.org/abs/2603.23364v1](http://arxiv.org/abs/2603.23364v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Coding Agents are Effective Long-Context Processors
+### 2. Gyokuro: Source-assisted Private Membership Testing using Trusted Execution Environments
 
-**Summary:** arXiv:2603.20432v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable progress in scaling to access massive contexts.
+**Summary:** Private Membership Testing (PMT) protocols enable clients to verify whether a certain data item is included in a database without revealing the item to the database operator or other external parties.
 
-**Why it matters:** However, the access is via the latent and uninterpretable attention mechanisms, and LLMs fail to effective process long context, exhibiting significant performance degradation as context length increa
+**Why it matters:** This paper examines Source-assisted PMT (SPMT), in which clients leverage compact data source-provided information issued when the data item is first submitted to the database.
 
-**Link:** [https://arxiv.org/abs/2603.20432](https://arxiv.org/abs/2603.20432) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 5. Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
-
-**Summary:** The process of discovery requires active exploration -- the act of collecting new and informative data.
-
-**Why it matters:** However, efficient autonomous exploration remains a major unsolved problem.
-
-**Link:** [http://arxiv.org/abs/2603.22273v1](http://arxiv.org/abs/2603.22273v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.23226v1](http://arxiv.org/abs/2603.23226v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 3. Sparsely-Supervised Data Assimilation via Physics-Informed Schr\"odinger Bridge
+
+**Summary:** arXiv:2603.22319v1 Announce Type: new Abstract: Data assimilation (DA) for systems governed by partial differential equations (PDE) aims to reconstruct full spatiotemporal fields from sparse high-fidelity (HF) observations while respecting physical c
+
+**Why it matters:** While full-grid low-fidelity (LF) simulations provide informative priors in multi-fidelity settings, recovering an HF field consistent with both sparse observations and the governing PDE typically req
+
+**Link:** [https://arxiv.org/abs/2603.22319](https://arxiv.org/abs/2603.22319) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. An Experimental Study of Machine Learning-Based Intrusion Detection for OPC UA over Industrial Private 5G Networks
+
+**Summary:** Industrial deployments increasingly rely on Open Platform Communications Unified Architecture (OPC UA) as a secure and platform-independent communication protocol, while private Fifth Generation (5G) networks provide low-latency and high-reliability 
+
+**Why it matters:** However, their combination introduces new attack surfaces and traffic characteristics that remain insufficiently understood, particularly with respect to machine learning-based intrusion detection sys
+
+**Link:** [http://arxiv.org/abs/2603.23416v1](http://arxiv.org/abs/2603.23416v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Semiconductor | Definition, Examples, Types, Uses, Materials, Devices ...
+
+**Summary:** Feb 17, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an insulator.
+
+**Why it matters:** Semiconductors are employed in the manufacture of various …
+
+**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. Research on Individual Trait Clustering and Development Pathway Adaptation Based on the K-means Algorithm
+
+**Summary:** arXiv:2603.22302v1 Announce Type: new Abstract: With the development of information technology, the application of artificial intelligence and machine learning in the field of education shows great potential.
+
+**Why it matters:** This study aims to explore how to utilize K-means clustering algorithm to provide accurate career guidance for college students.
+
+**Link:** [https://arxiv.org/abs/2603.22302](https://arxiv.org/abs/2603.22302) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Enhancing AI-Based Tropical Cyclone Track and Intensity Forecasting via Systematic Bias Correction
+
+**Summary:** arXiv:2603.22314v1 Announce Type: new Abstract: Tropical cyclones (TCs) pose severe threats to life, infrastructure, and economies in tropical and subtropical regions, underscoring the critical need for accurate and timely forecasts of both track and
+
+**Why it matters:** Recent advances in AI-based weather forecasting have shown promise in improving TC track forecasts.
+
+**Link:** [https://arxiv.org/abs/2603.22314](https://arxiv.org/abs/2603.22314) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. Contrastive Metric Learning for Point Cloud Segmentation in Highly Granular Detectors
+
+**Summary:** We propose a novel clustering approach for point-cloud segmentation based on supervised contrastive metric learning (CML).
+
+**Why it matters:** Rather than predicting cluster assignments or object-centric variables, the method learns a latent representation in which points belonging to the same object are embedded nearby while unrelated point
+
+**Link:** [http://arxiv.org/abs/2603.23356v1](http://arxiv.org/abs/2603.23356v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Multi-User Multi-Key Image Steganography with Key Isolation
+
+**Summary:** Steganography conceals secret information within innocuous carriers while preserving visual fidelity and enabling reliable recovery.
+
+**Why it matters:** Recent unified networks operate normally under untriggered conditions but switch to hidden steganographic tasks when triggered.
+
+**Link:** [http://arxiv.org/abs/2603.23005v1](http://arxiv.org/abs/2603.23005v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. AEGIS: An Operational Infrastructure for Post-Market Governance of Adaptive Medical AI Under US and EU Regulations
+
+**Summary:** arXiv:2603.22322v1 Announce Type: new Abstract: Machine learning systems deployed in medical devices require governance frameworks that ensure safety while enabling continuous improvement.
+
+**Why it matters:** Regulatory bodies including the FDA and European Union have introduced mechanisms such as the Predetermined Change Control Plan (PCCP) and Post-Market Surveillance (PMS) to manage iterative model upda
+
+**Link:** [https://arxiv.org/abs/2603.22322](https://arxiv.org/abs/2603.22322) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+## Deep Cuts
+
+### 1. AI Mental Models: Learned Intuition and Deliberation in a Bounded Neural Architecture
+
+**Summary:** arXiv:2603.22561v1 Announce Type: new Abstract: This paper asks whether a bounded neural architecture can exhibit a meaningful division of labor between intuition and deliberation on a classic 64-item syllogistic reasoning benchmark.
+
+**Why it matters:** More broadly, the benchmark is relevant to ongoing debates about world models and multi-stage reasoning in AI.
+
+**Link:** [https://arxiv.org/abs/2603.22561](https://arxiv.org/abs/2603.22561) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 2. Can LLM Agents Generate Real-World Evidence? Evaluating Observational Studies in Medical Databases
+
+**Summary:** arXiv:2603.22767v1 Announce Type: new Abstract: Observational studies can yield clinically actionable evidence at scale, but executing them on real-world databases is open-ended and requires coherent decisions across cohort construction, analysis, an
+
+**Why it matters:** Prior evaluations of LLM agents emphasize isolated steps or single answers, missing the integrity and internal structure of the resulting evidence bundle.
+
+**Link:** [https://arxiv.org/abs/2603.22767](https://arxiv.org/abs/2603.22767) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. Mitigating Premature Discretization with Progressive Quantization for Robust Vector Tokenization
+
+**Summary:** arXiv:2603.22304v1 Announce Type: new Abstract: Vector Quantization (VQ) has become the cornerstone of tokenization for many multimodal Large Language Models and diffusion synthesis.
+
+**Why it matters:** However, existing VQ paradigms suffer from a fundamental conflict: they enforce discretization before the encoder has captured the underlying data manifold.
+
+**Link:** [https://arxiv.org/abs/2603.22304](https://arxiv.org/abs/2603.22304) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. MERIT: Memory-Enhanced Retrieval for Interpretable Knowledge Tracing
+
+**Summary:** arXiv:2603.22289v1 Announce Type: new Abstract: Knowledge Tracing (KT) models students' evolving knowledge states to predict future performance, serving as a foundation for personalized education.
+
+**Why it matters:** While traditional deep learning models achieve high accuracy, they often lack interpretability.
+
+**Link:** [https://arxiv.org/abs/2603.22289](https://arxiv.org/abs/2603.22289) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Whether, Not Which: Mechanistic Interpretability Reveals Dissociable Affect Reception and Emotion Categorization in LLMs
+
+**Summary:** arXiv:2603.22295v1 Announce Type: new Abstract: Large language models appear to develop internal representations of emotion -- "emotion circuits," "emotion neurons," and structured emotional manifolds have been reported across multiple model families
+
+**Why it matters:** But every study making these claims uses stimuli signalled by explicit emotion keywords, leaving a fundamental question unanswered: do these circuits detect genuine emotional meaning, or do they detec
+
+**Link:** [https://arxiv.org/abs/2603.22295](https://arxiv.org/abs/2603.22295) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-24. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-25. Items are ranked by automated relevance scoring; verify before acting.*
