@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-26
+# Daily Edge Brief — 2026-03-27
 
 ## TL;DR
 
-- arXiv:2603.23575v1 Announce Type: new Abstract: Today, large language models have demonstrated their strengths in various tasks ranging from reasoning, code generation, and complex problem solving. [LLM] [Reasoning]
-- Multimodal LLMs are increasingly deployed as perceptual backbones for autonomous agents in 3D environments, from robotics to virtual worlds. [LLM] [Reasoning] [Robotics] [Multimodal]
-- arXiv:2603.24065v1 Announce Type: new Abstract: Current prompting paradigms for large language models (LLMs), including Chain-of-Thought (CoT) and Tree-of-Thoughts (ToT), follow linear or tree-structured reasoning paths that lack persistent memory, s [LLM] [Reasoning]
-- arXiv:2509.21545v2 Announce Type: cross Abstract: The possibility of LLM self-awareness and even sentience is gaining increasing public attention and has major safety and policy implications, but the science of measuring them is still in a nascent st [LLM]
-- arXiv:2603.23577v1 Announce Type: new Abstract: Large language models (LLMs) generalize smoothly across continuous semantic spaces, yet strict logical reasoning demands the formation of discrete decision boundaries. [LLM] [Reasoning]
-- LiteLLM Hack: Were You One of the 47,000? [LLM] [Security]
+- Large Language Models (LLMs) are increasingly used in math education not only as problem solvers but also as assessors of learners' reasoning. [LLM] [Reasoning]
+- arXiv:2603.24840v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs). [LLM] [Reasoning] [DeFi]
+- Robust perception and reasoning require consistency across sensory modalities. [Reasoning] [DeFi] [Multimodal]
+- Multimodal Large Language Models (MLLMs) have recently been explored as face verification systems that determine whether two face images are of the same person. [LLM] [Reasoning] [Open Source] [Multimodal]
+- arXiv:2603.23539v1 Announce Type: new Abstract: We show that PLDR-LLMs pretrained at self-organized criticality exhibit reasoning at inference time. [LLM] [Reasoning] [Scaling] [Regulation]
+- Public blockchains impose an inherent tension between regulatory compliance and user privacy. [Security] [Scaling] [Regulation]
 
 ## AI Research
 
-### 1. APreQEL: Adaptive Mixed Precision Quantization For Edge LLMs
+### 1. Is Mathematical Problem-Solving Expertise in Large Language Models Associated with Assessment Performance?
 
-**Summary:** arXiv:2603.23575v1 Announce Type: new Abstract: Today, large language models have demonstrated their strengths in various tasks ranging from reasoning, code generation, and complex problem solving.
+**Summary:** Large Language Models (LLMs) are increasingly used in math education not only as problem solvers but also as assessors of learners' reasoning.
 
-**Why it matters:** However, this advancement comes with a high computational cost and memory requirements, making it challenging to deploy these models on edge devices to ensure real-time responses and data privacy.
+**Why it matters:** However, it remains unclear whether stronger math problem-solving ability is associated with stronger step-level assessment performance.
 
-**Link:** [https://arxiv.org/abs/2603.23575](https://arxiv.org/abs/2603.23575) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents
-
-**Summary:** Multimodal LLMs are increasingly deployed as perceptual backbones for autonomous agents in 3D environments, from robotics to virtual worlds.
-
-**Why it matters:** These applications require agents to perceive rapid state changes, attribute actions to the correct entities, and reason about concurrent multi-agent behaviors from a first-person perspective, capabil
-
-**Link:** [http://arxiv.org/abs/2603.24329v1](http://arxiv.org/abs/2603.24329v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
-
-
-### 3. Enhanced Mycelium of Thought (EMoT): A Bio-Inspired Hierarchical Reasoning Architecture with Strategic Dormancy and Mnemonic Encoding
-
-**Summary:** arXiv:2603.24065v1 Announce Type: new Abstract: Current prompting paradigms for large language models (LLMs), including Chain-of-Thought (CoT) and Tree-of-Thoughts (ToT), follow linear or tree-structured reasoning paths that lack persistent memory, s
-
-**Why it matters:** We present the Enhanced Mycelium of Thought (EMoT) framework, a bio-inspired reasoning architecture that organises cognitive processing into a four-level hierarchy (Micro, Meso, Macro, Meta), implemen
-
-**Link:** [https://arxiv.org/abs/2603.24065](https://arxiv.org/abs/2603.24065) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25633v1](http://arxiv.org/abs/2603.25633v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Evidence for Limited Metacognition in LLMs
+### 2. Prune as You Generate: Online Rollout Pruning for Faster and Better RLVR
 
-**Summary:** arXiv:2509.21545v2 Announce Type: cross Abstract: The possibility of LLM self-awareness and even sentience is gaining increasing public attention and has major safety and policy implications, but the science of measuring them is still in a nascent st
+**Summary:** arXiv:2603.24840v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs).
 
-**Why it matters:** Here we introduce a novel methodology for quantitatively evaluating metacognitive abilities in LLMs.
+**Why it matters:** However, methods such as GRPO and DAPO suffer from substantial computational cost, since they rely on sampling many rollouts for each prompt.
 
-**Link:** [https://arxiv.org/abs/2509.21545](https://arxiv.org/abs/2509.21545) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.24840](https://arxiv.org/abs/2603.24840) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 5. The Geometric Price of Discrete Logic: Context-driven Manifold Dynamics of Number Representations
+### 3. R-C2: Cycle-Consistent Reinforcement Learning Improves Multimodal Reasoning
 
-**Summary:** arXiv:2603.23577v1 Announce Type: new Abstract: Large language models (LLMs) generalize smoothly across continuous semantic spaces, yet strict logical reasoning demands the formation of discrete decision boundaries.
+**Summary:** Robust perception and reasoning require consistency across sensory modalities.
 
-**Why it matters:** Prevailing theories relying on linear isometric projections fail to resolve this fundamental tension.
+**Why it matters:** Yet current multimodal models often violate this principle, yielding contradictory predictions for visual and textual representations of the same concept.
 
-**Link:** [https://arxiv.org/abs/2603.23577](https://arxiv.org/abs/2603.23577) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25720v1](http://arxiv.org/abs/2603.25720v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
+
+
+### 4. Demographic Fairness in Multimodal LLMs: A Benchmark of Gender and Ethnicity Bias in Face Verification
+
+**Summary:** Multimodal Large Language Models (MLLMs) have recently been explored as face verification systems that determine whether two face images are of the same person.
+
+**Why it matters:** Unlike dedicated face recognition systems, MLLMs approach this task through visual prompting and rely on general visual and reasoning abilities.
+
+**Link:** [http://arxiv.org/abs/2603.25613v1](http://arxiv.org/abs/2603.25613v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source` `Multimodal`
+
+
+### 5. PLDR-LLMs Reason At Self-Organized Criticality
+
+**Summary:** arXiv:2603.23539v1 Announce Type: new Abstract: We show that PLDR-LLMs pretrained at self-organized criticality exhibit reasoning at inference time.
+
+**Why it matters:** The characteristics of PLDR-LLM deductive outputs at criticality is similar to second-order phase transitions.
+
+**Link:** [https://arxiv.org/abs/2603.23539](https://arxiv.org/abs/2603.23539) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. LiteLLM Hack: Were You One of the 47,000?
+### 1. zk-X509: Privacy-Preserving On-Chain Identity from Legacy PKI via Zero-Knowledge Proofs
 
-**Summary:** LiteLLM Hack: Were You One of the 47,000?
+**Summary:** Public blockchains impose an inherent tension between regulatory compliance and user privacy.
 
-**Why it matters:** Daniel Hnyk used the BigQuery PyPI dataset to determine how many downloads there were of the exploited LiteLLM packages during the 46 minute period they were live on PyPI.
+**Why it matters:** Existing on-chain identity solutions require centralized KYC attestors, specialized hardware, or Decentralized Identifier (DID) frameworks needing entirely new credential infrastructure.
 
-**Link:** [https://simonwillison.net/2026/Mar/25/litellm-hack/#atom-everything](https://simonwillison.net/2026/Mar/25/litellm-hack/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2603.25190v1](http://arxiv.org/abs/2603.25190v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
 
 
-### 2. Towards Remote Attestation of Microarchitectural Attacks: The Case of Rowhammer
+### 2. LogSigma at SemEval-2026 Task 3: Uncertainty-Weighted Multitask Learning for Dimensional Aspect-Based Sentiment Analysis
 
-**Summary:** Microarchitectural vulnerabilities increasingly undermine the assumption that hardware can be treated as a reliable root of trust.
+**Summary:** arXiv:2603.24896v1 Announce Type: new Abstract: This paper describes LogSigma, our system for SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA).
 
-**Why it matters:** Prevention mechanisms often lag behind evolving attack techniques, leaving deployed systems unable to assume continued trustworthiness.
+**Why it matters:** Unlike traditional Aspect-Based Sentiment Analysis (ABSA), which predicts discrete sentiment labels, DimABSA requires predicting continuous Valence and Arousal (VA) scores on a 1-9 scale.
 
-**Link:** [http://arxiv.org/abs/2603.24172v1](http://arxiv.org/abs/2603.24172v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.24896](https://arxiv.org/abs/2603.24896) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Uncertainty-Guided Label Rebalancing for CPS Safety Monitoring
+
+**Summary:** Safety monitoring is essential for Cyber-Physical Systems (CPSs).
+
+**Why it matters:** However, unsafe events are rare in real-world CPS operations, creating an extreme class imbalance that degrades safety predictors.
+
+**Link:** [http://arxiv.org/abs/2603.25670v1](http://arxiv.org/abs/2603.25670v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. An Adaptive Neuro-Fuzzy Blockchain-AI Framework for Secure and Intelligent FinTech Transactions
+### 4. Second order Recurrences, quadratic number fields and cyclic codes
 
-**Summary:** Financial systems have a growing reliance on computer-based and distributed systems, making FinTech systems vulnerable to advanced and quickly emerging cyber-criminal threats.
+**Summary:** Wall-Sun-Sun primes (shortly WSS primes) are defined as those primes $p$ such that the period of the Fibonacci recurrence is the same modulo $p$ and modulo $p^2.$ This concept has been generalized recently to certain second order recurrences whose ch
 
-**Why it matters:** Traditional security systems and fixed machine learning systems cannot identify more intricate fraud schemes whilst also addressing real-time performance and trust demands.
+**Why it matters:** For such a prime $
 
-**Link:** [http://arxiv.org/abs/2603.23829v1](http://arxiv.org/abs/2603.23829v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.25343v1](http://arxiv.org/abs/2603.25343v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 4. Bitcoin miner concentration just exposed a gap in Bitcoin’s “six confirmations” rule
-
-**Summary:** The Bitcoin network experienced a rare two-block reorg on Mar.
-
-**Why it matters:** 23, at block height 941,880.
-
-**Link:** [https://cryptoslate.com/bitcoin-miner-concentration-just-exposed-a-gap-in-bitcoins-six-confirmations-rule/](https://cryptoslate.com/bitcoin-miner-concentration-just-exposed-a-gap-in-bitcoins-six-confirmations-rule/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 5. The Daily: Circle selloff questioned as analysts defend outlook, Bhutan offloads $37M in BTC, Bitmine adds $145M in ETH, and more
+### 5. Usability of Passwordless Authentication in Wi-Fi Networks: A Comparative Study of Passkeys and Passwords in Captive Portals
 
-**Summary:** The following article is adapted from The Block’s newsletter, The Daily, which comes out on weekday afternoons.
+**Summary:** Passkeys have recently emerged as a passwordless authentication mechanism, yet their usability in captive portals remains unexplored.
 
-**Why it matters:** New development in the daily.
+**Why it matters:** This paper presents an empirical, comparative usability study of passkeys and passwords in a Wi-Fi hotspot using a captive portal.
 
-**Link:** [https://www.theblock.co/post/395148/the-daily-circle-selloff-questioned-as-analysts-defend-outlook-bhutan-offloads-37m-in-btc-bitmine-adds-145m-in-eth-and-more?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/395148/the-daily-circle-selloff-questioned-as-analysts-defend-outlook-bhutan-offloads-37m-in-btc-bitmine-adds-145m-in-eth-and-more?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2603.25290v1](http://arxiv.org/abs/2603.25290v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. PoiCGAN: A Targeted Poisoning Based on Feature-Label Joint Perturbation in Federated Learning
+### 1. Spatiotemporal System Forecasting with Irregular Time Steps via Masked Autoencoder
 
-**Summary:** arXiv:2603.23574v1 Announce Type: new Abstract: Federated Learning (FL), as a popular distributed learning paradigm, has shown outstanding performance in improving computational efficiency and protecting data privacy, and is widely applied in industr
+**Summary:** Predicting high-dimensional dynamical systems with irregular time steps presents significant challenges for current data-driven algorithms.
 
-**Why it matters:** However, due to its distributed nature, FL is vulnerable to threats from malicious clients, with poisoning attacks being a common threat.
+**Why it matters:** These irregularities arise from missing data, sparse observations, or adaptive computational techniques, reducing prediction accuracy.
 
-**Link:** [https://arxiv.org/abs/2603.23574](https://arxiv.org/abs/2603.23574) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 2. PAC-DP: Personalized Adaptive Clipping for Differentially Private Federated Learning
-
-**Summary:** Differential privacy (DP) is crucial for safeguarding sensitive client information in federated learning (FL), yet traditional DP-FL methods rely predominantly on fixed gradient clipping thresholds.
-
-**Why it matters:** Such static clipping neglects significant client heterogeneity and varying privacy sensitivities, which may lead to an unfavorable privacy-utility trade-off.
-
-**Link:** [http://arxiv.org/abs/2603.24003v1](http://arxiv.org/abs/2603.24003v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. S-Path-RAG: Semantic-Aware Shortest-Path Retrieval Augmented Generation for Multi-Hop Knowledge Graph Question Answering
-
-**Summary:** arXiv:2603.23512v1 Announce Type: new Abstract: We present S-Path-RAG, a semantic-aware shortest-path Retrieval-Augmented Generation framework designed to improve multi-hop question answering over large knowledge graphs.
-
-**Why it matters:** S-Path-RAG departs from one-shot, text-heavy retrieval by enumerating bounded-length, semantically weighted candidate paths using a hybrid weighted $k$-shortest, beam, and constrained random-walk stra
-
-**Link:** [https://arxiv.org/abs/2603.23512](https://arxiv.org/abs/2603.23512) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25597v1](http://arxiv.org/abs/2603.25597v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Trust Region Constrained Bayesian Optimization with Penalized Constraint Handling
+### 2. Translation Asymmetry in LLMs as a Data Augmentation Factor: A Case Study for 6 Romansh Language Varieties
 
-**Summary:** Constrained optimization in high-dimensional black-box settings is difficult due to expensive evaluations, the lack of gradient information, and complex feasibility regions.
+**Summary:** Recent strategies for low-resource machine translation rely on LLMs to generate synthetic data from higher-resource languages.
 
-**Why it matters:** In this work, we propose a Bayesian optimization method that combines a penalty formulation, a surrogate model, and a trust region strategy.
+**Why it matters:** We find that this method fails for Romansh, because LLMs tend to confuse its 6 distinct language varieties.
 
-**Link:** [http://arxiv.org/abs/2603.24567v1](http://arxiv.org/abs/2603.24567v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.25489v1](http://arxiv.org/abs/2603.25489v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Translation or Recitation? Calibrating Evaluation Scores for Machine Translation of Extremely Low-Resource Languages
+
+**Summary:** arXiv:2603.25222v1 Announce Type: new Abstract: The landscape of extremely low-resource machine translation (MT) is characterized by perplexing variability in reported performance, often making results across different language pairs difficult to con
+
+**Why it matters:** For researchers focused on specific language groups -- such as ancient languages -- it is nearly impossible to determine if breakthroughs reported in other contexts (e.g., native African or American l
+
+**Link:** [https://arxiv.org/abs/2603.25222](https://arxiv.org/abs/2603.25222) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Completeness of Unbounded Best-First Minimax and Descent Minimax
+### 4. Adaptive Chunking: Optimizing Chunking-Method Selection for RAG
 
-**Summary:** arXiv:2603.24572v1 Announce Type: new Abstract: In this article, we focus on search algorithms for two-player perfect information games, whose objective is to determine the best possible strategy, and ideally a winning strategy.
+**Summary:** The effectiveness of Retrieval-Augmented Generation (RAG) is highly dependent on how documents are chunked, that is, segmented into smaller units for indexing and retrieval.
 
-**Why it matters:** Unfortunately, some search algorithms for games in the literature are not able to always determine a winning strategy, even with an infinite search time.
+**Why it matters:** Yet, commonly used "one-size-fits-all" approaches often fail to capture the nuanced structure and semantics of diverse texts.
 
-**Link:** [https://arxiv.org/abs/2603.24572](https://arxiv.org/abs/2603.24572) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25333v1](http://arxiv.org/abs/2603.25333v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. AI Generalisation Gap In Comorbid Sleep Disorder Staging
+
+**Summary:** arXiv:2603.23582v1 Announce Type: new Abstract: Accurate sleep staging is essential for diagnosing OSA and hypopnea in stroke patients.
+
+**Why it matters:** Although PSG is reliable, it is costly, labor-intensive, and manually scored.
+
+**Link:** [https://arxiv.org/abs/2603.23582](https://arxiv.org/abs/2603.23582) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. MetaKube: An Experience-Aware LLM Framework for Kubernetes Failure Diagnosis
+### 1. Can LLM Agents Be CFOs? A Benchmark for Resource Allocation in Dynamic Enterprise Environments
 
-**Summary:** arXiv:2603.23580v1 Announce Type: new Abstract: Existing LLM-based Kubernetes diagnostic systems cannot learn from operational experience, operating on static knowledge bases without improving from past resolutions.
+**Summary:** arXiv:2603.23638v1 Announce Type: new Abstract: Large language models (LLMs) have enabled agentic systems that can reason, plan, and act across complex tasks, but it remains unclear whether they can allocate resources effectively under uncertainty.
 
-**Why it matters:** We present MetaKube, an experience-aware LLM framework through three synergistic innovations: (1) an Episodic Pattern Memory Network (EPMN) that abstracts diagnostic patterns from historical resolutio
+**Why it matters:** Unlike short-horizon reactive decisions, allocation requires committing scarce resources over time while balancing competing objectives and preserving flexibility for future needs.
 
-**Link:** [https://arxiv.org/abs/2603.23580](https://arxiv.org/abs/2603.23580) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. BXRL: Behavior-Explainable Reinforcement Learning
-
-**Summary:** arXiv:2603.23738v1 Announce Type: new Abstract: A major challenge of Reinforcement Learning is that agents often learn undesired behaviors that seem to defy the reward structure they were given.
-
-**Why it matters:** Explainable Reinforcement Learning (XRL) methods can answer queries such as "explain this specific action", "explain this specific trajectory", and "explain the entire policy".
-
-**Link:** [https://arxiv.org/abs/2603.23738](https://arxiv.org/abs/2603.23738) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. DepthCharge: A Domain-Agnostic Framework for Measuring Depth-Dependent Knowledge in Large Language Models
-
-**Summary:** arXiv:2603.23514v1 Announce Type: new Abstract: Large Language Models appear competent when answering general questions but often fail when pushed into domain-specific details.
-
-**Why it matters:** No existing methodology provides an out-of-the-box solution for measuring how deeply LLMs can sustain accurate responses under adaptive follow-up questioning across arbitrary domains.
-
-**Link:** [https://arxiv.org/abs/2603.23514](https://arxiv.org/abs/2603.23514) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.23638](https://arxiv.org/abs/2603.23638) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. The Compression Paradox in LLM Inference: Provider-Dependent Energy Effects of Prompt Compression
+### 2. Efficient Benchmarking of AI Agents
 
-**Summary:** arXiv:2603.23528v1 Announce Type: new Abstract: The rapid proliferation of Large Language Models has created an environmental paradox: the very technology that could help solve climate challenges is itself becoming a significant contributor to global
+**Summary:** arXiv:2603.23749v1 Announce Type: new Abstract: Evaluating AI agents on comprehensive benchmarks is expensive because each evaluation requires interactive rollouts with tool use and multi-step reasoning.
 
-**Why it matters:** We test whether prompt compression improves inference energy efficiency in 28,421 successful API trials (28,428 planned) across three providers (OpenAI GPT-4o-mini, Anthropic Claude-3.5-Sonnet, and De
+**Why it matters:** We study whether small task subsets can preserve agent rankings at substantially lower cost.
 
-**Link:** [https://arxiv.org/abs/2603.23528](https://arxiv.org/abs/2603.23528) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2603.23749](https://arxiv.org/abs/2603.23749) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. The Free-Market Algorithm: Self-Organizing Optimization for Open-Ended Complex Systems
+### 3. Learning-guided Prioritized Planning for Lifelong Multi-Agent Path Finding in Warehouse Automation
 
-**Summary:** We introduce the Free-Market Algorithm (FMA), a novel metaheuristic inspired by free-market economics.
+**Summary:** arXiv:2603.23838v1 Announce Type: new Abstract: Lifelong Multi-Agent Path Finding (MAPF) is critical for modern warehouse automation, which requires multiple robots to continuously navigate conflict-free paths to optimize the overall system throughpu
 
-**Why it matters:** Unlike Genetic Algorithms, Particle Swarm Optimization, and Simulated Annealing -- which require prescribed fitness functions and fixed search spaces -- FMA uses distributed supply-and-demand dynamics
+**Why it matters:** However, the complexity of warehouse environments and the long-term dynamics of lifelong MAPF often demand costly adaptations to classical search-based solvers.
 
-**Link:** [http://arxiv.org/abs/2603.24559v1](http://arxiv.org/abs/2603.24559v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2603.23838](https://arxiv.org/abs/2603.23838) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. SCoOP: Semantic Consistent Opinion Pooling for Uncertainty Quantification in Multiple Vision-Language Model Systems
+
+**Summary:** arXiv:2603.23853v1 Announce Type: new Abstract: Combining multiple Vision-Language Models (VLMs) can enhance multimodal reasoning and robustness, but aggregating heterogeneous models' outputs amplifies uncertainty and increases the risk of hallucinat
+
+**Why it matters:** We propose SCoOP (Semantic-Consistent Opinion Pooling), a training-free uncertainty quantification (UQ) framework multi-VLM systems through uncertainty-weighted linear opinion pooling.
+
+**Link:** [https://arxiv.org/abs/2603.23853](https://arxiv.org/abs/2603.23853) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 5. The DeepXube Software Package for Solving Pathfinding Problems with Learned Heuristic Functions and Search
+
+**Summary:** arXiv:2603.23873v1 Announce Type: new Abstract: DeepXube is a free and open-source Python package and command-line tool that seeks to automate the solution of pathfinding problems by using machine learning to learn heuristic functions that guide heur
+
+**Why it matters:** DeepXube is comprised of the latest advances in deep reinforcement learning, heuristic search, and formal logic for solving pathfinding problems.
+
+**Link:** [https://arxiv.org/abs/2603.23873](https://arxiv.org/abs/2603.23873) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-26. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-27. Items are ranked by automated relevance scoring; verify before acting.*
