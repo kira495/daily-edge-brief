@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-03-27
+# Daily Edge Brief — 2026-03-28
 
 ## TL;DR
 
-- Large Language Models (LLMs) are increasingly used in math education not only as problem solvers but also as assessors of learners' reasoning. [LLM] [Reasoning]
-- arXiv:2603.24840v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs). [LLM] [Reasoning] [DeFi]
-- Robust perception and reasoning require consistency across sensory modalities. [Reasoning] [DeFi] [Multimodal]
-- Multimodal Large Language Models (MLLMs) have recently been explored as face verification systems that determine whether two face images are of the same person. [LLM] [Reasoning] [Open Source] [Multimodal]
-- arXiv:2603.23539v1 Announce Type: new Abstract: We show that PLDR-LLMs pretrained at self-organized criticality exhibit reasoning at inference time. [LLM] [Reasoning] [Scaling] [Regulation]
-- Public blockchains impose an inherent tension between regulatory compliance and user privacy. [Security] [Scaling] [Regulation]
+- Social learning highlights that learning agents improve not in isolation, but through interaction and structured knowledge exchange with others. [Rates]
+- Large language model (LLM)-based persona agents are rapidly being adopted as scalable proxies for human participants across diverse domains. [LLM]
+- Large Language Models (LLMs) have demonstrated remarkable proficiency in English mathematical reasoning, yet a significant performance disparity persists in multilingual contexts, largely attributed to deficiencies in language understanding. [LLM] [Reasoning] [DeFi]
+- Large language models (LLMs) increasingly rely on explicit chain-of-thought (CoT) reasoning to solve complex tasks, yet the safety of the reasoning process itself remains largely unaddressed. [LLM] [Reasoning] [Regulation]
+- Task-agnostic model fingerprinting has recently gained increasing attention due to its ability to provide a universal framework applicable across diverse model architectures and tasks. 
+- Bitcoin dropped below $67,000 and ether under $2,000 as ETF outflows resumed and the dollar strengthened amid macro and geopolitical tension. 
 
 ## AI Research
 
-### 1. Is Mathematical Problem-Solving Expertise in Large Language Models Associated with Assessment Performance?
+### 1. Social Hippocampus Memory Learning
 
-**Summary:** Large Language Models (LLMs) are increasingly used in math education not only as problem solvers but also as assessors of learners' reasoning.
+**Summary:** Social learning highlights that learning agents improve not in isolation, but through interaction and structured knowledge exchange with others.
 
-**Why it matters:** However, it remains unclear whether stronger math problem-solving ability is associated with stronger step-level assessment performance.
+**Why it matters:** When introduced into machine learning, this principle gives rise to social machine learning (SML), where multiple agents collaboratively learn by sharing abstracted knowledge.
 
-**Link:** [http://arxiv.org/abs/2603.25633v1](http://arxiv.org/abs/2603.25633v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.25614v1](http://arxiv.org/abs/2603.25614v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 2. Prune as You Generate: Online Rollout Pruning for Faster and Better RLVR
+### 2. PICon: A Multi-Turn Interrogation Framework for Evaluating Persona Agent Consistency
 
-**Summary:** arXiv:2603.24840v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced the reasoning capabilities of Large Language Models (LLMs).
+**Summary:** Large language model (LLM)-based persona agents are rapidly being adopted as scalable proxies for human participants across diverse domains.
 
-**Why it matters:** However, methods such as GRPO and DAPO suffer from substantial computational cost, since they rely on sampling many rollouts for each prompt.
+**Why it matters:** Yet there is no systematic method for verifying whether a persona agent's responses remain free of contradictions and factual inaccuracies throughout an interaction.
 
-**Link:** [https://arxiv.org/abs/2603.24840](https://arxiv.org/abs/2603.24840) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25620v1](http://arxiv.org/abs/2603.25620v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. TAPO: Translation Augmented Policy Optimization for Multilingual Mathematical Reasoning
+
+**Summary:** Large Language Models (LLMs) have demonstrated remarkable proficiency in English mathematical reasoning, yet a significant performance disparity persists in multilingual contexts, largely attributed to deficiencies in language understanding.
+
+**Why it matters:** To bridge this gap, we introduce Translation-Augmented Policy Optimization (TAPO), a novel reinforcement learning framework built upon GRPO.
+
+**Link:** [http://arxiv.org/abs/2603.25419v1](http://arxiv.org/abs/2603.25419v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. R-C2: Cycle-Consistent Reinforcement Learning Improves Multimodal Reasoning
+### 4. Beyond Content Safety: Real-Time Monitoring for Reasoning Vulnerabilities in Large Language Models
 
-**Summary:** Robust perception and reasoning require consistency across sensory modalities.
+**Summary:** Large language models (LLMs) increasingly rely on explicit chain-of-thought (CoT) reasoning to solve complex tasks, yet the safety of the reasoning process itself remains largely unaddressed.
 
-**Why it matters:** Yet current multimodal models often violate this principle, yielding contradictory predictions for visual and textual representations of the same concept.
+**Why it matters:** Existing work on LLM safety focuses on content safety--detecting harmful, biased, or factually incorrect outputs -- and treats the reasoning chain as an opaque intermediate artifact.
 
-**Link:** [http://arxiv.org/abs/2603.25720v1](http://arxiv.org/abs/2603.25720v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2603.25412v1](http://arxiv.org/abs/2603.25412v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
-
-
-### 4. Demographic Fairness in Multimodal LLMs: A Benchmark of Gender and Ethnicity Bias in Face Verification
-
-**Summary:** Multimodal Large Language Models (MLLMs) have recently been explored as face verification systems that determine whether two face images are of the same person.
-
-**Why it matters:** Unlike dedicated face recognition systems, MLLMs approach this task through visual prompting and rely on general visual and reasoning abilities.
-
-**Link:** [http://arxiv.org/abs/2603.25613v1](http://arxiv.org/abs/2603.25613v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
 
 
-### 5. PLDR-LLMs Reason At Self-Organized Criticality
+### 5. LiteGuard: Efficient Task-Agnostic Model Fingerprinting with Enhanced Generalization
 
-**Summary:** arXiv:2603.23539v1 Announce Type: new Abstract: We show that PLDR-LLMs pretrained at self-organized criticality exhibit reasoning at inference time.
+**Summary:** Task-agnostic model fingerprinting has recently gained increasing attention due to its ability to provide a universal framework applicable across diverse model architectures and tasks.
 
-**Why it matters:** The characteristics of PLDR-LLM deductive outputs at criticality is similar to second-order phase transitions.
+**Why it matters:** The current state-of-the-art method, MetaV, ensures generalization by jointly training a set of fingerprints and a neural-network-based global verifier using two large and diverse model sets: one comp
 
-**Link:** [https://arxiv.org/abs/2603.23539](https://arxiv.org/abs/2603.23539) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Regulation`
-
-
-## Crypto / Web3
-
-### 1. zk-X509: Privacy-Preserving On-Chain Identity from Legacy PKI via Zero-Knowledge Proofs
-
-**Summary:** Public blockchains impose an inherent tension between regulatory compliance and user privacy.
-
-**Why it matters:** Existing on-chain identity solutions require centralized KYC attestors, specialized hardware, or Decentralized Identifier (DID) frameworks needing entirely new credential infrastructure.
-
-**Link:** [http://arxiv.org/abs/2603.25190v1](http://arxiv.org/abs/2603.25190v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
-
-
-### 2. LogSigma at SemEval-2026 Task 3: Uncertainty-Weighted Multitask Learning for Dimensional Aspect-Based Sentiment Analysis
-
-**Summary:** arXiv:2603.24896v1 Announce Type: new Abstract: This paper describes LogSigma, our system for SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA).
-
-**Why it matters:** Unlike traditional Aspect-Based Sentiment Analysis (ABSA), which predicts discrete sentiment labels, DimABSA requires predicting continuous Valence and Arousal (VA) scores on a 1-9 scale.
-
-**Link:** [https://arxiv.org/abs/2603.24896](https://arxiv.org/abs/2603.24896) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.24982v1](http://arxiv.org/abs/2603.24982v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Uncertainty-Guided Label Rebalancing for CPS Safety Monitoring
+## Crypto / Web3
 
-**Summary:** Safety monitoring is essential for Cyber-Physical Systems (CPSs).
+### 1. Bitcoin dips below $67K, ether under $2K as ETF outflows and dollar strength pressure liquidity: analysts
 
-**Why it matters:** However, unsafe events are rare in real-world CPS operations, creating an extreme class imbalance that degrades safety predictors.
+**Summary:** Bitcoin dropped below $67,000 and ether under $2,000 as ETF outflows resumed and the dollar strengthened amid macro and geopolitical tension.
 
-**Link:** [http://arxiv.org/abs/2603.25670v1](http://arxiv.org/abs/2603.25670v1) | Source: arXiv
+**Why it matters:** New development in bitcoin dips below $67k, ether under $2k as etf outflows and dollar strength pressure liquidity.
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Link:** [https://www.theblock.co/post/395446/bitcoin-dips-below-67k-ether-under-2k-as-etf-outflows-and-dollar-strength-pressure-liquidity-analysts?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/395446/bitcoin-dips-below-67k-ether-under-2k-as-etf-outflows-and-dollar-strength-pressure-liquidity-analysts?utm_source=rss&utm_medium=rss) | Source: The Block
 
-
-### 4. Second order Recurrences, quadratic number fields and cyclic codes
-
-**Summary:** Wall-Sun-Sun primes (shortly WSS primes) are defined as those primes $p$ such that the period of the Fibonacci recurrence is the same modulo $p$ and modulo $p^2.$ This concept has been generalized recently to certain second order recurrences whose ch
-
-**Why it matters:** For such a prime $
-
-**Link:** [http://arxiv.org/abs/2603.25343v1](http://arxiv.org/abs/2603.25343v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED
 
 
-### 5. Usability of Passwordless Authentication in Wi-Fi Networks: A Comparative Study of Passkeys and Passwords in Captive Portals
+### 2. Miladys, loyalty pledge create ‘unnecessary cultural schism’ in Ethereum community
 
-**Summary:** Passkeys have recently emerged as a passwordless authentication mechanism, yet their usability in captive portals remains unexplored.
+**Summary:** "The issue is whether or not people support CROPS and going in that direction, the issue is how the EF is going about it,” Optimism's Mark Tyneway said.
 
-**Why it matters:** This paper presents an empirical, comparative usability study of passkeys and passwords in a Wi-Fi hotspot using a captive portal.
+**Why it matters:** New development in miladys, loyalty pledge create ‘unnecessary cultural schism’ in ethereum community.
 
-**Link:** [http://arxiv.org/abs/2603.25290v1](http://arxiv.org/abs/2603.25290v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/395541/miladys-loyalty-pledge-unnecessary-culture-schism-ethereum-community?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/395541/miladys-loyalty-pledge-unnecessary-culture-schism-ethereum-community?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. Early bitcoin whale sends another $33 million to Binance, extending long-running exchange deposits
+
+**Summary:** An OG bitcoin whale has sent another $33 million worth of BTC to Binance as a possible selling spree continues amid market pressure.
+
+**Why it matters:** New development in early bitcoin whale sends another $33 million to binance, extending long-running exchange deposits.
+
+**Link:** [https://www.theblock.co/post/395490/early-bitcoin-whale-sends-33-million-binance-extending-long-running-exchange-deposits?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/395490/early-bitcoin-whale-sends-33-million-binance-extending-long-running-exchange-deposits?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Umbra opens privacy wallet to the public on Solana, powered by Arcium’s encrypted execution engine
+
+**Summary:** Umbra has opened its private wallet to the public, enabling shielded transfers, encrypted swaps, and compliance tools for Solana users.
+
+**Why it matters:** New development in umbra opens privacy wallet to the public on solana, powered by arcium’s encrypted execution engine.
+
+**Link:** [https://www.theblock.co/post/394892/umbra-opens-privacy-wallet-to-the-public-on-solana-powered-by-arciums-encrypted-execution-engine?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/394892/umbra-opens-privacy-wallet-to-the-public-on-solana-powered-by-arciums-encrypted-execution-engine?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. US bitcoin ETF outflows hit three-week high as Ark Invest cuts holdings in own BTC fund
+
+**Summary:** One analyst noted that this reflects short-term profit-taking rather than a shift in long-term conviction.
+
+**Why it matters:** New development in us bitcoin etf outflows hit three-week high as ark invest cuts holdings in own btc fund.
+
+**Link:** [https://www.theblock.co/post/395430/us-bitcoin-etf-outflows-reach-three-week-high?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/395430/us-bitcoin-etf-outflows-reach-three-week-high?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Spatiotemporal System Forecasting with Irregular Time Steps via Masked Autoencoder
+### 1. Bitcoin price just collapsed because the macro selloff collided with a $14 billion options expiry this morning
 
-**Summary:** Predicting high-dimensional dynamical systems with irregular time steps presents significant challenges for current data-driven algorithms.
+**Summary:** Bitcoin price has again been knocked lower by an oil shock, higher Treasury yields, erased rate-cut expectations, and a massive Deribit expiry now due to land on top of that already-weakened market.
 
-**Why it matters:** These irregularities arise from missing data, sparse observations, or adaptive computational techniques, reducing prediction accuracy.
+**Why it matters:** Roughly $14.1 billion in BTC options were set to expire today, Mar.
 
-**Link:** [http://arxiv.org/abs/2603.25597v1](http://arxiv.org/abs/2603.25597v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/bitcoin-price-just-collapsed-because-the-macro-selloff-collided-with-a-14-billion-options-expiry-this-morning/](https://cryptoslate.com/bitcoin-price-just-collapsed-because-the-macro-selloff-collided-with-a-14-billion-options-expiry-this-morning/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 2. RenoBench: A Citation Parsing Benchmark
+
+**Summary:** Accurate parsing of citations is necessary for machine-readable scholarly infrastructure.
+
+**Why it matters:** But, despite sustained interest in this problem, existing evaluation techniques are often not generalizable, based on synthetic data, or not publicly available.
+
+**Link:** [http://arxiv.org/abs/2603.25640v1](http://arxiv.org/abs/2603.25640v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. 2026.13: So Long to Sora
+
+**Summary:** The best Stratechery content from the week of March 23, 2026, including saying RIP to Sora, the 2026 Bullseye list, and Arm's big shift.
+
+**Why it matters:** New development in 2026.13.
+
+**Link:** [https://stratechery.com/2026/so-long-to-sora/](https://stratechery.com/2026/so-long-to-sora/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 2. Translation Asymmetry in LLMs as a Data Augmentation Factor: A Case Study for 6 Romansh Language Varieties
+### 4. An Interview with Arm CEO Rene Haas About Selling Chips
 
-**Summary:** Recent strategies for low-resource machine translation rely on LLMs to generate synthetic data from higher-resource languages.
+**Summary:** An interview with Arm CEO Rene Haas about the company's decision to not just license IP but make their own chips.
 
-**Why it matters:** We find that this method fails for Romansh, because LLMs tend to confuse its 6 distinct language varieties.
+**Why it matters:** New development in an interview with arm ceo rene haas about selling chips.
 
-**Link:** [http://arxiv.org/abs/2603.25489v1](http://arxiv.org/abs/2603.25489v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Translation or Recitation? Calibrating Evaluation Scores for Machine Translation of Extremely Low-Resource Languages
-
-**Summary:** arXiv:2603.25222v1 Announce Type: new Abstract: The landscape of extremely low-resource machine translation (MT) is characterized by perplexing variability in reported performance, often making results across different language pairs difficult to con
-
-**Why it matters:** For researchers focused on specific language groups -- such as ancient languages -- it is nearly impossible to determine if breakthroughs reported in other contexts (e.g., native African or American l
-
-**Link:** [https://arxiv.org/abs/2603.25222](https://arxiv.org/abs/2603.25222) | Source: cs.CL updates on arXiv.org
+**Link:** [https://stratechery.com/2026/an-interview-with-arm-ceo-rene-haas-about-selling-chips/](https://stratechery.com/2026/an-interview-with-arm-ceo-rene-haas-about-selling-chips/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. Adaptive Chunking: Optimizing Chunking-Method Selection for RAG
+### 5. Arm Launches Own CPU, Arm’s Motivation, Constraints and Systems
 
-**Summary:** The effectiveness of Retrieval-Augmented Generation (RAG) is highly dependent on how documents are chunked, that is, segmented into smaller units for indexing and retrieval.
+**Summary:** Arm is selling its own chips, not just licensing IP.
 
-**Why it matters:** Yet, commonly used "one-size-fits-all" approaches often fail to capture the nuanced structure and semantics of diverse texts.
+**Why it matters:** It's a big change compared to Arm's history, but not surprising given how computing is evolving.
 
-**Link:** [http://arxiv.org/abs/2603.25333v1](http://arxiv.org/abs/2603.25333v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. AI Generalisation Gap In Comorbid Sleep Disorder Staging
-
-**Summary:** arXiv:2603.23582v1 Announce Type: new Abstract: Accurate sleep staging is essential for diagnosing OSA and hypopnea in stroke patients.
-
-**Why it matters:** Although PSG is reliable, it is costly, labor-intensive, and manually scored.
-
-**Link:** [https://arxiv.org/abs/2603.23582](https://arxiv.org/abs/2603.23582) | Source: cs.LG updates on arXiv.org
+**Link:** [https://stratechery.com/2026/arm-launches-own-cpu-arms-motivation-constraints-and-systems/](https://stratechery.com/2026/arm-launches-own-cpu-arms-motivation-constraints-and-systems/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Can LLM Agents Be CFOs? A Benchmark for Resource Allocation in Dynamic Enterprise Environments
+### 1. Back to Basics: Revisiting ASR in the Age of Voice Agents
 
-**Summary:** arXiv:2603.23638v1 Announce Type: new Abstract: Large language models (LLMs) have enabled agentic systems that can reason, plan, and act across complex tasks, but it remains unclear whether they can allocate resources effectively under uncertainty.
+**Summary:** Automatic speech recognition (ASR) systems have achieved near-human accuracy on curated benchmarks, yet still fail in real-world voice agents under conditions that current evaluations do not systematically cover.
 
-**Why it matters:** Unlike short-horizon reactive decisions, allocation requires committing scarce resources over time while balancing competing objectives and preserving flexibility for future needs.
+**Why it matters:** Without diagnostic tools that isolate specific failure factors, practitioners cannot anticipate which conditions, in which languages, will cause what degree of degradation.
 
-**Link:** [https://arxiv.org/abs/2603.23638](https://arxiv.org/abs/2603.23638) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2603.25727v1](http://arxiv.org/abs/2603.25727v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Out of Sight but Not Out of Mind: Hybrid Memory for Dynamic Video World Models
+
+**Summary:** Video world models have shown immense potential in simulating the physical world, yet existing memory mechanisms primarily treat environments as static canvases.
+
+**Why it matters:** When dynamic subjects hide out of sight and later re-emerge, current methods often struggle, leading to frozen, distorted, or vanishing subjects.
+
+**Link:** [http://arxiv.org/abs/2603.25716v1](http://arxiv.org/abs/2603.25716v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Anchored-Branched Steady-state WInd Flow Transformer (AB-SWIFT): a metamodel for 3D atmospheric flow in urban environments
+
+**Summary:** Air flow modeling at a local scale is essential for applications such as pollutant dispersion modeling or wind farm modeling.
+
+**Why it matters:** To circumvent costly Computational Fluid Dynamics (CFD) computations, deep learning surrogate models have recently emerged as promising alternatives.
+
+**Link:** [http://arxiv.org/abs/2603.25635v1](http://arxiv.org/abs/2603.25635v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Hierarchy-Guided Multimodal Representation Learning for Taxonomic Inference
+
+**Summary:** Accurate biodiversity identification from large-scale field data is a foundational problem with direct impact on ecology, conservation, and environmental monitoring.
+
+**Why it matters:** In practice, the core task is taxonomic prediction - inferring order, family, genus, or species from imperfect inputs such as specimen images, DNA barcodes, or both.
+
+**Link:** [http://arxiv.org/abs/2603.25573v1](http://arxiv.org/abs/2603.25573v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 5. Self-Improvement of Large Language Models: A Technical Overview and Future Outlook
+
+**Summary:** As large language models (LLMs) continue to advance, improving them solely through human supervision is becoming increasingly costly and limited in scalability.
+
+**Why it matters:** As models approach human-level capabilities in certain domains, human feedback may no longer provide sufficiently informative signals for further improvement.
+
+**Link:** [http://arxiv.org/abs/2603.25681v1](http://arxiv.org/abs/2603.25681v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Efficient Benchmarking of AI Agents
-
-**Summary:** arXiv:2603.23749v1 Announce Type: new Abstract: Evaluating AI agents on comprehensive benchmarks is expensive because each evaluation requires interactive rollouts with tool use and multi-step reasoning.
-
-**Why it matters:** We study whether small task subsets can preserve agent rankings at substantially lower cost.
-
-**Link:** [https://arxiv.org/abs/2603.23749](https://arxiv.org/abs/2603.23749) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Learning-guided Prioritized Planning for Lifelong Multi-Agent Path Finding in Warehouse Automation
-
-**Summary:** arXiv:2603.23838v1 Announce Type: new Abstract: Lifelong Multi-Agent Path Finding (MAPF) is critical for modern warehouse automation, which requires multiple robots to continuously navigate conflict-free paths to optimize the overall system throughpu
-
-**Why it matters:** However, the complexity of warehouse environments and the long-term dynamics of lifelong MAPF often demand costly adaptations to classical search-based solvers.
-
-**Link:** [https://arxiv.org/abs/2603.23838](https://arxiv.org/abs/2603.23838) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 4. SCoOP: Semantic Consistent Opinion Pooling for Uncertainty Quantification in Multiple Vision-Language Model Systems
-
-**Summary:** arXiv:2603.23853v1 Announce Type: new Abstract: Combining multiple Vision-Language Models (VLMs) can enhance multimodal reasoning and robustness, but aggregating heterogeneous models' outputs amplifies uncertainty and increases the risk of hallucinat
-
-**Why it matters:** We propose SCoOP (Semantic-Consistent Opinion Pooling), a training-free uncertainty quantification (UQ) framework multi-VLM systems through uncertainty-weighted linear opinion pooling.
-
-**Link:** [https://arxiv.org/abs/2603.23853](https://arxiv.org/abs/2603.23853) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 5. The DeepXube Software Package for Solving Pathfinding Problems with Learned Heuristic Functions and Search
-
-**Summary:** arXiv:2603.23873v1 Announce Type: new Abstract: DeepXube is a free and open-source Python package and command-line tool that seeks to automate the solution of pathfinding problems by using machine learning to learn heuristic functions that guide heur
-
-**Why it matters:** DeepXube is comprised of the latest advances in deep reinforcement learning, heuristic search, and formal logic for solving pathfinding problems.
-
-**Link:** [https://arxiv.org/abs/2603.23873](https://arxiv.org/abs/2603.23873) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-03-28. Items are ranked by automated relevance scoring; verify before acting.*
