@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-02
+# Daily Edge Brief — 2026-04-03
 
 ## TL;DR
 
-- arXiv:2604.00790v1 Announce Type: new Abstract: While large language models (LLMs) have demonstrated strong performance on complex reasoning tasks such as competitive programming (CP), existing methods predominantly focus on single-attempt settings,  [LLM] [Reasoning] [DeFi]
-- arXiv:2604.00013v1 Announce Type: new Abstract: Multimodal sentiment analysis aims to understand human emotions by integrating textual, auditory, and visual modalities. [LLM] [Reasoning] [Multimodal]
-- Can a large language model (LLM) improve at code generation using only its own raw outputs, without a verifier, a teacher model, or reinforcement learning? [LLM]
-- Reward factorization personalizes large language models (LLMs) by decomposing rewards into shared basis functions and user-specific weights. [LLM]
-- Large language models (LLMs) and their applications, such as agents, are highly vulnerable to prompt injection attacks. [LLM] [DeFi]
-- arXiv:2604.00017v1 Announce Type: new Abstract: This article examines semantic shifts in psychological concepts across scientific and popular media discourse using methods of distributional semantics applied to Russian-language corpora. 
+- arXiv:2604.01499v1 Announce Type: new Abstract: Evolution Strategies (ES) have emerged as a scalable gradient-free alternative to reinforcement learning based LLM fine-tuning, but it remains unclear whether comparable task performance implies compara [LLM]
+- Agentic AI shifts the investor's role from analytical execution to oversight. 
+- Agent skills, structured packages of procedural knowledge and executable resources that agents dynamically load at inference time, have become a reliable mechanism for augmenting LLM agents. [LLM]
+- arXiv:2604.01476v1 Announce Type: new Abstract: Reinforcement learning for LLMs is vulnerable to reward hacking, where models exploit shortcuts to maximize reward without solving the intended task. [LLM] [Security] [Robotics]
+- arXiv:2604.00016v1 Announce Type: new Abstract: The validity of online behavioral research relies on study participants being human rather than machine. [LLM]
+- While Artificial Intelligence (AI) offers transformative potential for operational performance, its deployment in safety-critical domains such as aviation requires strict adherence to rigorous certification standards. [DeFi]
 
 ## AI Research
 
-### 1. RefineRL: Advancing Competitive Programming with Self-Refinement Reinforcement Learning
+### 1. Matching Accuracy, Different Geometry: Evolution Strategies vs GRPO in LLM Post-Training
 
-**Summary:** arXiv:2604.00790v1 Announce Type: new Abstract: While large language models (LLMs) have demonstrated strong performance on complex reasoning tasks such as competitive programming (CP), existing methods predominantly focus on single-attempt settings, 
+**Summary:** arXiv:2604.01499v1 Announce Type: new Abstract: Evolution Strategies (ES) have emerged as a scalable gradient-free alternative to reinforcement learning based LLM fine-tuning, but it remains unclear whether comparable task performance implies compara
 
-**Why it matters:** In this paper, we present RefineRL, a novel approach designed to unleash the self-refinement capabilities of LLMs for CP problem solving.
+**Why it matters:** We compare ES and Group Relative Policy Optimization (GRPO) across four tasks in both single-task and sequential continual-learning settings.
 
-**Link:** [https://arxiv.org/abs/2604.00790](https://arxiv.org/abs/2604.00790) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. MSA-Thinker: Discrimination-Calibration Reasoning with Hint-Guided Reinforcement Learning for Multimodal Sentiment Analysis
-
-**Summary:** arXiv:2604.00013v1 Announce Type: new Abstract: Multimodal sentiment analysis aims to understand human emotions by integrating textual, auditory, and visual modalities.
-
-**Why it matters:** Although Multimodal Large Language Models (MLLMs) have achieved state-of-the-art performance via supervised fine-tuning (SFT), their end-to-end "black-box" nature limits interpretability.
-
-**Link:** [https://arxiv.org/abs/2604.00013](https://arxiv.org/abs/2604.00013) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. Embarrassingly Simple Self-Distillation Improves Code Generation
-
-**Summary:** Can a large language model (LLM) improve at code generation using only its own raw outputs, without a verifier, a teacher model, or reinforcement learning?
-
-**Why it matters:** We answer in the affirmative with simple self-distillation (SSD): sample solutions from the model with certain temperature and truncation configurations, then fine-tune on those samples with standard 
-
-**Link:** [http://arxiv.org/abs/2604.01193v1](http://arxiv.org/abs/2604.01193v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.01499](https://arxiv.org/abs/2604.01499) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Uncertainty-Aware Variational Reward Factorization via Probabilistic Preference Bases for LLM Personalization
+### 2. The Self Driving Portfolio: Agentic Architecture for Institutional Asset Management
 
-**Summary:** Reward factorization personalizes large language models (LLMs) by decomposing rewards into shared basis functions and user-specific weights.
+**Summary:** Agentic AI shifts the investor's role from analytical execution to oversight.
 
-**Why it matters:** Yet, existing methods estimate user weights from scarce data in isolation and as deterministic points, leading to inaccurate and unreliable inference.
+**Why it matters:** We present an agentic strategic asset allocation pipeline in which approximately 50 specialized agents produce capital market assumptions, construct portfolios using over 20 competing methods, and cri
 
-**Link:** [http://arxiv.org/abs/2604.00997v1](http://arxiv.org/abs/2604.00997v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.02279v1](http://arxiv.org/abs/2604.02279v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. SKILL0: In-Context Agentic Reinforcement Learning for Skill Internalization
+
+**Summary:** Agent skills, structured packages of procedural knowledge and executable resources that agents dynamically load at inference time, have become a reliable mechanism for augmenting LLM agents.
+
+**Why it matters:** Yet inference-time skill augmentation is fundamentally limited: retrieval noise introduces irrelevant guidance, injected skill content imposes substantial token overhead, and the model never truly acq
+
+**Link:** [http://arxiv.org/abs/2604.02268v1](http://arxiv.org/abs/2604.02268v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. AgentWatcher: A Rule-based Prompt Injection Monitor
+### 4. When Reward Hacking Rebounds: Understanding and Mitigating It with Representation-Level Signals
 
-**Summary:** Large language models (LLMs) and their applications, such as agents, are highly vulnerable to prompt injection attacks.
+**Summary:** arXiv:2604.01476v1 Announce Type: new Abstract: Reinforcement learning for LLMs is vulnerable to reward hacking, where models exploit shortcuts to maximize reward without solving the intended task.
 
-**Why it matters:** State-of-the-art prompt injection detection methods have the following limitations: (1) their effectiveness degrades significantly as context length increases, and (2) they lack explicit rules that de
+**Why it matters:** We systematically study this phenomenon in coding tasks using an environment-manipulation setting, where models can rewrite evaluator code to trivially pass tests without solving the task, as a contro
 
-**Link:** [http://arxiv.org/abs/2604.01194v1](http://arxiv.org/abs/2604.01194v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.01476](https://arxiv.org/abs/2604.01476) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Robotics`
+
+
+### 5. Are they human? Detecting large language models by probing human memory constraints
+
+**Summary:** arXiv:2604.00016v1 Announce Type: new Abstract: The validity of online behavioral research relies on study participants being human rather than machine.
+
+**Why it matters:** In the past, it was possible to detect machines by posing simple challenges that were easily solved by humans but not by machines.
+
+**Link:** [https://arxiv.org/abs/2604.00016](https://arxiv.org/abs/2604.00016) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Semantic Shifts of Psychological Concepts in Scientific and Popular Media Discourse: A Distributional Semantics Analysis of Russian-Language Corpora
+### 1. From High-Dimensional Spaces to Verifiable ODD Coverage for Safety-Critical AI-based Systems
 
-**Summary:** arXiv:2604.00017v1 Announce Type: new Abstract: This article examines semantic shifts in psychological concepts across scientific and popular media discourse using methods of distributional semantics applied to Russian-language corpora.
+**Summary:** While Artificial Intelligence (AI) offers transformative potential for operational performance, its deployment in safety-critical domains such as aviation requires strict adherence to rigorous certification standards.
 
-**Why it matters:** Two corpora were compiled: a scientific corpus of approximately 300 research articles from the journals Psychology.
+**Why it matters:** Current EASA guidelines mandate demonstrating complete coverage of the AI/ML constituent's Operational Design Domain (ODD) -- a requirement that demands proof that no critical gaps exist within define
 
-**Link:** [https://arxiv.org/abs/2604.00017](https://arxiv.org/abs/2604.00017) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Differentially Private Manifold Denoising
-
-**Summary:** We introduce a differentially private manifold denoising framework that allows users to exploit sensitive reference datasets to correct noisy, non-private query points without compromising privacy.
-
-**Why it matters:** The method follows an iterative procedure that (i) privately estimates local means and tangent geometry using the reference data under calibrated sensitivity, (ii) projects query points along the priv
-
-**Link:** [http://arxiv.org/abs/2604.00942v1](http://arxiv.org/abs/2604.00942v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. AutoEG: Exploiting Known Third-Party Vulnerabilities in Black-Box Web Applications
-
-**Summary:** Large-scale web applications are widely deployed with complex third-party components, inheriting security risks arising from component vulnerabilities.
-
-**Why it matters:** Security assessment is therefore required to determine whether such known vulnerabilities remain practically exploitable in real applications.
-
-**Link:** [http://arxiv.org/abs/2604.00704v1](http://arxiv.org/abs/2604.00704v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 4. LibScan: Smart Contract Library Misuse Detection with Iterative Feedback and Static Verification
-
-**Summary:** Smart contracts are self-executing programs that manage financial transactions on blockchain networks.
-
-**Why it matters:** Developers commonly rely on third-party code libraries to improve both efficiency and security.
-
-**Link:** [http://arxiv.org/abs/2604.00657v1](http://arxiv.org/abs/2604.00657v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Bitcoin seems ready to push past $70k but one group keeps stopping the rally
-
-**Summary:** Bitcoin is pushing back toward $70,000 as macro pressure eases, but each attempt is still being sold into.
-
-**Why it matters:** The market is improving on the outside while failing to resolve a key internal constraint.
-
-**Link:** [https://cryptoslate.com/bitcoin-70k-resistance-sellers-capping-rally/](https://cryptoslate.com/bitcoin-70k-resistance-sellers-capping-rally/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. Trust and Reliance on AI in Education: AI Literacy and Need for Cognition as Moderators
-
-**Summary:** As generative AI systems are integrated into educational settings, students often encounter AI-generated output while working through learning tasks, either by requesting help or through integrated tools.
-
-**Why it matters:** Trust in AI can influence how students interpret and use that output, including whether they evaluate it critically or exhibit overreliance.
-
-**Link:** [http://arxiv.org/abs/2604.01114v1](http://arxiv.org/abs/2604.01114v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.02198v1](http://arxiv.org/abs/2604.02198v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Autonomous Adaptive Solver Selection for Chemistry Integration via Reinforcement Learning
+### 2. RuleForge: Automated Generation and Validation for Web Vulnerability Detection at Scale
 
-**Summary:** arXiv:2604.00264v1 Announce Type: new Abstract: The computational cost of stiff chemical kinetics remains a dominant bottleneck in reacting-flow simulation, yet hybrid integration strategies are typically driven by hand-tuned heuristics or supervised
+**Summary:** Security teams face a challenge: the volume of newly disclosed Common Vulnerabilities and Exposures (CVEs) far exceeds the capacity to manually develop detection mechanisms.
 
-**Why it matters:** We introduce a constrained reinforcement learning (RL) framework that autonomously selects between an implicit BDF integrator (CVODE) and a quasi-steady-state (QSS) solver during
+**Why it matters:** In 2025, the National Vulnerability Database published over 48,000 new vulnerabilities, motivating the need for automation.
 
-**Link:** [https://arxiv.org/abs/2604.00264](https://arxiv.org/abs/2604.00264) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.01977v1](http://arxiv.org/abs/2604.01977v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 3. Circle unveils plans for wrapped bitcoin token cirBTC
+
+**Summary:** Circle's bitcoin payments app Circle Pay was sunsetted in 2019 as the firm pivoted to focus solely on stablecoins.
+
+**Why it matters:** New development in circle unveils plans for wrapped bitcoin token cirbtc.
+
+**Link:** [https://www.theblock.co/post/396275/circle-plans-wrapped-bitcoin-token-cirbtc?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396275/circle-plans-wrapped-bitcoin-token-cirbtc?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 3. Phonological Fossils: Machine Learning Detection of Non-Mainstream Vocabulary in Sulawesi Basic Lexicon
+### 4. Metaplanet adds 5,075 bitcoin, bringing total holdings to 40,177 BTC to become third-largest among public companies
 
-**Summary:** arXiv:2604.00023v1 Announce Type: new Abstract: Basic vocabulary in many Sulawesi Austronesian languages includes forms resisting reconstruction to any proto-form with phonological patterns inconsistent with inherited roots, but whether this non-conf
+**Summary:** Metaplanet added 5,075 BTC, increasing its total holdings to 40,177 BTC and placing it third among public treasury companies.
 
-**Why it matters:** We combine rule-based cognate subtraction with a machine learning classifier trained on phonological features.
+**Why it matters:** New development in metaplanet adds 5,075 bitcoin, bringing total holdings to 40,177 btc to become third-largest among public companies.
 
-**Link:** [https://arxiv.org/abs/2604.00023](https://arxiv.org/abs/2604.00023) | Source: cs.CL updates on arXiv.org
+**Link:** [https://www.theblock.co/post/396190/metaplanet-adds-5075-bitcoin-bringing-total-holdings-to-40177-btc-to-become-third-largest-among-public-companies?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396190/metaplanet-adds-5075-bitcoin-bringing-total-holdings-to-40177-btc-to-become-third-largest-among-public-companies?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. LightGuard: Transparent WiFi Security via Physical-Layer LiFi Key Bootstrapping
+### 5. Topology-Hiding Connectivity-Assurance for QKD Inter-Networking
 
-**Summary:** WiFi is inherently vulnerable to eavesdropping because RF signals may penetrate many physical boundaries, such as walls and floors.
+**Summary:** While QKD ensures information-theoretic security at the link level, real-world deployments depend on trusted repeaters, creating potential vulnerabilities.
 
-**Why it matters:** LiFi, by contrast, is an optical method confined to line-of-sight and blocked by opaque surfaces.
+**Why it matters:** In this paper, we thus introduce a topology-hiding connectivity assurance protocol to enhance trust in quantum key distribution (QKD) network infrastructures.
 
-**Link:** [http://arxiv.org/abs/2604.01092v1](http://arxiv.org/abs/2604.01092v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.01876v1](http://arxiv.org/abs/2604.01876v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. Blinded Radiologist and LLM-Based Evaluation of LLM-Generated Japanese Translations of Chest CT Reports: Comparative Study
+
+**Summary:** Background: Accurate translation of radiology reports is important for multilingual research, clinical communication, and radiology education, but the validity of LLM-based evaluation remains unclear.
+
+**Why it matters:** Objective: To evaluate the educational suitability of LLM-generated Japanese translations of chest CT reports and compare radiologist assessments with LLM-as-a-judge evaluations.
+
+**Link:** [http://arxiv.org/abs/2604.02207v1](http://arxiv.org/abs/2604.02207v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. Architectural Implications of the UK Cyber Security and Resilience Bill
+
+**Summary:** The UK Cyber Security and Resilience (CS&R) Bill represents the most significant reform of UK cyber legislation since the Network and Information Systems (NIS) Regulations 2018.
+
+**Why it matters:** While existing analysis has addressed the Bill's regulatory requirements, there is a critical gap in guidance on the architectural implications for organisations that must achieve and demonstrate comp
+
+**Link:** [http://arxiv.org/abs/2604.01937v1](http://arxiv.org/abs/2604.01937v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. VibeGuard: A Security Gate Framework for AI-Generated Code
+### 3. Preference Guided Iterated Pareto Referent Optimisation for Accessible Route Planning
 
-**Summary:** "Vibe coding," in which developers delegate code generation to AI assistants and accept the output with little manual review, has gained rapid adoption in production settings.
+**Summary:** arXiv:2604.00795v1 Announce Type: new Abstract: We propose the Preference Guided Iterated Pareto Referent Optimisation (PG-IPRO) for urban route planning for people with different accessibility requirements and preferences.
 
-**Why it matters:** On March 31, 2026, Anthropic's Claude Code CLI shipped a 59.8 MB source map file in its npm package, exposing roughly 512,000 lines of proprietary TypeScript.
+**Why it matters:** With this algorithm the user can interact with the system by giving feedback on a route, i.e., the user can say which objective should be further minimized, or conversely can be relaxed.
 
-**Link:** [http://arxiv.org/abs/2604.01052v1](http://arxiv.org/abs/2604.01052v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.00795](https://arxiv.org/abs/2604.00795) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Axios Supply Chain Attack, Claude Code Code Leaked, AI and Security
+
+**Summary:** AI is going to be bad for security in the short-term, but much better than humans in the long-term.
+
+**Why it matters:** New development in axios supply chain attack, claude code code leaked, ai and security.
+
+**Link:** [https://stratechery.com/2026/axios-supply-chain-attack-claude-code-code-leaked-ai-and-security/](https://stratechery.com/2026/axios-supply-chain-attack-claude-code-code-leaked-ai-and-security/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
+### 5. An Interview with Asymco’s Horace Dediu About Apple at 50
+
+**Summary:** An interview with Asymco's Horace Dediu about his career in tech, Apple's first 50 years, and the prospects for the next 50, particularly in the face of AI
+
+**Why it matters:** New development in an interview with asymco’s horace dediu about apple at 50.
+
+**Link:** [https://stratechery.com/2026/an-interview-with-asymcos-horace-dediu-about-apple-at-50/](https://stratechery.com/2026/an-interview-with-asymcos-horace-dediu-about-apple-at-50/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. How Emotion Shapes the Behavior of LLMs and Agents: A Mechanistic Study
+### 1. Think Twice Before You Write -- an Entropy-based Decoding Strategy to Enhance LLM Reasoning
 
-**Summary:** arXiv:2604.00005v1 Announce Type: new Abstract: Emotion plays an important role in human cognition and performance.
+**Summary:** arXiv:2604.00018v1 Announce Type: new Abstract: Decoding strategies play a central role in shaping the reasoning ability of large language models (LLMs).
 
-**Why it matters:** Motivated by this, we investigate whether analogous emotional signals can shape the behavior of large language models (LLMs) and agents.
+**Why it matters:** Traditional methods such as greedy decoding and beam search often suffer from error propagation, while sampling-based approaches introduce randomness without adequate robustness.
 
-**Link:** [https://arxiv.org/abs/2604.00005](https://arxiv.org/abs/2604.00005) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.00018](https://arxiv.org/abs/2604.00018) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Decision-Centric Design for LLM Systems
-
-**Summary:** arXiv:2604.00414v1 Announce Type: new Abstract: LLM systems must make control decisions in addition to generating outputs: whether to answer, clarify, retrieve, call tools, repair, or escalate.
-
-**Why it matters:** In many current architectures, these decisions remain implicit within generation, entangling assessment and action in a single model call and making failures hard to inspect, constrain, or repair.
-
-**Link:** [https://arxiv.org/abs/2604.00414](https://arxiv.org/abs/2604.00414) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Execution-Verified Reinforcement Learning for Optimization Modeling
+### 2. Beyond the Assistant Turn: User Turn Generation as a Probe of Interaction Awareness in Language Models
 
-**Summary:** arXiv:2604.00442v1 Announce Type: new Abstract: Automating optimization modeling with LLMs is a promising path toward scalable decision intelligence, but existing approaches either rely on agentic pipelines built on closed-source LLMs with high infer
+**Summary:** Standard LLM benchmarks evaluate the assistant turn: the model generates a response to an input, a verifier scores correctness, and the analysis ends.
 
-**Why it matters:** Inspired by reinforcement learning with verifiable rewards, we propose Execution-Verified Optimization Modeling (EVOM), an execution
+**Why it matters:** This paradigm leaves unmeasured whether the LLM encodes any awareness of what follows the assistant response.
 
-**Link:** [https://arxiv.org/abs/2604.00442](https://arxiv.org/abs/2604.00442) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.02315v1](http://arxiv.org/abs/2604.02315v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Agent psychometrics: Task-level performance prediction in agentic coding benchmarks
+### 3. Do Lexical and Contextual Coreference Resolution Systems Degrade Differently under Mention Noise? An Empirical Study on Scientific Software Mentions
 
-**Summary:** arXiv:2604.00594v1 Announce Type: new Abstract: As the focus in LLM-based coding shifts from static single-step code generation to multi-step agentic interaction with tools and environments, understanding which tasks will challenge agents and why bec
+**Summary:** We present our participation in the SOMD 2026 shared task on cross-document software mention coreference resolution, where our systems ranked second across all three subtasks.
 
-**Why it matters:** This is compounded by current practice: agent performance is typically measured by aggregate pass rates on benchmarks, but single-number metrics obscure the diversity of tasks within a benchmark.
+**Why it matters:** We compare two fine-tuning-free approaches: Fuzzy Matching (FM), a lexical string-similarity method, and Context Aware Representations (CAR), which combines mention-level and document-level embeddings
 
-**Link:** [https://arxiv.org/abs/2604.00594](https://arxiv.org/abs/2604.00594) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.02171v1](http://arxiv.org/abs/2604.02171v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Adversarial Moral Stress Testing of Large Language Models
+### 4. LLM-as-a-Judge for Time Series Explanations
 
-**Summary:** arXiv:2604.01108v1 Announce Type: new Abstract: Evaluating the ethical robustness of large language models (LLMs) deployed in software systems remains challenging, particularly under sustained adversarial user interaction.
+**Summary:** Evaluating factual correctness of LLM generated natural language explanations grounded in time series data remains an open challenge.
 
-**Why it matters:** Existing safety benchmarks typically rely on single-round evaluations and aggregate metrics, such as toxicity scores and refusal rates, which offer limited visibility into behavioral instability that 
+**Why it matters:** Although modern models generate textual interpretations of numerical signals, existing evaluation methods are limited: reference based similarity metrics and consistency checking models require ground
 
-**Link:** [https://arxiv.org/abs/2604.01108](https://arxiv.org/abs/2604.01108) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.02118v1](http://arxiv.org/abs/2604.02118v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. PARD-SSM: Probabilistic Cyber-Attack Regime Detection via Variational Switching State-Space Models
+
+**Summary:** Modern adversarial campaigns unfold as sequences of behavioural phases - Reconnaissance, Lateral Movement, Intrusion, and Exfiltration - each often indistinguishable from legitimate traffic when viewed in isolation.
+
+**Why it matters:** Existing intrusion detection systems (IDS) fail to capture this structure: signature-based methods cannot detect zero-day attacks, deep-learning models provide opaque anomaly scores without stage attr
+
+**Link:** [http://arxiv.org/abs/2604.02299v1](http://arxiv.org/abs/2604.02299v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-02. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-03. Items are ranked by automated relevance scoring; verify before acting.*
