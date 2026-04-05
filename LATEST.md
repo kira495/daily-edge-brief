@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-04
+# Daily Edge Brief — 2026-04-05
 
 ## TL;DR
 
-- arXiv:2604.01348v1 Announce Type: new Abstract: Test-time scaling has emerged as an effective way to improve language models on challenging reasoning tasks. [LLM] [Reasoning] [Scaling]
-- arXiv:2604.01413v1 Announce Type: new Abstract: Large Language Models (LLMs) increasingly rely on multi-turn reasoning and interaction, such as adaptive retrieval-augmented generation (RAG) and ReAct-style agents, to answer difficult questions. [LLM] [Reasoning]
-- arXiv:2604.01609v1 Announce Type: new Abstract: The deployment of Large Language Models is constrained by the memory and bandwidth demands of static weights and dynamic Key-Value cache. [LLM]
-- arXiv:2604.01707v1 Announce Type: new Abstract: Memory emerges as the core module in the large language model (LLM)-based agents for long-horizon complex tasks (e.g., multi-turn dialogue, game playing, scientific discovery), where memory can enable k [LLM] [Reasoning]
-- arXiv:2604.01711v1 Announce Type: new Abstract: Vietnamese Speech Emotion Recognition (SER) remains challenging due to ambiguous acoustic patterns and the lack of reliable annotated data, especially in real-world conditions where emotional boundaries [LLM] [Reasoning]
-- Java applications are prone to vulnerabilities stemming from the insecure use of security-sensitive APIs, such as file operations enabling path traversal or deserialization routines allowing remote code execution. [Security] [Regulation]
+- Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. [LLM] [Multimodal]
+- Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs. [LLM] [Reasoning] [Scaling]
+- Recent multimodal large language models have achieved strong performance in unified text and image understanding and generation, yet extending such native capability to 3D remains challenging due to limited data. [LLM] [Multimodal]
+- Learning-based control methods typically assume stationary system dynamics, an assumption often violated in real-world systems due to drift, wear, or changing operating conditions. 
+- Understanding causal dependencies in observational data is critical for informing decision-making. 
+- The service will be unavailable in New York and Louisiana at launch, and fee structure and custody arrangements have not yet been disclosed. 
 
 ## AI Research
 
-### 1. Procedural Knowledge at Scale Improves Reasoning
+### 1. Steerable Visual Representations
 
-**Summary:** arXiv:2604.01348v1 Announce Type: new Abstract: Test-time scaling has emerged as an effective way to improve language models on challenging reasoning tasks.
+**Summary:** Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation.
 
-**Why it matters:** However, most existing methods treat each problem in isolation and do not systematically reuse knowledge from prior reasoning trajectories.
+**Why it matters:** However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them toward less prominent concepts of interest.
 
-**Link:** [https://arxiv.org/abs/2604.01348](https://arxiv.org/abs/2604.01348) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 2. Adaptive Stopping for Multi-Turn LLM Reasoning
-
-**Summary:** arXiv:2604.01413v1 Announce Type: new Abstract: Large Language Models (LLMs) increasingly rely on multi-turn reasoning and interaction, such as adaptive retrieval-augmented generation (RAG) and ReAct-style agents, to answer difficult questions.
-
-**Why it matters:** These methods improve accuracy by iteratively retrieving information, reasoning, or acting, but introduce a key challenge: When should the model stop?
-
-**Link:** [https://arxiv.org/abs/2604.01413](https://arxiv.org/abs/2604.01413) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Swift-SVD: Theoretical Optimality Meets Practical Efficiency in Low-Rank LLM Compression
-
-**Summary:** arXiv:2604.01609v1 Announce Type: new Abstract: The deployment of Large Language Models is constrained by the memory and bandwidth demands of static weights and dynamic Key-Value cache.
-
-**Why it matters:** SVD-based compression provides a hardware-friendly solution to reduce these costs.
-
-**Link:** [https://arxiv.org/abs/2604.01609](https://arxiv.org/abs/2604.01609) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Memory in the LLM Era: Modular Architectures and Strategies in a Unified Framework
-
-**Summary:** arXiv:2604.01707v1 Announce Type: new Abstract: Memory emerges as the core module in the large language model (LLM)-based agents for long-horizon complex tasks (e.g., multi-turn dialogue, game playing, scientific discovery), where memory can enable k
-
-**Why it matters:** A number of memory methods have been proposed in the literature.
-
-**Link:** [https://arxiv.org/abs/2604.01707](https://arxiv.org/abs/2604.01707) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. Human-Guided Reasoning with Large Language Models for Vietnamese Speech Emotion Recognition
-
-**Summary:** arXiv:2604.01711v1 Announce Type: new Abstract: Vietnamese Speech Emotion Recognition (SER) remains challenging due to ambiguous acoustic patterns and the lack of reliable annotated data, especially in real-world conditions where emotional boundaries
-
-**Why it matters:** To address this problem, this paper proposes a human-machine collaborative framework that integrates human knowledge into the learning process rather than relying solely on data-driven models.
-
-**Link:** [https://arxiv.org/abs/2604.01711](https://arxiv.org/abs/2604.01711) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-## Crypto / Web3
-
-### 1. Contextualizing Sink Knowledge for Java Vulnerability Discovery
-
-**Summary:** Java applications are prone to vulnerabilities stemming from the insecure use of security-sensitive APIs, such as file operations enabling path traversal or deserialization routines allowing remote code execution.
-
-**Why it matters:** These sink APIs encode critical information for vulnerability discovery: the program-specific constraints required to reach them and the exploitation conditions necessary to trigger security flaws.
-
-**Link:** [http://arxiv.org/abs/2604.01645v1](http://arxiv.org/abs/2604.01645v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 2. Circle under fire as $230M in stolen USDC flows unblocked days after freezing legitimate accounts
-
-**Summary:** Stablecoin issuer Circle is facing mounting scrutiny from blockchain researchers after millions of USD Coin (USDC) were stolen and flowed unimpeded through its proprietary bridge during the $285 million exploit of the Solana-based Drift Protocol.
-
-**Why it matters:** The inaction during the April 1 attack, which is now the largest decentralized finance (DeFi) hack of 2026, stands in [&#8230;] The post Circle under fire as $230M in
-
-**Link:** [https://cryptoslate.com/circle-usdc-drift-hack-freeze-controversy/](https://cryptoslate.com/circle-usdc-drift-hack-freeze-controversy/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 3. Ethereum Foundation doubles staked ether, clearing two-thirds of 70,000 ETH target
-
-**Summary:** The foundation’s latest staking allocation mirrors its biggest-ever single-day move and is a major step-up from its initial February deployment.
-
-**Why it matters:** New development in ethereum foundation doubles staked ether, clearing two-thirds of 70,000 eth target.
-
-**Link:** [https://www.theblock.co/post/396297/ethereum-foundation-staked-ethereum-clearing-two-thirds-70000-eth-target?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396297/ethereum-foundation-staked-ethereum-clearing-two-thirds-70000-eth-target?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Riot Platforms sells $290 million worth of bitcoin during Q1
-
-**Summary:** Other major bitcoin miners have been selling their BTC holdings amid a broader shift toward AI and HPC infrastructure.
-
-**Why it matters:** New development in riot platforms sells $290 million worth of bitcoin during q1.
-
-**Link:** [https://www.theblock.co/post/396289/riot-platforms-sells-290-million-usd-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396289/riot-platforms-sells-290-million-usd-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 5. SpaceX IPO would eclipse Tesla in market value while holding less Bitcoin — challenging the idea of a Bitcoin proxy
-
-**Summary:** SpaceX is moving toward a public listing that could redefine how Bitcoin shows up in equity markets.
-
-**Why it matters:** The scale of the IPO matters more than the size of its holdings.
-
-**Link:** [https://cryptoslate.com/spacex-ipo-bitcoin-exposure-public-markets/](https://cryptoslate.com/spacex-ipo-bitcoin-exposure-public-markets/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. Assessing Pause Thresholds for empirical Translation Process Research
-
-**Summary:** arXiv:2604.01410v1 Announce Type: new Abstract: Text production (and translations) proceeds in the form of stretches of typing, interrupted by keystroke pauses.
-
-**Why it matters:** It is often assumed that fast typing reflects unchallenged/automated translation production while long(er) typing pauses are indicative of translation problems, hurdles or difficulties.
-
-**Link:** [https://arxiv.org/abs/2604.01410](https://arxiv.org/abs/2604.01410) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Development and multi-center evaluation of domain-adapted speech recognition for human-AI teaming in real-world gastrointestinal endoscopy
-
-**Summary:** arXiv:2604.01705v1 Announce Type: new Abstract: Automatic speech recognition (ASR) is a critical interface for human-AI interaction in gastrointestinal endoscopy, yet its reliability in real-world clinical settings is limited by domain-specific termi
-
-**Why it matters:** Here, we present EndoASR, a domain-adapted ASR system designed for real-time deployment in endoscopic workflows.
-
-**Link:** [https://arxiv.org/abs/2604.01705](https://arxiv.org/abs/2604.01705) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Quoting Greg Kroah-Hartman
-
-**Summary:** Months ago, we were getting what we called 'AI slop,' AI-generated security reports that were obviously wrong or low quality.
-
-**Why it matters:** It was kind of funny.
-
-**Link:** [https://simonwillison.net/2026/Apr/3/greg-kroah-hartman/#atom-everything](https://simonwillison.net/2026/Apr/3/greg-kroah-hartman/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Open Source` `Regulation`
-
-
-### 4. Can JavaScript Escape a CSP Meta Tag Inside an Iframe?
-
-**Summary:** Research: Can JavaScript Escape a CSP Meta Tag Inside an Iframe?
-
-**Why it matters:** In trying to build my own version of Claude Artifacts I got curious about options for applying CSP headers to content in sandboxed iframes without using a separate domain to host the files.
-
-**Link:** [https://simonwillison.net/2026/Apr/3/test-csp-iframe-escape/#atom-everything](https://simonwillison.net/2026/Apr/3/test-csp-iframe-escape/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. 2026.14: Apple, Acceleration, and AI
-
-**Summary:** The best Stratechery content from the week of March 30, 2026, including Formula 1 spinning off track, Apple's first and next 50 years, and security and AI.
-
-**Why it matters:** New development in 2026.14.
-
-**Link:** [https://stratechery.com/2026/apple-acceleration-and-ai/](https://stratechery.com/2026/apple-acceleration-and-ai/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-## Deep Cuts
-
-### 1. Cost-Efficient Estimation of General Abilities Across Benchmarks
-
-**Summary:** arXiv:2604.01418v1 Announce Type: new Abstract: Thousands of diverse benchmarks have been developed to measure the quality of large language models (LLMs).
-
-**Why it matters:** Yet prior work has demonstrated that LLM performance is often sufficiently explained by a small set of latent factors, or abilities.
-
-**Link:** [https://arxiv.org/abs/2604.01418](https://arxiv.org/abs/2604.01418) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Why Instruction-Based Unlearning Fails in Diffusion Models?
-
-**Summary:** arXiv:2604.01514v1 Announce Type: new Abstract: Instruction-based unlearning has proven effective for modifying the behavior of large language models at inference time, but whether this paradigm extends to other generative models remains unclear.
-
-**Why it matters:** In this work, we investigate instruction-based unlearning in diffusion-based image generation models and show, through controlled experiments across multiple concepts and prompt variants, that diffusi
-
-**Link:** [https://arxiv.org/abs/2604.01514](https://arxiv.org/abs/2604.01514) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.02327v1](http://arxiv.org/abs/2604.02327v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. Fragile Reasoning: A Mechanistic Analysis of LLM Sensitivity to Meaning-Preserving Perturbations
+### 2. Batched Contextual Reinforcement: A Task-Scaling Law for Efficient Reasoning
 
-**Summary:** arXiv:2604.01639v1 Announce Type: new Abstract: Large language models demonstrate strong performance on mathematical reasoning benchmarks, yet remain surprisingly fragile to meaning-preserving surface perturbations.
+**Summary:** Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs.
 
-**Why it matters:** We systematically evaluate three open-weight LLMs, Mistral-7B, Llama-3-8B, and Qwen2.5-7B, on 677 GSM8K problems paired with semantically equivalent variants generated through name substitution and nu
+**Why it matters:** Existing efficiency methods such as explicit length penalties, difficulty estimators, or multi-stage curricula either degrade reasoning quality or require complex training pipelines.
 
-**Link:** [https://arxiv.org/abs/2604.01639](https://arxiv.org/abs/2604.01639) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.02322v1](http://arxiv.org/abs/2604.02322v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+
+
+### 3. Omni123: Exploring 3D Native Foundation Models with Limited 3D Data by Unifying Text to 2D and 3D Generation
+
+**Summary:** Recent multimodal large language models have achieved strong performance in unified text and image understanding and generation, yet extending such native capability to 3D remains challenging due to limited data.
+
+**Why it matters:** Compared to abundant 2D imagery, high-quality 3D assets are scarce, making 3D synthesis under-constrained.
+
+**Link:** [http://arxiv.org/abs/2604.02289v1](http://arxiv.org/abs/2604.02289v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Model-Based Reinforcement Learning for Control under Time-Varying Dynamics
+
+**Summary:** Learning-based control methods typically assume stationary system dynamics, an assumption often violated in real-world systems due to drift, wear, or changing operating conditions.
+
+**Why it matters:** We study reinforcement learning for control under time-varying dynamics.
+
+**Link:** [http://arxiv.org/abs/2604.02260v1](http://arxiv.org/abs/2604.02260v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Smoothing the Landscape: Causal Structure Learning via Diffusion Denoising Objectives
+
+**Summary:** Understanding causal dependencies in observational data is critical for informing decision-making.
+
+**Why it matters:** These relationships are often modeled as Bayesian Networks (BNs) and Directed Acyclic Graphs (DAGs).
+
+**Link:** [http://arxiv.org/abs/2604.02250v1](http://arxiv.org/abs/2604.02250v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+## Crypto / Web3
+
+### 1. Charles Schwab opens waitlist for direct bitcoin and ether trading, targeting Q2 limited launch
+
+**Summary:** The service will be unavailable in New York and Louisiana at launch, and fee structure and custody arrangements have not yet been disclosed.
+
+**Why it matters:** New development in charles schwab opens waitlist for direct bitcoin and ether trading, targeting q2 limited launch.
+
+**Link:** [https://www.theblock.co/post/396358/charles-schwab-opens-waitlist-for-direct-bitcoin-and-ether-trading-targeting-q2-limited-launch?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396358/charles-schwab-opens-waitlist-for-direct-bitcoin-and-ether-trading-targeting-q2-limited-launch?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 2. Rate limit reached - forum.ethereum.org
+
+**Summary:** You've reached the limit for the number of requests that can be made in a short period of time.
+
+**Why it matters:** Please wait a moment and try again.
+
+**Link:** [https://forum.ethereum.org/discussion/9443/bricked-your-rx-480-due-to-bad-flash](https://forum.ethereum.org/discussion/9443/bricked-your-rx-480-due-to-bad-flash) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 3. Bitcoin’s safe haven story breaks as war shock revives $10,000 risk if oil hits $150 a barrel
+
+**Summary:** Bitcoin, once promoted by some investors as a hedge against geopolitical turmoil, is behaving like a liquidity-sensitive risk asset at a time when energy prices are climbing, and macro stress is spreading.
+
+**Why it matters:** This comes as the conflict between the United States and Iran deepens, with shock rippling through oil, the dollar, and broader financial conditions [&#8230;] The post Bitcoin’s safe haven story bre
+
+**Link:** [https://cryptoslate.com/bitcoin-safe-haven-fails-iran-oil-shock-10000-risk/](https://cryptoslate.com/bitcoin-safe-haven-fails-iran-oil-shock-10000-risk/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Jewelry Crafting/Fusing Guide - Making Fun Forums
+
+**Summary:** Jan 19, 2018 · This is my attempt of updating and consolidating the various Jewelry Crafting/Fusing guides that are currently available in the forum already.
+
+**Why it matters:** I intend to keep
+
+**Link:** [https://forum.makingfun.com/forum/eternium/guides-and-walkthroughs/93873-jewelry-crafting-fusing-guide](https://forum.makingfun.com/forum/eternium/guides-and-walkthroughs/93873-jewelry-crafting-fusing-guide) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. IMF warns tokenized finance could amplify market crises, urges central bank-anchored settlement
+
+**Summary:** The report warns that instant settlement removes the time buffers to intervene during crises, and compared stablecoins to money market funds.
+
+**Why it matters:** New development in imf warns tokenized finance could amplify market crises, urges central bank-anchored settlement.
+
+**Link:** [https://www.theblock.co/post/396353/imf-warns-tokenized-finance-could-amplify-market-crises-urges-central-bank-anchored-settlement?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396353/imf-warns-tokenized-finance-could-amplify-market-crises-urges-central-bank-anchored-settlement?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. Bitcoin’s “permanent buyers” are starting to sell as debt and cash pressures mount
+
+**Summary:** In July 2025, Genius Group announced it was targeting a Bitcoin treasury of 10,000 BTC, framing it as a statement of deep strategic conviction.
+
+**Why it matters:** This week, however, the company sold its last 84 BTC to pay off $8.5 million in debt and declared its treasury empty.
+
+**Link:** [https://cryptoslate.com/bitcoin-treasury-trade-cracks-corporate-selling-debt-pressure/](https://cryptoslate.com/bitcoin-treasury-trade-cracks-corporate-selling-debt-pressure/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. CFTC sues 3 states in bid to redefine crypto prediction markets as federal products
+
+**Summary:** Washington has escalated its fight with states over prediction markets, launching lawsuits that could decide whether these platforms operate as national financial products or state-regulated gambling.
+
+**Why it matters:** The outcome will determine if sports contracts can scale or get forced back into local licensing regimes.
+
+**Link:** [https://cryptoslate.com/washington-prediction-market-federal-state-fight/](https://cryptoslate.com/washington-prediction-market-federal-state-fight/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 3. Information and Technological Evolution
+
+**Summary:** I spend a lot of time reading about the nature of technological progress, and I&#8217;ve found that the literature on technology is somewhat uneven.
+
+**Why it matters:** New development in information and technological evolution.
+
+**Link:** [https://www.construction-physics.com/p/information-and-technological-evolution](https://www.construction-physics.com/p/information-and-technological-evolution) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 4. US frees up billions for banks while quietly admitting SVB’s core failure never went away
+
+**Summary:** Washington is in a generous mood with its banks.
+
+**Why it matters:** In March, federal regulators unveiled a sweeping overhaul of capital requirements (the financial cushions that banks must hold to absorb losses in hard times), and the headlines wrote themselves: dere
+
+**Link:** [https://cryptoslate.com/us-bank-rules-unrealized-losses-warning/](https://cryptoslate.com/us-bank-rules-unrealized-losses-warning/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
+
+
+### 5. US Inflation Seen Spiking in First Snapshot Since Iran War
+
+**Summary:** The sudden increase in US gasoline prices felt by American consumers is set to be on full display in key inflation data due out this coming week.
+
+**Why it matters:** New development in us inflation seen spiking in first snapshot since iran war.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-04-04/us-inflation-seen-spiking-in-first-snapshot-since-iran-war](https://www.bloomberg.com/news/articles/2026-04-04/us-inflation-seen-spiking-in-first-snapshot-since-iran-war) | Source: Bloomberg Markets
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level
+
+**Summary:** Mixture-of-Experts (MoE) architectures have become the dominant choice for scaling Large Language Models (LLMs), activating only a subset of parameters per token.
+
+**Why it matters:** While MoE architectures are primarily adopted for computational efficiency, it remains an open question whether their sparsity makes them inherently easier to interpret than dense feed-forward network
+
+**Link:** [http://arxiv.org/abs/2604.02178v1](http://arxiv.org/abs/2604.02178v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 2. Reliable Control-Point Selection for Steering Reasoning in Large Language Models
+
+**Summary:** Steering vectors offer a training-free mechanism for controlling reasoning behaviors in large language models, but constructing effective vectors requires identifying genuine behavioral signals in the model's hidden states.
+
+**Why it matters:** For behaviors that can be toggled via prompts, this is straightforward.
+
+**Link:** [http://arxiv.org/abs/2604.02113v1](http://arxiv.org/abs/2604.02113v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. PRCCF: A Persona-guided Retrieval and Causal-aware Cognitive Filtering Framework for Emotional Support Conversation
+### 3. Type-Checked Compliance: Deterministic Guardrails for Agentic Financial Systems Using Lean 4 Theorem Proving
 
-**Summary:** arXiv:2604.01671v1 Announce Type: new Abstract: Emotional Support Conversation (ESC) aims to alleviate individual emotional distress by generating empathetic responses.
+**Summary:** The rapid evolution of autonomous, agentic artificial intelligence within financial services has introduced an existential architectural crisis: large language models (LLMs) are probabilistic, non-deterministic systems operating in domains that deman
 
-**Why it matters:** However, existing methods face challenges in effectively supporting deep contextual understanding.
+**Why it matters:** Existing guardrail solutions -- including NVIDIA NeMo Guardrails and Guardrails AI -- rely on probabilistic classifiers and syntactic validators that are fundamentally inadequate for enforc
 
-**Link:** [https://arxiv.org/abs/2604.01671](https://arxiv.org/abs/2604.01671) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.01483v1](http://arxiv.org/abs/2604.01483v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 5. ActionParty: Multi-Subject Action Binding in Generative Video Games
+### 4. SelfGrader: Stable Jailbreak Detection for Large Language Models using Token-Level Logits
 
-**Summary:** Recent advances in video diffusion have enabled the development of "world models" capable of simulating interactive environments.
+**Summary:** Large Language Models (LLMs) are powerful tools for answering user queries, yet they remain highly vulnerable to jailbreak attacks.
 
-**Why it matters:** However, these models are largely restricted to single-agent settings, failing to control multiple agents simultaneously in a scene.
+**Why it matters:** Existing guardrail methods typically rely on internal features or textual responses to detect malicious queries, which either introduce substantial latency or suffer from the randomness in text genera
 
-**Link:** [http://arxiv.org/abs/2604.02330v1](http://arxiv.org/abs/2604.02330v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.01473v1](http://arxiv.org/abs/2604.01473v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Gemma 4: Byte for byte, the most capable open models
+
+**Summary:** Gemma 4: Byte for byte, the most capable open models Four new vision-capable Apache 2.0 licensed reasoning LLMs from Google DeepMind, sized at 2B, 4B, 31B, plus a 26B-A4B Mixture-of-Experts.
+
+**Why it matters:** Google emphasize "unprecedented level of intelligence-per-parameter", providing yet more evidence that creating small useful models is one of the hottest areas of research right now.
+
+**Link:** [https://simonwillison.net/2026/Apr/2/gemma-4/#atom-everything](https://simonwillison.net/2026/Apr/2/gemma-4/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-05. Items are ranked by automated relevance scoring; verify before acting.*
