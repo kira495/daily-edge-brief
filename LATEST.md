@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-05
+# Daily Edge Brief — 2026-04-06
 
 ## TL;DR
 
-- Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation. [LLM] [Multimodal]
-- Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs. [LLM] [Reasoning] [Scaling]
-- Recent multimodal large language models have achieved strong performance in unified text and image understanding and generation, yet extending such native capability to 3D remains challenging due to limited data. [LLM] [Multimodal]
-- Learning-based control methods typically assume stationary system dynamics, an assumption often violated in real-world systems due to drift, wear, or changing operating conditions. 
-- Understanding causal dependencies in observational data is critical for informing decision-making. 
-- The service will be unavailable in New York and Louisiana at launch, and fee structure and custody arrangements have not yet been disclosed. 
+- arXiv:2604.02668v1 Announce Type: new Abstract: Large language models (LLMs) often exhibit sycophancy: agreement with user stance even when it conflicts with the model's opinion. [LLM] [Open Source]
+- The recent success of reinforcement learning (RL) in large reasoning models has inspired the growing adoption of RL for post-training Multimodal Large Language Models (MLLMs) to enhance their visual reasoning capabilities. [LLM] [Reasoning] [Multimodal]
+- arXiv:2604.03016v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) are evolving from passive observers into active agents, solving problems through Visual Expansion (invoking visual tools) and Knowledge Expansion (open-web searc [LLM] [Multimodal]
+- arXiv:2604.03201v1 Announce Type: new Abstract: Agentic AI is increasingly judged not by fluent output alone but by whether it can act, remember, and verify under partial observability, delay, and strategic observation. [Robotics]
+- arXiv:2604.02341v1 Announce Type: new Abstract: Mathematical reasoning in large language models has improved substantially with reinforcement learning using verifiable rewards, where final answers can be checked automatically and converted into relia [LLM] [Reasoning] [DeFi]
+- The rapid adoption of the Internet of Medical Things (IoMT) is transforming healthcare by enabling seamless connectivity among medical devices, systems, and services. [Security] [Regulation]
 
 ## AI Research
 
-### 1. Steerable Visual Representations
+### 1. Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems
 
-**Summary:** Pretrained Vision Transformers (ViTs) such as DINOv2 and MAE provide generic image features that can be applied to a variety of downstream tasks such as retrieval, classification, and segmentation.
+**Summary:** arXiv:2604.02668v1 Announce Type: new Abstract: Large language models (LLMs) often exhibit sycophancy: agreement with user stance even when it conflicts with the model's opinion.
 
-**Why it matters:** However, such representations tend to focus on the most salient visual cues in the image, with no way to direct them toward less prominent concepts of interest.
+**Why it matters:** While prior work has mostly studied this in single-agent settings, it remains underexplored in collaborative multi-agent systems.
 
-**Link:** [http://arxiv.org/abs/2604.02327v1](http://arxiv.org/abs/2604.02327v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.02668](https://arxiv.org/abs/2604.02668) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
+
+
+### 2. Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models
+
+**Summary:** The recent success of reinforcement learning (RL) in large reasoning models has inspired the growing adoption of RL for post-training Multimodal Large Language Models (MLLMs) to enhance their visual reasoning capabilities.
+
+**Why it matters:** Although many studies have reported improved performance, it remains unclear whether RL training truly enables models to learn from visual information.
+
+**Link:** [http://arxiv.org/abs/2604.03179v1](http://arxiv.org/abs/2604.03179v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 3. Agentic-MME: What Agentic Capability Really Brings to Multimodal Intelligence?
+
+**Summary:** arXiv:2604.03016v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) are evolving from passive observers into active agents, solving problems through Visual Expansion (invoking visual tools) and Knowledge Expansion (open-web searc
+
+**Why it matters:** However, existing evaluations fall short: they lack flexible tool integration, test visual and search tools separately, and evaluate primarily by final answers.
+
+**Link:** [https://arxiv.org/abs/2604.03016](https://arxiv.org/abs/2604.03016) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 2. Batched Contextual Reinforcement: A Task-Scaling Law for Efficient Reasoning
+### 4. Coupled Control, Structured Memory, and Verifiable Action in Agentic AI (SCRAT -- Stochastic Control with Retrieval and Auditable Trajectories): A Comparative Perspective from Squirrel Locomotion and Scatter-Hoarding
 
-**Summary:** Large Language Models employing Chain-of-Thought reasoning achieve strong performance but suffer from excessive token consumption that inflates inference costs.
+**Summary:** arXiv:2604.03201v1 Announce Type: new Abstract: Agentic AI is increasingly judged not by fluent output alone but by whether it can act, remember, and verify under partial observability, delay, and strategic observation.
 
-**Why it matters:** Existing efficiency methods such as explicit length penalties, difficulty estimators, or multi-stage curricula either degrade reasoning quality or require complex training pipelines.
+**Why it matters:** Existing research often studies these demands separately: robotics emphasizes control, retrieval systems emphasize memory, and alignment or assurance work emphasizes checking and oversight.
 
-**Link:** [http://arxiv.org/abs/2604.02322v1](http://arxiv.org/abs/2604.02322v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.03201](https://arxiv.org/abs/2604.03201) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 3. Omni123: Exploring 3D Native Foundation Models with Limited 3D Data by Unifying Text to 2D and 3D Generation
-
-**Summary:** Recent multimodal large language models have achieved strong performance in unified text and image understanding and generation, yet extending such native capability to 3D remains challenging due to limited data.
-
-**Why it matters:** Compared to abundant 2D imagery, high-quality 3D assets are scarce, making 3D synthesis under-constrained.
-
-**Link:** [http://arxiv.org/abs/2604.02289v1](http://arxiv.org/abs/2604.02289v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 4. Model-Based Reinforcement Learning for Control under Time-Varying Dynamics
+### 5. LLM Reasoning with Process Rewards for Outcome-Guided Steps
 
-**Summary:** Learning-based control methods typically assume stationary system dynamics, an assumption often violated in real-world systems due to drift, wear, or changing operating conditions.
+**Summary:** arXiv:2604.02341v1 Announce Type: new Abstract: Mathematical reasoning in large language models has improved substantially with reinforcement learning using verifiable rewards, where final answers can be checked automatically and converted into relia
 
-**Why it matters:** We study reinforcement learning for control under time-varying dynamics.
+**Why it matters:** Most such pipelines optimize outcome correctness only, which yields sparse feedback for long, multi-step solutions and offers limited guidance on intermediate reasoning errors.
 
-**Link:** [http://arxiv.org/abs/2604.02260v1](http://arxiv.org/abs/2604.02260v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.02341](https://arxiv.org/abs/2604.02341) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 5. Smoothing the Landscape: Causal Structure Learning via Diffusion Denoising Objectives
-
-**Summary:** Understanding causal dependencies in observational data is critical for informing decision-making.
-
-**Why it matters:** These relationships are often modeled as Bayesian Networks (BNs) and Directed Acyclic Graphs (DAGs).
-
-**Link:** [http://arxiv.org/abs/2604.02250v1](http://arxiv.org/abs/2604.02250v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
 ## Crypto / Web3
 
-### 1. Charles Schwab opens waitlist for direct bitcoin and ether trading, targeting Q2 limited launch
+### 1. A Tsetlin Machine-driven Intrusion Detection System for Next-Generation IoMT Security
 
-**Summary:** The service will be unavailable in New York and Louisiana at launch, and fee structure and custody arrangements have not yet been disclosed.
+**Summary:** The rapid adoption of the Internet of Medical Things (IoMT) is transforming healthcare by enabling seamless connectivity among medical devices, systems, and services.
 
-**Why it matters:** New development in charles schwab opens waitlist for direct bitcoin and ether trading, targeting q2 limited launch.
+**Why it matters:** However, it also introduces serious cybersecurity and patient safety concerns as attackers increasingly exploit new methods and emerging vulnerabilities to infiltrate IoMT networks.
 
-**Link:** [https://www.theblock.co/post/396358/charles-schwab-opens-waitlist-for-direct-bitcoin-and-ether-trading-targeting-q2-limited-launch?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396358/charles-schwab-opens-waitlist-for-direct-bitcoin-and-ether-trading-targeting-q2-limited-launch?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2604.03205v1](http://arxiv.org/abs/2604.03205v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Rate limit reached - forum.ethereum.org
-
-**Summary:** You've reached the limit for the number of requests that can be made in a short period of time.
-
-**Why it matters:** Please wait a moment and try again.
-
-**Link:** [https://forum.ethereum.org/discussion/9443/bricked-your-rx-480-due-to-bad-flash](https://forum.ethereum.org/discussion/9443/bricked-your-rx-480-due-to-bad-flash) | Source: DuckDuckGo
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 3. Bitcoin’s safe haven story breaks as war shock revives $10,000 risk if oil hits $150 a barrel
+### 2. Algorand just jumped 50% after Google flags quantum risk for Bitcoin and Ethereum
 
-**Summary:** Bitcoin, once promoted by some investors as a hedge against geopolitical turmoil, is behaving like a liquidity-sensitive risk asset at a time when energy prices are climbing, and macro stress is spreading.
+**Summary:** Algorand has emerged as an early standout in the crypto market’s latest quantum security debate after a recent Google Quantum AI paper highlighted the blockchain as a live example of post-quantum cryptography being deployed on a network.
 
-**Why it matters:** This comes as the conflict between the United States and Iran deepens, with shock rippling through oil, the dollar, and broader financial conditions [&#8230;] The post Bitcoin’s safe haven story bre
+**Why it matters:** The attention came as the paper sharpened concerns around Bitcoin and Ethereum, two networks whose size, age, and [&#8230;] The post A
 
-**Link:** [https://cryptoslate.com/bitcoin-safe-haven-fails-iran-oil-shock-10000-risk/](https://cryptoslate.com/bitcoin-safe-haven-fails-iran-oil-shock-10000-risk/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/algorand-just-jumped-50-after-a-google-flags-quantum-risk-for-bitcoin-and-ethereum/](https://cryptoslate.com/algorand-just-jumped-50-after-a-google-flags-quantum-risk-for-bitcoin-and-ethereum/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Jewelry Crafting/Fusing Guide - Making Fun Forums
+### 3. Reliability Gated Multi-Teacher Distillation for Low Resource Abstractive Summarization
 
-**Summary:** Jan 19, 2018 · This is my attempt of updating and consolidating the various Jewelry Crafting/Fusing guides that are currently available in the forum already.
+**Summary:** We study multiteacher knowledge distillation for low resource abstractive summarization from a reliability aware perspective.
 
-**Why it matters:** I intend to keep
+**Why it matters:** We introduce EWAD (Entropy Weighted Agreement Aware Distillation), a token level mechanism that routes supervision between teacher distillation and gold supervision based on inter teacher agreement, a
 
-**Link:** [https://forum.makingfun.com/forum/eternium/guides-and-walkthroughs/93873-jewelry-crafting-fusing-guide](https://forum.makingfun.com/forum/eternium/guides-and-walkthroughs/93873-jewelry-crafting-fusing-guide) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2604.03192v1](http://arxiv.org/abs/2604.03192v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. IMF warns tokenized finance could amplify market crises, urges central bank-anchored settlement
+### 4. Charles Schwab’s Bitcoin and Ethereum rollout shows crypto is moving deeper into mainstream brokerage accounts
 
-**Summary:** The report warns that instant settlement removes the time buffers to intervene during crises, and compared stablecoins to money market funds.
+**Summary:** Charles Schwab operates 38.9 million active brokerage accounts and holds $12.22 trillion in client assets.
 
-**Why it matters:** New development in imf warns tokenized finance could amplify market crises, urges central bank-anchored settlement.
+**Why it matters:** For years, investors in those accounts could reach Bitcoin and Ethereum through ETFs, crypto-related equities, and futures.
 
-**Link:** [https://www.theblock.co/post/396353/imf-warns-tokenized-finance-could-amplify-market-crises-urges-central-bank-anchored-settlement?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396353/imf-warns-tokenized-finance-could-amplify-market-crises-urges-central-bank-anchored-settlement?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/charles-schwab-bitcoin-ethereum-mainstream-brokerage/](https://cryptoslate.com/charles-schwab-bitcoin-ethereum-mainstream-brokerage/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Syntaqlite Playground
+
+**Summary:** Tool: Syntaqlite Playground Lalit Maganti's syntaqlite is currently being discussed on Hacker News thanks to Eight years of wanting, three months of building with AI, a deep dive into how it was built.
+
+**Why it matters:** This inspired me to revi
+
+**Link:** [https://simonwillison.net/2026/Apr/5/syntaqlite/#atom-everything](https://simonwillison.net/2026/Apr/5/syntaqlite/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Security`
 
 
 ## Markets / Tech / Finance
 
-### 1. Bitcoin’s “permanent buyers” are starting to sell as debt and cash pressures mount
+### 1. A Comprehensive Framework for Long-Term Resiliency Investment Planning under Extreme Weather Uncertainty for Electric Utilities
 
-**Summary:** In July 2025, Genius Group announced it was targeting a Bitcoin treasury of 10,000 BTC, framing it as a statement of deep strategic conviction.
+**Summary:** arXiv:2604.02504v1 Announce Type: new Abstract: Electric utilities must make massive capital investments in the coming years to respond to explosive growth in demand, aging assets and rising threats from extreme weather.
 
-**Why it matters:** This week, however, the company sold its last 84 BTC to pay off $8.5 million in debt and declared its treasury empty.
+**Why it matters:** Utilities today already have rigorous frameworks for capital planning, and there are opportunities to extend this capability to solve multi-objective optimization problems in the face of uncertainty.
 
-**Link:** [https://cryptoslate.com/bitcoin-treasury-trade-cracks-corporate-selling-debt-pressure/](https://cryptoslate.com/bitcoin-treasury-trade-cracks-corporate-selling-debt-pressure/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. CFTC sues 3 states in bid to redefine crypto prediction markets as federal products
-
-**Summary:** Washington has escalated its fight with states over prediction markets, launching lawsuits that could decide whether these platforms operate as national financial products or state-regulated gambling.
-
-**Why it matters:** The outcome will determine if sports contracts can scale or get forced back into local licensing regimes.
-
-**Link:** [https://cryptoslate.com/washington-prediction-market-federal-state-fight/](https://cryptoslate.com/washington-prediction-market-federal-state-fight/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 3. Information and Technological Evolution
-
-**Summary:** I spend a lot of time reading about the nature of technological progress, and I&#8217;ve found that the literature on technology is somewhat uneven.
-
-**Why it matters:** New development in information and technological evolution.
-
-**Link:** [https://www.construction-physics.com/p/information-and-technological-evolution](https://www.construction-physics.com/p/information-and-technological-evolution) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2604.02504](https://arxiv.org/abs/2604.02504) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. US frees up billions for banks while quietly admitting SVB’s core failure never went away
+### 2. SEDGE: Structural Extrapolated Data Generation
 
-**Summary:** Washington is in a generous mood with its banks.
+**Summary:** arXiv:2604.02482v1 Announce Type: new Abstract: This paper proposes a framework for Structural Extrapolated Data GEneration (SEDGE) based on suitable assumptions on the underlying data generating process.
 
-**Why it matters:** In March, federal regulators unveiled a sweeping overhaul of capital requirements (the financial cushions that banks must hold to absorb losses in hard times), and the headlines wrote themselves: dere
+**Why it matters:** We provide conditions under which data satisfying new specifications can be generated reliably, together with the approximate identifiability of the distribution of such data under certain ``conservat
 
-**Link:** [https://cryptoslate.com/us-bank-rules-unrealized-losses-warning/](https://cryptoslate.com/us-bank-rules-unrealized-losses-warning/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
-
-
-### 5. US Inflation Seen Spiking in First Snapshot Since Iran War
-
-**Summary:** The sudden increase in US gasoline prices felt by American consumers is set to be on full display in key inflation data due out this coming week.
-
-**Why it matters:** New development in us inflation seen spiking in first snapshot since iran war.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-04-04/us-inflation-seen-spiking-in-first-snapshot-since-iran-war](https://www.bloomberg.com/news/articles/2026-04-04/us-inflation-seen-spiking-in-first-snapshot-since-iran-war) | Source: Bloomberg Markets
+**Link:** [https://arxiv.org/abs/2604.02482](https://arxiv.org/abs/2604.02482) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 3. Causal-Audit: A Framework for Risk Assessment of Assumption Violations in Time-Series Causal Discovery
+
+**Summary:** arXiv:2604.02488v1 Announce Type: new Abstract: Time-series causal discovery methods rely on assumptions such as stationarity, regular sampling, and bounded temporal dependence.
+
+**Why it matters:** When these assumptions are violated, structure learning can produce confident but misleading causal graphs without warning.
+
+**Link:** [https://arxiv.org/abs/2604.02488](https://arxiv.org/abs/2604.02488) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. StoryScope: Investigating idiosyncrasies in AI fiction
+
+**Summary:** As AI-generated fiction becomes increasingly prevalent, questions of authorship and originality are becoming central to how written work is evaluated.
+
+**Why it matters:** While most existing work in this space focuses on identifying surface-level signatures of AI writing, we ask instead whether AI-generated stories can be distinguished from human ones without relying o
+
+**Link:** [http://arxiv.org/abs/2604.03136v1](http://arxiv.org/abs/2604.03136v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. From Broad Exploration to Stable Synthesis: Entropy-Guided Optimization for Autoregressive Image Generation
+
+**Summary:** arXiv:2604.02355v1 Announce Type: new Abstract: Combining Chain-of-Thought (CoT) with Reinforcement Learning (RL) improves text-to-image (T2I) generation, yet the underlying interaction between CoT's exploration and RL's optimization remains unclear.
+
+**Why it matters:** We present a systematic entropy-based analysis that yields three key insights: (1) CoT expands the generative exploration space, while RL contracts it toward high-reward regions; (2) final reward is s
+
+**Link:** [https://arxiv.org/abs/2604.02355](https://arxiv.org/abs/2604.02355) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
 
 
 ## Deep Cuts
 
-### 1. The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level
+### 1. Contextual Intelligence The Next Leap for Reinforcement Learning
 
-**Summary:** Mixture-of-Experts (MoE) architectures have become the dominant choice for scaling Large Language Models (LLMs), activating only a subset of parameters per token.
+**Summary:** arXiv:2604.02348v1 Announce Type: new Abstract: Reinforcement learning (RL) has produced spectacular results in games, robotics, and continuous control.
 
-**Why it matters:** While MoE architectures are primarily adopted for computational efficiency, it remains an open question whether their sparsity makes them inherently easier to interpret than dense feed-forward network
+**Why it matters:** Yet, despite these successes, learned policies often fail to generalize beyond their training distribution, limiting real-world impact.
 
-**Link:** [http://arxiv.org/abs/2604.02178v1](http://arxiv.org/abs/2604.02178v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.02348](https://arxiv.org/abs/2604.02348) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 2. Reliable Control-Point Selection for Steering Reasoning in Large Language Models
-
-**Summary:** Steering vectors offer a training-free mechanism for controlling reasoning behaviors in large language models, but constructing effective vectors requires identifying genuine behavioral signals in the model's hidden states.
-
-**Why it matters:** For behaviors that can be toggled via prompts, this is straightforward.
-
-**Link:** [http://arxiv.org/abs/2604.02113v1](http://arxiv.org/abs/2604.02113v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 3. Type-Checked Compliance: Deterministic Guardrails for Agentic Financial Systems Using Lean 4 Theorem Proving
+### 2. An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code
 
-**Summary:** The rapid evolution of autonomous, agentic artificial intelligence within financial services has introduced an existential architectural crisis: large language models (LLMs) are probabilistic, non-deterministic systems operating in domains that deman
+**Summary:** arXiv:2604.02352v1 Announce Type: new Abstract: Although LLMs are capable of generating functionally correct code, they also tend to produce less energy-efficient code in comparison to human-written solutions.
 
-**Why it matters:** Existing guardrail solutions -- including NVIDIA NeMo Guardrails and Guardrails AI -- rely on probabilistic classifiers and syntactic validators that are fundamentally inadequate for enforc
+**Why it matters:** As these inefficiencies lead to higher computational overhead, they are in direct conflict with Green Software Development (GSD) efforts, which aim to reduce the energy consumption of code.
 
-**Link:** [http://arxiv.org/abs/2604.01483v1](http://arxiv.org/abs/2604.01483v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. SelfGrader: Stable Jailbreak Detection for Large Language Models using Token-Level Logits
-
-**Summary:** Large Language Models (LLMs) are powerful tools for answering user queries, yet they remain highly vulnerable to jailbreak attacks.
-
-**Why it matters:** Existing guardrail methods typically rely on internal features or textual responses to detect malicious queries, which either introduce substantial latency or suffer from the randomness in text genera
-
-**Link:** [http://arxiv.org/abs/2604.01473v1](http://arxiv.org/abs/2604.01473v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.02352](https://arxiv.org/abs/2604.02352) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Gemma 4: Byte for byte, the most capable open models
+### 3. Evaluating the Formal Reasoning Capabilities of Large Language Models through Chomsky Hierarchy
 
-**Summary:** Gemma 4: Byte for byte, the most capable open models Four new vision-capable Apache 2.0 licensed reasoning LLMs from Google DeepMind, sized at 2B, 4B, 31B, plus a 26B-A4B Mixture-of-Experts.
+**Summary:** arXiv:2604.02709v1 Announce Type: new Abstract: The formal reasoning capabilities of LLMs are crucial for advancing automated software engineering.
 
-**Why it matters:** Google emphasize "unprecedented level of intelligence-per-parameter", providing yet more evidence that creating small useful models is one of the hottest areas of research right now.
+**Why it matters:** However, existing benchmarks for LLMs lack systematic evaluation based on computation and complexity, leaving a critical gap in understanding their formal reasoning capabilities.
 
-**Link:** [https://simonwillison.net/2026/Apr/2/gemma-4/#atom-everything](https://simonwillison.net/2026/Apr/2/gemma-4/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2604.02709](https://arxiv.org/abs/2604.02709) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 4. ContractShield: Bridging Semantic-Structural Gaps via Hierarchical Cross-Modal Fusion for Multi-Label Vulnerability Detection in Obfuscated Smart Contracts
+
+**Summary:** Smart contracts are increasingly targeted by adversaries employing obfuscation techniques such as bogus code injection and control flow manipulation to evade vulnerability detection.
+
+**Why it matters:** Existing multimodal methods often process semantic, temporal, and structural features in isolation and fuse them using simple strategies such as concatenation, which neglects cross-modal interactions 
+
+**Link:** [http://arxiv.org/abs/2604.02771v1](http://arxiv.org/abs/2604.02771v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Robotics` `Multimodal`
+
+
+### 5. Holos: A Web-Scale LLM-Based Multi-Agent System for the Agentic Web
+
+**Summary:** arXiv:2604.02334v1 Announce Type: new Abstract: As large language models (LLM)-driven agents transition from isolated task solvers to persistent digital entities, the emergence of the Agentic Web, an ecosystem where heterogeneous agents autonomously 
+
+**Why it matters:** However, LLM-based multi-agent systems (LaMAS) are hindered by open-world issues such as scaling friction, coordination breakdown, and value dissipation.
+
+**Link:** [https://arxiv.org/abs/2604.02334](https://arxiv.org/abs/2604.02334) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-05. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-06. Items are ranked by automated relevance scoring; verify before acting.*
