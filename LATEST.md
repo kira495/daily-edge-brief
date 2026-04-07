@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-06
+# Daily Edge Brief — 2026-04-07
 
 ## TL;DR
 
-- arXiv:2604.02668v1 Announce Type: new Abstract: Large language models (LLMs) often exhibit sycophancy: agreement with user stance even when it conflicts with the model's opinion. [LLM] [Open Source]
-- The recent success of reinforcement learning (RL) in large reasoning models has inspired the growing adoption of RL for post-training Multimodal Large Language Models (MLLMs) to enhance their visual reasoning capabilities. [LLM] [Reasoning] [Multimodal]
-- arXiv:2604.03016v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) are evolving from passive observers into active agents, solving problems through Visual Expansion (invoking visual tools) and Knowledge Expansion (open-web searc [LLM] [Multimodal]
-- arXiv:2604.03201v1 Announce Type: new Abstract: Agentic AI is increasingly judged not by fluent output alone but by whether it can act, remember, and verify under partial observability, delay, and strategic observation. [Robotics]
-- arXiv:2604.02341v1 Announce Type: new Abstract: Mathematical reasoning in large language models has improved substantially with reinforcement learning using verifiable rewards, where final answers can be checked automatically and converted into relia [LLM] [Reasoning] [DeFi]
-- The rapid adoption of the Internet of Medical Things (IoMT) is transforming healthcare by enabling seamless connectivity among medical devices, systems, and services. [Security] [Regulation]
+- Reinforcement learning with verifiable rewards (RLVR) has significantly advanced the reasoning capabilities of large language models (LLMs). [LLM] [Reasoning] [DeFi]
+- arXiv:2604.03675v1 Announce Type: new Abstract: In agentic search, large language models (LLMs) are trained to perform multi-turn retrieval and reasoning for complex tasks such as multi-hop question answering (QA). [LLM] [Reasoning]
+- arXiv:2604.03258v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated impressive capabilities across various tasks, but the billion-scale parameters pose deployment challenges. [LLM]
+- arXiv:2604.03260v1 Announce Type: new Abstract: We introduce Focus, a method that learns which token pairs matter rather than approximating all of them. 
+- Deep reinforcement learning (DRL) has shown remarkable performance on complex control problems in systems and networking, including adaptive video streaming, wireless resource management, and congestion control. [DeFi]
+- AI agents, autonomous digital actors, need agent-native protocols; existing methods include GUI automation and MCP-based skills, with defects of high token consumption, fragmented interaction, inadequate security, due to lacking a unified top-level f [Regulation]
 
 ## AI Research
 
-### 1. Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems
+### 1. Rethinking Exploration in RLVR: From Entropy Regularization to Refinement via Bidirectional Entropy Modulation
 
-**Summary:** arXiv:2604.02668v1 Announce Type: new Abstract: Large language models (LLMs) often exhibit sycophancy: agreement with user stance even when it conflicts with the model's opinion.
+**Summary:** Reinforcement learning with verifiable rewards (RLVR) has significantly advanced the reasoning capabilities of large language models (LLMs).
 
-**Why it matters:** While prior work has mostly studied this in single-agent settings, it remains underexplored in collaborative multi-agent systems.
+**Why it matters:** However, it faces a fundamental limitation termed restricted exploration, where the policy rapidly converges to a narrow set of solutions.
 
-**Link:** [https://arxiv.org/abs/2604.02668](https://arxiv.org/abs/2604.02668) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
-
-
-### 2. Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models
-
-**Summary:** The recent success of reinforcement learning (RL) in large reasoning models has inspired the growing adoption of RL for post-training Multimodal Large Language Models (MLLMs) to enhance their visual reasoning capabilities.
-
-**Why it matters:** Although many studies have reported improved performance, it remains unclear whether RL training truly enables models to learn from visual information.
-
-**Link:** [http://arxiv.org/abs/2604.03179v1](http://arxiv.org/abs/2604.03179v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. Agentic-MME: What Agentic Capability Really Brings to Multimodal Intelligence?
-
-**Summary:** arXiv:2604.03016v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) are evolving from passive observers into active agents, solving problems through Visual Expansion (invoking visual tools) and Knowledge Expansion (open-web searc
-
-**Why it matters:** However, existing evaluations fall short: they lack flexible tool integration, test visual and search tools separately, and evaluate primarily by final answers.
-
-**Link:** [https://arxiv.org/abs/2604.03016](https://arxiv.org/abs/2604.03016) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. Coupled Control, Structured Memory, and Verifiable Action in Agentic AI (SCRAT -- Stochastic Control with Retrieval and Auditable Trajectories): A Comparative Perspective from Squirrel Locomotion and Scatter-Hoarding
-
-**Summary:** arXiv:2604.03201v1 Announce Type: new Abstract: Agentic AI is increasingly judged not by fluent output alone but by whether it can act, remember, and verify under partial observability, delay, and strategic observation.
-
-**Why it matters:** Existing research often studies these demands separately: robotics emphasizes control, retrieval systems emphasize memory, and alignment or assurance work emphasizes checking and oversight.
-
-**Link:** [https://arxiv.org/abs/2604.03201](https://arxiv.org/abs/2604.03201) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 5. LLM Reasoning with Process Rewards for Outcome-Guided Steps
-
-**Summary:** arXiv:2604.02341v1 Announce Type: new Abstract: Mathematical reasoning in large language models has improved substantially with reinforcement learning using verifiable rewards, where final answers can be checked automatically and converted into relia
-
-**Why it matters:** Most such pipelines optimize outcome correctness only, which yields sparse feedback for long, multi-step solutions and offers limited guidance on intermediate reasoning errors.
-
-**Link:** [https://arxiv.org/abs/2604.02341](https://arxiv.org/abs/2604.02341) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.04894v1](http://arxiv.org/abs/2604.04894v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-## Crypto / Web3
+### 2. PRAISE: Prefix-Based Rollout Reuse in Agentic Search Training
 
-### 1. A Tsetlin Machine-driven Intrusion Detection System for Next-Generation IoMT Security
+**Summary:** arXiv:2604.03675v1 Announce Type: new Abstract: In agentic search, large language models (LLMs) are trained to perform multi-turn retrieval and reasoning for complex tasks such as multi-hop question answering (QA).
 
-**Summary:** The rapid adoption of the Internet of Medical Things (IoMT) is transforming healthcare by enabling seamless connectivity among medical devices, systems, and services.
+**Why it matters:** However, current search-based Reinforcement Learning (RL) methods suffer from two core limitations: expensive long-horizon rollouts are under-utilized during training, and supervision is typically ava
 
-**Why it matters:** However, it also introduces serious cybersecurity and patient safety concerns as attackers increasingly exploit new methods and emerging vulnerabilities to infiltrate IoMT networks.
+**Link:** [https://arxiv.org/abs/2604.03675](https://arxiv.org/abs/2604.03675) | Source: cs.AI updates on arXiv.org
 
-**Link:** [http://arxiv.org/abs/2604.03205v1](http://arxiv.org/abs/2604.03205v1) | Source: arXiv
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
 
+### 3. SoLA: Leveraging Soft Activation Sparsity and Low-Rank Decomposition for Large Language Model Compression
 
-### 2. Algorand just jumped 50% after Google flags quantum risk for Bitcoin and Ethereum
+**Summary:** arXiv:2604.03258v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated impressive capabilities across various tasks, but the billion-scale parameters pose deployment challenges.
 
-**Summary:** Algorand has emerged as an early standout in the crypto market’s latest quantum security debate after a recent Google Quantum AI paper highlighted the blockchain as a live example of post-quantum cryptography being deployed on a network.
+**Why it matters:** Although existing methods attempt to reduce the scale of LLMs, they require either special hardware support or expensive post-training to maintain model quality.
 
-**Why it matters:** The attention came as the paper sharpened concerns around Bitcoin and Ethereum, two networks whose size, age, and [&#8230;] The post A
-
-**Link:** [https://cryptoslate.com/algorand-just-jumped-50-after-a-google-flags-quantum-risk-for-bitcoin-and-ethereum/](https://cryptoslate.com/algorand-just-jumped-50-after-a-google-flags-quantum-risk-for-bitcoin-and-ethereum/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Reliability Gated Multi-Teacher Distillation for Low Resource Abstractive Summarization
-
-**Summary:** We study multiteacher knowledge distillation for low resource abstractive summarization from a reliability aware perspective.
-
-**Why it matters:** We introduce EWAD (Entropy Weighted Agreement Aware Distillation), a token level mechanism that routes supervision between teacher distillation and gold supervision based on inter teacher agreement, a
-
-**Link:** [http://arxiv.org/abs/2604.03192v1](http://arxiv.org/abs/2604.03192v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Charles Schwab’s Bitcoin and Ethereum rollout shows crypto is moving deeper into mainstream brokerage accounts
-
-**Summary:** Charles Schwab operates 38.9 million active brokerage accounts and holds $12.22 trillion in client assets.
-
-**Why it matters:** For years, investors in those accounts could reach Bitcoin and Ethereum through ETFs, crypto-related equities, and futures.
-
-**Link:** [https://cryptoslate.com/charles-schwab-bitcoin-ethereum-mainstream-brokerage/](https://cryptoslate.com/charles-schwab-bitcoin-ethereum-mainstream-brokerage/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Syntaqlite Playground
-
-**Summary:** Tool: Syntaqlite Playground Lalit Maganti's syntaqlite is currently being discussed on Hacker News thanks to Eight years of wanting, three months of building with AI, a deep dive into how it was built.
-
-**Why it matters:** This inspired me to revi
-
-**Link:** [https://simonwillison.net/2026/Apr/5/syntaqlite/#atom-everything](https://simonwillison.net/2026/Apr/5/syntaqlite/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-## Markets / Tech / Finance
-
-### 1. A Comprehensive Framework for Long-Term Resiliency Investment Planning under Extreme Weather Uncertainty for Electric Utilities
-
-**Summary:** arXiv:2604.02504v1 Announce Type: new Abstract: Electric utilities must make massive capital investments in the coming years to respond to explosive growth in demand, aging assets and rising threats from extreme weather.
-
-**Why it matters:** Utilities today already have rigorous frameworks for capital planning, and there are opportunities to extend this capability to solve multi-objective optimization problems in the face of uncertainty.
-
-**Link:** [https://arxiv.org/abs/2604.02504](https://arxiv.org/abs/2604.02504) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. SEDGE: Structural Extrapolated Data Generation
-
-**Summary:** arXiv:2604.02482v1 Announce Type: new Abstract: This paper proposes a framework for Structural Extrapolated Data GEneration (SEDGE) based on suitable assumptions on the underlying data generating process.
-
-**Why it matters:** We provide conditions under which data satisfying new specifications can be generated reliably, together with the approximate identifiability of the distribution of such data under certain ``conservat
-
-**Link:** [https://arxiv.org/abs/2604.02482](https://arxiv.org/abs/2604.02482) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Causal-Audit: A Framework for Risk Assessment of Assumption Violations in Time-Series Causal Discovery
-
-**Summary:** arXiv:2604.02488v1 Announce Type: new Abstract: Time-series causal discovery methods rely on assumptions such as stationarity, regular sampling, and bounded temporal dependence.
-
-**Why it matters:** When these assumptions are violated, structure learning can produce confident but misleading causal graphs without warning.
-
-**Link:** [https://arxiv.org/abs/2604.02488](https://arxiv.org/abs/2604.02488) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. StoryScope: Investigating idiosyncrasies in AI fiction
-
-**Summary:** As AI-generated fiction becomes increasingly prevalent, questions of authorship and originality are becoming central to how written work is evaluated.
-
-**Why it matters:** While most existing work in this space focuses on identifying surface-level signatures of AI writing, we ask instead whether AI-generated stories can be distinguished from human ones without relying o
-
-**Link:** [http://arxiv.org/abs/2604.03136v1](http://arxiv.org/abs/2604.03136v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. From Broad Exploration to Stable Synthesis: Entropy-Guided Optimization for Autoregressive Image Generation
-
-**Summary:** arXiv:2604.02355v1 Announce Type: new Abstract: Combining Chain-of-Thought (CoT) with Reinforcement Learning (RL) improves text-to-image (T2I) generation, yet the underlying interaction between CoT's exploration and RL's optimization remains unclear.
-
-**Why it matters:** We present a systematic entropy-based analysis that yields three key insights: (1) CoT expands the generative exploration space, while RL contracts it toward high-reward regions; (2) final reward is s
-
-**Link:** [https://arxiv.org/abs/2604.02355](https://arxiv.org/abs/2604.02355) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
-
-
-## Deep Cuts
-
-### 1. Contextual Intelligence The Next Leap for Reinforcement Learning
-
-**Summary:** arXiv:2604.02348v1 Announce Type: new Abstract: Reinforcement learning (RL) has produced spectacular results in games, robotics, and continuous control.
-
-**Why it matters:** Yet, despite these successes, learned policies often fail to generalize beyond their training distribution, limiting real-world impact.
-
-**Link:** [https://arxiv.org/abs/2604.02348](https://arxiv.org/abs/2604.02348) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. An Initial Exploration of Contrastive Prompt Tuning to Generate Energy-Efficient Code
-
-**Summary:** arXiv:2604.02352v1 Announce Type: new Abstract: Although LLMs are capable of generating functionally correct code, they also tend to produce less energy-efficient code in comparison to human-written solutions.
-
-**Why it matters:** As these inefficiencies lead to higher computational overhead, they are in direct conflict with Green Software Development (GSD) efforts, which aim to reduce the energy consumption of code.
-
-**Link:** [https://arxiv.org/abs/2604.02352](https://arxiv.org/abs/2604.02352) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.03258](https://arxiv.org/abs/2604.03258) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Evaluating the Formal Reasoning Capabilities of Large Language Models through Chomsky Hierarchy
+### 4. Why Attend to Everything? Focus is the Key
 
-**Summary:** arXiv:2604.02709v1 Announce Type: new Abstract: The formal reasoning capabilities of LLMs are crucial for advancing automated software engineering.
+**Summary:** arXiv:2604.03260v1 Announce Type: new Abstract: We introduce Focus, a method that learns which token pairs matter rather than approximating all of them.
 
-**Why it matters:** However, existing benchmarks for LLMs lack systematic evaluation based on computation and complexity, leaving a critical gap in understanding their formal reasoning capabilities.
+**Why it matters:** Learnable centroids assign tokens to groups; distant attention is restricted to same-group pairs while local attention operates at full resolution.
 
-**Link:** [https://arxiv.org/abs/2604.02709](https://arxiv.org/abs/2604.02709) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.03260](https://arxiv.org/abs/2604.03260) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Analyzing Symbolic Properties for DRL Agents in Systems and Networking
+
+**Summary:** Deep reinforcement learning (DRL) has shown remarkable performance on complex control problems in systems and networking, including adaptive video streaming, wireless resource management, and congestion control.
+
+**Why it matters:** For safe deployment, however, it is critical to reason about how agents behave across the range of system states they encounter in practice.
+
+**Link:** [http://arxiv.org/abs/2604.04914v1](http://arxiv.org/abs/2604.04914v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Crypto / Web3
+
+### 1. ANX: Protocol-First Design for AI Agent Interaction with a Supporting 3EX Decoupled Architecture
+
+**Summary:** AI agents, autonomous digital actors, need agent-native protocols; existing methods include GUI automation and MCP-based skills, with defects of high token consumption, fragmented interaction, inadequate security, due to lacking a unified top-level f
+
+**Why it matters:** To address these issues, we present ANX, an open, extensible, verifiable agent-native protocol and top-level framework integrating CLI, Skill, MCP, resolving pain points via protocol innova
+
+**Link:** [http://arxiv.org/abs/2604.04820v1](http://arxiv.org/abs/2604.04820v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Structural Segmentation of the Minimum Set Cover Problem: Exploiting Universe Decomposability for Metaheuristic Optimization
+
+**Summary:** arXiv:2604.03234v1 Announce Type: new Abstract: The Minimum Set Cover Problem (MSCP) is a classical NP-hard combinatorial optimization problem with numerous applications in science and engineering.
+
+**Why it matters:** Although a wide range of exact, approximate, and metaheuristic approaches have been proposed, most methods implicitly treat MSCP instances as monolithic, overlooking potential intrinsic structural pro
+
+**Link:** [https://arxiv.org/abs/2604.03234](https://arxiv.org/abs/2604.03234) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 3. Beyond Predefined Schemas: TRACE-KG for Context-Enriched Knowledge Graphs from Complex Documents
+
+**Summary:** arXiv:2604.03496v1 Announce Type: new Abstract: Knowledge graph construction typically relies either on predefined ontologies or on schema-free extraction.
+
+**Why it matters:** Ontology-driven pipelines enforce consistent typing but require costly schema design and maintenance, whereas schema-free methods often produce fragmented graphs with weak global organization, especia
+
+**Link:** [https://arxiv.org/abs/2604.03496](https://arxiv.org/abs/2604.03496) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. RegGuard: Legitimacy and Fairness Enforcement for Optimistic Rollups
+
+**Summary:** Optimistic rollups provide scalable smart-contract execution but remain unsuitable for regulated financial applications due to three structural gaps: semantic legitimacy, cross-layer state consistency, and ordering fairness.
+
+**Why it matters:** We introduce RegGuard, a unified framework that enhances optimistic rollups with comprehensive legitimacy guarantees.
+
+**Link:** [http://arxiv.org/abs/2604.04748v1](http://arxiv.org/abs/2604.04748v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Economic Security of VDF-Based Randomness Beacons: Models, Thresholds, and Design Guidelines
+
+**Summary:** Randomness beacons based on Verifiable Delay Functions (VDFs) are increasingly proposed for blockchains and distributed systems, promising publicly verifiable delay and bias resistance.
+
+**Why it matters:** Existing analyses, however, treat adversaries purely as cryptographic entities and overlook that real attackers are economically motivated.
+
+**Link:** [http://arxiv.org/abs/2604.04744v1](http://arxiv.org/abs/2604.04744v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. AI Agents Under EU Law
+
+**Summary:** AI agents - i.e.
+
+**Why it matters:** AI systems that autonomously plan, invoke external tools, and execute multi-step action chains with reduced human involvement - are being deployed at scale across enterprise functions ranging from cus
+
+**Link:** [http://arxiv.org/abs/2604.04604v1](http://arxiv.org/abs/2604.04604v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 2. Structured Multi-Criteria Evaluation of Large Language Models with Fuzzy Analytic Hierarchy Process and DualJudge
+
+**Summary:** arXiv:2604.03742v1 Announce Type: new Abstract: Effective evaluation of large language models (LLMs) remains a critical bottleneck, as conventional direct scoring often yields inconsistent and opaque judgments.
+
+**Why it matters:** In this work, we adapt the Analytic Hierarchy Process (AHP) to LLM-based evaluation and, more importantly, propose a confidence-aware Fuzzy AHP (FAHP) extension that models epistemic uncertainty via t
+
+**Link:** [https://arxiv.org/abs/2604.03742](https://arxiv.org/abs/2604.03742) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. AI Appeals Processor: A Deep Learning Approach to Automated Classification of Citizen Appeals in Government Services
+
+**Summary:** arXiv:2604.03672v1 Announce Type: new Abstract: Government agencies worldwide face growing volumes of citizen appeals, with electronic submissions increasing significantly over recent years.
+
+**Why it matters:** Traditional manual processing averages 20 minutes per appeal with only 67% classification accuracy, creating significant bottlenecks in public service delivery.
+
+**Link:** [https://arxiv.org/abs/2604.03672](https://arxiv.org/abs/2604.03672) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw
+
+**Summary:** OpenClaw, the most widely deployed personal AI agent in early 2026, operates with full local system access and integrates with sensitive services such as Gmail, Stripe, and the filesystem.
+
+**Why it matters:** While these broad privileges enable high levels of automation and powerful personalization, they also expose a substantial attack surface that existing sandboxed evaluations fail to capture.
+
+**Link:** [http://arxiv.org/abs/2604.04759v1](http://arxiv.org/abs/2604.04759v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation
+
+**Summary:** With the increasing importance of data privacy and security, federated unlearning has emerged as a novel research field dedicated to ensuring that federated learning models no longer retain or leak relevant information once specific data has been del
+
+**Why it matters:** In this paper, to the best of our knowledge, we propose the first complete pipeline for federated unlearning, which includes a federated unlearning approach and an evaluation framework.
+
+**Link:** [http://arxiv.org/abs/2604.04800v1](http://arxiv.org/abs/2604.04800v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+## Deep Cuts
+
+### 1. Plausibility as Commonsense Reasoning: Humans Succeed, Large Language Models Do not
+
+**Summary:** Large language models achieve strong performance on many language tasks, yet it remains unclear whether they integrate world knowledge with syntactic structure in a human-like, structure-sensitive way during ambiguity resolution.
+
+**Why it matters:** We test this question in Turkish prenominal relative-clause attachment ambiguities, where the same surface string permits high attachment (HA) or low attachment (LA).
+
+**Link:** [http://arxiv.org/abs/2604.04825v1](http://arxiv.org/abs/2604.04825v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. Cog-DRIFT: Exploration on Adaptively Reformulated Instances Enables Learning from Hard Reasoning Problems
+
+**Summary:** Reinforcement learning from verifiable rewards (RLVR) has improved the reasoning abilities of LLMs, yet a fundamental limitation remains: models cannot learn from problems that are too difficult to solve under their current policy, as these yield no 
+
+**Why it matters:** We propose a simple yet effective solution based on task reformulation.
+
+**Link:** [http://arxiv.org/abs/2604.04767v1](http://arxiv.org/abs/2604.04767v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 4. ContractShield: Bridging Semantic-Structural Gaps via Hierarchical Cross-Modal Fusion for Multi-Label Vulnerability Detection in Obfuscated Smart Contracts
+### 3. TABQAWORLD: Optimizing Multimodal Reasoning for Multi-Turn Table Question Answering
 
-**Summary:** Smart contracts are increasingly targeted by adversaries employing obfuscation techniques such as bogus code injection and control flow manipulation to evade vulnerability detection.
+**Summary:** arXiv:2604.03393v1 Announce Type: new Abstract: Multimodal reasoning has emerged as a powerful framework for enhancing reasoning capabilities of reasoning models.
 
-**Why it matters:** Existing multimodal methods often process semantic, temporal, and structural features in isolation and fuse them using simple strategies such as concatenation, which neglects cross-modal interactions 
+**Why it matters:** While multi-turn table reasoning methods have improved reasoning accuracy through tool use and reward modeling, they rely on fixed text serialization for table state readouts.
 
-**Link:** [http://arxiv.org/abs/2604.02771v1](http://arxiv.org/abs/2604.02771v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.03393](https://arxiv.org/abs/2604.03393) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Robotics` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
-### 5. Holos: A Web-Scale LLM-Based Multi-Agent System for the Agentic Web
+### 4. BioAlchemy: Distilling Biological Literature into Reasoning-Ready Reinforcement Learning Training Data
 
-**Summary:** arXiv:2604.02334v1 Announce Type: new Abstract: As large language models (LLM)-driven agents transition from isolated task solvers to persistent digital entities, the emergence of the Agentic Web, an ecosystem where heterogeneous agents autonomously 
+**Summary:** arXiv:2604.03506v1 Announce Type: new Abstract: Despite the large corpus of biology training text, the impact of reasoning models on biological research generally lags behind math and coding.
 
-**Why it matters:** However, LLM-based multi-agent systems (LaMAS) are hindered by open-world issues such as scaling friction, coordination breakdown, and value dissipation.
+**Why it matters:** In this work, we show that biology questions from current large-scale reasoning datasets do not align well with modern research topic distributions in biology, and that this topic imbalance may negati
 
-**Link:** [https://arxiv.org/abs/2604.02334](https://arxiv.org/abs/2604.02334) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.03506](https://arxiv.org/abs/2604.03506) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. LiME: Lightweight Mixture of Experts for Efficient Multimodal Multi-task Learning
+
+**Summary:** arXiv:2604.02338v1 Announce Type: new Abstract: MoE-PEFT methods combine Mixture of Experts with parameter-efficient fine-tuning for multi-task adaptation, but require separate adapters per expert causing trainable parameters to scale linearly with e
+
+**Why it matters:** We propose LiME (Lightweight Mixture of Experts), which achieves expert specialization through lightweight modulation rather than adapter replication.
+
+**Link:** [https://arxiv.org/abs/2604.02338](https://arxiv.org/abs/2604.02338) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-06. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-07. Items are ranked by automated relevance scoring; verify before acting.*
