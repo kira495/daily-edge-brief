@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-07
+# Daily Edge Brief — 2026-04-08
 
 ## TL;DR
 
-- Reinforcement learning with verifiable rewards (RLVR) has significantly advanced the reasoning capabilities of large language models (LLMs). [LLM] [Reasoning] [DeFi]
-- arXiv:2604.03675v1 Announce Type: new Abstract: In agentic search, large language models (LLMs) are trained to perform multi-turn retrieval and reasoning for complex tasks such as multi-hop question answering (QA). [LLM] [Reasoning]
-- arXiv:2604.03258v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated impressive capabilities across various tasks, but the billion-scale parameters pose deployment challenges. [LLM]
-- arXiv:2604.03260v1 Announce Type: new Abstract: We introduce Focus, a method that learns which token pairs matter rather than approximating all of them. 
-- Deep reinforcement learning (DRL) has shown remarkable performance on complex control problems in systems and networking, including adaptive video streaming, wireless resource management, and congestion control. [DeFi]
-- AI agents, autonomous digital actors, need agent-native protocols; existing methods include GUI automation and MCP-based skills, with defects of high token consumption, fragmented interaction, inadequate security, due to lacking a unified top-level f [Regulation]
+- arXiv:2604.04938v1 Announce Type: new Abstract: Metacognition, understood as the monitoring and regulation of one's own cognitive processes, is inherently sequential: an agent evaluates an internal state, updates it, and may then re-evaluate under mo [Regulation]
+- arXiv:2604.05242v1 Announce Type: new Abstract: Multi-bit watermarking has emerged as a promising solution for embedding imperceptible binary messages into Large Language Model (LLM)-generated text, enabling reliable attribution and tracing of malici [LLM]
+- arXiv:2604.05302v1 Announce Type: new Abstract: Text simplification supports second language (L2) learning by providing comprehensible input, consistent with the Input Hypothesis. [LLM] [Regulation]
+- Video streaming analytics is a crucial workload for vision-language model serving, but the high cost of multimodal inference limits scalability. [LLM] [Security] [Multimodal]
+- arXiv:2604.05336v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in agentic environments must exercise multiple capabilities across different task instances, where a capability is performing one or more actions in a trajectory th [LLM] [DeFi]
+- Anti-forensics includes a growing set of techniques designed to obstruct forensic analysis. [DeFi]
 
 ## AI Research
 
-### 1. Rethinking Exploration in RLVR: From Entropy Regularization to Refinement via Bidirectional Entropy Modulation
+### 1. Operational Noncommutativity in Sequential Metacognitive Judgments
 
-**Summary:** Reinforcement learning with verifiable rewards (RLVR) has significantly advanced the reasoning capabilities of large language models (LLMs).
+**Summary:** arXiv:2604.04938v1 Announce Type: new Abstract: Metacognition, understood as the monitoring and regulation of one's own cognitive processes, is inherently sequential: an agent evaluates an internal state, updates it, and may then re-evaluate under mo
 
-**Why it matters:** However, it faces a fundamental limitation termed restricted exploration, where the policy rapidly converges to a narrow set of solutions.
+**Why it matters:** Order effects in cognition are well documented, yet it remains unclear whether such effects reflect classical state changes or reveal a deeper structural non-commutativity.
 
-**Link:** [http://arxiv.org/abs/2604.04894v1](http://arxiv.org/abs/2604.04894v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. PRAISE: Prefix-Based Rollout Reuse in Agentic Search Training
-
-**Summary:** arXiv:2604.03675v1 Announce Type: new Abstract: In agentic search, large language models (LLMs) are trained to perform multi-turn retrieval and reasoning for complex tasks such as multi-hop question answering (QA).
-
-**Why it matters:** However, current search-based Reinforcement Learning (RL) methods suffer from two core limitations: expensive long-horizon rollouts are under-utilized during training, and supervision is typically ava
-
-**Link:** [https://arxiv.org/abs/2604.03675](https://arxiv.org/abs/2604.03675) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. SoLA: Leveraging Soft Activation Sparsity and Low-Rank Decomposition for Large Language Model Compression
-
-**Summary:** arXiv:2604.03258v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated impressive capabilities across various tasks, but the billion-scale parameters pose deployment challenges.
-
-**Why it matters:** Although existing methods attempt to reduce the scale of LLMs, they require either special hardware support or expensive post-training to maintain model quality.
-
-**Link:** [https://arxiv.org/abs/2604.03258](https://arxiv.org/abs/2604.03258) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Why Attend to Everything? Focus is the Key
-
-**Summary:** arXiv:2604.03260v1 Announce Type: new Abstract: We introduce Focus, a method that learns which token pairs matter rather than approximating all of them.
-
-**Why it matters:** Learnable centroids assign tokens to groups; distant attention is restricted to same-group pairs while local attention operates at full resolution.
-
-**Link:** [https://arxiv.org/abs/2604.03260](https://arxiv.org/abs/2604.03260) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Analyzing Symbolic Properties for DRL Agents in Systems and Networking
-
-**Summary:** Deep reinforcement learning (DRL) has shown remarkable performance on complex control problems in systems and networking, including adaptive video streaming, wireless resource management, and congestion control.
-
-**Why it matters:** For safe deployment, however, it is critical to reason about how agents behave across the range of system states they encounter in practice.
-
-**Link:** [http://arxiv.org/abs/2604.04914v1](http://arxiv.org/abs/2604.04914v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Crypto / Web3
-
-### 1. ANX: Protocol-First Design for AI Agent Interaction with a Supporting 3EX Decoupled Architecture
-
-**Summary:** AI agents, autonomous digital actors, need agent-native protocols; existing methods include GUI automation and MCP-based skills, with defects of high token consumption, fragmented interaction, inadequate security, due to lacking a unified top-level f
-
-**Why it matters:** To address these issues, we present ANX, an open, extensible, verifiable agent-native protocol and top-level framework integrating CLI, Skill, MCP, resolving pain points via protocol innova
-
-**Link:** [http://arxiv.org/abs/2604.04820v1](http://arxiv.org/abs/2604.04820v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.04938](https://arxiv.org/abs/2604.04938) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 2. Structural Segmentation of the Minimum Set Cover Problem: Exploiting Universe Decomposability for Metaheuristic Optimization
+### 2. XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts
 
-**Summary:** arXiv:2604.03234v1 Announce Type: new Abstract: The Minimum Set Cover Problem (MSCP) is a classical NP-hard combinatorial optimization problem with numerous applications in science and engineering.
+**Summary:** arXiv:2604.05242v1 Announce Type: new Abstract: Multi-bit watermarking has emerged as a promising solution for embedding imperceptible binary messages into Large Language Model (LLM)-generated text, enabling reliable attribution and tracing of malici
 
-**Why it matters:** Although a wide range of exact, approximate, and metaheuristic approaches have been proposed, most methods implicitly treat MSCP instances as monolithic, overlooking potential intrinsic structural pro
+**Why it matters:** Despite recent progress, existing methods still face key limitations: some become computationally infeasible for large messages, while others suffer from a poor trade-off between text quality and deco
 
-**Link:** [https://arxiv.org/abs/2604.03234](https://arxiv.org/abs/2604.03234) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.05242](https://arxiv.org/abs/2604.05242) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. Beyond Predefined Schemas: TRACE-KG for Context-Enriched Knowledge Graphs from Complex Documents
-
-**Summary:** arXiv:2604.03496v1 Announce Type: new Abstract: Knowledge graph construction typically relies either on predefined ontologies or on schema-free extraction.
-
-**Why it matters:** Ontology-driven pipelines enforce consistent typing but require costly schema design and maintenance, whereas schema-free methods often produce fragmented graphs with weak global organization, especia
-
-**Link:** [https://arxiv.org/abs/2604.03496](https://arxiv.org/abs/2604.03496) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. RegGuard: Legitimacy and Fairness Enforcement for Optimistic Rollups
+### 3. Right at My Level: A Unified Multilingual Framework for Proficiency-Aware Text Simplification
 
-**Summary:** Optimistic rollups provide scalable smart-contract execution but remain unsuitable for regulated financial applications due to three structural gaps: semantic legitimacy, cross-layer state consistency, and ordering fairness.
+**Summary:** arXiv:2604.05302v1 Announce Type: new Abstract: Text simplification supports second language (L2) learning by providing comprehensible input, consistent with the Input Hypothesis.
 
-**Why it matters:** We introduce RegGuard, a unified framework that enhances optimistic rollups with comprehensive legitimacy guarantees.
+**Why it matters:** However, constructing personalized parallel corpora is costly, while existing large language model (LLM)-based readability control methods rely on pre-labeled sentence corpora and primarily target Eng
 
-**Link:** [http://arxiv.org/abs/2604.04748v1](http://arxiv.org/abs/2604.04748v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.05302](https://arxiv.org/abs/2604.05302) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 5. Economic Security of VDF-Based Randomness Beacons: Models, Thresholds, and Design Guidelines
-
-**Summary:** Randomness beacons based on Verifiable Delay Functions (VDFs) are increasingly proposed for blockchains and distributed systems, promising publicly verifiable delay and bias resistance.
-
-**Why it matters:** Existing analyses, however, treat adversaries purely as cryptographic entities and overlook that real attackers are economically motivated.
-
-**Link:** [http://arxiv.org/abs/2604.04744v1](http://arxiv.org/abs/2604.04744v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-## Markets / Tech / Finance
+### 4. CoStream: Codec-Guided Resource-Efficient System for Video Streaming Analytics
 
-### 1. AI Agents Under EU Law
+**Summary:** Video streaming analytics is a crucial workload for vision-language model serving, but the high cost of multimodal inference limits scalability.
 
-**Summary:** AI agents - i.e.
+**Why it matters:** Prior systems reduce inference cost by exploiting temporal and spatial redundancy in video streams, but they target either the vision transformer (ViT) or the LLM with a limited view, leaving end-to-e
 
-**Why it matters:** AI systems that autonomously plan, invoke external tools, and execute multi-step action chains with reduced human involvement - are being deployed at scale across enterprise functions ranging from cus
+**Link:** [http://arxiv.org/abs/2604.06036v1](http://arxiv.org/abs/2604.06036v1) | Source: arXiv
 
-**Link:** [http://arxiv.org/abs/2604.04604v1](http://arxiv.org/abs/2604.04604v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Multimodal`
 
 
-### 2. Structured Multi-Criteria Evaluation of Large Language Models with Fuzzy Analytic Hierarchy Process and DualJudge
+### 5. TRACE: Capability-Targeted Agentic Training
 
-**Summary:** arXiv:2604.03742v1 Announce Type: new Abstract: Effective evaluation of large language models (LLMs) remains a critical bottleneck, as conventional direct scoring often yields inconsistent and opaque judgments.
+**Summary:** arXiv:2604.05336v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in agentic environments must exercise multiple capabilities across different task instances, where a capability is performing one or more actions in a trajectory th
 
-**Why it matters:** In this work, we adapt the Analytic Hierarchy Process (AHP) to LLM-based evaluation and, more importantly, propose a confidence-aware Fuzzy AHP (FAHP) extension that models epistemic uncertainty via t
+**Why it matters:** Many existing approaches either rely on synthetic training data that is not targeted to the model's actual capability deficits in the target environment or train directl
 
-**Link:** [https://arxiv.org/abs/2604.03742](https://arxiv.org/abs/2604.03742) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.05336](https://arxiv.org/abs/2604.05336) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. AI Appeals Processor: A Deep Learning Approach to Automated Classification of Citizen Appeals in Government Services
+## Crypto / Web3
 
-**Summary:** arXiv:2604.03672v1 Announce Type: new Abstract: Government agencies worldwide face growing volumes of citizen appeals, with electronic submissions increasing significantly over recent years.
+### 1. SoK: Understanding Anti-Forensics Concepts and Research Practices Across Forensic Subdomains
 
-**Why it matters:** Traditional manual processing averages 20 minutes per appeal with only 67% classification accuracy, creating significant bottlenecks in public service delivery.
+**Summary:** Anti-forensics includes a growing set of techniques designed to obstruct forensic analysis.
 
-**Link:** [https://arxiv.org/abs/2604.03672](https://arxiv.org/abs/2604.03672) | Source: cs.CL updates on arXiv.org
+**Why it matters:** While cybercriminals increasingly rely on these methods, they also help researchers identify and remedy weaknesses in forensic tools, advancing the overall robustness of digital forensics.
+
+**Link:** [http://arxiv.org/abs/2604.05770v1](http://arxiv.org/abs/2604.05770v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. Arch: An AI-Native Hardware Description Language for Register-Transfer Clocked Hardware Design
+
+**Summary:** We present Arch (AI-native Register-transfer Clocked Hardware), a hardware description language designed from first principles for micro-architecture specification and AI-assisted code generation.
+
+**Why it matters:** Arch introduces first-class language constructs for pipelines, FSMs, FIFOs, arbiters, register files, buses, and clock-domain crossings -- structures that existing HDLs express only as user-defined pa
+
+**Link:** [http://arxiv.org/abs/2604.05983v1](http://arxiv.org/abs/2604.05983v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Inertial Mining: Equilibrium Implementation of the Bitcoin Protocol
+
+**Summary:** The value of proof-of-work cryptocurrencies critically depends on miners having incentives to follow the protocol.
+
+**Why it matters:** However, the Bitcoin mining protocol proposed by Nakamoto (2008) and implemented in practice is well known not to constitute an equilibrium: Eyal and Sirer (2018) construct a profitable deviation call
+
+**Link:** [http://arxiv.org/abs/2604.06092v1](http://arxiv.org/abs/2604.06092v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw
+### 4. Faster Superword Tokenization
 
-**Summary:** OpenClaw, the most widely deployed personal AI agent in early 2026, operates with full local system access and integrates with sensitive services such as Gmail, Stripe, and the filesystem.
+**Summary:** arXiv:2604.05192v1 Announce Type: new Abstract: Byte Pair Encoding (BPE) is a widely used tokenization algorithm, whose tokens cannot extend across pre-tokenization boundaries, functionally limiting it to representing at most full words.
 
-**Why it matters:** While these broad privileges enable high levels of automation and powerful personalization, they also expose a substantial attack surface that existing sandboxed evaluations fail to capture.
+**Why it matters:** The BoundlessBPE and SuperBPE algorithms extend and improve BPE by relaxing this limitation and allowing the formation of superwords, which are combinations of pretokens that form phrases.
 
-**Link:** [http://arxiv.org/abs/2604.04759v1](http://arxiv.org/abs/2604.04759v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.05192](https://arxiv.org/abs/2604.05192) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Forgetting to Witness: Efficient Federated Unlearning and Its Visible Evaluation
+### 5. SQLite WAL Mode Across Docker Containers Sharing a Volume
 
-**Summary:** With the increasing importance of data privacy and security, federated unlearning has emerged as a novel research field dedicated to ensuring that federated learning models no longer retain or leak relevant information once specific data has been del
+**Summary:** Research: SQLite WAL Mode Across Docker Containers Sharing a Volume Inspired by this conversation on Hacker News about whether two SQLite processes in separate Docker containers that share the same volume might run into problems due to WAL shared mem
 
-**Why it matters:** In this paper, to the best of our knowledge, we propose the first complete pipeline for federated unlearning, which includes a federated unlearning approach and an evaluation framework.
+**Why it matters:** The answer is that everything works fine - Docker container
 
-**Link:** [http://arxiv.org/abs/2604.04800v1](http://arxiv.org/abs/2604.04800v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Apr/7/sqlite-wal-docker-containers/#atom-everything](https://simonwillison.net/2026/Apr/7/sqlite-wal-docker-containers/#atom-everything) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. BlazeFL: Fast and Deterministic Federated Learning Simulation
+
+**Summary:** arXiv:2604.03606v1 Announce Type: new Abstract: Federated learning (FL) research increasingly relies on single-node simulations with hundreds or thousands of virtual clients, making both efficiency and reproducibility essential.
+
+**Why it matters:** Yet parallel client training often introduces nondeterminism through shared random state and scheduling variability, forcing researchers to trade throughput for reproducibility or to implement custom 
+
+**Link:** [https://arxiv.org/abs/2604.03606](https://arxiv.org/abs/2604.03606) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. Anthropic’s New TPU Deal, Anthropic’s Computing Crunch, The Anthropic-Google Alliance
+
+**Summary:** Anthropic needs compute, and Google has the most: it's a natural partnership, particularly for Google.
+
+**Why it matters:** New development in anthropic’s new tpu deal, anthropic’s computing crunch, the anthropic-google alliance.
+
+**Link:** [https://stratechery.com/2026/anthropics-new-tpu-deal-anthropics-computing-crunch-the-anthropic-google-alliance/](https://stratechery.com/2026/anthropics-new-tpu-deal-anthropics-computing-crunch-the-anthropic-google-alliance/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 3. The Character Error Vector: Decomposable errors for page-level OCR evaluation
+
+**Summary:** The Character Error Rate (CER) is a key metric for evaluating the quality of Optical Character Recognition (OCR).
+
+**Why it matters:** However, this metric assumes that text has been perfectly parsed, which is often not the case.
+
+**Link:** [http://arxiv.org/abs/2604.06160v1](http://arxiv.org/abs/2604.06160v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. EAGLE: Edge-Aware Graph Learning for Proactive Delivery Delay Prediction in Smart Logistics Networks
+
+**Summary:** arXiv:2604.05254v1 Announce Type: new Abstract: Modern logistics networks generate rich operational data streams at every warehouse node and transportation lane -- from order timestamps and routing records to shipping manifests -- yet predicting deli
+
+**Why it matters:** Existing predictive approaches typically treat this problem either as a tabular classification task, ignoring network topology, or as a time-series anomaly detection task, overlooking the spatial depe
+
+**Link:** [https://arxiv.org/abs/2604.05254](https://arxiv.org/abs/2604.05254) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Towards Intelligent Energy Security: A Unified Spatio-Temporal and Graph Learning Framework for Scalable Electricity Theft Detection in Smart Grids
+
+**Summary:** arXiv:2604.03344v1 Announce Type: new Abstract: Electricity theft and non-technical losses (NTLs) remain critical challenges in modern smart grids, causing significant economic losses and compromising grid reliability.
+
+**Why it matters:** This study introduces the SmartGuard Energy Intelligence System (SGEIS), an integrated artificial intelligence framework for electricity theft detection and intelligent energy monitoring.
+
+**Link:** [https://arxiv.org/abs/2604.03344](https://arxiv.org/abs/2604.03344) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Deep Cuts
 
-### 1. Plausibility as Commonsense Reasoning: Humans Succeed, Large Language Models Do not
+### 1. General Explicit Network (GEN): A novel deep learning architecture for solving partial differential equations
 
-**Summary:** Large language models achieve strong performance on many language tasks, yet it remains unclear whether they integrate world knowledge with syntactic structure in a human-like, structure-sensitive way during ambiguity resolution.
+**Summary:** arXiv:2604.03321v1 Announce Type: new Abstract: Machine learning, especially physics-informed neural networks (PINNs) and their neural network variants, has been widely used to solve problems involving partial differential equations (PDEs).
 
-**Why it matters:** We test this question in Turkish prenominal relative-clause attachment ambiguities, where the same surface string permits high attachment (HA) or low attachment (LA).
+**Why it matters:** The successful deployment of such methods beyond academic research remains limited.
 
-**Link:** [http://arxiv.org/abs/2604.04825v1](http://arxiv.org/abs/2604.04825v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.03321](https://arxiv.org/abs/2604.03321) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Cog-DRIFT: Exploration on Adaptively Reformulated Instances Enables Learning from Hard Reasoning Problems
-
-**Summary:** Reinforcement learning from verifiable rewards (RLVR) has improved the reasoning abilities of LLMs, yet a fundamental limitation remains: models cannot learn from problems that are too difficult to solve under their current policy, as these yield no 
-
-**Why it matters:** We propose a simple yet effective solution based on task reformulation.
-
-**Link:** [http://arxiv.org/abs/2604.04767v1](http://arxiv.org/abs/2604.04767v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED
 
 
-### 3. TABQAWORLD: Optimizing Multimodal Reasoning for Multi-Turn Table Question Answering
+### 2. MetaSAEs: Joint Training with a Decomposability Penalty Produces More Atomic Sparse Autoencoder Latents
 
-**Summary:** arXiv:2604.03393v1 Announce Type: new Abstract: Multimodal reasoning has emerged as a powerful framework for enhancing reasoning capabilities of reasoning models.
+**Summary:** arXiv:2604.03436v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) are increasingly used for safety-relevant applications including alignment detection and model steering.
 
-**Why it matters:** While multi-turn table reasoning methods have improved reasoning accuracy through tool use and reward modeling, they rely on fixed text serialization for table state readouts.
+**Why it matters:** These use cases require SAE latents to be as atomic as possible.
 
-**Link:** [https://arxiv.org/abs/2604.03393](https://arxiv.org/abs/2604.03393) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.03436](https://arxiv.org/abs/2604.03436) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED
 
 
-### 4. BioAlchemy: Distilling Biological Literature into Reasoning-Ready Reinforcement Learning Training Data
+### 3. Neural Operators for Multi-Task Control and Adaptation
 
-**Summary:** arXiv:2604.03506v1 Announce Type: new Abstract: Despite the large corpus of biology training text, the impact of reasoning models on biological research generally lags behind math and coding.
+**Summary:** arXiv:2604.03449v1 Announce Type: new Abstract: Neural operator methods have emerged as powerful tools for learning mappings between infinite-dimensional function spaces, yet their potential in optimal control remains largely unexplored.
 
-**Why it matters:** In this work, we show that biology questions from current large-scale reasoning datasets do not align well with modern research topic distributions in biology, and that this topic imbalance may negati
+**Why it matters:** We focus on multi-task control problems, whose solution is a mapping from task description (e.g., cost or dynamics functions) to optimal control law (e.g., feedback policy).
 
-**Link:** [https://arxiv.org/abs/2604.03506](https://arxiv.org/abs/2604.03506) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.03449](https://arxiv.org/abs/2604.03449) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. SenseAI: A Human-in-the-Loop Dataset for RLHF-Aligned Financial Sentiment Reasoning
+
+**Summary:** arXiv:2604.05135v1 Announce Type: new Abstract: We introduce SenseAI, a human-in-the-loop (HITL) validated financial sentiment dataset designed to capture not only model outputs but the full reasoning process behind them.
+
+**Why it matters:** Unlike existing resources, SenseAI incorporates reasoning chains, confidence scores, human correction signals, and real-world market outcomes, providing a structure aligned with Reinforcement Learning
+
+**Link:** [https://arxiv.org/abs/2604.05135](https://arxiv.org/abs/2604.05135) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. LiME: Lightweight Mixture of Experts for Efficient Multimodal Multi-task Learning
+### 5. Exemplar Retrieval Without Overhypothesis Induction: Limits of Distributional Sequence Learning in Early Word Learning
 
-**Summary:** arXiv:2604.02338v1 Announce Type: new Abstract: MoE-PEFT methods combine Mixture of Experts with parameter-efficient fine-tuning for multi-task adaptation, but require separate adapters per expert causing trainable parameters to scale linearly with e
+**Summary:** arXiv:2604.05243v1 Announce Type: new Abstract: Background: Children do not simply learn that balls are round and blocks are square.
 
-**Why it matters:** We propose LiME (Lightweight Mixture of Experts), which achieves expert specialization through lightweight modulation rather than adapter replication.
+**Why it matters:** They learn that shape is the kind of feature that tends to define object categories -- a second-order generalisation known as an overhypothesis [1, 2].
 
-**Link:** [https://arxiv.org/abs/2604.02338](https://arxiv.org/abs/2604.02338) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.05243](https://arxiv.org/abs/2604.05243) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-07. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-08. Items are ranked by automated relevance scoring; verify before acting.*
