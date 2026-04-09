@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-08
+# Daily Edge Brief — 2026-04-09
 
 ## TL;DR
 
-- arXiv:2604.04938v1 Announce Type: new Abstract: Metacognition, understood as the monitoring and regulation of one's own cognitive processes, is inherently sequential: an agent evaluates an internal state, updates it, and may then re-evaluate under mo [Regulation]
-- arXiv:2604.05242v1 Announce Type: new Abstract: Multi-bit watermarking has emerged as a promising solution for embedding imperceptible binary messages into Large Language Model (LLM)-generated text, enabling reliable attribution and tracing of malici [LLM]
-- arXiv:2604.05302v1 Announce Type: new Abstract: Text simplification supports second language (L2) learning by providing comprehensible input, consistent with the Input Hypothesis. [LLM] [Regulation]
-- Video streaming analytics is a crucial workload for vision-language model serving, but the high cost of multimodal inference limits scalability. [LLM] [Security] [Multimodal]
-- arXiv:2604.05336v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in agentic environments must exercise multiple capabilities across different task instances, where a capability is performing one or more actions in a trajectory th [LLM] [DeFi]
-- Anti-forensics includes a growing set of techniques designed to obstruct forensic analysis. [DeFi]
+- arXiv:2604.06385v1 Announce Type: new Abstract: We present an innovative multi-stage optimization strategy combining reinforcement learning (RL) and supervised fine-tuning (SFT) to enhance the pedagogical knowledge of large language models (LLMs), as [LLM] [Reasoning] [Open Source]
+- arXiv:2604.06485v1 Announce Type: new Abstract: "Best-of-N" selection is a popular inference-time scaling method for code generation using Large Language Models (LLMs). [LLM] [Scaling]
+- arXiv:2604.06628v1 Announce Type: new Abstract: A prevailing narrative in LLM post-training holds that supervised finetuning (SFT) memorizes while reinforcement learning (RL) generalizes. [LLM] [Reasoning]
+- arXiv:2604.06779v1 Announce Type: new Abstract: We introduce Fleming-Viot Diffusion (FVD), an inference-time alignment method that resolves the diversity collapse commonly observed in Sequential Monte Carlo (SMC) based diffusion samplers. 
+- arXiv:2604.06268v1 Announce Type: new Abstract: RL training of multi-turn LLM agents is inherently unstable, and reasoning quality directly determines task performance. [LLM] [Reasoning]
+- The rapid growth of generative artificial intelligence (AI) has introduced unprecedented computational demands, driving significant increases in the energy footprint of data centers. [Scaling]
 
 ## AI Research
 
-### 1. Operational Noncommutativity in Sequential Metacognitive Judgments
+### 1. Application-Driven Pedagogical Knowledge Optimization of Open-Source LLMs via Reinforcement Learning and Supervised Fine-Tuning
 
-**Summary:** arXiv:2604.04938v1 Announce Type: new Abstract: Metacognition, understood as the monitoring and regulation of one's own cognitive processes, is inherently sequential: an agent evaluates an internal state, updates it, and may then re-evaluate under mo
+**Summary:** arXiv:2604.06385v1 Announce Type: new Abstract: We present an innovative multi-stage optimization strategy combining reinforcement learning (RL) and supervised fine-tuning (SFT) to enhance the pedagogical knowledge of large language models (LLMs), as
 
-**Why it matters:** Order effects in cognition are well documented, yet it remains unclear whether such effects reflect classical state changes or reveal a deeper structural non-commutativity.
+**Why it matters:** New development in application-driven pedagogical knowledge optimization of open-source llms via reinforcement learning and supervised fine-tuning.
 
-**Link:** [https://arxiv.org/abs/2604.04938](https://arxiv.org/abs/2604.04938) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06385](https://arxiv.org/abs/2604.06385) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. XMark: Reliable Multi-Bit Watermarking for LLM-Generated Texts
-
-**Summary:** arXiv:2604.05242v1 Announce Type: new Abstract: Multi-bit watermarking has emerged as a promising solution for embedding imperceptible binary messages into Large Language Model (LLM)-generated text, enabling reliable attribution and tracing of malici
-
-**Why it matters:** Despite recent progress, existing methods still face key limitations: some become computationally infeasible for large messages, while others suffer from a poor trade-off between text quality and deco
-
-**Link:** [https://arxiv.org/abs/2604.05242](https://arxiv.org/abs/2604.05242) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
 
 
-### 3. Right at My Level: A Unified Multilingual Framework for Proficiency-Aware Text Simplification
+### 2. Inference-Time Code Selection via Symbolic Equivalence Partitioning
 
-**Summary:** arXiv:2604.05302v1 Announce Type: new Abstract: Text simplification supports second language (L2) learning by providing comprehensible input, consistent with the Input Hypothesis.
+**Summary:** arXiv:2604.06485v1 Announce Type: new Abstract: "Best-of-N" selection is a popular inference-time scaling method for code generation using Large Language Models (LLMs).
 
-**Why it matters:** However, constructing personalized parallel corpora is costly, while existing large language model (LLM)-based readability control methods rely on pre-labeled sentence corpora and primarily target Eng
+**Why it matters:** However, to reliably identify correct solutions, existing methods often depend on expensive or stochastic external verifiers.
 
-**Link:** [https://arxiv.org/abs/2604.05302](https://arxiv.org/abs/2604.05302) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06485](https://arxiv.org/abs/2604.06485) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. CoStream: Codec-Guided Resource-Efficient System for Video Streaming Analytics
-
-**Summary:** Video streaming analytics is a crucial workload for vision-language model serving, but the high cost of multimodal inference limits scalability.
-
-**Why it matters:** Prior systems reduce inference cost by exploiting temporal and spatial redundancy in video streams, but they target either the vision transformer (ViT) or the LLM with a limited view, leaving end-to-e
-
-**Link:** [http://arxiv.org/abs/2604.06036v1](http://arxiv.org/abs/2604.06036v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 5. TRACE: Capability-Targeted Agentic Training
+### 3. Rethinking Generalization in Reasoning SFT: A Conditional Analysis on Optimization, Data, and Model Capability
 
-**Summary:** arXiv:2604.05336v1 Announce Type: new Abstract: Large Language Models (LLMs) deployed in agentic environments must exercise multiple capabilities across different task instances, where a capability is performing one or more actions in a trajectory th
+**Summary:** arXiv:2604.06628v1 Announce Type: new Abstract: A prevailing narrative in LLM post-training holds that supervised finetuning (SFT) memorizes while reinforcement learning (RL) generalizes.
 
-**Why it matters:** Many existing approaches either rely on synthetic training data that is not targeted to the model's actual capability deficits in the target environment or train directl
+**Why it matters:** We revisit this claim for reasoning SFT with long chain-of-thought (CoT) supervision and find that cross-domain generalization is not absent but conditional, jointly shaped by optimization dynamics, t
 
-**Link:** [https://arxiv.org/abs/2604.05336](https://arxiv.org/abs/2604.05336) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06628](https://arxiv.org/abs/2604.06628) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. FVD: Inference-Time Alignment of Diffusion Models via Fleming-Viot Resampling
+
+**Summary:** arXiv:2604.06779v1 Announce Type: new Abstract: We introduce Fleming-Viot Diffusion (FVD), an inference-time alignment method that resolves the diversity collapse commonly observed in Sequential Monte Carlo (SMC) based diffusion samplers.
+
+**Why it matters:** Existing SMC-based diffusion samplers often rely on multinomial resampling or closely related resampling schemes, which can still reduce diversity and lead to lineage collapse under strong selection p
+
+**Link:** [https://arxiv.org/abs/2604.06779](https://arxiv.org/abs/2604.06779) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. RAGEN-2: Reasoning Collapse in Agentic RL
+
+**Summary:** arXiv:2604.06268v1 Announce Type: new Abstract: RL training of multi-turn LLM agents is inherently unstable, and reasoning quality directly determines task performance.
+
+**Why it matters:** Entropy is widely used to track reasoning stability.
+
+**Link:** [https://arxiv.org/abs/2604.06268](https://arxiv.org/abs/2604.06268) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. SoK: Understanding Anti-Forensics Concepts and Research Practices Across Forensic Subdomains
+### 1. Measurement of Generative AI Workload Power Profiles for Whole-Facility Data Center Infrastructure Planning
 
-**Summary:** Anti-forensics includes a growing set of techniques designed to obstruct forensic analysis.
+**Summary:** The rapid growth of generative artificial intelligence (AI) has introduced unprecedented computational demands, driving significant increases in the energy footprint of data centers.
 
-**Why it matters:** While cybercriminals increasingly rely on these methods, they also help researchers identify and remedy weaknesses in forensic tools, advancing the overall robustness of digital forensics.
+**Why it matters:** However, existing power consumption data is largely proprietary and reported at varying resolutions, creating challenges for estimating whole-facility energy use and planning infrastructure.
 
-**Link:** [http://arxiv.org/abs/2604.05770v1](http://arxiv.org/abs/2604.05770v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.07345v1](http://arxiv.org/abs/2604.07345v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 2. ATANT: An Evaluation Framework for AI Continuity
+
+**Summary:** arXiv:2604.06710v1 Announce Type: new Abstract: We present ATANT (Automated Test for Acceptance of Narrative Truth), an open evaluation framework for measuring continuity in AI systems: the ability to persist, update, disambiguate, and reconstruct me
+
+**Why it matters:** While the AI industry has produced memory components (RAG pipelines, vector databases, long context windows, profile layers), no published framework formally defines or measures whether these componen
+
+**Link:** [https://arxiv.org/abs/2604.06710](https://arxiv.org/abs/2604.06710) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Arch: An AI-Native Hardware Description Language for Register-Transfer Clocked Hardware Design
+### 3. OpenSpatial: A Principled Data Engine for Empowering Spatial Intelligence
 
-**Summary:** We present Arch (AI-native Register-transfer Clocked Hardware), a hardware description language designed from first principles for micro-architecture specification and AI-assisted code generation.
+**Summary:** Spatial understanding is a fundamental cornerstone of human-level intelligence.
 
-**Why it matters:** Arch introduces first-class language constructs for pipelines, FSMs, FIFOs, arbiters, register files, buses, and clock-domain crossings -- structures that existing HDLs express only as user-defined pa
+**Why it matters:** Nonetheless, current research predominantly focuses on domain-specific data production, leaving a critical void: the absence of a principled, open-source engine capable of fully unleashing the potenti
 
-**Link:** [http://arxiv.org/abs/2604.05983v1](http://arxiv.org/abs/2604.05983v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.07296v1](http://arxiv.org/abs/2604.07296v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Open Source`
+
+
+### 4. Probabilistic Language Tries: A Unified Framework for Compression, Decision Policies, and Execution Reuse
+
+**Summary:** arXiv:2604.06228v1 Announce Type: new Abstract: We introduce probabilistic language tries (PLTs), a unified representation that makes explicit the prefix structure implicitly defined by any generative model over sequences.
+
+**Why it matters:** By assigning to each outgoing edge the conditional probability of the corresponding token or action, a PLT simultaneously serves as: (i) an optimal lossless compressor via frequency-weighted interval 
+
+**Link:** [https://arxiv.org/abs/2604.06228](https://arxiv.org/abs/2604.06228) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Inertial Mining: Equilibrium Implementation of the Bitcoin Protocol
+### 5. Depression Detection at the Point of Care: Automated Analysis of Linguistic Signals from Routine Primary Care Encounters
 
-**Summary:** The value of proof-of-work cryptocurrencies critically depends on miners having incentives to follow the protocol.
+**Summary:** arXiv:2604.06193v1 Announce Type: new Abstract: Depression is underdiagnosed in primary care, yet timely identification remains critical.
 
-**Why it matters:** However, the Bitcoin mining protocol proposed by Nakamoto (2008) and implemented in practice is well known not to constitute an equilibrium: Eyal and Sirer (2018) construct a profitable deviation call
+**Why it matters:** Recorded clinical encounters, increasingly common with digital scribing technologies, present an opportunity to detect depression from naturalistic dialogue.
 
-**Link:** [http://arxiv.org/abs/2604.06092v1](http://arxiv.org/abs/2604.06092v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.06193](https://arxiv.org/abs/2604.06193) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. Faster Superword Tokenization
-
-**Summary:** arXiv:2604.05192v1 Announce Type: new Abstract: Byte Pair Encoding (BPE) is a widely used tokenization algorithm, whose tokens cannot extend across pre-tokenization boundaries, functionally limiting it to representing at most full words.
-
-**Why it matters:** The BoundlessBPE and SuperBPE algorithms extend and improve BPE by relaxing this limitation and allowing the formation of superwords, which are combinations of pretokens that form phrases.
-
-**Link:** [https://arxiv.org/abs/2604.05192](https://arxiv.org/abs/2604.05192) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. SQLite WAL Mode Across Docker Containers Sharing a Volume
-
-**Summary:** Research: SQLite WAL Mode Across Docker Containers Sharing a Volume Inspired by this conversation on Hacker News about whether two SQLite processes in separate Docker containers that share the same volume might run into problems due to WAL shared mem
-
-**Why it matters:** The answer is that everything works fine - Docker container
-
-**Link:** [https://simonwillison.net/2026/Apr/7/sqlite-wal-docker-containers/#atom-everything](https://simonwillison.net/2026/Apr/7/sqlite-wal-docker-containers/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. BlazeFL: Fast and Deterministic Federated Learning Simulation
+### 1. DDP-SA: Scalable Privacy-Preserving Federated Learning via Distributed Differential Privacy and Secure Aggregation
 
-**Summary:** arXiv:2604.03606v1 Announce Type: new Abstract: Federated learning (FL) research increasingly relies on single-node simulations with hundreds or thousands of virtual clients, making both efficiency and reproducibility essential.
+**Summary:** This article presents DDP-SA, a scalable privacy-preserving federated learning framework that jointly leverages client-side local differential privacy (LDP) and full-threshold additive secret sharing (ASS) for secure aggregation.
 
-**Why it matters:** Yet parallel client training often introduces nondeterminism through shared random state and scheduling variability, forcing researchers to trade throughput for reproducibility or to implement custom 
+**Why it matters:** Unlike existing methods that rely solely on differential privacy or on secure multi-party computation (MPC), DDP-SA integrates both techniques to deliver stronger end-to-end privacy guarantees while r
 
-**Link:** [https://arxiv.org/abs/2604.03606](https://arxiv.org/abs/2604.03606) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.07125v1](http://arxiv.org/abs/2604.07125v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
 
 
-### 2. Anthropic’s New TPU Deal, Anthropic’s Computing Crunch, The Anthropic-Google Alliance
+### 2. Conformal Margin Risk Minimization: An Envelope Framework for Robust Learning under Label Noise
 
-**Summary:** Anthropic needs compute, and Google has the most: it's a natural partnership, particularly for Google.
+**Summary:** arXiv:2604.06468v1 Announce Type: new Abstract: Most methods for learning with noisy labels require privileged knowledge such as noise transition matrices, clean subsets or pretrained feature extractors, resources typically unavailable when robustnes
 
-**Why it matters:** New development in anthropic’s new tpu deal, anthropic’s computing crunch, the anthropic-google alliance.
+**Why it matters:** We propose Conformal Margin Risk Minimization (CMRM), a plug-and-play envelope framework that improves any classification loss under label noise by adding a single quantile-calibrated regularization t
 
-**Link:** [https://stratechery.com/2026/anthropics-new-tpu-deal-anthropics-computing-crunch-the-anthropic-google-alliance/](https://stratechery.com/2026/anthropics-new-tpu-deal-anthropics-computing-crunch-the-anthropic-google-alliance/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2604.06468](https://arxiv.org/abs/2604.06468) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. The Character Error Vector: Decomposable errors for page-level OCR evaluation
+### 3. MoRight: Motion Control Done Right
 
-**Summary:** The Character Error Rate (CER) is a key metric for evaluating the quality of Optical Character Recognition (OCR).
+**Summary:** Generating motion-controlled videos--where user-specified actions drive physically plausible scene dynamics under freely chosen viewpoints--demands two capabilities: (1) disentangled motion control, allowing users to separately control the object mot
 
-**Why it matters:** However, this metric assumes that text has been perfectly parsed, which is often not the case.
+**Why it matters:** Existing methods fall short on both fronts: they entangle camera and obje
 
-**Link:** [http://arxiv.org/abs/2604.06160v1](http://arxiv.org/abs/2604.06160v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.07348v1](http://arxiv.org/abs/2604.07348v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Gaussian Approximation for Asynchronous Q-learning
+
+**Summary:** In this paper, we derive rates of convergence in the high-dimensional central limit theorem for Polyak-Ruppert averaged iterates generated by the asynchronous Q-learning algorithm with a polynomial stepsize $k^{-ω},\, ω (1/2, 1]$.
+
+**Why it matters:** Assuming that the sequence of state-action-next-state triples $(s_k, a_k, s_{k+1})_{k 0}$ forms a uniformly geometrically ergodic Markov chain, we establish a rate of order up to $n^{-1/6} ^{4} (nS A)
+
+**Link:** [http://arxiv.org/abs/2604.07323v1](http://arxiv.org/abs/2604.07323v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Weighted Bayesian Conformal Prediction
+
+**Summary:** arXiv:2604.06464v1 Announce Type: new Abstract: Conformal prediction provides distribution-free prediction intervals with finite-sample coverage guarantees, and recent work by Snell \& Griffiths reframes it as Bayesian Quadrature (BQ-CP), yielding po
+
+**Why it matters:** However, BQ-CP fundamentally requires the i.i.d.
+
+**Link:** [https://arxiv.org/abs/2604.06464](https://arxiv.org/abs/2604.06464) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. EAGLE: Edge-Aware Graph Learning for Proactive Delivery Delay Prediction in Smart Logistics Networks
-
-**Summary:** arXiv:2604.05254v1 Announce Type: new Abstract: Modern logistics networks generate rich operational data streams at every warehouse node and transportation lane -- from order timestamps and routing records to shipping manifests -- yet predicting deli
-
-**Why it matters:** Existing predictive approaches typically treat this problem either as a tabular classification task, ignoring network topology, or as a time-series anomaly detection task, overlooking the spatial depe
-
-**Link:** [https://arxiv.org/abs/2604.05254](https://arxiv.org/abs/2604.05254) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Towards Intelligent Energy Security: A Unified Spatio-Temporal and Graph Learning Framework for Scalable Electricity Theft Detection in Smart Grids
-
-**Summary:** arXiv:2604.03344v1 Announce Type: new Abstract: Electricity theft and non-technical losses (NTLs) remain critical challenges in modern smart grids, causing significant economic losses and compromising grid reliability.
-
-**Why it matters:** This study introduces the SmartGuard Energy Intelligence System (SGEIS), an integrated artificial intelligence framework for electricity theft detection and intelligent energy monitoring.
-
-**Link:** [https://arxiv.org/abs/2604.03344](https://arxiv.org/abs/2604.03344) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
 ## Deep Cuts
 
-### 1. General Explicit Network (GEN): A novel deep learning architecture for solving partial differential equations
+### 1. The Stepwise Informativeness Assumption: Why are Entropy Dynamics and Reasoning Correlated in LLMs?
 
-**Summary:** arXiv:2604.03321v1 Announce Type: new Abstract: Machine learning, especially physics-informed neural networks (PINNs) and their neural network variants, has been widely used to solve problems involving partial differential equations (PDEs).
+**Summary:** arXiv:2604.06192v1 Announce Type: new Abstract: Recent work uses entropy-based signals at multiple representation levels to study reasoning in large language models, but the field remains largely empirical.
 
-**Why it matters:** The successful deployment of such methods beyond academic research remains limited.
+**Why it matters:** A central unresolved puzzle is why internal entropy dynamics, defined under the predictive distribution of a model, correlate so robustly with external correctness given by the ground-truth answer.
 
-**Link:** [https://arxiv.org/abs/2604.03321](https://arxiv.org/abs/2604.03321) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06192](https://arxiv.org/abs/2604.06192) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. MetaSAEs: Joint Training with a Decomposability Penalty Produces More Atomic Sparse Autoencoder Latents
-
-**Summary:** arXiv:2604.03436v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) are increasingly used for safety-relevant applications including alignment detection and model steering.
-
-**Why it matters:** These use cases require SAE latents to be as atomic as possible.
-
-**Link:** [https://arxiv.org/abs/2604.03436](https://arxiv.org/abs/2604.03436) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. Neural Operators for Multi-Task Control and Adaptation
+### 2. The Illusion of Superposition? A Principled Analysis of Latent Thinking in Language Models
 
-**Summary:** arXiv:2604.03449v1 Announce Type: new Abstract: Neural operator methods have emerged as powerful tools for learning mappings between infinite-dimensional function spaces, yet their potential in optimal control remains largely unexplored.
+**Summary:** arXiv:2604.06374v1 Announce Type: new Abstract: Latent reasoning via continuous chain-of-thoughts (Latent CoT) has emerged as a promising alternative to discrete CoT reasoning.
 
-**Why it matters:** We focus on multi-task control problems, whose solution is a mapping from task description (e.g., cost or dynamics functions) to optimal control law (e.g., feedback policy).
+**Why it matters:** Operating in continuous space increases expressivity and has been hypothesized to enable superposition: the ability to maintain multiple candidate solutions simultaneously within a single representati
 
-**Link:** [https://arxiv.org/abs/2604.03449](https://arxiv.org/abs/2604.03449) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06374](https://arxiv.org/abs/2604.06374) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. SenseAI: A Human-in-the-Loop Dataset for RLHF-Aligned Financial Sentiment Reasoning
-
-**Summary:** arXiv:2604.05135v1 Announce Type: new Abstract: We introduce SenseAI, a human-in-the-loop (HITL) validated financial sentiment dataset designed to capture not only model outputs but the full reasoning process behind them.
-
-**Why it matters:** Unlike existing resources, SenseAI incorporates reasoning chains, confidence scores, human correction signals, and real-world market outcomes, providing a structure aligned with Reinforcement Learning
-
-**Link:** [https://arxiv.org/abs/2604.05135](https://arxiv.org/abs/2604.05135) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Exemplar Retrieval Without Overhypothesis Induction: Limits of Distributional Sequence Learning in Early Word Learning
+### 3. Weakly Supervised Distillation of Hallucination Signals into Transformer Representations
 
-**Summary:** arXiv:2604.05243v1 Announce Type: new Abstract: Background: Children do not simply learn that balls are round and blocks are square.
+**Summary:** arXiv:2604.06277v1 Announce Type: new Abstract: Existing hallucination detection methods for large language models (LLMs) rely on external verification at inference time, requiring gold answers, retrieval systems, or auxiliary judge models.
 
-**Why it matters:** They learn that shape is the kind of feature that tends to define object categories -- a second-order generalisation known as an overhypothesis [1, 2].
+**Why it matters:** We ask whether this external supervision can instead be distilled into the model's own representations during training, enabling hallucination detection from internal activations alone at inference ti
 
-**Link:** [https://arxiv.org/abs/2604.05243](https://arxiv.org/abs/2604.05243) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.06277](https://arxiv.org/abs/2604.06277) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. SELFDOUBT: Uncertainty Quantification for Reasoning LLMs via the Hedge-to-Verify Ratio
+
+**Summary:** arXiv:2604.06389v1 Announce Type: new Abstract: Uncertainty estimation for reasoning language models remains difficult to deploy in practice: sampling-based methods are computationally expensive, while common single-pass proxies such as verbalized co
+
+**Why it matters:** This problem is compounded for proprietary reasoning APIs that expose neither logits nor intermediate token probabilities, leaving practitioners with no reliable uncertainty signal at in
+
+**Link:** [https://arxiv.org/abs/2604.06389](https://arxiv.org/abs/2604.06389) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. ProofSketcher: Hybrid LLM + Lightweight Proof Checker for Reliable Math/Logic Reasoning
+
+**Summary:** arXiv:2604.06401v1 Announce Type: new Abstract: The large language models (LLMs) might produce a persuasive argument within mathematical and logical fields, although such argument often includes some minor missteps, including the entire omission of s
+
+**Why it matters:** These omissions are infamously hard to notice solely out of the text, as even the misconstrued construction still
+
+**Link:** [https://arxiv.org/abs/2604.06401](https://arxiv.org/abs/2604.06401) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-09. Items are ranked by automated relevance scoring; verify before acting.*
