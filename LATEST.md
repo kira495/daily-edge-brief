@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-11
+# Daily Edge Brief — 2026-04-12
 
 ## TL;DR
 
-- Visual decoding from brain signals is a key challenge at the intersection of computer vision and neuroscience, requiring methods that bridge neural representations and computational models of vision. [Regulation]
-- Large language models are increasingly deployed in high-stakes tasks, where confident yet incorrect inferences may cause severe real-world harm, bringing the previously overlooked issue of confidence faithfulness back to the forefront. [LLM] [Reasoning]
-- The increasing autonomy of spacecraft demands fault-detection systems that are both reliable and explainable. 
-- Current data-driven floor plan generation methods often reproduce the ergonomic inefficiencies found in real-world training datasets. 
-- Despite rapid progress, pretrained vision-language models still struggle when answers depend on tiny visual details or on combining clues spread across multiple regions, as in documents and compositional queries. [LLM] [Multimodal]
-- Negotiations over how to treat stablecoin rewards are intensifying as lawmakers return to Washington D.C. 
+- Group Relative Policy Optimization (GRPO) has emerged as the de facto Reinforcement Learning (RL) objective driving recent advancements in Multimodal Large Language Models. [LLM] [Reasoning] [Open Source] [Multimodal]
+- AI agents may be able to automate your inbox, but can they automate other routine aspects of your life? 
+- Class Activation Mapping (CAM) methods are widely used to generate visual explanations for deep learning classifiers in medical imaging. [Reasoning]
+- Reinforcement Learning with Verifiable Rewards (RLVR) has significantly improved large language model (LLM) reasoning in formal domains such as mathematics and code. [LLM] [Reasoning]
+- Multimodal reasoning models (MRMs) trained with reinforcement learning with verifiable rewards (RLVR) show improved accuracy on visual reasoning benchmarks. [LLM] [Reasoning] [Multimodal]
+- Ray Dalio's Apr. 
 
 ## AI Research
 
-### 1. Meta-learning In-Context Enables Training-Free Cross Subject Brain Decoding
+### 1. OpenVLThinkerV2: A Generalist Multimodal Reasoning Model for Multi-domain Visual Tasks
 
-**Summary:** Visual decoding from brain signals is a key challenge at the intersection of computer vision and neuroscience, requiring methods that bridge neural representations and computational models of vision.
+**Summary:** Group Relative Policy Optimization (GRPO) has emerged as the de facto Reinforcement Learning (RL) objective driving recent advancements in Multimodal Large Language Models.
 
-**Why it matters:** A field-wide goal is to achieve generalizable, cross-subject models.
+**Why it matters:** However, extending this success to open-source multimodal generalist models remains heavily constrained by two primary challenges: the extreme variance in reward topologies across diverse visual tasks
 
-**Link:** [http://arxiv.org/abs/2604.08537v1](http://arxiv.org/abs/2604.08537v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.08539v1](http://arxiv.org/abs/2604.08539v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source` `Multimodal`
 
 
-### 2. Less Approximates More: Harmonizing Performance and Confidence Faithfulness via Hybrid Post-Training for High-Stakes Tasks
+### 2. ClawBench: Can AI Agents Complete Everyday Online Tasks?
 
-**Summary:** Large language models are increasingly deployed in high-stakes tasks, where confident yet incorrect inferences may cause severe real-world harm, bringing the previously overlooked issue of confidence faithfulness back to the forefront.
+**Summary:** AI agents may be able to automate your inbox, but can they automate other routine aspects of your life?
 
-**Why it matters:** A promising solution is to jointly optimize unsupervised Reinforcement Learning from Internal Feedback (RLIF) with reasoning-trace-guided Reasoning Distillation (RD), which may face three persistent c
+**Why it matters:** Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents.
 
-**Link:** [http://arxiv.org/abs/2604.08454v1](http://arxiv.org/abs/2604.08454v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.08523v1](http://arxiv.org/abs/2604.08523v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification
+
+**Summary:** Class Activation Mapping (CAM) methods are widely used to generate visual explanations for deep learning classifiers in medical imaging.
+
+**Why it matters:** However, existing evaluation frameworks assess whether explanations are correct, measured by localisation fidelity against radiologist annotations, rather than whether they are consistent: whether the
+
+**Link:** [http://arxiv.org/abs/2604.08502v1](http://arxiv.org/abs/2604.08502v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. SUPERNOVA: Eliciting General Reasoning in LLMs with Reinforcement Learning on Natural Instructions
+
+**Summary:** Reinforcement Learning with Verifiable Rewards (RLVR) has significantly improved large language model (LLM) reasoning in formal domains such as mathematics and code.
+
+**Why it matters:** Despite these advancements, LLMs still struggle with general reasoning tasks requiring capabilities such as causal inference and temporal understanding.
+
+**Link:** [http://arxiv.org/abs/2604.08477v1](http://arxiv.org/abs/2604.08477v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. On-board Telemetry Monitoring in Autonomous Satellites: Challenges and Opportunities
+### 5. Faithful GRPO: Improving Visual Spatial Reasoning in Multimodal Language Models via Constrained Policy Optimization
 
-**Summary:** The increasing autonomy of spacecraft demands fault-detection systems that are both reliable and explainable.
+**Summary:** Multimodal reasoning models (MRMs) trained with reinforcement learning with verifiable rewards (RLVR) show improved accuracy on visual reasoning benchmarks.
 
-**Why it matters:** This work addresses eXplainable Artificial Intelligence for onboard Fault Detection, Isolation and Recovery within the Attitude and Orbit Control Subsystem by introducing a framework that enhances int
+**Why it matters:** However, we observe that accuracy gains often come at the cost of reasoning quality: generated Chain-of-Thought (CoT) traces are frequently inconsistent with the final answer and poorly grounded in th
 
-**Link:** [http://arxiv.org/abs/2604.08424v1](http://arxiv.org/abs/2604.08424v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.08476v1](http://arxiv.org/abs/2604.08476v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. What a Comfortable World: Ergonomic Principles Guided Apartment Layout Generation
-
-**Summary:** Current data-driven floor plan generation methods often reproduce the ergonomic inefficiencies found in real-world training datasets.
-
-**Why it matters:** To address this, we propose a novel approach that integrates architectural design principles directly into a transformer-based generative process.
-
-**Link:** [http://arxiv.org/abs/2604.08411v1](http://arxiv.org/abs/2604.08411v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Entropy-Gradient Grounding: Training-Free Evidence Retrieval in Vision-Language Models
-
-**Summary:** Despite rapid progress, pretrained vision-language models still struggle when answers depend on tiny visual details or on combining clues spread across multiple regions, as in documents and compositional queries.
-
-**Why it matters:** We address this by framing grounding as test-time evidence retrieval: given a query, the model should actively identify where to look next to resolve ambiguity.
-
-**Link:** [http://arxiv.org/abs/2604.08456v1](http://arxiv.org/abs/2604.08456v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Crypto bill negotiations enter critical week as lawmakers return amid pressure to resolve stablecoin rewards
+### 1. Ray Dalio issues economic “war thesis” showing dollar-debasement against Bitcoin
 
-**Summary:** Negotiations over how to treat stablecoin rewards are intensifying as lawmakers return to Washington D.C.
+**Summary:** Ray Dalio's Apr.
 
-**Why it matters:** next week.
+**Why it matters:** 9 TIME essay carries a geopolitical surface and a monetary argument underneath.
 
-**Link:** [https://www.theblock.co/post/397092/crypto-bill-negotiations-critical-week-lawmakers-return-resolve-stablecoin-rewards?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397092/crypto-bill-negotiations-critical-week-lawmakers-return-resolve-stablecoin-rewards?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Bhutan moves another $18 million in bitcoin as tracked holdings continue to shrink: Arkham
-
-**Summary:** Bhutan moved more bitcoin to a new wallet, continuing an outflow streak that has cut its holdings to 3,774 BTC from a peak of 13,000 BTC.
-
-**Why it matters:** New development in bhutan moves another $18 million in bitcoin as tracked holdings continue to shrink.
-
-**Link:** [https://www.theblock.co/post/397032/bhutan-moves-another-18-million-in-bitcoin-as-tracked-holdings-continue-to-shrink-arkham?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397032/bhutan-moves-another-18-million-in-bitcoin-as-tracked-holdings-continue-to-shrink-arkham?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/ray-dalio-issues-economic-war-thesis-showing-dollar-debasement-against-bitcoin/](https://cryptoslate.com/ray-dalio-issues-economic-war-thesis-showing-dollar-debasement-against-bitcoin/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. Bitcoin’s rally is still just a bear market bounce unless it reclaims this key level
+### 2. How institutions made Bitcoin a weekday market so retail takes on all the weekend risk
 
-**Summary:** Bitcoin (BTC) moved from roughly $67,000 to $72,000 in the days surrounding the US-Israel-Iran ceasefire announcement, a 7.5% rebound that reduced volatility and lifted sentiment across risk assets.
+**Summary:** Bitcoin might trade around the clock, but its liquidity doesn't anymore.
 
-**Why it matters:** Glassnode's Apr.
+**Why it matters:** The asset that was supposed to become more resilient after absorbing billions in institutional capital through ETFs has instead developed a split personality, one that looks deep and orderly during Ne
 
-**Link:** [https://cryptoslate.com/bitcoins-rally-is-still-just-a-bear-market-bounce-unless-it-reclaims-this-key-level/](https://cryptoslate.com/bitcoins-rally-is-still-just-a-bear-market-bounce-unless-it-reclaims-this-key-level/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 4. US government moves bitcoin possibly linked to steroid distribution conspiracy
-
-**Summary:** The U.S.
-
-**Why it matters:** government currently holds roughly 328,000 bitcoins, worth more than $22 billion at current prices, among other crypto assets.
-
-**Link:** [https://www.theblock.co/post/397104/us-government-bitcoin-possibly-linked-steroid-distribution-conspiracy?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397104/us-government-bitcoin-possibly-linked-steroid-distribution-conspiracy?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/](https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. StarkWare researcher proposes ‘quantum-safe’ Bitcoin transactions without a soft fork
+### 3. Bitcoin bulls are eyeing $100,000, yet the futures market hints at another dip first
 
-**Summary:** It may face limited adoption due to higher costs and a complex user experience, with the proposal described as a “last-resort measure.”
+**Summary:** Bitcoin traders are rebuilding bets on a move toward $80,000 as easing geopolitical tensions, firmer institutional demand, and a rebound above $70,000 revive appetite for upside exposure after weeks of defensive positioning.
 
-**Why it matters:** New development in starkware researcher proposes ‘quantum-safe’ bitcoin transactions without a soft fork.
+**Why it matters:** On Coinbase-owned Deribit, the largest venue for crypto options, the $80,000 call has become the single biggest strike by open interest this week, [&#8230;] The post <a href="https://cryptoslate.com/b
 
-**Link:** [https://www.theblock.co/post/396987/starkware-quantum-safe-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/396987/starkware-quantum-safe-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-bulls-are-eyeing-100000-yet-the-futures-market-hints-at-another-dip-first/](https://cryptoslate.com/bitcoin-bulls-are-eyeing-100000-yet-the-futures-market-hints-at-another-dip-first/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Bitcoin miner fees are close to zero as cost to mine nears $80,000 with difficulty about to drop 5%
+
+**Summary:** Bitcoin mining is still running on the subsidy, not demand.
+
+**Why it matters:** That is the more useful place to start as we head into the next Bitcoin difficulty adjustment window, which CoinWarz now estimates for April 18, 2026, with difficulty projected to fall from 138.97 tri
+
+**Link:** [https://cryptoslate.com/bitcoin-miner-fees-near-zero-as-cost-to-mine-nears-80000-with-difficulty-about-to-drop-5/](https://cryptoslate.com/bitcoin-miner-fees-near-zero-as-cost-to-mine-nears-80000-with-difficulty-about-to-drop-5/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Bittensor sheds $900 million in market value as key AI developer exits amid in-fighting
+
+**Summary:** A high-profile departure from Bittensor has triggered a steep sell-off in the decentralized artificial intelligence network, wiping out nearly $900 million from its market capitalization in a matter of hours as internal disputes spill into public vie
+
+**Why it matters:** On April 10, Covenant AI, the development team behind one of the network’s largest subnets, announced that it [&#8230;] The post Bittensor sheds $900
+
+**Link:** [https://cryptoslate.com/bittensors-tao-plunges-27-after-top-ai-builder-exit/](https://cryptoslate.com/bittensors-tao-plunges-27-after-top-ai-builder-exit/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. 2026.15: Myth and Mythos
+### 1. US, Iran Fail to Reach Peace Agreement After Marathon Talks
 
-**Summary:** The best Stratechery content from the week of April 6, 2026, including Anthropic, The New York Times and another paradigm shift, and The New Yorker explains Sam Altman.
+**Summary:** The US and Iran failed to reach an agreement after marathon talks in Pakistan, raising doubts about whether they can find a lasting resolution to a six-week war that has killed thousands and disrupted energy supplies across the globe.
 
-**Why it matters:** New development in 2026.15.
+**Why it matters:** New development in us, iran fail to reach peace agreement after marathon talks.
 
-**Link:** [https://stratechery.com/2026/myth-and-mythos/](https://stratechery.com/2026/myth-and-mythos/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 2. Helium Is Hard to Replace
-
-**Summary:** The war in Iran, and the subsequent closure of the Strait of Hormuz, has unfortunately made us all familiar with details of the petroleum supply chain that we could formerly happily ignore.
-
-**Why it matters:** New development in helium is hard to replace.
-
-**Link:** [https://www.construction-physics.com/p/helium-is-hard-to-replace](https://www.construction-physics.com/p/helium-is-hard-to-replace) | Source: Construction Physics
+**Link:** [https://www.bloomberg.com/news/articles/2026-04-12/us-hasn-t-reached-agreement-with-iran-vance-says](https://www.bloomberg.com/news/articles/2026-04-12/us-hasn-t-reached-agreement-with-iran-vance-says) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
-### 3. US inflation soars to 3.3% in largest jump since 2021 – so why did Bitcoin barely move?
+### 2. Reading List 04/11/2026
 
-**Summary:** March inflation has delivered a split result with one immediate consequence.
+**Summary:** Is the Strait of Hormuz open yet, building code cost benefit analysis, Intel joining Terafab, sponge cities, and more.
 
-**Why it matters:** US consumer prices accelerated hard enough to keep the Federal Reserve boxed in, while the softer core reading kept the next month alive as the real test.
+**Why it matters:** New development in reading list 04/11/2026.
 
-**Link:** [https://cryptoslate.com/us-inflation-soars-to-3-3-in-largest-jump-since-2021-so-did-bitcoin-barely-move/](https://cryptoslate.com/us-inflation-soars-to-3-3-in-largest-jump-since-2021-so-did-bitcoin-barely-move/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. NVIDIA Corp (NVDA) Stock Price & News - Google Finance
-
-**Summary:** Get the latest NVIDIA Corp (NVDA) real-time quote, historical performance, charts, and other financial information to help you make more …
-
-**Why it matters:** New development in nvidia corp (nvda) stock price & news - google finance.
-
-**Link:** [https://www.google.com/finance/quote/NVDA:NASDAQ](https://www.google.com/finance/quote/NVDA:NASDAQ) | Source: DuckDuckGo
+**Link:** [https://www.construction-physics.com/p/reading-list-04112026](https://www.construction-physics.com/p/reading-list-04112026) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 5. Top Gulf Aluminum Maker Declares Force Majeure on Some Contracts
+### 3. NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch
 
-**Summary:** Emirates Global Aluminium, the Middle East’s top producer of the metal, invoked force majeure clauses to suspend at least some deliveries after one of its smelters was put out of action by an Iranian attack.
+**Summary:** 2 days ago · NVIDIA Corp.
 
-**Why it matters:** New development in top gulf aluminum maker declares force majeure on some contracts.
+**Why it matters:** engages in the design and manufacture of computer graphics processors, chipsets, and related multimedia software.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-04-10/top-gulf-aluminum-maker-declares-force-majeure-on-some-contracts](https://www.bloomberg.com/news/articles/2026-04-10/top-gulf-aluminum-maker-declares-force-majeure-on-some-contracts) | Source: Bloomberg Markets
+**Link:** [https://www.marketwatch.com/investing/stock/NVDA](https://www.marketwatch.com/investing/stock/NVDA) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 4. Why Fed and Treasury leaders Powell, Bessent just rushed into a critical cyber-risk meeting
+
+**Summary:** Treasury Secretary Scott Bessent and Fed Chair Jerome Powell convened an urgent meeting with Wall Street leaders this week, bypassing the routine briefing cadence and pulling bank CEOs into a direct conversation about AI-driven cyber risk.
+
+**Why it matters:** Reports noted that the meeting aimed to ensure banks understood the risks posed by Mythos and similar models and [&#8230;] The post <a href="https://cryptoslate.com/why-fed-and-treasury-leaders-powell
+
+**Link:** [https://cryptoslate.com/why-fed-and-treasury-leaders-powell-bessent-just-rushed-into-a-critical-cyber-risk-meeting/](https://cryptoslate.com/why-fed-and-treasury-leaders-powell-bessent-just-rushed-into-a-critical-cyber-risk-meeting/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Regulation`
+
+
+### 5. US and Iran Have Failed to Reach an Agreement, JD Vance Says
+
+**Summary:** The US and Iran failed to reach an agreement after marathon talks in Pakistan on the weekend, a major setback to finding a lasting resolution to the six-week war in the Middle East.
+
+**Why it matters:** Vice President JD Vance said negotiators will return to the US without a deal after Iran failed to give a commitment it would not seek a nuclear weapon.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-04-12/us-and-iran-have-failed-to-reach-an-agreement-jd-vance-says](https://www.bloomberg.com/news/videos/2026-04-12/us-and-iran-have-failed-to-reach-an-agreement-jd-vance-says) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain
+### 1. OVS-DINO: Open-Vocabulary Segmentation via Structure-Aligned SAM-DINO with Language Guidance
 
-**Summary:** Large language model (LLM) agents increasingly rely on third-party API routers to dispatch tool-calling requests across multiple upstream providers.
+**Summary:** Open-Vocabulary Segmentation (OVS) aims to segment image regions beyond predefined category sets by leveraging semantic descriptions.
 
-**Why it matters:** These routers operate as application-layer proxies with full plaintext access to every in-flight JSON payload, yet no provider enforces cryptographic integrity between client and upstream model.
+**Why it matters:** While CLIP based approaches excel in semantic generalization, they frequently lack the fine-grained spatial awareness required for dense prediction.
 
-**Link:** [http://arxiv.org/abs/2604.08407v1](http://arxiv.org/abs/2604.08407v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.08461v1](http://arxiv.org/abs/2604.08461v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Cross-Tokenizer LLM Distillation through a Byte-Level Interface
-
-**Summary:** arXiv:2604.07466v1 Announce Type: new Abstract: Cross-tokenizer distillation (CTD), the transfer of knowledge from a teacher to a student language model when the two use different tokenizers, remains a largely unsolved problem.
-
-**Why it matters:** Existing approaches rely on heuristic strategies to align mismatched vocabularies, introducing considerable complexity.
-
-**Link:** [https://arxiv.org/abs/2604.07466](https://arxiv.org/abs/2604.07466) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Decompose, Look, and Reason: Reinforced Latent Reasoning for VLMs
+### 2. What They Saw, Not Just Where They Looked: Semantic Scanpath Similarity via VLMs and NLP metric
 
-**Summary:** arXiv:2604.07518v1 Announce Type: new Abstract: Vision-Language Models often struggle with complex visual reasoning due to the visual information loss in textual CoT.
+**Summary:** Scanpath similarity metrics are central to eye-movement research, yet existing methods predominantly evaluate spatial and temporal alignment while neglecting semantic equivalence between attended image regions.
 
-**Why it matters:** Existing methods either add the cost of tool calls or rely on localized patch-based embeddings that are insufficient to extract semantics in multi-step reasoning.
+**Why it matters:** We present a semantic scanpath similarity framework that integrates vision-language models (VLMs) into eye-tracking analysis.
 
-**Link:** [https://arxiv.org/abs/2604.07518](https://arxiv.org/abs/2604.07518) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.08494v1](http://arxiv.org/abs/2604.08494v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 4. EMSDialog: Synthetic Multi-person Emergency Medical Service Dialogue Generation from Electronic Patient Care Reports via Multi-LLM Agents
+### 3. Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models
 
-**Summary:** arXiv:2604.07549v1 Announce Type: new Abstract: Conversational diagnosis prediction requires models to track evolving evidence in streaming clinical conversations and decide when to commit to a diagnosis.
+**Summary:** Ensuring Large Language Model (LLM) safety is crucial, yet the lack of a clear understanding about safety mechanisms hinders the development of precise and reliable methodologies for safety intervention across diverse tasks.
 
-**Why it matters:** Existing medical dialogue corpora are largely dyadic or lack the multi-party workflow and annotations needed for this setting.
+**Why it matters:** To better understand and control LLM safety, we propose the Expected Safety Impact (ESI) framework for quantifying how different parameters affect LLM safety.
 
-**Link:** [https://arxiv.org/abs/2604.07549](https://arxiv.org/abs/2604.07549) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.08297v1](http://arxiv.org/abs/2604.08297v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. An Empirical Analysis of Static Analysis Methods for Detection and Mitigation of Code Library Hallucinations
+### 4. VCAO: Verifier-Centered Agentic Orchestration for Strategic OS Vulnerability Discovery
 
-**Summary:** arXiv:2604.07755v1 Announce Type: new Abstract: Despite extensive research, Large Language Models continue to hallucinate when generating code, particularly when using libraries.
+**Summary:** We formulate operating-system vulnerability discovery as a repeated Bayesian Stackelberg search game in which a Large Reasoning Model (LRM) orchestrator allocates analysis budget across kernel files, functions, and attack paths while external verifie
 
-**Why it matters:** On NL-to-code benchmarks that require library use, we find that LLMs generate code that uses non-existent library features in 8.1-40% of responses.One intuitive approach for detection and mitigation o
+**Why it matters:** At each round, the orchestrator selects a target component, an analysis method, and a time budget; observes tool outputs; updates Bayesian beliefs over latent vulnerability s
 
-**Link:** [https://arxiv.org/abs/2604.07755](https://arxiv.org/abs/2604.07755) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.08291v1](http://arxiv.org/abs/2604.08291v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning` `Security`
+
+
+### 5. ACF: A Collaborative Framework for Agent Covert Communication under Cognitive Asymmetry
+
+**Summary:** As generative artificial intelligence evolves, autonomous agent networks present a powerful paradigm for interactive covert communication.
+
+**Why it matters:** However, because agents dynamically update internal memories via environmental interactions, existing methods face a critical structural vulnerability: cognitive asymmetry.
+
+**Link:** [http://arxiv.org/abs/2604.08276v1](http://arxiv.org/abs/2604.08276v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-12. Items are ranked by automated relevance scoring; verify before acting.*
