@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-12
+# Daily Edge Brief — 2026-04-13
 
 ## TL;DR
 
-- Group Relative Policy Optimization (GRPO) has emerged as the de facto Reinforcement Learning (RL) objective driving recent advancements in Multimodal Large Language Models. [LLM] [Reasoning] [Open Source] [Multimodal]
-- AI agents may be able to automate your inbox, but can they automate other routine aspects of your life? 
-- Class Activation Mapping (CAM) methods are widely used to generate visual explanations for deep learning classifiers in medical imaging. [Reasoning]
-- Reinforcement Learning with Verifiable Rewards (RLVR) has significantly improved large language model (LLM) reasoning in formal domains such as mathematics and code. [LLM] [Reasoning]
-- Multimodal reasoning models (MRMs) trained with reinforcement learning with verifiable rewards (RLVR) show improved accuracy on visual reasoning benchmarks. [LLM] [Reasoning] [Multimodal]
-- Ray Dalio's Apr. 
+- arXiv:2604.09338v1 Announce Type: new Abstract: Spatial reasoning is central to navigation and robotics, yet measuring model capabilities on these tasks remains difficult. [Reasoning] [Robotics]
+- arXiv:2604.08555v1 Announce Type: new Abstract: Physician-physician discussions of patient cases represent a rich source of clinical knowledge and reasoning that could feed AI agents to enrich and even participate in subsequent interactions. [LLM] [Reasoning] [Regulation]
+- Accurate evaluation is central to the large language model (LLM) ecosystem, guiding model selection and downstream adoption across diverse use cases. [LLM] [DeFi] [Regulation]
+- arXiv:2604.08863v1 Announce Type: new Abstract: Recovering analytical solutions of physical fields from visual observations is a fundamental yet underexplored capability for AI-assisted scientific reasoning. [Reasoning]
+- arXiv:2604.08931v1 Announce Type: new Abstract: Human cognitive development is shaped not only by individual effort but by structured social interaction, where role-based exchanges such as those between a tutor and a learner, enable solutions that ne [LLM]
+- arXiv:2604.08620v1 Announce Type: new Abstract: Reinforcement learning is typically treated as a uniform, data-driven optimization process, where updates are guided by rewards and temporal-difference errors without explicitly exploiting global struct [Security] [DeFi]
 
 ## AI Research
 
-### 1. OpenVLThinkerV2: A Generalist Multimodal Reasoning Model for Multi-domain Visual Tasks
+### 1. Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym
 
-**Summary:** Group Relative Policy Optimization (GRPO) has emerged as the de facto Reinforcement Learning (RL) objective driving recent advancements in Multimodal Large Language Models.
+**Summary:** arXiv:2604.09338v1 Announce Type: new Abstract: Spatial reasoning is central to navigation and robotics, yet measuring model capabilities on these tasks remains difficult.
 
-**Why it matters:** However, extending this success to open-source multimodal generalist models remains heavily constrained by two primary challenges: the extreme variance in reward topologies across diverse visual tasks
+**Why it matters:** Existing benchmarks evaluate models in a one-shot setting, requiring full solution generation in a single response, unlike humans, who work in interactive environments step-by-step.
 
-**Link:** [http://arxiv.org/abs/2604.08539v1](http://arxiv.org/abs/2604.08539v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.09338](https://arxiv.org/abs/2604.09338) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source` `Multimodal`
-
-
-### 2. ClawBench: Can AI Agents Complete Everyday Online Tasks?
-
-**Summary:** AI agents may be able to automate your inbox, but can they automate other routine aspects of your life?
-
-**Why it matters:** Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents.
-
-**Link:** [http://arxiv.org/abs/2604.08523v1](http://arxiv.org/abs/2604.08523v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning` `Robotics`
 
 
-### 3. Quantifying Explanation Consistency: The C-Score Metric for CAM-Based Explainability in Medical Image Classification
+### 2. SynDocDis: A Metadata-Driven Framework for Generating Synthetic Physician Discussions Using Large Language Models
 
-**Summary:** Class Activation Mapping (CAM) methods are widely used to generate visual explanations for deep learning classifiers in medical imaging.
+**Summary:** arXiv:2604.08555v1 Announce Type: new Abstract: Physician-physician discussions of patient cases represent a rich source of clinical knowledge and reasoning that could feed AI agents to enrich and even participate in subsequent interactions.
 
-**Why it matters:** However, existing evaluation frameworks assess whether explanations are correct, measured by localisation fidelity against radiologist annotations, rather than whether they are consistent: whether the
+**Why it matters:** However, privacy regulations and ethical considerations severely restrict access to such data.
 
-**Link:** [http://arxiv.org/abs/2604.08502v1](http://arxiv.org/abs/2604.08502v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.08555](https://arxiv.org/abs/2604.08555) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+
+
+### 3. BERT-as-a-Judge: A Robust Alternative to Lexical Methods for Efficient Reference-Based LLM Evaluation
+
+**Summary:** Accurate evaluation is central to the large language model (LLM) ecosystem, guiding model selection and downstream adoption across diverse use cases.
+
+**Why it matters:** In practice, however, evaluating generative outputs typically relies on rigid lexical methods to extract and assess answers, which can conflate a model's true problem-solving ability with its complian
+
+**Link:** [http://arxiv.org/abs/2604.09497v1](http://arxiv.org/abs/2604.09497v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+
+
+### 4. Hidden in Plain Sight: Visual-to-Symbolic Analytical Solution Inference from Field Visualizations
+
+**Summary:** arXiv:2604.08863v1 Announce Type: new Abstract: Recovering analytical solutions of physical fields from visual observations is a fundamental yet underexplored capability for AI-assisted scientific reasoning.
+
+**Why it matters:** We study visual-to-symbolic analytical solution inference (ViSA) for two-dimensional linear steady-state fields: given field visualizations (and first-order derivatives) plus minimal auxiliary metadat
+
+**Link:** [https://arxiv.org/abs/2604.08863](https://arxiv.org/abs/2604.08863) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. SUPERNOVA: Eliciting General Reasoning in LLMs with Reinforcement Learning on Natural Instructions
+### 5. Enhancing LLM Problem Solving via Tutor-Student Multi-Agent Interaction
 
-**Summary:** Reinforcement Learning with Verifiable Rewards (RLVR) has significantly improved large language model (LLM) reasoning in formal domains such as mathematics and code.
+**Summary:** arXiv:2604.08931v1 Announce Type: new Abstract: Human cognitive development is shaped not only by individual effort but by structured social interaction, where role-based exchanges such as those between a tutor and a learner, enable solutions that ne
 
-**Why it matters:** Despite these advancements, LLMs still struggle with general reasoning tasks requiring capabilities such as causal inference and temporal understanding.
+**Why it matters:** Inspired by these developmental principles, we ask the question whether a tutor-student multi-agent system can create a synergistic effect by pushing Large Language Model (LLM) beyond what it can do w
 
-**Link:** [http://arxiv.org/abs/2604.08477v1](http://arxiv.org/abs/2604.08477v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. Faithful GRPO: Improving Visual Spatial Reasoning in Multimodal Language Models via Constrained Policy Optimization
-
-**Summary:** Multimodal reasoning models (MRMs) trained with reinforcement learning with verifiable rewards (RLVR) show improved accuracy on visual reasoning benchmarks.
-
-**Why it matters:** However, we observe that accuracy gains often come at the cost of reasoning quality: generated Chain-of-Thought (CoT) traces are frequently inconsistent with the final answer and poorly grounded in th
-
-**Link:** [http://arxiv.org/abs/2604.08476v1](http://arxiv.org/abs/2604.08476v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-## Crypto / Web3
-
-### 1. Ray Dalio issues economic “war thesis” showing dollar-debasement against Bitcoin
-
-**Summary:** Ray Dalio's Apr.
-
-**Why it matters:** 9 TIME essay carries a geopolitical surface and a monetary argument underneath.
-
-**Link:** [https://cryptoslate.com/ray-dalio-issues-economic-war-thesis-showing-dollar-debasement-against-bitcoin/](https://cryptoslate.com/ray-dalio-issues-economic-war-thesis-showing-dollar-debasement-against-bitcoin/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 2. How institutions made Bitcoin a weekday market so retail takes on all the weekend risk
-
-**Summary:** Bitcoin might trade around the clock, but its liquidity doesn't anymore.
-
-**Why it matters:** The asset that was supposed to become more resilient after absorbing billions in institutional capital through ETFs has instead developed a split personality, one that looks deep and orderly during Ne
-
-**Link:** [https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/](https://cryptoslate.com/how-institutions-made-bitcoin-a-weekday-market-so-retail-takes-on-all-the-weekend-risk/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. Bitcoin bulls are eyeing $100,000, yet the futures market hints at another dip first
-
-**Summary:** Bitcoin traders are rebuilding bets on a move toward $80,000 as easing geopolitical tensions, firmer institutional demand, and a rebound above $70,000 revive appetite for upside exposure after weeks of defensive positioning.
-
-**Why it matters:** On Coinbase-owned Deribit, the largest venue for crypto options, the $80,000 call has become the single biggest strike by open interest this week, [&#8230;] The post <a href="https://cryptoslate.com/b
-
-**Link:** [https://cryptoslate.com/bitcoin-bulls-are-eyeing-100000-yet-the-futures-market-hints-at-another-dip-first/](https://cryptoslate.com/bitcoin-bulls-are-eyeing-100000-yet-the-futures-market-hints-at-another-dip-first/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 4. Bitcoin miner fees are close to zero as cost to mine nears $80,000 with difficulty about to drop 5%
-
-**Summary:** Bitcoin mining is still running on the subsidy, not demand.
-
-**Why it matters:** That is the more useful place to start as we head into the next Bitcoin difficulty adjustment window, which CoinWarz now estimates for April 18, 2026, with difficulty projected to fall from 138.97 tri
-
-**Link:** [https://cryptoslate.com/bitcoin-miner-fees-near-zero-as-cost-to-mine-nears-80000-with-difficulty-about-to-drop-5/](https://cryptoslate.com/bitcoin-miner-fees-near-zero-as-cost-to-mine-nears-80000-with-difficulty-about-to-drop-5/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Bittensor sheds $900 million in market value as key AI developer exits amid in-fighting
-
-**Summary:** A high-profile departure from Bittensor has triggered a steep sell-off in the decentralized artificial intelligence network, wiping out nearly $900 million from its market capitalization in a matter of hours as internal disputes spill into public vie
-
-**Why it matters:** On April 10, Covenant AI, the development team behind one of the network’s largest subnets, announced that it [&#8230;] The post Bittensor sheds $900
-
-**Link:** [https://cryptoslate.com/bittensors-tao-plunges-27-after-top-ai-builder-exit/](https://cryptoslate.com/bittensors-tao-plunges-27-after-top-ai-builder-exit/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. US, Iran Fail to Reach Peace Agreement After Marathon Talks
-
-**Summary:** The US and Iran failed to reach an agreement after marathon talks in Pakistan, raising doubts about whether they can find a lasting resolution to a six-week war that has killed thousands and disrupted energy supplies across the globe.
-
-**Why it matters:** New development in us, iran fail to reach peace agreement after marathon talks.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-04-12/us-hasn-t-reached-agreement-with-iran-vance-says](https://www.bloomberg.com/news/articles/2026-04-12/us-hasn-t-reached-agreement-with-iran-vance-says) | Source: Bloomberg Markets
-
-**Confidence:** MED
-
-
-### 2. Reading List 04/11/2026
-
-**Summary:** Is the Strait of Hormuz open yet, building code cost benefit analysis, Intel joining Terafab, sponge cities, and more.
-
-**Why it matters:** New development in reading list 04/11/2026.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-04112026](https://www.construction-physics.com/p/reading-list-04112026) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 3. NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch
-
-**Summary:** 2 days ago · NVIDIA Corp.
-
-**Why it matters:** engages in the design and manufacture of computer graphics processors, chipsets, and related multimedia software.
-
-**Link:** [https://www.marketwatch.com/investing/stock/NVDA](https://www.marketwatch.com/investing/stock/NVDA) | Source: DuckDuckGo
-
-**Confidence:** MED
-
-
-### 4. Why Fed and Treasury leaders Powell, Bessent just rushed into a critical cyber-risk meeting
-
-**Summary:** Treasury Secretary Scott Bessent and Fed Chair Jerome Powell convened an urgent meeting with Wall Street leaders this week, bypassing the routine briefing cadence and pulling bank CEOs into a direct conversation about AI-driven cyber risk.
-
-**Why it matters:** Reports noted that the meeting aimed to ensure banks understood the risks posed by Mythos and similar models and [&#8230;] The post <a href="https://cryptoslate.com/why-fed-and-treasury-leaders-powell
-
-**Link:** [https://cryptoslate.com/why-fed-and-treasury-leaders-powell-bessent-just-rushed-into-a-critical-cyber-risk-meeting/](https://cryptoslate.com/why-fed-and-treasury-leaders-powell-bessent-just-rushed-into-a-critical-cyber-risk-meeting/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Regulation`
-
-
-### 5. US and Iran Have Failed to Reach an Agreement, JD Vance Says
-
-**Summary:** The US and Iran failed to reach an agreement after marathon talks in Pakistan on the weekend, a major setback to finding a lasting resolution to the six-week war in the Middle East.
-
-**Why it matters:** Vice President JD Vance said negotiators will return to the US without a deal after Iran failed to give a commitment it would not seek a nuclear weapon.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-04-12/us-and-iran-have-failed-to-reach-an-agreement-jd-vance-says](https://www.bloomberg.com/news/videos/2026-04-12/us-and-iran-have-failed-to-reach-an-agreement-jd-vance-says) | Source: Bloomberg Markets
-
-**Confidence:** MED
-
-
-## Deep Cuts
-
-### 1. OVS-DINO: Open-Vocabulary Segmentation via Structure-Aligned SAM-DINO with Language Guidance
-
-**Summary:** Open-Vocabulary Segmentation (OVS) aims to segment image regions beyond predefined category sets by leveraging semantic descriptions.
-
-**Why it matters:** While CLIP based approaches excel in semantic generalization, they frequently lack the fine-grained spatial awareness required for dense prediction.
-
-**Link:** [http://arxiv.org/abs/2604.08461v1](http://arxiv.org/abs/2604.08461v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. What They Saw, Not Just Where They Looked: Semantic Scanpath Similarity via VLMs and NLP metric
-
-**Summary:** Scanpath similarity metrics are central to eye-movement research, yet existing methods predominantly evaluate spatial and temporal alignment while neglecting semantic equivalence between attended image regions.
-
-**Why it matters:** We present a semantic scanpath similarity framework that integrates vision-language models (VLMs) into eye-tracking analysis.
-
-**Link:** [http://arxiv.org/abs/2604.08494v1](http://arxiv.org/abs/2604.08494v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. Towards Identification and Intervention of Safety-Critical Parameters in Large Language Models
-
-**Summary:** Ensuring Large Language Model (LLM) safety is crucial, yet the lack of a clear understanding about safety mechanisms hinders the development of precise and reliable methodologies for safety intervention across diverse tasks.
-
-**Why it matters:** To better understand and control LLM safety, we propose the Expected Safety Impact (ESI) framework for quantifying how different parameters affect LLM safety.
-
-**Link:** [http://arxiv.org/abs/2604.08297v1](http://arxiv.org/abs/2604.08297v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.08931](https://arxiv.org/abs/2604.08931) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. VCAO: Verifier-Centered Agentic Orchestration for Strategic OS Vulnerability Discovery
+## Crypto / Web3
 
-**Summary:** We formulate operating-system vulnerability discovery as a repeated Bayesian Stackelberg search game in which a Large Reasoning Model (LRM) orchestrator allocates analysis budget across kernel files, functions, and attack paths while external verifie
+### 1. StructRL: Recovering Dynamic Programming Structure from Learning Dynamics in Distributional Reinforcement Learning
 
-**Why it matters:** At each round, the orchestrator selects a target component, an analysis method, and a time budget; observes tool outputs; updates Bayesian beliefs over latent vulnerability s
+**Summary:** arXiv:2604.08620v1 Announce Type: new Abstract: Reinforcement learning is typically treated as a uniform, data-driven optimization process, where updates are guided by rewards and temporal-difference errors without explicitly exploiting global struct
 
-**Link:** [http://arxiv.org/abs/2604.08291v1](http://arxiv.org/abs/2604.08291v1) | Source: arXiv
+**Why it matters:** In contrast, dynamic programming methods rely on structured information propagation, enabling efficient and stable learning.
 
-**Confidence:** MED | **Tags:** `Reasoning` `Security`
+**Link:** [https://arxiv.org/abs/2604.08620](https://arxiv.org/abs/2604.08620) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
 
 
-### 5. ACF: A Collaborative Framework for Agent Covert Communication under Cognitive Asymmetry
+### 2. OpenKedge: Governing Agentic Mutation with Execution-Bound Safety and Evidence Chains
 
-**Summary:** As generative artificial intelligence evolves, autonomous agent networks present a powerful paradigm for interactive covert communication.
+**Summary:** arXiv:2604.08601v1 Announce Type: new Abstract: The rise of autonomous AI agents exposes a fundamental flaw in API-centric architectures: probabilistic systems directly execute state mutations without sufficient context, coordination, or safety guara
 
-**Why it matters:** However, because agents dynamically update internal memories via environmental interactions, existing methods face a critical structural vulnerability: cognitive asymmetry.
+**Why it matters:** We introduce OpenKedge, a protocol that redefines mutation as a governed process rather than an immediate consequence of API invocation.
 
-**Link:** [http://arxiv.org/abs/2604.08276v1](http://arxiv.org/abs/2604.08276v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.08601](https://arxiv.org/abs/2604.08601) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. EvoLen: Evolution-Guided Tokenization for DNA Language Model
+
+**Summary:** arXiv:2604.08698v1 Announce Type: new Abstract: Tokens serve as the basic units of representation in DNA language models (DNALMs), yet their design remains underexplored.
+
+**Why it matters:** Unlike natural language, DNA lacks inherent token boundaries or predefined compositional rules, making tokenization a fundamental modeling decision rather than a naturally specified one.
+
+**Link:** [https://arxiv.org/abs/2604.08698](https://arxiv.org/abs/2604.08698) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. Physics-guided surrogate learning enables zero-shot control of turbulent wings
+
+**Summary:** Turbulent boundary layers over aerodynamic surfaces are a major source of aircraft drag, yet their control remains challenging due to multiscale dynamics and spatial variability, particularly under adverse pressure gradients.
+
+**Why it matters:** Reinforcement learning has outperformed state-of-the-art strategies in canonical flows, but its application to realistic geometries is limited by computational cost and transferability.
+
+**Link:** [http://arxiv.org/abs/2604.09434v1](http://arxiv.org/abs/2604.09434v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
+### 5. Offline Local Search for Online Stochastic Bandits
+
+**Summary:** Combinatorial multi-armed bandits provide a fundamental online decision-making environment where a decision-maker interacts with an environment across $T$ time steps, each time selecting an action and learning the cost of that action.
+
+**Why it matters:** The goal is to minimize regret, defined as the loss compared to the optimal fixed action in hindsight under full-information.
+
+**Link:** [http://arxiv.org/abs/2604.09423v1](http://arxiv.org/abs/2604.09423v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. Trans-RAG: Query-Centric Vector Transformation for Secure Cross-Organizational Retrieval
+
+**Summary:** Retrieval Augmented Generation (RAG) systems deployed across organizational boundaries face fundamental tensions between security, accuracy, and efficiency.
+
+**Why it matters:** Current encryption methods expose plaintext during decryption, while federated architectures prevent resource integration and incur substantial overhead.
+
+**Link:** [http://arxiv.org/abs/2604.09541v1](http://arxiv.org/abs/2604.09541v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 2. Overhang Tower: Resource-Rational Adaptation in Sequential Physical Planning
+
+**Summary:** arXiv:2604.09072v1 Announce Type: new Abstract: Humans effortlessly navigate the physical world by predicting how objects behave under gravity and contact forces, yet how such judgments support sequential physical planning under resource constraints 
+
+**Why it matters:** Research on intuitive physics debates whether prediction relies on the Intuitive Physics Engine (IPE) or fast, cue-based heuristics; separately, decision-making research debates deliberative lookahead
+
+**Link:** [https://arxiv.org/abs/2604.09072](https://arxiv.org/abs/2604.09072) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Uncertainty Estimation for the Open-Set Text Classification systems
+
+**Summary:** arXiv:2604.08560v1 Announce Type: new Abstract: Accurate uncertainty estimation is essential for building robust and trustworthy recognition systems.
+
+**Why it matters:** In this paper, we consider the open-set text classification (OSTC) task - and uncertainty estimation for it.
+
+**Link:** [https://arxiv.org/abs/2604.08560](https://arxiv.org/abs/2604.08560) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. AdaCubic: An Adaptive Cubic Regularization Optimizer for Deep Learning
+
+**Summary:** A novel regularization technique, AdaCubic, is proposed that adapts the weight of the cubic term.
+
+**Why it matters:** The heart of AdaCubic is an auxiliary optimization problem with cubic constraints that dynamically adjusts the weight of the cubic term in Newton's cubic regularized method.
+
+**Link:** [http://arxiv.org/abs/2604.09437v1](http://arxiv.org/abs/2604.09437v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. RansomTrack: A Hybrid Behavioral Analysis Framework for Ransomware Detection
+
+**Summary:** Ransomware poses a serious and fast-acting threat to critical systems, often encrypting files within seconds of execution.
+
+**Why it matters:** Research indicates that ransomware is the most reported cybercrime in terms of financial damage, highlighting the urgent need for early-stage detection before encryption is complete.
+
+**Link:** [http://arxiv.org/abs/2604.08739v1](http://arxiv.org/abs/2604.08739v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+## Deep Cuts
+
+### 1. VL-Calibration: Decoupled Confidence Calibration for Large Vision-Language Models Reasoning
+
+**Summary:** Large Vision Language Models (LVLMs) achieve strong multimodal reasoning but frequently exhibit hallucinations and incorrect responses with high certainty, which hinders their usage in high-stakes domains.
+
+**Why it matters:** Existing verbalized confidence calibration methods, largely developed for text-only LLMs, typically optimize a single holistic confidence score using binary answer-level correctness.
+
+**Link:** [http://arxiv.org/abs/2604.09529v1](http://arxiv.org/abs/2604.09529v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 2. RecaLLM: Addressing the Lost-in-Thought Phenomenon with Explicit In-Context Retrieval
+
+**Summary:** We propose RecaLLM, a set of reasoning language models post-trained to make effective use of long-context information.
+
+**Why it matters:** In-context retrieval, which identifies relevant evidence from context, and reasoning are deeply intertwined: retrieval supports reasoning, while reasoning often determines what must be retrieved.
+
+**Link:** [http://arxiv.org/abs/2604.09494v1](http://arxiv.org/abs/2604.09494v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
+
+
+### 3. Process Reward Agents for Steering Knowledge-Intensive Reasoning
+
+**Summary:** arXiv:2604.09482v1 Announce Type: new Abstract: Reasoning in knowledge-intensive domains remains challenging as intermediate steps are often not locally verifiable: unlike math or code, evaluating step correctness may require synthesizing clues acros
+
+**Why it matters:** As a result, subtle errors can propagate through reasoning traces, potentially never to be detected.
+
+**Link:** [https://arxiv.org/abs/2604.09482](https://arxiv.org/abs/2604.09482) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. Distributionally Robust Token Optimization in RLHF
+
+**Summary:** arXiv:2604.08577v1 Announce Type: new Abstract: Large Language Models (LLMs) tend to respond correctly to prompts that align to the data they were trained and fine-tuned on.
+
+**Why it matters:** Yet, small shifts in wording, format, or language can trigger surprisingly large failures, especially on multi-step reasoning problems.
+
+**Link:** [https://arxiv.org/abs/2604.08577](https://arxiv.org/abs/2604.08577) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Drift and selection in LLM text ecosystems
+
+**Summary:** arXiv:2604.08554v1 Announce Type: new Abstract: The public text record -- the material from which both people and AI systems now learn -- is increasingly shaped by its own outputs.
+
+**Why it matters:** Generated text enters the public record, later agents learn from it, and the cycle repeats.
+
+**Link:** [https://arxiv.org/abs/2604.08554](https://arxiv.org/abs/2604.08554) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-13. Items are ranked by automated relevance scoring; verify before acting.*
