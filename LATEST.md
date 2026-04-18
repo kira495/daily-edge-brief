@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-17
+# Daily Edge Brief — 2026-04-18
 
 ## TL;DR
 
-- arXiv:2604.13759v1 Announce Type: new Abstract: Large language model (LLM) agents on multi-step tasks suffer reasoning degradation, looping, drift, stuck states, at rates up to 30% on hard tasks. [LLM] [Reasoning]
-- This paper advances a methodological proposal for safety research in agentic AI. 
-- arXiv:2604.13488v1 Announce Type: new Abstract: Autonomous Graphical User Interface (GUI) agents powered by Multimodal Large Language Models (MLLMs) enable digital automation on end-user devices. [LLM] [DeFi] [Scaling] [Multimodal]
-- arXiv:2604.14210v1 Announce Type: new Abstract: A claim has been circulating on social media and practitioner forums that Chinese prompts are more token-efficient than English for LLM coding tasks, potentially reducing costs by up to 40\%. [LLM]
-- Whether language models can systematically generalize remains actively debated. [LLM]
-- Visual token pruning methods effectively mitigate the quadratic computational growth caused by processing high-resolution images and video frames in vision-language models (VLMs). [LLM] [DeFi] [Multimodal]
+- arXiv:2604.14265v1 Announce Type: new Abstract: We study behavior-regularized reinforcement learning (RL), where regularization toward a reference distribution (the dataset in offline RL or the base model in LLM RL finetuning) is essential to prevent [LLM]
+- Vision-language models (VLM) have markedly advanced AI-driven interpretation and reporting of complex medical imaging, such as computed tomography (CT). [LLM] [Reasoning] [Multimodal]
+- Humor is one of the few cognitive tasks where getting the reasoning right matters as much as getting the answer right. [Reasoning] [Multimodal]
+- Financial institutions face tension between maximizing data utility and mitigating the re-identification risks inherent in traditional anonymization methods. 
+- arXiv:2604.14232v1 Announce Type: new Abstract: The Spatial-Temporal Graph Attention Network (ST-GAT) framework was created to serve as an explainable GNN-based solution for detecting bank distress early warning signs and for conducting macro-prudent [Regulation]
+- The move follows Hex Trust saying in December wXRP would become available on Solana, Optimism, Ethereum, and HyperEVM. [DeFi]
 
 ## AI Research
 
-### 1. The cognitive companion: a lightweight parallel monitoring architecture for detecting and recovering from reasoning degradation in LLM agents
+### 1. Reinforcement Learning via Value Gradient Flow
 
-**Summary:** arXiv:2604.13759v1 Announce Type: new Abstract: Large language model (LLM) agents on multi-step tasks suffer reasoning degradation, looping, drift, stuck states, at rates up to 30% on hard tasks.
+**Summary:** arXiv:2604.14265v1 Announce Type: new Abstract: We study behavior-regularized reinforcement learning (RL), where regularization toward a reference distribution (the dataset in offline RL or the base model in LLM RL finetuning) is essential to prevent
 
-**Why it matters:** Current solutions include hard step limits (abrupt) or LLM-as-judge monitoring (10-15% overhead per step).
+**Why it matters:** Existing methods either rely on reparameterized policy gradient, which are difficult to scale to large generative models, or on reject sampling, which can be overly cons
 
-**Link:** [https://arxiv.org/abs/2604.13759](https://arxiv.org/abs/2604.13759) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14265](https://arxiv.org/abs/2604.14265) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Agentic Microphysics: A Manifesto for Generative AI Safety
+### 2. RadAgent: A tool-using AI agent for stepwise interpretation of chest computed tomography
 
-**Summary:** This paper advances a methodological proposal for safety research in agentic AI.
+**Summary:** Vision-language models (VLM) have markedly advanced AI-driven interpretation and reporting of complex medical imaging, such as computed tomography (CT).
 
-**Why it matters:** As systems acquire planning, memory, tool use, persistent identity, and sustained interaction, safety can no longer be analysed primarily at the level of the isolated model.
+**Why it matters:** Yet, existing methods largely relegate clinicians to passive observers of final outputs, offering no interpretable reasoning trace for them to inspect, validate, or refine.
 
-**Link:** [http://arxiv.org/abs/2604.15236v1](http://arxiv.org/abs/2604.15236v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15231v1](http://arxiv.org/abs/2604.15231v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 3. Learning to Think Like a Cartoon Captionist: Incongruity-Resolution Supervision for Multimodal Humor Understanding
+
+**Summary:** Humor is one of the few cognitive tasks where getting the reasoning right matters as much as getting the answer right.
+
+**Why it matters:** While recent work evaluates humor understanding on benchmarks such as the New Yorker Cartoon Caption Contest (NYCC), it largely treats it as black-box prediction, overlooking the structured reasoning 
+
+**Link:** [http://arxiv.org/abs/2604.15210v1](http://arxiv.org/abs/2604.15210v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+
+
+### 4. Decoupling Identity from Utility: Privacy-by-Design Frameworks for Financial Ecosystems
+
+**Summary:** Financial institutions face tension between maximizing data utility and mitigating the re-identification risks inherent in traditional anonymization methods.
+
+**Why it matters:** This paper explores Differentially Private (DP) synthetic data as a robust "Privacy by Design" framework to resolve this conflict, ensuring output privacy while satisfying stringent regulatory obligat
+
+**Link:** [http://arxiv.org/abs/2604.14495v1](http://arxiv.org/abs/2604.14495v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Towards Scalable Lightweight GUI Agents via Multi-role Orchestration
+### 5. Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector
 
-**Summary:** arXiv:2604.13488v1 Announce Type: new Abstract: Autonomous Graphical User Interface (GUI) agents powered by Multimodal Large Language Models (MLLMs) enable digital automation on end-user devices.
+**Summary:** arXiv:2604.14232v1 Announce Type: new Abstract: The Spatial-Temporal Graph Attention Network (ST-GAT) framework was created to serve as an explainable GNN-based solution for detecting bank distress early warning signs and for conducting macro-prudent
 
-**Why it matters:** While scaling both parameters and data has yielded substantial gains, advanced methods still suffer from prohibitive deployment costs on resource-constrained devices.
+**Why it matters:** The ST-GAT framework models 8,103 FDIC insured institutions across 58 quarterly snapshots (2010Q1-2024Q2).
 
-**Link:** [https://arxiv.org/abs/2604.13488](https://arxiv.org/abs/2604.13488) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14232](https://arxiv.org/abs/2604.14232) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling` `Multimodal`
-
-
-### 4. Chinese Language Is Not More Efficient Than English in Vibe Coding: A Preliminary Study on Token Cost and Problem-Solving Rate
-
-**Summary:** arXiv:2604.14210v1 Announce Type: new Abstract: A claim has been circulating on social media and practitioner forums that Chinese prompts are more token-efficient than English for LLM coding tasks, potentially reducing costs by up to 40\%.
-
-**Why it matters:** This claim has influenced developers to consider switching to Chinese for ``vibe coding'' to save on API costs.
-
-**Link:** [https://arxiv.org/abs/2604.14210](https://arxiv.org/abs/2604.14210) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Generalization in LLM Problem Solving: The Case of the Shortest Path
-
-**Summary:** Whether language models can systematically generalize remains actively debated.
-
-**Why it matters:** Yet empirical performance is jointly shaped by multiple factors such as training data, training paradigms, and inference-time strategies, making failures difficult to interpret.
-
-**Link:** [http://arxiv.org/abs/2604.15306v1](http://arxiv.org/abs/2604.15306v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models
+### 1. Wrapped XRP launches on Solana, enabling broader DeFi access for token holders
 
-**Summary:** Visual token pruning methods effectively mitigate the quadratic computational growth caused by processing high-resolution images and video frames in vision-language models (VLMs).
+**Summary:** The move follows Hex Trust saying in December wXRP would become available on Solana, Optimism, Ethereum, and HyperEVM.
 
-**Why it matters:** However, existing approaches rely on predefined pruning configurations without determining whether they achieve computation-performance optimality.
+**Why it matters:** New development in wrapped xrp launches on solana, enabling broader defi access for token holders.
 
-**Link:** [http://arxiv.org/abs/2604.15188v1](http://arxiv.org/abs/2604.15188v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
-
-
-### 2. One-shot learning for the complex dynamical behaviors of weakly nonlinear forced oscillators
-
-**Summary:** Extrapolative prediction of complex nonlinear dynamics remains a central challenge in engineering.
-
-**Why it matters:** This study proposes a one-shot learning method to identify global frequency-response curves from a single excitation time history by learning governing equations.
-
-**Link:** [http://arxiv.org/abs/2604.15181v1](http://arxiv.org/abs/2604.15181v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Metric-Aware Principal Component Analysis (MAPCA):A Unified Framework for Scale-Invariant Representation Learning
-
-**Summary:** arXiv:2604.14249v1 Announce Type: new Abstract: We introduce Metric-Aware Principal Component Analysis (MAPCA), a unified framework for scale-invariant representation learning based on the generalised eigenproblem max Tr(W^T Sigma W) subject to W^T M
-
-**Why it matters:** The choice of M determines the representation geometry.
-
-**Link:** [https://arxiv.org/abs/2604.14249](https://arxiv.org/abs/2604.14249) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.theblock.co/post/397951/wrapped-xrp-launches-solana-enabling-defi-access-token-holders?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397951/wrapped-xrp-launches-solana-enabling-defi-access-token-holders?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. When Missing Becomes Structure: Intent-Preserving Policy Completion from Financial KOL Discourse
+### 2. Tether uses $127M Drift rescue to challenge Circle’s grip on Solana payments
 
-**Summary:** arXiv:2604.14333v1 Announce Type: new Abstract: Key Opinion Leader (KOL) discourse on social media is widely consumed as investment guidance, yet turning it into executable trading strategies without injecting assumptions about unspecified execution 
+**Summary:** USDT stablecoin issuer Tether has stepped in to anchor a massive recovery plan for Drift Protocol, the Solana-based decentralized exchange (DEX) that was crippled by a $286 million exploit earlier this month.
 
-**Why it matters:** We observe that the gaps in KOL statements are not random deficiencies but a structured separation: KOLs express directional intent (what to buy or sell and why) while leaving execution decisions (whe
+**Why it matters:** However, the rescue package includes a potent commercial string that could challenge Circle's dominance of USDC on the Solana blockchain.
 
-**Link:** [https://arxiv.org/abs/2604.14333](https://arxiv.org/abs/2604.14333) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/tether-uses-127m-drift-rescue-to-challenge-circles-grip-on-solana-payments/](https://cryptoslate.com/tether-uses-127m-drift-rescue-to-challenge-circles-grip-on-solana-payments/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Security` `DeFi`
 
 
-### 5. MLDAS: Machine Learning Dynamic Algorithm Selection for Software-Defined Networking Security
+### 3. Cloning is as Hard as Learning for Stabilizer States
 
-**Summary:** Network security is a critical concern in the digital landscape of today, with users demanding secure browsing experiences and protection of their personal data.
+**Summary:** The impossibility of simultaneously cloning non-orthogonal states lies at the foundations of quantum theory.
 
-**Why it matters:** This study explores the dynamic integration of Machine Learning (ML) algorithms with Software-Defined Networking (SDN) controllers to enhance network security through adaptive decision mechanisms.
+**Why it matters:** Even when allowing for approximation errors, cloning an arbitrary unknown pure state requires as many initial copies as needed to fully learn the state.
 
-**Link:** [http://arxiv.org/abs/2604.14957v1](http://arxiv.org/abs/2604.14957v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15269v1](http://arxiv.org/abs/2604.15269v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Optimal last-iterate convergence in matrix games with bandit feedback using the log-barrier
+
+**Summary:** We study the problem of learning minimax policies in zero-sum matrix games.
+
+**Why it matters:** Fiegel et al.
+
+**Link:** [http://arxiv.org/abs/2604.15242v1](http://arxiv.org/abs/2604.15242v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. NFTDELTA: Detecting Permission Control Vulnerabilities in NFT Contracts through Multi-View Learning
+
+**Summary:** Permission control vulnerabilities in Non-fungible token (NFT) contracts can result in significant financial losses, as attackers may exploit these weaknesses to gain unauthorized access or circumvent critical permission checks.
+
+**Why it matters:** In this paper, we propose NFTDELTA, a framework that leverages static analysis and multi-view learning to detect permission control vulnerabilities in NFT contracts.
+
+**Link:** [http://arxiv.org/abs/2604.15118v1](http://arxiv.org/abs/2604.15118v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
 
 
 ## Markets / Tech / Finance
 
-### 1. AI-Assisted Peer Review at Scale: The AAAI-26 AI Review Pilot
+### 1. From Procedural Skills to Strategy Genes: Towards Experience-Driven Test-Time Evolution
 
-**Summary:** arXiv:2604.13940v1 Announce Type: new Abstract: Scientific peer review faces mounting strain as submission volumes surge, making it increasingly difficult to sustain review quality, consistency, and timeliness.
+**Summary:** This beta technical report asks how reusable experience should be represented so that it can function as effective test-time control and as a substrate for iterative evolution.
 
-**Why it matters:** Recent advances in AI have led the community to consider its use in peer review, yet a key unresolved question is whether AI can generate technically sound reviews at real-world conference scale.
+**Why it matters:** We study this question in 4.590 controlled trials across 45 scientific code-solving scenarios.
 
-**Link:** [https://arxiv.org/abs/2604.13940](https://arxiv.org/abs/2604.13940) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15097v1](http://arxiv.org/abs/2604.15097v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations
+### 2. Asynchronous Probability Ensembling for Federated Disaster Detection
 
-**Summary:** LLM-as-judge frameworks are increasingly used for automatic NLG evaluation, yet their per-instance reliability remains poorly understood.
+**Summary:** arXiv:2604.14450v1 Announce Type: new Abstract: Quick and accurate emergency handling in Disaster Decision Support Systems (DDSS) is often hampered by network latency and suboptimal application accuracy.
 
-**Why it matters:** We present a two-pronged diagnostic toolkit applied to SummEval: $(1)$ a transitivity analysis that reveals widespread per-input inconsistency masked by low aggregate violation rates ($ρ = 0.8$-$4.1\%
+**Why it matters:** While Federated Learning (FL) addresses some of these issues, it is constrained by high communication costs and rigid synchronization requirements across heterogeneous convolutional neural network (CN
 
-**Link:** [http://arxiv.org/abs/2604.15302v1](http://arxiv.org/abs/2604.15302v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. FedIDM: Achieving Fast and Stable Convergence in Byzantine Federated Learning through Iterative Distribution Matching
-
-**Summary:** Most existing Byzantine-robust federated learning (FL) methods suffer from slow and unstable convergence.
-
-**Why it matters:** Moreover, when handling a substantial proportion of colluded malicious clients, achieving robustness typically entails compromising model utility.
-
-**Link:** [http://arxiv.org/abs/2604.15115v1](http://arxiv.org/abs/2604.15115v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.14450](https://arxiv.org/abs/2604.14450) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. Shapley Value-Guided Adaptive Ensemble Learning for Explainable Financial Fraud Detection with U.S. Regulatory Compliance Validation
+### 3. Scouting By Reward: VLM-TO-IRL-Driven Player Selection For Esports
 
-**Summary:** arXiv:2604.14231v1 Announce Type: new Abstract: Financial crime costs U.S.
+**Summary:** arXiv:2604.14474v1 Announce Type: new Abstract: Traditional esports scouting workflows rely heavily on manual video review and aggregate performance metrics, which often fail to capture the nuanced decision-making patterns necessary to determine if a
 
-**Why it matters:** institutions over $32 billion each year.
+**Why it matters:** To address this, we reframe style-based player evaluation in esports as an Inverse Reinforcement Learning (IRL) problem.
 
-**Link:** [https://arxiv.org/abs/2604.14231](https://arxiv.org/abs/2604.14231) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 5. Quantization of Spiking Neural Networks Beyond Accuracy
-
-**Summary:** arXiv:2604.14487v1 Announce Type: new Abstract: Quantization is a natural complement to the sparse, event-driven computation of Spiking Neural Networks, reducing memory bandwidth and arithmetic cost for deployment on resource-constrained hardware.
-
-**Why it matters:** However, existing SNN quantization evaluation focuses almost exclusively on accuracy, overlooking whether a quantized network preserves the firing behavior of its full-precision counterpart.
-
-**Link:** [https://arxiv.org/abs/2604.14487](https://arxiv.org/abs/2604.14487) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14474](https://arxiv.org/abs/2604.14474) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 4. Emulation-based System-on-Chip Security Verification: Challenges and Opportunities
+
+**Summary:** Increasing system-on-chip (SoC) heterogeneity, deep hardware/software integration, and the proliferation of third-party intellectual property (IP) have brought security validation to the forefront of semiconductor design.
+
+**Why it matters:** While simulation and formal verification remain indispensable, they often struggle to expose vulnerabilities that emerge only under realistic execution conditions, long software-driven interactions, a
+
+**Link:** [http://arxiv.org/abs/2604.15073v1](http://arxiv.org/abs/2604.15073v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. No More Guessing: a Verifiable Gradient Inversion Attack in Federated Learning
+
+**Summary:** Gradient inversion attacks threaten client privacy in federated learning by reconstructing training samples from clients' shared gradients.
+
+**Why it matters:** Gradients aggregate contributions from multiple records and existing attacks may fail to disentangle them, yielding incorrect reconstructions with no intrinsic way to certify success.
+
+**Link:** [http://arxiv.org/abs/2604.15063v1](http://arxiv.org/abs/2604.15063v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
 ## Deep Cuts
 
-### 1. Weight Patching: Toward Source-Level Mechanistic Localization in LLMs
+### 1. TOPCELL: Topology Optimization of Standard Cell via LLMs
 
-**Summary:** arXiv:2604.13694v1 Announce Type: new Abstract: Mechanistic interpretability seeks to localize model behavior to the internal components that causally realize it.
+**Summary:** arXiv:2604.14237v1 Announce Type: new Abstract: Transistor topology optimization is a critical step in standard cell design, directly dictating diffusion sharing efficiency and downstream routability.
 
-**Why it matters:** Prior work has advanced activation-space localization and causal tracing, but modules that appear important in activation space may merely aggregate or amplify upstream signals rather than encode the 
+**Why it matters:** However, identifying optimal topologies remains a persistent bottleneck, as conventional exhaustive search methods become computationally intractable with increasing circuit complexity in advanced nod
 
-**Link:** [https://arxiv.org/abs/2604.13694](https://arxiv.org/abs/2604.13694) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Rethinking AI Hardware: A Three-Layer Cognitive Architecture for Autonomous Agents
-
-**Summary:** arXiv:2604.13757v1 Announce Type: new Abstract: The next generation of autonomous AI systems will be constrained not only by model capability, but by how intelligence is structured across heterogeneous hardware.
-
-**Why it matters:** Current paradigms -- cloud-centric AI, on-device inference, and edge-cloud pipelines -- treat planning, reasoning, and execution as a monolithic process, leading to unnecessary latency, energy consump
-
-**Link:** [https://arxiv.org/abs/2604.13757](https://arxiv.org/abs/2604.13757) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration
-
-**Summary:** arXiv:2604.14116v1 Announce Type: new Abstract: While Large Language Models (LLMs) have empowered AI research agents to perform isolated scientific tasks, automating complex, real-world workflows, such as LLM training, remains a significant challenge
-
-**Why it matters:** In this paper, we introduce TREX, a multi-agent system that automates the entire LLM training life-cycle.
-
-**Link:** [https://arxiv.org/abs/2604.14116](https://arxiv.org/abs/2604.14116) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14237](https://arxiv.org/abs/2604.14237) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. From Natural Language to PromQL: A Catalog-Driven Framework with Dynamic Temporal Resolution for Cloud-Native Observability
+### 2. Calibrate-Then-Delegate: Safety Monitoring with Risk and Budget Guarantees via Model Cascades
 
-**Summary:** arXiv:2604.13048v1 Announce Type: cross Abstract: Modern cloud-native platforms expose thousands of time series metrics through systems like Prometheus, yet formulating correct queries in domain-specific languages such as PromQL remains a significant
+**Summary:** arXiv:2604.14251v1 Announce Type: new Abstract: Monitoring LLM safety at scale requires balancing cost and accuracy: a cheap latent-space probe can screen every input, but hard cases should be escalated to a more expensive expert.
 
-**Why it matters:** We present a catalog-driven framework that translates natural language questions into executable PromQL queries, bridging the gap between human intent and observability data.
+**Why it matters:** Existing cascades delegate based on probe uncertainty, but uncertainty is a poor proxy for delegation benefit, as it ignores whether the expert would actually correct the error.
 
-**Link:** [https://arxiv.org/abs/2604.13048](https://arxiv.org/abs/2604.13048) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14251](https://arxiv.org/abs/2604.14251) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. MixAtlas: Uncertainty-aware Data Mixture Optimization for Multimodal LLM Midtraining
+### 3. Enhancing LLM-based Search Agents via Contribution Weighted Group Relative Policy Optimization
 
-**Summary:** arXiv:2604.14198v1 Announce Type: new Abstract: Domain reweighting can improve sample efficiency and downstream generalization, but data-mixture optimization for multimodal midtraining remains largely unexplored.
+**Summary:** arXiv:2604.14267v1 Announce Type: new Abstract: Search agents extend Large Language Models (LLMs) beyond static parametric knowledge by enabling access to up-to-date and long-tail information unavailable during pretraining.
 
-**Why it matters:** Current multimodal training recipes tune mixtures along a single dimension, typically data format or task type.
+**Why it matters:** While reinforcement learning has been widely adopted for training such agents, existing approaches face key limitations: process supervision often suffers from unstable value estimation, whereas outco
 
-**Link:** [https://arxiv.org/abs/2604.14198](https://arxiv.org/abs/2604.14198) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.14267](https://arxiv.org/abs/2604.14267) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Tight Sample Complexity Bounds for Best-Arm Identification Under Bounded Systematic Bias
+
+**Summary:** arXiv:2604.14345v1 Announce Type: new Abstract: As search depth increases in autonomous reasoning and embodied planning, the candidate action space expands exponentially, heavily taxing computational budgets.
+
+**Why it matters:** While heuristic pruning is a common countermeasure, it operates without formal safety guarantees when surrogate models (like LLMs) exhibit systematic evaluation biases.
+
+**Link:** [https://arxiv.org/abs/2604.14345](https://arxiv.org/abs/2604.14345) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+
+
+### 5. MM-WebAgent: A Hierarchical Multimodal Web Agent for Webpage Generation
+
+**Summary:** The rapid progress of Artificial Intelligence Generated Content (AIGC) tools enables images, videos, and visualizations to be created on demand for webpage design, offering a flexible and increasingly adopted paradigm for modern UI/UX.
+
+**Why it matters:** However, directly integrating such tools into automated webpage generation often leads to style inconsistency and poor global coherence, as elements are generated in isolation.
+
+**Link:** [http://arxiv.org/abs/2604.15309v1](http://arxiv.org/abs/2604.15309v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-18. Items are ranked by automated relevance scoring; verify before acting.*
