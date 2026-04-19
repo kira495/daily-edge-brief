@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-18
+# Daily Edge Brief — 2026-04-19
 
 ## TL;DR
 
-- arXiv:2604.14265v1 Announce Type: new Abstract: We study behavior-regularized reinforcement learning (RL), where regularization toward a reference distribution (the dataset in offline RL or the base model in LLM RL finetuning) is essential to prevent [LLM]
-- Vision-language models (VLM) have markedly advanced AI-driven interpretation and reporting of complex medical imaging, such as computed tomography (CT). [LLM] [Reasoning] [Multimodal]
-- Humor is one of the few cognitive tasks where getting the reasoning right matters as much as getting the answer right. [Reasoning] [Multimodal]
-- Financial institutions face tension between maximizing data utility and mitigating the re-identification risks inherent in traditional anonymization methods. 
-- arXiv:2604.14232v1 Announce Type: new Abstract: The Spatial-Temporal Graph Attention Network (ST-GAT) framework was created to serve as an explainable GNN-based solution for detecting bank distress early warning signs and for conducting macro-prudent [Regulation]
-- The move follows Hex Trust saying in December wXRP would become available on Solana, Optimism, Ethereum, and HyperEVM. [DeFi]
+- Over the past year, spatial intelligence has drawn increasing attention. [LLM]
+- It is increasingly important that LLM agents interact effectively and safely with other goal-pursuing agents, yet, recent works report the opposite trend: LLMs with stronger reasoning capabilities behave _less_ cooperatively in mixed-motive games suc [LLM] [Reasoning]
+- Looped transformers promise test-time compute scaling by spending more iterations on harder problems, but it remains unclear which architectural choices let them extrapolate to harder problems at test time rather than memorize training-specific solut [DeFi] [Scaling]
+- As reinforcement learning (RL) deployments expand into safety-critical domains, existing evaluation methods fail to systematically identify hazards arising from the black-box nature of neural network enabled policies and distributional shift between  
+- We introduce DiscoTrace, a method to identify the rhetorical strategies that answerers use when responding to information-seeking questions. [LLM] [Reasoning]
+- Washington isn't trying to solve every crypto policy fight at once, but it appears to be carving out a workable path for one specific category of digital asset: the regulated, dollar-pegged stablecoin. [Rates]
 
 ## AI Research
 
-### 1. Reinforcement Learning via Value Gradient Flow
+### 1. How Do LLMs and VLMs Understand Viewpoint Rotation Without Vision? An Interpretability Study
 
-**Summary:** arXiv:2604.14265v1 Announce Type: new Abstract: We study behavior-regularized reinforcement learning (RL), where regularization toward a reference distribution (the dataset in offline RL or the base model in LLM RL finetuning) is essential to prevent
+**Summary:** Over the past year, spatial intelligence has drawn increasing attention.
 
-**Why it matters:** Existing methods either rely on reparameterized policy gradient, which are difficult to scale to large generative models, or on reject sampling, which can be overly cons
+**Why it matters:** Many prior works study it from the perspective of visual-spatial intelligence, where models have access to visuospatial information from visual inputs.
 
-**Link:** [https://arxiv.org/abs/2604.14265](https://arxiv.org/abs/2604.14265) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15294v1](http://arxiv.org/abs/2604.15294v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. RadAgent: A tool-using AI agent for stepwise interpretation of chest computed tomography
+### 2. CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas
 
-**Summary:** Vision-language models (VLM) have markedly advanced AI-driven interpretation and reporting of complex medical imaging, such as computed tomography (CT).
+**Summary:** It is increasingly important that LLM agents interact effectively and safely with other goal-pursuing agents, yet, recent works report the opposite trend: LLMs with stronger reasoning capabilities behave _less_ cooperatively in mixed-motive games suc
 
-**Why it matters:** Yet, existing methods largely relegate clinicians to passive observers of final outputs, offering no interpretable reasoning trace for them to inspect, validate, or refine.
+**Why it matters:** Indeed, our experiments show that recent models -- with or without reasoning enabled -- consistently defect in single-shot social dilemmas.
 
-**Link:** [http://arxiv.org/abs/2604.15231v1](http://arxiv.org/abs/2604.15231v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15267v1](http://arxiv.org/abs/2604.15267v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. Learning to Think Like a Cartoon Captionist: Incongruity-Resolution Supervision for Multimodal Humor Understanding
-
-**Summary:** Humor is one of the few cognitive tasks where getting the reasoning right matters as much as getting the answer right.
-
-**Why it matters:** While recent work evaluates humor understanding on benchmarks such as the New Yorker Cartoon Caption Contest (NYCC), it largely treats it as black-box prediction, overlooking the structured reasoning 
-
-**Link:** [http://arxiv.org/abs/2604.15210v1](http://arxiv.org/abs/2604.15210v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Decoupling Identity from Utility: Privacy-by-Design Frameworks for Financial Ecosystems
+### 3. Stability and Generalization in Looped Transformers
 
-**Summary:** Financial institutions face tension between maximizing data utility and mitigating the re-identification risks inherent in traditional anonymization methods.
+**Summary:** Looped transformers promise test-time compute scaling by spending more iterations on harder problems, but it remains unclear which architectural choices let them extrapolate to harder problems at test time rather than memorize training-specific solut
 
-**Why it matters:** This paper explores Differentially Private (DP) synthetic data as a robust "Privacy by Design" framework to resolve this conflict, ensuring output privacy while satisfying stringent regulatory obligat
+**Why it matters:** We introduce a fixed-point based framework for analyzing looped architectures along three axes of stability -- reachability, input-dependence, and geometry -- and use it to characterize when fixed-poi
 
-**Link:** [http://arxiv.org/abs/2604.14495v1](http://arxiv.org/abs/2604.14495v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15259v1](http://arxiv.org/abs/2604.15259v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+
+
+### 4. RL-STPA: Adapting System-Theoretic Hazard Analysis for Safety-Critical Reinforcement Learning
+
+**Summary:** As reinforcement learning (RL) deployments expand into safety-critical domains, existing evaluation methods fail to systematically identify hazards arising from the black-box nature of neural network enabled policies and distributional shift between 
+
+**Why it matters:** This paper introduces Reinforcement Learning System-Theoretic Process Analysis (RL-STPA), a framework that adapts conventional STPA's systematic hazard analysis to address RL's unique challenges throu
+
+**Link:** [http://arxiv.org/abs/2604.15201v1](http://arxiv.org/abs/2604.15201v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Explainable Graph Neural Networks for Interbank Contagion Surveillance: A Regulatory-Aligned Framework for the U.S. Banking Sector
+### 5. DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering
 
-**Summary:** arXiv:2604.14232v1 Announce Type: new Abstract: The Spatial-Temporal Graph Attention Network (ST-GAT) framework was created to serve as an explainable GNN-based solution for detecting bank distress early warning signs and for conducting macro-prudent
+**Summary:** We introduce DiscoTrace, a method to identify the rhetorical strategies that answerers use when responding to information-seeking questions.
 
-**Why it matters:** The ST-GAT framework models 8,103 FDIC insured institutions across 58 quarterly snapshots (2010Q1-2024Q2).
+**Why it matters:** DiscoTrace represents answers as a sequence of question-related discourse acts paired with interpretations of the original question, annotated on top of rhetorical structure theory parses.
 
-**Link:** [https://arxiv.org/abs/2604.14232](https://arxiv.org/abs/2604.14232) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15140v1](http://arxiv.org/abs/2604.15140v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Wrapped XRP launches on Solana, enabling broader DeFi access for token holders
+### 1. Congress on verge of making regulated dollar stablecoins act almost like digital cash
 
-**Summary:** The move follows Hex Trust saying in December wXRP would become available on Solana, Optimism, Ethereum, and HyperEVM.
+**Summary:** Washington isn't trying to solve every crypto policy fight at once, but it appears to be carving out a workable path for one specific category of digital asset: the regulated, dollar-pegged stablecoin.
 
-**Why it matters:** New development in wrapped xrp launches on solana, enabling broader defi access for token holders.
+**Why it matters:** The GENIUS Act established the first federal regulatory framework for payment stablecoins, and a bipartisan House tax discussion draft now proposes friendlier tax [&#8230;] The post <a href="https://c
 
-**Link:** [https://www.theblock.co/post/397951/wrapped-xrp-launches-solana-enabling-defi-access-token-holders?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397951/wrapped-xrp-launches-solana-enabling-defi-access-token-holders?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/congress-is-making-stablecoins-easier-to-use-while-bitcoin-still-waits-for-clarity/](https://cryptoslate.com/congress-is-making-stablecoins-easier-to-use-while-bitcoin-still-waits-for-clarity/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Tether uses $127M Drift rescue to challenge Circle’s grip on Solana payments
-
-**Summary:** USDT stablecoin issuer Tether has stepped in to anchor a massive recovery plan for Drift Protocol, the Solana-based decentralized exchange (DEX) that was crippled by a $286 million exploit earlier this month.
-
-**Why it matters:** However, the rescue package includes a potent commercial string that could challenge Circle's dominance of USDC on the Solana blockchain.
-
-**Link:** [https://cryptoslate.com/tether-uses-127m-drift-rescue-to-challenge-circles-grip-on-solana-payments/](https://cryptoslate.com/tether-uses-127m-drift-rescue-to-challenge-circles-grip-on-solana-payments/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Cloning is as Hard as Learning for Stabilizer States
+### 2. Congresswoman Biggs discloses six-figure BlackRock bitcoin ETF buy as BTC rebounds
 
-**Summary:** The impossibility of simultaneously cloning non-orthogonal states lies at the foundations of quantum theory.
+**Summary:** Rep.
 
-**Why it matters:** Even when allowing for approximation errors, cloning an arbitrary unknown pure state requires as many initial copies as needed to fully learn the state.
+**Why it matters:** Sheri Biggs disclosed a purchase of up to $250,000 in BlackRock’s iShares Bitcoin Trust ETF for the second time in a year.
 
-**Link:** [http://arxiv.org/abs/2604.15269v1](http://arxiv.org/abs/2604.15269v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/397939/congresswoman-biggs-six-figure-blackrock-bitcoin-etf-buy-btc-rebounds?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397939/congresswoman-biggs-six-figure-blackrock-bitcoin-etf-buy-btc-rebounds?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. Optimal last-iterate convergence in matrix games with bandit feedback using the log-barrier
-
-**Summary:** We study the problem of learning minimax policies in zero-sum matrix games.
-
-**Why it matters:** Fiegel et al.
-
-**Link:** [http://arxiv.org/abs/2604.15242v1](http://arxiv.org/abs/2604.15242v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. NFTDELTA: Detecting Permission Control Vulnerabilities in NFT Contracts through Multi-View Learning
+### 3. Circle rolls out USDC Bridge for native cross-chain stablecoin transfers
 
-**Summary:** Permission control vulnerabilities in Non-fungible token (NFT) contracts can result in significant financial losses, as attackers may exploit these weaknesses to gain unauthorized access or circumvent critical permission checks.
+**Summary:** USDC Bridge is Circle’s official, native cross-chain bridging solution powered by its Cross-Chain Transfer Protocol.
 
-**Why it matters:** In this paper, we propose NFTDELTA, a framework that leverages static analysis and multi-view learning to detect permission control vulnerabilities in NFT contracts.
+**Why it matters:** New development in circle rolls out usdc bridge for native cross-chain stablecoin transfers.
 
-**Link:** [http://arxiv.org/abs/2604.15118v1](http://arxiv.org/abs/2604.15118v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/397907/circle-rolls-out-usdc-bridge-for-native-cross-chain-stablecoin-transfers?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397907/circle-rolls-out-usdc-bridge-for-native-cross-chain-stablecoin-transfers?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. New research shows Bitcoin must retake $80k or risk BTC miner shut down in competition with $4B in AI revenue
+
+**Summary:** Quantum computing has long served as Bitcoin’s most cinematic threat.
+
+**Why it matters:** It has the right ingredients for a high-drama warning, strange machines, broken cryptography, and the possibility of a future rewrite of digital trust.
+
+**Link:** [https://cryptoslate.com/bitcoin-miners-pivot-to-ai-is-now-an-immediate-risk-to-network-security-but-btc-revenue-will-still-eclipse-ai-by-over-4b/](https://cryptoslate.com/bitcoin-miners-pivot-to-ai-is-now-an-immediate-risk-to-network-security-but-btc-revenue-will-still-eclipse-ai-by-over-4b/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Kelp DAO’s rsETH bridge apparently exploited for roughly $292 million in LayerZero-based attack
+
+**Summary:** Kelp's emergency pauser multisig froze the protocol's core contracts roughly 46 minutes after the successful drain, blocking two follow-up attempts.
+
+**Why it matters:** New development in kelp dao’s rseth bridge apparently exploited for roughly $292 million in layerzero-based attack.
+
+**Link:** [https://www.theblock.co/post/397988/kelp-daos-rseth-bridge-apparently-exploited-for-roughly-292-million-in-layerzero-based-attack?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397988/kelp-daos-rseth-bridge-apparently-exploited-for-roughly-292-million-in-layerzero-based-attack?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Security`
 
 
 ## Markets / Tech / Finance
 
-### 1. From Procedural Skills to Strategy Genes: Towards Experience-Driven Test-Time Evolution
+### 1. EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection
 
-**Summary:** This beta technical report asks how reusable experience should be represented so that it can function as effective test-time control and as a substrate for iterative evolution.
+**Summary:** Federated learning (FL) enables collaborative intrusion detection without raw data exchange, but conventional FL incurs high communication overhead from full-precision gradient transmission and remains vulnerable to gradient inference attacks.
 
-**Why it matters:** We study this question in 4.590 controlled trials across 45 scientific code-solving scenarios.
+**Why it matters:** This paper presents EdgeDetect, a communication-efficient and privacy-aware federated IDS for bandwidth-constrained 6G-IoT environments.
 
-**Link:** [http://arxiv.org/abs/2604.15097v1](http://arxiv.org/abs/2604.15097v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Asynchronous Probability Ensembling for Federated Disaster Detection
-
-**Summary:** arXiv:2604.14450v1 Announce Type: new Abstract: Quick and accurate emergency handling in Disaster Decision Support Systems (DDSS) is often hampered by network latency and suboptimal application accuracy.
-
-**Why it matters:** While Federated Learning (FL) addresses some of these issues, it is constrained by high communication costs and rigid synchronization requirements across heterogeneous convolutional neural network (CN
-
-**Link:** [https://arxiv.org/abs/2604.14450](https://arxiv.org/abs/2604.14450) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.14663v1](http://arxiv.org/abs/2604.14663v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Scouting By Reward: VLM-TO-IRL-Driven Player Selection For Esports
+### 2. An Interview with F1 Driver and Venture Capitalist Nico Rosberg About the Drive to Win
 
-**Summary:** arXiv:2604.14474v1 Announce Type: new Abstract: Traditional esports scouting workflows rely heavily on manual video review and aggregate performance metrics, which often fail to capture the nuanced decision-making patterns necessary to determine if a
+**Summary:** An interview with former F1 driver and current venture capitalist Nico Rosberg about finding the mental edge and maximizing opportunities.
 
-**Why it matters:** To address this, we reframe style-based player evaluation in esports as an Inverse Reinforcement Learning (IRL) problem.
+**Why it matters:** New development in an interview with f1 driver and venture capitalist nico rosberg about the drive to win.
 
-**Link:** [https://arxiv.org/abs/2604.14474](https://arxiv.org/abs/2604.14474) | Source: cs.LG updates on arXiv.org
+**Link:** [https://stratechery.com/2026/an-interview-with-f1-driver-and-venture-capitalist-nico-rosberg-about-the-drive-to-win/](https://stratechery.com/2026/an-interview-with-f1-driver-and-venture-capitalist-nico-rosberg-about-the-drive-to-win/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. Emulation-based System-on-Chip Security Verification: Challenges and Opportunities
+### 3. AI-Assisted Requirements Engineering: An Empirical Evaluation Relative to Expert Judgment
 
-**Summary:** Increasing system-on-chip (SoC) heterogeneity, deep hardware/software integration, and the proliferation of third-party intellectual property (IP) have brought security validation to the forefront of semiconductor design.
+**Summary:** Artificial Intelligence is increasingly introduced into systems engineering activities, particularly within requirements engineering, where quality assessment and validation remain heavily dependent on expert judgment.
 
-**Why it matters:** While simulation and formal verification remain indispensable, they often struggle to expose vulnerabilities that emerge only under realistic execution conditions, long software-driven interactions, a
+**Why it matters:** While recent AI tools demonstrate promising capabilities in analyzing and generating requirements, their role within formal systems engineering processes-and their alignment with established INCOSE cr
 
-**Link:** [http://arxiv.org/abs/2604.15073v1](http://arxiv.org/abs/2604.15073v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15222v1](http://arxiv.org/abs/2604.15222v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
-### 5. No More Guessing: a Verifiable Gradient Inversion Attack in Federated Learning
+### 4. Low-Cost System for Automatic Recognition of Driving Pattern in Assessing Interurban Mobility using Geo-Information
 
-**Summary:** Gradient inversion attacks threaten client privacy in federated learning by reconstructing training samples from clients' shared gradients.
+**Summary:** Mobility in urban and interurban areas, mainly by cars, is a day-to-day activity of many people.
 
-**Why it matters:** Gradients aggregate contributions from multiple records and existing attacks may fail to disentangle them, yielding incorrect reconstructions with no intrinsic way to certify success.
+**Why it matters:** However, some of its main drawbacks are traffic jams and accidents.
 
-**Link:** [http://arxiv.org/abs/2604.15063v1](http://arxiv.org/abs/2604.15063v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.15216v1](http://arxiv.org/abs/2604.15216v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED
+
+
+### 5. 2026.16: Servers, Satellites, and Stars
+
+**Summary:** The best Stratechery content from the week of April 13, 2026, including the cost of AI, what Amazon is doing with Globalstar, and Nico Rosberg on racing and investing.
+
+**Why it matters:** New development in 2026.16.
+
+**Link:** [https://stratechery.com/2026/servers-satellites-and-stars/](https://stratechery.com/2026/servers-satellites-and-stars/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. TOPCELL: Topology Optimization of Standard Cell via LLMs
+### 1. Blinded Multi-Rater Comparative Evaluation of a Large Language Model and Clinician-Authored Responses in CGM-Informed Diabetes Counseling
 
-**Summary:** arXiv:2604.14237v1 Announce Type: new Abstract: Transistor topology optimization is a critical step in standard cell design, directly dictating diffusion sharing efficiency and downstream routability.
+**Summary:** Continuous glucose monitoring (CGM) is central to diabetes care, but explaining CGM patterns clearly and empathetically remains time-intensive.
 
-**Why it matters:** However, identifying optimal topologies remains a persistent bottleneck, as conventional exhaustive search methods become computationally intractable with increasing circuit complexity in advanced nod
+**Why it matters:** Evidence for retrieval-grounded large language model (LLM) systems in CGM-informed counseling remains limited.
 
-**Link:** [https://arxiv.org/abs/2604.14237](https://arxiv.org/abs/2604.14237) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Calibrate-Then-Delegate: Safety Monitoring with Risk and Budget Guarantees via Model Cascades
-
-**Summary:** arXiv:2604.14251v1 Announce Type: new Abstract: Monitoring LLM safety at scale requires balancing cost and accuracy: a cheap latent-space probe can screen every input, but hard cases should be escalated to a more expensive expert.
-
-**Why it matters:** Existing cascades delegate based on probe uncertainty, but uncertainty is a poor proxy for delegation benefit, as it ignores whether the expert would actually correct the error.
-
-**Link:** [https://arxiv.org/abs/2604.14251](https://arxiv.org/abs/2604.14251) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15124v1](http://arxiv.org/abs/2604.15124v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Enhancing LLM-based Search Agents via Contribution Weighted Group Relative Policy Optimization
+### 2. From Reactive to Proactive: Assessing the Proactivity of Voice Agents via ProVoice-Bench
 
-**Summary:** arXiv:2604.14267v1 Announce Type: new Abstract: Search agents extend Large Language Models (LLMs) beyond static parametric knowledge by enabling access to up-to-date and long-tail information unavailable during pretraining.
+**Summary:** Recent advancements in LLM agents are gradually shifting from reactive, text-based paradigms toward proactive, multimodal interaction.
 
-**Why it matters:** While reinforcement learning has been widely adopted for training such agents, existing approaches face key limitations: process supervision often suffers from unstable value estimation, whereas outco
+**Why it matters:** However, existing benchmarks primarily focus on reactive responses, overlooking the complexities of proactive intervention and monitoring.
 
-**Link:** [https://arxiv.org/abs/2604.14267](https://arxiv.org/abs/2604.14267) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15037v1](http://arxiv.org/abs/2604.15037v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 3. Feedback-Driven Execution for LLM-Based Binary Analysis
+
+**Summary:** Binary analysis increasingly relies on large language models (LLMs) to perform semantic reasoning over complex program behaviors.
+
+**Why it matters:** However, existing approaches largely adopt a one-pass execution paradigm, where reasoning operates over a fixed program representation constructed by static analysis tools.
+
+**Link:** [http://arxiv.org/abs/2604.15136v1](http://arxiv.org/abs/2604.15136v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Segment-Level Coherence for Robust Harmful Intent Probing in LLMs
+
+**Summary:** Large Language Models (LLMs) are increasingly exposed to adaptive jailbreaking, particularly in high-stakes Chemical, Biological, Radiological, and Nuclear (CBRN) domains.
+
+**Why it matters:** Although streaming probes enable real-time monitoring, they still make systematic errors.
+
+**Link:** [http://arxiv.org/abs/2604.14865v1](http://arxiv.org/abs/2604.14865v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Tight Sample Complexity Bounds for Best-Arm Identification Under Bounded Systematic Bias
+### 5. Why Do Vision Language Models Struggle To Recognize Human Emotions?
 
-**Summary:** arXiv:2604.14345v1 Announce Type: new Abstract: As search depth increases in autonomous reasoning and embodied planning, the candidate action space expands exponentially, heavily taxing computational budgets.
+**Summary:** Understanding emotions is a fundamental ability for intelligent systems to be able to interact with humans.
 
-**Why it matters:** While heuristic pruning is a common countermeasure, it operates without formal safety guarantees when surrogate models (like LLMs) exhibit systematic evaluation biases.
+**Why it matters:** Vision-language models (VLMs) have made tremendous progress in the last few years for many visual tasks, potentially offering a promising solution for understanding emotions.
 
-**Link:** [https://arxiv.org/abs/2604.14345](https://arxiv.org/abs/2604.14345) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.15280v1](http://arxiv.org/abs/2604.15280v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
-
-
-### 5. MM-WebAgent: A Hierarchical Multimodal Web Agent for Webpage Generation
-
-**Summary:** The rapid progress of Artificial Intelligence Generated Content (AIGC) tools enables images, videos, and visualizations to be created on demand for webpage design, offering a flexible and increasingly adopted paradigm for modern UI/UX.
-
-**Why it matters:** However, directly integrating such tools into automated webpage generation often leads to style inconsistency and poor global coherence, as elements are generated in isolation.
-
-**Link:** [http://arxiv.org/abs/2604.15309v1](http://arxiv.org/abs/2604.15309v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-19. Items are ranked by automated relevance scoring; verify before acting.*
