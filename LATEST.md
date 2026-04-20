@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-19
+# Daily Edge Brief — 2026-04-20
 
 ## TL;DR
 
-- Over the past year, spatial intelligence has drawn increasing attention. [LLM]
-- It is increasingly important that LLM agents interact effectively and safely with other goal-pursuing agents, yet, recent works report the opposite trend: LLMs with stronger reasoning capabilities behave _less_ cooperatively in mixed-motive games suc [LLM] [Reasoning]
-- Looped transformers promise test-time compute scaling by spending more iterations on harder problems, but it remains unclear which architectural choices let them extrapolate to harder problems at test time rather than memorize training-specific solut [DeFi] [Scaling]
-- As reinforcement learning (RL) deployments expand into safety-critical domains, existing evaluation methods fail to systematically identify hazards arising from the black-box nature of neural network enabled policies and distributional shift between  
-- We introduce DiscoTrace, a method to identify the rhetorical strategies that answerers use when responding to information-seeking questions. [LLM] [Reasoning]
-- Washington isn't trying to solve every crypto policy fight at once, but it appears to be carving out a workable path for one specific category of digital asset: the regulated, dollar-pegged stablecoin. [Rates]
+- Large language models (LLMs) increasingly rely on chain-of-thought (CoT) reasoning to solve complex tasks. [LLM] [Reasoning] [Robotics]
+- arXiv:2604.15702v1 Announce Type: new Abstract: We introduce a cross-domain behavioural assay of monitoring-control coupling in LLMs, grounded in the Nelson and Narens (1990) metacognitive framework and applying human psychometric methodology to LLM  [LLM] [Regulation]
+- arXiv:2604.15414v1 Announce Type: new Abstract: Continual reinforcement learning must balance retention with adaptation, yet many methods still rely on single-model preservation, committing to one evolving policy as the main reusable solution across  
+- arXiv:2604.15614v1 Announce Type: new Abstract: This paper proposes a novel method that incorporates empowerment when reasoning actions in reinforcement learning (RL), thereby achieving the flexibility of exploration-exploitation dilemma (EED). [Reasoning] [Security]
+- arXiv:2604.15618v1 Announce Type: new Abstract: We investigate Functional Majority Voting (FMV), a method based on functional consensus for code generation with Large Language Models, which identifies a representative solution from multiple generatio [LLM]
+- A central question of the Ethereum ecosystem is where Maximal Extractable Value (MEV)revenue originates and to what extent it stems from harming unsuspecting users. [DeFi]
 
 ## AI Research
 
-### 1. How Do LLMs and VLMs Understand Viewpoint Rotation Without Vision? An Interpretability Study
+### 1. AtManRL: Towards Faithful Reasoning via Differentiable Attention Saliency
 
-**Summary:** Over the past year, spatial intelligence has drawn increasing attention.
+**Summary:** Large language models (LLMs) increasingly rely on chain-of-thought (CoT) reasoning to solve complex tasks.
 
-**Why it matters:** Many prior works study it from the perspective of visual-spatial intelligence, where models have access to visuospatial information from visual inputs.
+**Why it matters:** Yet ensuring that the reasoning trace both contributes to and faithfully reflects the processes underlying the model's final answer, rather than merely accompanying it, remains challenging.
 
-**Link:** [http://arxiv.org/abs/2604.15294v1](http://arxiv.org/abs/2604.15294v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.16158v1](http://arxiv.org/abs/2604.16158v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+
+
+### 2. The Metacognitive Monitoring Battery: A Cross-Domain Benchmark for LLM Self-Monitoring
+
+**Summary:** arXiv:2604.15702v1 Announce Type: new Abstract: We introduce a cross-domain behavioural assay of monitoring-control coupling in LLMs, grounded in the Nelson and Narens (1990) metacognitive framework and applying human psychometric methodology to LLM 
+
+**Why it matters:** The battery comprises 524 items across six cognitive domains (learning, metacognitive calibration, social cognition, attention, executive function, prospective regulation), each grounded in an establi
+
+**Link:** [https://arxiv.org/abs/2604.15702](https://arxiv.org/abs/2604.15702) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 3. Beyond Single-Model Optimization: Preserving Plasticity in Continual Reinforcement Learning
+
+**Summary:** arXiv:2604.15414v1 Announce Type: new Abstract: Continual reinforcement learning must balance retention with adaptation, yet many methods still rely on single-model preservation, committing to one evolving policy as the main reusable solution across 
+
+**Why it matters:** Even when a previously successful policy is retained, it may no longer provide a reliable starting point for rapid adaptation after interference, reflecting a form of loss of plasticity that single-po
+
+**Link:** [https://arxiv.org/abs/2604.15414](https://arxiv.org/abs/2604.15414) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Flexible Empowerment at Reasoning with Extended Best-of-N Sampling
+
+**Summary:** arXiv:2604.15614v1 Announce Type: new Abstract: This paper proposes a novel method that incorporates empowerment when reasoning actions in reinforcement learning (RL), thereby achieving the flexibility of exploration-exploitation dilemma (EED).
+
+**Why it matters:** In previous methods, empowerment for promoting exploration has been provided as a bonus term to the task-specific reward function as an intrinsically-motivated RL.
+
+**Link:** [https://arxiv.org/abs/2604.15614](https://arxiv.org/abs/2604.15614) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `Security`
+
+
+### 5. Majority Voting for Code Generation
+
+**Summary:** arXiv:2604.15618v1 Announce Type: new Abstract: We investigate Functional Majority Voting (FMV), a method based on functional consensus for code generation with Large Language Models, which identifies a representative solution from multiple generatio
+
+**Why it matters:** We find that FMV is an effective test-time inference strategy, substantially boosting performance on LiveCodeBench without a large compute overhead.
+
+**Link:** [https://arxiv.org/abs/2604.15618](https://arxiv.org/abs/2604.15618) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. CoopEval: Benchmarking Cooperation-Sustaining Mechanisms and LLM Agents in Social Dilemmas
-
-**Summary:** It is increasingly important that LLM agents interact effectively and safely with other goal-pursuing agents, yet, recent works report the opposite trend: LLMs with stronger reasoning capabilities behave _less_ cooperatively in mixed-motive games suc
-
-**Why it matters:** Indeed, our experiments show that recent models -- with or without reasoning enabled -- consistently defect in single-shot social dilemmas.
-
-**Link:** [http://arxiv.org/abs/2604.15267v1](http://arxiv.org/abs/2604.15267v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Stability and Generalization in Looped Transformers
-
-**Summary:** Looped transformers promise test-time compute scaling by spending more iterations on harder problems, but it remains unclear which architectural choices let them extrapolate to harder problems at test time rather than memorize training-specific solut
-
-**Why it matters:** We introduce a fixed-point based framework for analyzing looped architectures along three axes of stability -- reachability, input-dependence, and geometry -- and use it to characterize when fixed-poi
-
-**Link:** [http://arxiv.org/abs/2604.15259v1](http://arxiv.org/abs/2604.15259v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 4. RL-STPA: Adapting System-Theoretic Hazard Analysis for Safety-Critical Reinforcement Learning
-
-**Summary:** As reinforcement learning (RL) deployments expand into safety-critical domains, existing evaluation methods fail to systematically identify hazards arising from the black-box nature of neural network enabled policies and distributional shift between 
-
-**Why it matters:** This paper introduces Reinforcement Learning System-Theoretic Process Analysis (RL-STPA), a framework that adapts conventional STPA's systematic hazard analysis to address RL's unique challenges throu
-
-**Link:** [http://arxiv.org/abs/2604.15201v1](http://arxiv.org/abs/2604.15201v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. DiscoTrace: Representing and Comparing Answering Strategies of Humans and LLMs in Information-Seeking Question Answering
-
-**Summary:** We introduce DiscoTrace, a method to identify the rhetorical strategies that answerers use when responding to information-seeking questions.
-
-**Why it matters:** DiscoTrace represents answers as a sequence of question-related discourse acts paired with interpretations of the original question, annotated on top of rhetorical structure theory parses.
-
-**Link:** [http://arxiv.org/abs/2604.15140v1](http://arxiv.org/abs/2604.15140v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
 ## Crypto / Web3
 
-### 1. Congress on verge of making regulated dollar stablecoins act almost like digital cash
+### 1. Where Does MEV Really Come From? Revisiting CEXDEX Arbitrage on Ethereum
 
-**Summary:** Washington isn't trying to solve every crypto policy fight at once, but it appears to be carving out a workable path for one specific category of digital asset: the regulated, dollar-pegged stablecoin.
+**Summary:** A central question of the Ethereum ecosystem is where Maximal Extractable Value (MEV)revenue originates and to what extent it stems from harming unsuspecting users.
 
-**Why it matters:** The GENIUS Act established the first federal regulatory framework for payment stablecoins, and a bipartisan House tax discussion draft now proposes friendlier tax [&#8230;] The post <a href="https://c
+**Why it matters:** It is acceptable if MEV arises from arbitrages between centralised and decentralised exchanges (CEX-DEX).
 
-**Link:** [https://cryptoslate.com/congress-is-making-stablecoins-easier-to-use-while-bitcoin-still-waits-for-clarity/](https://cryptoslate.com/congress-is-making-stablecoins-easier-to-use-while-bitcoin-still-waits-for-clarity/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2604.15973v1](http://arxiv.org/abs/2604.15973v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Congresswoman Biggs discloses six-figure BlackRock bitcoin ETF buy as BTC rebounds
-
-**Summary:** Rep.
-
-**Why it matters:** Sheri Biggs disclosed a purchase of up to $250,000 in BlackRock’s iShares Bitcoin Trust ETF for the second time in a year.
-
-**Link:** [https://www.theblock.co/post/397939/congresswoman-biggs-six-figure-blackrock-bitcoin-etf-buy-btc-rebounds?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397939/congresswoman-biggs-six-figure-blackrock-bitcoin-etf-buy-btc-rebounds?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Circle rolls out USDC Bridge for native cross-chain stablecoin transfers
+### 2. SQL functions in Google Sheets to fetch data from Datasette
 
-**Summary:** USDC Bridge is Circle’s official, native cross-chain bridging solution powered by its Cross-Chain Transfer Protocol.
+**Summary:** TIL: SQL functions in Google Sheets to fetch data from Datasette I put together some notes on patterns for fetching data from a Datasette instance directly into Google Sheets - using the importdata() function, a "named function" that wraps it or a Go
 
-**Why it matters:** New development in circle rolls out usdc bridge for native cross-chain stablecoin transfers.
+**Why it matters:** New development in sql functions in google sheets to fetch data from datasette.
 
-**Link:** [https://www.theblock.co/post/397907/circle-rolls-out-usdc-bridge-for-native-cross-chain-stablecoin-transfers?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397907/circle-rolls-out-usdc-bridge-for-native-cross-chain-stablecoin-transfers?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://simonwillison.net/2026/Apr/20/datasette-sql/#atom-everything](https://simonwillison.net/2026/Apr/20/datasette-sql/#atom-everything) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-### 4. New research shows Bitcoin must retake $80k or risk BTC miner shut down in competition with $4B in AI revenue
+### 3. A Novel Framework for Transmitter Privacy in Integrated Sensing and Communication
 
-**Summary:** Quantum computing has long served as Bitcoin’s most cinematic threat.
+**Summary:** ISAC systems introduce new privacy risks because an unintended sensing node may exploit the shared radio waveform to infer transmitter-related information even when the communication payload remains secure.
 
-**Why it matters:** It has the right ingredients for a high-drama warning, strange machines, broken cryptography, and the possibility of a future rewrite of digital trust.
+**Why it matters:** This paper investigates transmitter privacy, defined as limiting unauthorized inference of transmitter-related information through channel estimation, in a RIS-aided multi-antenna wireless system with
 
-**Link:** [https://cryptoslate.com/bitcoin-miners-pivot-to-ai-is-now-an-immediate-risk-to-network-security-but-btc-revenue-will-still-eclipse-ai-by-over-4b/](https://cryptoslate.com/bitcoin-miners-pivot-to-ai-is-now-an-immediate-risk-to-network-security-but-btc-revenue-will-still-eclipse-ai-by-over-4b/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2604.16068v1](http://arxiv.org/abs/2604.16068v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
+
+
+### 4. A Protocol-Agnostic Backscatter-Based Security Layer for Ultra-Low-Power SWIPT IoT Networks
+
+**Summary:** This paper presents a lightweight, protocol-agnostic security enhancement for Simultaneous Wireless Information and Power Transfer (SWIPT) in Internet of Things (IoT) applications.
+
+**Why it matters:** Building on a backscatter-based identification mechanism, the proposed approach introduces a secure, energy-efficient layer that operates independently of communication protocols and with minimal hard
+
+**Link:** [http://arxiv.org/abs/2604.15831v1](http://arxiv.org/abs/2604.15831v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Kelp DAO’s rsETH bridge apparently exploited for roughly $292 million in LayerZero-based attack
+### 5. QUACK! Making the (Rubber) Ducky Talk: A Systematic Study of Keystroke Dynamics for HID Injection Detection
 
-**Summary:** Kelp's emergency pauser multisig froze the protocol's core contracts roughly 46 minutes after the successful drain, blocking two follow-up attempts.
+**Summary:** Modern computing systems inherently trust human input devices, creating an exploitable attack surface for adversarial automation.
 
-**Why it matters:** New development in kelp dao’s rseth bridge apparently exploited for roughly $292 million in layerzero-based attack.
+**Why it matters:** USB Human Interface Device (HID) emulation attacks, such as those enabled by the USB Rubber Ducky, exploit this assumption to inject arbitrary keystroke sequences while bypassing traditional defenses.
 
-**Link:** [https://www.theblock.co/post/397988/kelp-daos-rseth-bridge-apparently-exploited-for-roughly-292-million-in-layerzero-based-attack?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/397988/kelp-daos-rseth-bridge-apparently-exploited-for-roughly-292-million-in-layerzero-based-attack?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2604.15845v1](http://arxiv.org/abs/2604.15845v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
 ## Markets / Tech / Finance
 
-### 1. EdgeDetect: Importance-Aware Gradient Compression with Homomorphic Aggregation for Federated Intrusion Detection
+### 1. Transfer Learning from Foundational Optimization Embeddings to Unsupervised SAT Representations
 
-**Summary:** Federated learning (FL) enables collaborative intrusion detection without raw data exchange, but conventional FL incurs high communication overhead from full-precision gradient transmission and remains vulnerable to gradient inference attacks.
+**Summary:** arXiv:2604.15448v1 Announce Type: new Abstract: Foundational optimization embeddings have recently emerged as powerful pre-trained representations for mixed-integer programming (MIP) problems.
 
-**Why it matters:** This paper presents EdgeDetect, a communication-efficient and privacy-aware federated IDS for bandwidth-constrained 6G-IoT environments.
+**Why it matters:** These embeddings were shown to enable cross-domain transfer and reduce reliance on solver-generated labels.
 
-**Link:** [http://arxiv.org/abs/2604.14663v1](http://arxiv.org/abs/2604.14663v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.15448](https://arxiv.org/abs/2604.15448) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. PolicyGapper: Automated Detection of Inconsistencies Between Google Play Data Safety Sections and Privacy Policies Using LLMs
+
+**Summary:** Mobile application developers are required to disclose how they collect, use, and share user data in compliance with privacy regulations.
+
+**Why it matters:** To support transparency, major app marketplaces have introduced standardized disclosure mechanisms.
+
+**Link:** [http://arxiv.org/abs/2604.16128v1](http://arxiv.org/abs/2604.16128v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 3. Bureaucratic Silences: What the Canadian AI Register Reveals, Omits, and Obscures
+
+**Summary:** arXiv:2604.15514v1 Announce Type: new Abstract: In November 2025, the Government of Canada operationalized its commitment to transparency by releasing its first Federal AI Register.
+
+**Why it matters:** In this paper, we argue that such registers are not neutral mirrors of government activity, but active instruments of ontological design that configure the boundaries of accountability.
+
+**Link:** [https://arxiv.org/abs/2604.15514](https://arxiv.org/abs/2604.15514) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 4. Optimizing Stochastic Gradient Push under Broadcast Communications
+
+**Summary:** arXiv:2604.15549v1 Announce Type: new Abstract: We consider the problem of minimizing the convergence time for decentralized federated learning (DFL) in wireless networks under broadcast communications, with focus on mixing matrix design.
+
+**Why it matters:** The mixing matrix is a critical hyperparameter for DFL that simultaneously controls the convergence rate across iterations and the communication demand per iteration, both strongly influencing the con
+
+**Link:** [https://arxiv.org/abs/2604.15549](https://arxiv.org/abs/2604.15549) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 2. An Interview with F1 Driver and Venture Capitalist Nico Rosberg About the Drive to Win
+### 5. Adaptive multi-fidelity optimization with fast learning rates
 
-**Summary:** An interview with former F1 driver and current venture capitalist Nico Rosberg about finding the mental edge and maximizing opportunities.
+**Summary:** In multi-fidelity optimization, biased approximations of varying costs of the target function are available.
 
-**Why it matters:** New development in an interview with f1 driver and venture capitalist nico rosberg about the drive to win.
+**Why it matters:** This paper studies the problem of optimizing a locally smooth function with a limited budget, where the learner has to make a tradeoff between the cost and the bias of these approximations.
 
-**Link:** [https://stratechery.com/2026/an-interview-with-f1-driver-and-venture-capitalist-nico-rosberg-about-the-drive-to-win/](https://stratechery.com/2026/an-interview-with-f1-driver-and-venture-capitalist-nico-rosberg-about-the-drive-to-win/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 3. AI-Assisted Requirements Engineering: An Empirical Evaluation Relative to Expert Judgment
-
-**Summary:** Artificial Intelligence is increasingly introduced into systems engineering activities, particularly within requirements engineering, where quality assessment and validation remain heavily dependent on expert judgment.
-
-**Why it matters:** While recent AI tools demonstrate promising capabilities in analyzing and generating requirements, their role within formal systems engineering processes-and their alignment with established INCOSE cr
-
-**Link:** [http://arxiv.org/abs/2604.15222v1](http://arxiv.org/abs/2604.15222v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Low-Cost System for Automatic Recognition of Driving Pattern in Assessing Interurban Mobility using Geo-Information
-
-**Summary:** Mobility in urban and interurban areas, mainly by cars, is a day-to-day activity of many people.
-
-**Why it matters:** However, some of its main drawbacks are traffic jams and accidents.
-
-**Link:** [http://arxiv.org/abs/2604.15216v1](http://arxiv.org/abs/2604.15216v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. 2026.16: Servers, Satellites, and Stars
-
-**Summary:** The best Stratechery content from the week of April 13, 2026, including the cost of AI, what Amazon is doing with Globalstar, and Nico Rosberg on racing and investing.
-
-**Why it matters:** New development in 2026.16.
-
-**Link:** [https://stratechery.com/2026/servers-satellites-and-stars/](https://stratechery.com/2026/servers-satellites-and-stars/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2604.16239v1](http://arxiv.org/abs/2604.16239v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Blinded Multi-Rater Comparative Evaluation of a Large Language Model and Clinician-Authored Responses in CGM-Informed Diabetes Counseling
+### 1. MemEvoBench: Benchmarking Memory MisEvolution in LLM Agents
 
-**Summary:** Continuous glucose monitoring (CGM) is central to diabetes care, but explaining CGM patterns clearly and empathetically remains time-intensive.
+**Summary:** arXiv:2604.15774v1 Announce Type: new Abstract: Equipping Large Language Models (LLMs) with persistent memory enhances interaction continuity and personalization but introduces new safety risks.
 
-**Why it matters:** Evidence for retrieval-grounded large language model (LLM) systems in CGM-informed counseling remains limited.
+**Why it matters:** Specifically, contaminated or biased memory accumulation can trigger abnormal agent behaviors.
 
-**Link:** [http://arxiv.org/abs/2604.15124v1](http://arxiv.org/abs/2604.15124v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.15774](https://arxiv.org/abs/2604.15774) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. From Reactive to Proactive: Assessing the Proactivity of Voice Agents via ProVoice-Bench
+### 2. Beyond Distribution Sharpening: The Importance of Task Rewards
 
-**Summary:** Recent advancements in LLM agents are gradually shifting from reactive, text-based paradigms toward proactive, multimodal interaction.
+**Summary:** Frontier models have demonstrated exceptional capabilities following the integration of task-reward-based reinforcement learning (RL) into their training pipelines, enabling systems to evolve from pure reasoning models into sophisticated agents.
 
-**Why it matters:** However, existing benchmarks primarily focus on reactive responses, overlooking the complexities of proactive intervention and monitoring.
+**Why it matters:** However, debate persists regarding whether RL genuinely instills new skills within a base model or merely sharpens its existing distribution to elicit latent capabilities.
 
-**Link:** [http://arxiv.org/abs/2604.15037v1](http://arxiv.org/abs/2604.15037v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.16259v1](http://arxiv.org/abs/2604.16259v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. Feedback-Driven Execution for LLM-Based Binary Analysis
+### 3. The World Leaks the Future: Harness Evolution for Future Prediction Agents
 
-**Summary:** Binary analysis increasingly relies on large language models (LLMs) to perform semantic reasoning over complex program behaviors.
+**Summary:** arXiv:2604.15719v1 Announce Type: new Abstract: Many consequential decisions must be made before the relevant outcome is known.
 
-**Why it matters:** However, existing approaches largely adopt a one-pass execution paradigm, where reasoning operates over a fixed program representation constructed by static analysis tools.
+**Why it matters:** Such problems are commonly framed as future prediction, where an LLM agent must form a prediction for an unresolved question using only the public information available at the prediction time.
 
-**Link:** [http://arxiv.org/abs/2604.15136v1](http://arxiv.org/abs/2604.15136v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.15719](https://arxiv.org/abs/2604.15719) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Integrating Graphs, Large Language Models, and Agents: Reasoning and Retrieval
+
+**Summary:** arXiv:2604.15951v1 Announce Type: new Abstract: Generative AI, particularly Large Language Models, increasingly integrates graph-based representations to enhance reasoning, retrieval, and structured decision-making.
+
+**Why it matters:** Despite rapid advances, there remains limited clarity regarding when, why, where, and what types of graph-LLM integrations are most appropriate across applications.
+
+**Link:** [https://arxiv.org/abs/2604.15951](https://arxiv.org/abs/2604.15951) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Segment-Level Coherence for Robust Harmful Intent Probing in LLMs
+### 5. MEDLEY-BENCH: Scale Buys Evaluation but Not Control in AI Metacognition
 
-**Summary:** Large Language Models (LLMs) are increasingly exposed to adaptive jailbreaking, particularly in high-stakes Chemical, Biological, Radiological, and Nuclear (CBRN) domains.
+**Summary:** arXiv:2604.16009v1 Announce Type: new Abstract: Metacognition, the ability to monitor and regulate one's own reasoning, remains under-evaluated in AI benchmarking.
 
-**Why it matters:** Although streaming probes enable real-time monitoring, they still make systematic errors.
+**Why it matters:** We introduce MEDLEY-BENCH, a benchmark of behavioural metacognition that separates independent reasoning, private self-revision, and socially influenced revision under genuine inter-model disagreement
 
-**Link:** [http://arxiv.org/abs/2604.14865v1](http://arxiv.org/abs/2604.14865v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.16009](https://arxiv.org/abs/2604.16009) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Why Do Vision Language Models Struggle To Recognize Human Emotions?
-
-**Summary:** Understanding emotions is a fundamental ability for intelligent systems to be able to interact with humans.
-
-**Why it matters:** Vision-language models (VLMs) have made tremendous progress in the last few years for many visual tasks, potentially offering a promising solution for understanding emotions.
-
-**Link:** [http://arxiv.org/abs/2604.15280v1](http://arxiv.org/abs/2604.15280v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-20. Items are ranked by automated relevance scoring; verify before acting.*
