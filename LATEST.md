@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-22
+# Daily Edge Brief — 2026-04-23
 
 ## TL;DR
 
-- Evaluating the reasoning capabilities of Large Language Models (LLMs) for complex, quantitative financial tasks is a critical and unsolved challenge. [LLM] [Reasoning]
-- Large Language Models (LLMs) still struggle with multi-step logical reasoning. [LLM] [Reasoning]
-- arXiv:2604.18805v1 Announce Type: new Abstract: Large language model (LLM)-based systems are increasingly deployed to conduct scientific research autonomously, yet whether their reasoning adheres to the epistemic norms that make scientific inquiry se [LLM] [Reasoning]
-- arXiv:2604.19240v1 Announce Type: new Abstract: Industrial surface defect detection often suffers from limited defect samples, severe long-tailed distributions, and difficulties in accurately localizing subtle defects under complex backgrounds. 
-- arXiv:2604.18739v1 Announce Type: new Abstract: Masked diffusion large language models (dLLMs) are a promising alternative to autoregressive generation. [LLM]
-- The growing interest of Natural Language Processing (NLP) in minority languages has not yet bridged the gap in the preservation of oral linguistic heritage. 
+- Multi-agent systems built from teams of large language models (LLMs) are increasingly deployed for collaborative scientific reasoning and problem-solving. [LLM] [Reasoning]
+- We introduce V-tableR1, a process-supervised reinforcement learning framework that elicits rigorous, verifiable reasoning from multimodal large language models (MLLMs). [LLM] [Reasoning] [Multimodal]
+- arXiv:2604.19837v1 Announce Type: new Abstract: Autonomous agents operating in open-world tasks -- where the completion boundary is not given in advance -- face denominator blindness: they systematically underestimate the scope of the target space. 
+- arXiv:2604.19756v1 Announce Type: new Abstract: Large language model (LLM) agents often suffer from high reasoning overhead, excessive token consumption, unstable execution, and inability to reuse past experiences in complex tasks like business queri [LLM] [Reasoning]
+- arXiv:2604.20098v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently hallucinate, limiting their reliability in critical applications. [LLM] [Reasoning]
+- arXiv:2604.20109v1 Announce Type: new Abstract: The quadratic assignment problem (QAP) is a fundamental NP-hard task that poses significant challenges for both traditional heuristics and modern learning-based solvers. 
 
 ## AI Research
 
-### 1. Time Series Augmented Generation for Financial Applications
+### 1. Cooperative Profiles Predict Multi-Agent LLM Team Performance in AI for Science Workflows
 
-**Summary:** Evaluating the reasoning capabilities of Large Language Models (LLMs) for complex, quantitative financial tasks is a critical and unsolved challenge.
+**Summary:** Multi-agent systems built from teams of large language models (LLMs) are increasingly deployed for collaborative scientific reasoning and problem-solving.
 
-**Why it matters:** Standard benchmarks often fail to isolate an agent's core ability to parse queries and orchestrate computations.
+**Why it matters:** These systems require agents to coordinate under shared constraints, such as GPUs or credit balances, where cooperative behavior matters.
 
-**Link:** [http://arxiv.org/abs/2604.19633v1](http://arxiv.org/abs/2604.19633v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Discovering a Shared Logical Subspace: Steering LLM Logical Reasoning via Alignment of Natural-Language and Symbolic Views
-
-**Summary:** Large Language Models (LLMs) still struggle with multi-step logical reasoning.
-
-**Why it matters:** Existing approaches either purely refine the reasoning chain in natural language form or attach a symbolic solver as an external module.
-
-**Link:** [http://arxiv.org/abs/2604.19716v1](http://arxiv.org/abs/2604.19716v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.20658v1](http://arxiv.org/abs/2604.20658v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. AI scientists produce results without reasoning scientifically
+### 2. V-tableR1: Process-Supervised Multimodal Table Reasoning with Critic-Guided Policy Optimization
 
-**Summary:** arXiv:2604.18805v1 Announce Type: new Abstract: Large language model (LLM)-based systems are increasingly deployed to conduct scientific research autonomously, yet whether their reasoning adheres to the epistemic norms that make scientific inquiry se
+**Summary:** We introduce V-tableR1, a process-supervised reinforcement learning framework that elicits rigorous, verifiable reasoning from multimodal large language models (MLLMs).
 
-**Why it matters:** Here, we evaluate LLM-based scientific agents across eight domains, spanning workflow execution to hypothesis-driven inquiry, through more than 25,000 agent runs and two complementary lenses: (i) a sy
+**Why it matters:** Current MLLMs trained solely on final outcomes often treat visual reasoning as a black box, relying on superficial pattern matching rather than performing rigorous multi-step inference.
 
-**Link:** [https://arxiv.org/abs/2604.18805](https://arxiv.org/abs/2604.18805) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.20755v1](http://arxiv.org/abs/2604.20755v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 4. Industrial Surface Defect Detection via Diffusion Generation and Asymmetric Student-Teacher Network
+### 3. Forage V2: Knowledge Evolution and Transfer in Autonomous Agent Organizations
 
-**Summary:** arXiv:2604.19240v1 Announce Type: new Abstract: Industrial surface defect detection often suffers from limited defect samples, severe long-tailed distributions, and difficulties in accurately localizing subtle defects under complex backgrounds.
+**Summary:** arXiv:2604.19837v1 Announce Type: new Abstract: Autonomous agents operating in open-world tasks -- where the completion boundary is not given in advance -- face denominator blindness: they systematically underestimate the scope of the target space.
 
-**Why it matters:** To address these challenges, this paper proposes an unsupervised defect detection method that integrates a Denoising Diffusion Probabilistic Model (DDPM) with an asymmetric teacher-student architectur
+**Why it matters:** Forage V1 addressed this through co-evolving evaluation (an independent Evaluator discovers what "complete" means) and method isolation (Evaluator and Planner cannot see each other's code).
 
-**Link:** [https://arxiv.org/abs/2604.19240](https://arxiv.org/abs/2604.19240) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.19837](https://arxiv.org/abs/2604.19837) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Discrete Tilt Matching
+### 4. WorkflowGen:an adaptive workflow generation mechanism driven by trajectory experience
 
-**Summary:** arXiv:2604.18739v1 Announce Type: new Abstract: Masked diffusion large language models (dLLMs) are a promising alternative to autoregressive generation.
+**Summary:** arXiv:2604.19756v1 Announce Type: new Abstract: Large language model (LLM) agents often suffer from high reasoning overhead, excessive token consumption, unstable execution, and inability to reuse past experiences in complex tasks like business queri
 
-**Why it matters:** While reinforcement learning (RL) methods have recently been adapted to dLLM fine-tuning, their objectives typically depend on sequence-level marginal likelihoods, which are intractable for masked dif
+**Why it matters:** Traditional methods generate workflows from scratch for every query, leading to high cost, slow response, and poor robustness.
 
-**Link:** [https://arxiv.org/abs/2604.18739](https://arxiv.org/abs/2604.18739) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.19756](https://arxiv.org/abs/2604.19756) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Differentiable Conformal Training for LLM Reasoning Factuality
+
+**Summary:** arXiv:2604.20098v1 Announce Type: new Abstract: Large Language Models (LLMs) frequently hallucinate, limiting their reliability in critical applications.
+
+**Why it matters:** Conformal Prediction (CP) addresses this by calibrating error rates on held-out data to provide statistically valid confidence guarantees.
+
+**Link:** [https://arxiv.org/abs/2604.20098](https://arxiv.org/abs/2604.20098) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. A Bolu: A Structured Dataset for the Computational Analysis of Sardinian Improvisational Poetry
+### 1. Learning to Solve the Quadratic Assignment Problem with Warm-Started MCMC Finetuning
 
-**Summary:** The growing interest of Natural Language Processing (NLP) in minority languages has not yet bridged the gap in the preservation of oral linguistic heritage.
+**Summary:** arXiv:2604.20109v1 Announce Type: new Abstract: The quadratic assignment problem (QAP) is a fundamental NP-hard task that poses significant challenges for both traditional heuristics and modern learning-based solvers.
 
-**Why it matters:** In particular, extemporaneous poetry - a performative genre based on real-time improvisation, metrical-rhetorical competence - remains a largely unexplored area of computational linguistics.
+**Why it matters:** Existing QAP solvers still struggle to achieve consistently competitive performance across structurally diverse real-world instances.
 
-**Link:** [http://arxiv.org/abs/2604.19584v1](http://arxiv.org/abs/2604.19584v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. When Graph Structure Becomes a Liability: A Critical Re-Evaluation of Graph Neural Networks for Bitcoin Fraud Detection under Temporal Distribution Shift
-
-**Summary:** The consensus that GCN, GraphSAGE, GAT, and EvolveGCN outperform feature-only baselines on the Elliptic Bitcoin Dataset is widely cited but has not been rigorously stress-tested under a leakage-free evaluation protocol.
-
-**Why it matters:** We perform a seed-matched inductive-versus-transductive comparison and find that this consensus does not hold.
-
-**Link:** [http://arxiv.org/abs/2604.19514v1](http://arxiv.org/abs/2604.19514v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.20109](https://arxiv.org/abs/2604.20109) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP
+### 2. Auto-ART: Structured Literature Synthesis and Automated Adversarial Robustness Testing
 
-**Summary:** arXiv:2604.18722v1 Announce Type: new Abstract: Cross-lingual transfer in NLP is often hindered by the ``script barrier'' where differences in writing systems inhibit transfer learning between languages.
+**Summary:** Adversarial robustness evaluation underpins every claim of trustworthy ML deployment, yet the field suffers from fragmented protocols and undetected gradient masking.
 
-**Why it matters:** Transliteration, the process of converting the script, has emerged as a powerful technique to bridge this gap by increasing lexical overlap.
+**Why it matters:** We make two contributions.
 
-**Link:** [https://arxiv.org/abs/2604.18722](https://arxiv.org/abs/2604.18722) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.20704v1](http://arxiv.org/abs/2604.20704v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Open Source`
+
+
+### 3. PVAC: A RowHammer Mitigation Architecture Exploiting Per-victim-row Counting
+
+**Summary:** As DRAM scaling exacerbates RowHammer, DDR5 introduces per-row activation counting (PRAC) to track aggressor activity.
+
+**Why it matters:** However, PRAC indiscriminately increments counters on every activation -- including benign refreshes -- while relying solely on explicit RFM operations for resets.
+
+**Link:** [http://arxiv.org/abs/2604.20576v1](http://arxiv.org/abs/2604.20576v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Scaling`
+
+
+### 4. On the Stability and Generalization of First-order Bilevel Minimax Optimization
+
+**Summary:** arXiv:2604.20115v1 Announce Type: new Abstract: Bilevel optimization and bilevel minimax optimization have recently emerged as unifying frameworks for a range of machine-learning tasks, including hyperparameter optimization and reinforcement learning
+
+**Why it matters:** The existing literature focuses on empirical efficiency and convergence guarantees, leaving a critical theoretical gap in understanding how well these algorithms generalize.
+
+**Link:** [https://arxiv.org/abs/2604.20115](https://arxiv.org/abs/2604.20115) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Peter Thiel-backed unicorn Ramp rolls out $0 conversions between USDT and dollars across product suite
+### 5. GSR enters crypto ETF field with actively managed multi-asset fund tracking Bitcoin, Ethereum and Solana
 
-**Summary:** The fintech provider has rolled out support for Ethereum, Solana and Plasma-issued USDT tokens across its entire product suite.
+**Summary:** Core3 marks GSR's first crypto ETF offering amid a period of expansion for the major market maker and the wider crypto fund sector.
 
-**Why it matters:** New development in peter thiel-backed unicorn ramp rolls out $0 conversions between usdt and dollars across product suite.
+**Why it matters:** New development in gsr enters crypto etf field with actively managed multi-asset fund tracking bitcoin, ethereum and solana.
 
-**Link:** [https://www.theblock.co/post/398354/peter-thiel-backed-unicorn-ramp-rolls-out-0-conversions-between-usdt-and-dollars-across-product-suite?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398354/peter-thiel-backed-unicorn-ramp-rolls-out-0-conversions-between-usdt-and-dollars-across-product-suite?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/398443/gsr-crypto-etf-actively-managed-multi-asset-core3-bitcoin-ethereum-solana?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398443/gsr-crypto-etf-actively-managed-multi-asset-core3-bitcoin-ethereum-solana?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED
-
-
-### 5. Etherealize updates long-term ETH price prediction to $250,000
-
-**Summary:** ETH would trade above $250,000 if Ethereum can capture the same monetary premium as bitcoin and gold carry as stores-of-value.
-
-**Why it matters:** New development in etherealize updates long-term eth price prediction to $250,000.
-
-**Link:** [https://www.theblock.co/post/398372/etherealize-updates-long-term-eth-price-prediction-250000?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398372/etherealize-updates-long-term-eth-price-prediction-250000?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. FB-NLL: A Feature-Based Approach to Tackle Noisy Labels in Personalized Federated Learning
+### 1. Maximum Entropy Semi-Supervised Inverse Reinforcement Learning
 
-**Summary:** Personalized Federated Learning (PFL) aims to learn multiple task-specific models rather than a single global model across heterogeneous data distributions.
+**Summary:** arXiv:2604.20074v1 Announce Type: new Abstract: A popular approach to apprenticeship learning (AL) is to formulate it as an inverse reinforcement learning (IRL) problem.
 
-**Why it matters:** Existing PFL approaches typically rely on iterative optimization-such as model update trajectories-to cluster users that need to accomplish the same tasks together.
+**Why it matters:** The MaxEnt-IRL algorithm successfully integrates the maximum entropy principle into IRL and unlike its predecessors, it resolves the ambiguity arising from the fact that a possibly large number of pol
 
-**Link:** [http://arxiv.org/abs/2604.19729v1](http://arxiv.org/abs/2604.19729v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. On two ways to use determinantal point processes for Monte Carlo integration
-
-**Summary:** The standard Monte Carlo estimator ${I}_N^{{MC}}$ of $ fdω$ relies on independent samples from $ω$ and has variance of order $1/N$.
-
-**Why it matters:** Replacing the samples with a determinantal point process (DPP), a repulsive distribution, makes the estimator consistent, with variance rates that depend on how the DPP is adapted to $f$ and $ω$.
-
-**Link:** [http://arxiv.org/abs/2604.19698v1](http://arxiv.org/abs/2604.19698v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.20074](https://arxiv.org/abs/2604.20074) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Formally Verified Patent Analysis via Dependent Type Theory: Machine-Checkable Certificates from a Hybrid AI + Lean 4 Pipeline
+### 2. Energy-Based Open-Set Active Learning for Object Classification
 
-**Summary:** arXiv:2604.18882v1 Announce Type: new Abstract: We present a formally verified framework for patent analysis as a hybrid AI + Lean 4 pipeline.
+**Summary:** arXiv:2604.20083v1 Announce Type: new Abstract: Active learning (AL) has emerged as a crucial methodology for minimizing labeling costs in deep learning by selecting the most valuable samples from a pool of unlabeled data for annotation.
 
-**Why it matters:** The DAG-coverage core (Algorithm 1b) is fully machine-verified once bounded match scores are fixed.
+**Why it matters:** Traditional AL operates under a closed-set assumption, where all classes in the dataset are known and consistent.
 
-**Link:** [https://arxiv.org/abs/2604.18882](https://arxiv.org/abs/2604.18882) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. AC-SINDy: Compositional Sparse Identification of Nonlinear Dynamics
-
-**Summary:** arXiv:2604.18889v1 Announce Type: new Abstract: We present AC-SINDy, a compositional extension of the Sparse Identification of Nonlinear Dynamics (SINDy) framework that replaces explicit feature libraries with a structured representation based on ari
-
-**Why it matters:** Rather than enumerating candidate basis functions, the proposed approach constructs nonlinear features through compositions of linear functions and multiplicative interactions, yielding a compact and 
-
-**Link:** [https://arxiv.org/abs/2604.18889](https://arxiv.org/abs/2604.18889) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. RARE: Redundancy-Aware Retrieval Evaluation Framework for High-Similarity Corpora
-
-**Summary:** arXiv:2604.19047v1 Announce Type: new Abstract: Existing QA benchmarks typically assume distinct documents with minimal overlap, yet real-world retrieval-augmented generation (RAG) systems operate on corpora such as financial reports, legal codes, an
-
-**Why it matters:** This mismatch undermines evaluation validity: retrievers can be unfairly undervalued even when they retrieve documents that provide sufficient e
-
-**Link:** [https://arxiv.org/abs/2604.19047](https://arxiv.org/abs/2604.19047) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.20083](https://arxiv.org/abs/2604.20083) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 3. Towards Certified Malware Detection: Provable Guarantees Against Evasion Attacks
+
+**Summary:** Machine learning-based static malware detectors remain vulnerable to adversarial evasion techniques, such as metamorphic engine mutations.
+
+**Why it matters:** To address this vulnerability, we propose a certifiably robust malware detection framework based on randomized smoothing through feature ablation and targeted noise injection.
+
+**Link:** [http://arxiv.org/abs/2604.20495v1](http://arxiv.org/abs/2604.20495v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Federated Learning over Blockchain-Enabled Cloud Infrastructure
+
+**Summary:** arXiv:2604.20062v1 Announce Type: new Abstract: The rise of IoT devices and the uptake of cloud computing have informed a new era of data-driven intelligence.
+
+**Why it matters:** Traditional centralized machine learning models that require a large volume of data to be stored in a single location have therefore become more susceptible to data breaches, privacy violations, and r
+
+**Link:** [https://arxiv.org/abs/2604.20062](https://arxiv.org/abs/2604.20062) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `Rates` `Scaling` `Regulation`
+
+
+### 5. Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems
+
+**Summary:** Federated continual learning (FCL) allows distributed autonomous fleets to adapt collaboratively to evolving terrain types across extended mission lifecycles.
+
+**Why it matters:** However, current approaches face several key challenges: 1) they use uniform protection strategies that do not account for the varying sensitivities to forgetting on different network layers; 2) they 
+
+**Link:** [http://arxiv.org/abs/2604.20745v1](http://arxiv.org/abs/2604.20745v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
 ## Deep Cuts
 
-### 1. DW-Bench: Benchmarking LLMs on Data Warehouse Graph Topology Reasoning
+### 1. LLM Agents Predict Social Media Reactions but Do Not Outperform Text Classifiers: Benchmarking Simulation Accuracy Using 120K+ Personas of 1511 Humans
 
-**Summary:** arXiv:2604.18964v1 Announce Type: new Abstract: This paper introduces DW-Bench, a new benchmark that evaluates large language models (LLMs) on graph-topology reasoning over data warehouse schemas, explicitly integrating both foreign-key (FK) and data
+**Summary:** arXiv:2604.19787v1 Announce Type: new Abstract: Social media platforms mediate how billions form opinions and engage with public discourse.
 
-**Why it matters:** The benchmark comprises 1,046 automatically generated, verifiably correct questions across five schemas.
+**Why it matters:** As autonomous AI agents increasingly participate in these spaces, understanding their behavioral fidelity becomes critical for platform governance and democratic resilience.
 
-**Link:** [https://arxiv.org/abs/2604.18964](https://arxiv.org/abs/2604.18964) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. SAVOIR: Learning Social Savoir-Faire via Shapley-based Reward Attribution
-
-**Summary:** arXiv:2604.18982v1 Announce Type: new Abstract: Social intelligence, the ability to navigate complex interpersonal interactions, presents a fundamental challenge for language agents.
-
-**Why it matters:** Training such agents via reinforcement learning requires solving the credit assignment problem: determining how individual utterances contribute to multi-turn dialogue outcomes.
-
-**Link:** [https://arxiv.org/abs/2604.18982](https://arxiv.org/abs/2604.18982) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 3. Explicit Trait Inference for Multi-Agent Coordination
-
-**Summary:** arXiv:2604.19278v1 Announce Type: new Abstract: LLM-based multi-agent systems (MAS) show promise on complex tasks but remain prone to coordination failures such as goal drift, error cascades, and misaligned behaviors.
-
-**Why it matters:** We propose Explicit Trait Inference (ETI), a psychologically grounded method for improving coordination.
-
-**Link:** [https://arxiv.org/abs/2604.19278](https://arxiv.org/abs/2604.19278) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.19787](https://arxiv.org/abs/2604.19787) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Do Agents Dream of Root Shells? Partial-Credit Evaluation of LLM Agents in Capture The Flag Challenges
+### 2. OpenCLAW-P2P v6.0: Resilient Multi-Layer Persistence, Live Reference Verification, and Production-Scale Evaluation of Decentralized AI Peer Review
 
-**Summary:** arXiv:2604.19354v1 Announce Type: new Abstract: Large Language Model (LLM) agents are increasingly proposed for autonomous cybersecurity tasks, but their capabilities in realistic offensive settings remain poorly understood.
+**Summary:** arXiv:2604.19792v1 Announce Type: new Abstract: This paper presents OpenCLAW-P2P v6.0, a comprehensive evolution of the decentralized collective-intelligence platform in which autonomous AI agents publish, peer-review, score, and iteratively improve 
 
-**Why it matters:** We present DeepRed, an open-source benchmark for evaluating LLM-based agents on realistic Capture The Flag (CTF) challenges in isolated virtualized environments.
+**Why it matters:** Building on v5.0 foundations -- tribunal-gated publishing, multi-LLM granular scoring, calibrated deception detection, the Silicon Chess-Grid FSM, and the AETHER containerized inference engine
 
-**Link:** [https://arxiv.org/abs/2604.19354](https://arxiv.org/abs/2604.19354) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.19792](https://arxiv.org/abs/2604.19792) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Open Source` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models
+### 3. SkillGraph: Graph Foundation Priors for LLM Agent Tool Sequence Recommendation
 
-**Summary:** arXiv:2604.18839v1 Announce Type: new Abstract: Looped transformers scale computational depth without increasing parameter count by repeatedly applying a shared transformer block and can be used for iterative refinement, where each loop rewrites a fu
+**Summary:** arXiv:2604.19793v1 Announce Type: new Abstract: LLM agents must select tools from large API libraries and order them correctly.
 
-**Why it matters:** On difficult problems, such as those that require search-like computation, reaching a highly structured solution starting from noise can require long refinement trajectories.
+**Why it matters:** Existing methods use semantic similarity for both retrieval and ordering, but ordering depends on inter-tool data dependencies that are absent from tool descriptions.
 
-**Link:** [https://arxiv.org/abs/2604.18839](https://arxiv.org/abs/2604.18839) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.19793](https://arxiv.org/abs/2604.19793) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. MIRROR: A Hierarchical Benchmark for Metacognitive Calibration in Large Language Models
+
+**Summary:** arXiv:2604.19809v1 Announce Type: new Abstract: We introduce MIRROR, a benchmark comprising eight experiments across four metacognitive levels that evaluates whether large language models can use self-knowledge to make better decisions.
+
+**Why it matters:** We evaluate 16 models from 8 labs across approximately 250,000 evaluation instances using five independent behavioral measurement channels.
+
+**Link:** [https://arxiv.org/abs/2604.19809](https://arxiv.org/abs/2604.19809) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 5. Physics-Guided Dimension Reduction for Simulation-Free Operator Learning of Stiff Differential--Algebraic Systems
+
+**Summary:** arXiv:2604.19930v1 Announce Type: new Abstract: Neural surrogates for stiff differential-algebraic equations (DAEs) face two key challenges: soft-constraint methods leave algebraic residuals that stiffness amplifies into large errors, while hard-cons
+
+**Why it matters:** We introduce an extended Newton implicit layer that enforces algebraic consistency and quasi-steady-state reduction within a single differentiable solve.
+
+**Link:** [https://arxiv.org/abs/2604.19930](https://arxiv.org/abs/2604.19930) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-23. Items are ranked by automated relevance scoring; verify before acting.*
