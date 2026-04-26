@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-25
+# Daily Edge Brief — 2026-04-26
 
 ## TL;DR
 
-- Deep-learning video super-resolution has progressed rapidly, but climate applications typically super-resolve (increase resolution) either space or time, and joint spatiotemporal models are often designed for a single pair of super-resolution (SR) fa [Scaling]
-- Large language models (LLMs) are increasingly integrated into sensitive workflows, raising the stakes for adversarial robustness and safety. [LLM] [Security] [Open Source]
-- LLM agents increasingly operate in open-ended environments spanning hundreds of sequential episodes, yet they remain largely stateless: each task is solved from scratch without converting past experience into better future behavior. [LLM]
-- Enterprise LLM agents can dramatically improve workplace productivity, but their core capability, retrieving and using internal context to act on a user's behalf, also creates new risks for sensitive information leakage. [LLM]
-- This paper introduces a new paradigm for AI game programming, leveraging large language models (LLMs) to extend and operationalize Claude Shannon's taxonomy of game-playing machines. [LLM] [DeFi]
-- The elevation of John Ternus suggests that Apple's future is about hardware differentiation; then, the SpaceX-Cursor deal makes a lot of sense. [DeFi]
+- Existing audio question answering benchmarks largely emphasize sound event classification or caption-grounded queries, often enabling models to succeed through shortcut strategies, short-duration cues, lexical priors, dataset-specific biases, or even [Reasoning]
+- Prior work evaluates code generation bias primarily through simple conditional statements, which represent only a narrow slice of real-world programming and reveal solely overt, explicitly encoded bias. [LLM] [DeFi]
+- LLM agents increasingly rely on skills to encapsulate reusable capabilities via progressively disclosed instructions. [LLM]
+- The growing application of large language models (LLMs) in safety-critical domains has raised urgent concerns about their security. [LLM] [Regulation]
+- Technology for security operations centers (SOCs) has a storied history of slow adoption due to concerns about trust and reliability. [LLM] [Regulation]
+- On Apr. 
 
 ## AI Research
 
-### 1. A Scale-Adaptive Framework for Joint Spatiotemporal Super-Resolution with Diffusion Models
+### 1. AUDITA: A New Dataset to Audit Humans vs. AI Skill at Audio QA
 
-**Summary:** Deep-learning video super-resolution has progressed rapidly, but climate applications typically super-resolve (increase resolution) either space or time, and joint spatiotemporal models are often designed for a single pair of super-resolution (SR) fa
+**Summary:** Existing audio question answering benchmarks largely emphasize sound event classification or caption-grounded queries, often enabling models to succeed through shortcut strategies, short-duration cues, lexical priors, dataset-specific biases, or even
 
-**Why it matters:** We present a scale-adaptive framework that reuses the
+**Why it matters:** New development in audita.
 
-**Link:** [http://arxiv.org/abs/2604.21903v1](http://arxiv.org/abs/2604.21903v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Transient Turn Injection: Exposing Stateless Multi-Turn Vulnerabilities in Large Language Models
-
-**Summary:** Large language models (LLMs) are increasingly integrated into sensitive workflows, raising the stakes for adversarial robustness and safety.
-
-**Why it matters:** This paper introduces Transient Turn Injection(TTI), a new multi-turn attack technique that systematically exploits stateless moderation by distributing adversarial intent across isolated interactions
-
-**Link:** [http://arxiv.org/abs/2604.21860v1](http://arxiv.org/abs/2604.21860v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Open Source`
-
-
-### 3. AEL: Agent Evolving Learning for Open-Ended Environments
-
-**Summary:** LLM agents increasingly operate in open-ended environments spanning hundreds of sequential episodes, yet they remain largely stateless: each task is solved from scratch without converting past experience into better future behavior.
-
-**Why it matters:** The central obstacle is not what to remember but how to use what has been remembered, including which retrieval policy to apply, how to interpret prior outcomes, and when the current strategy itself m
-
-**Link:** [http://arxiv.org/abs/2604.21725v1](http://arxiv.org/abs/2604.21725v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. CI-Work: Benchmarking Contextual Integrity in Enterprise LLM Agents
-
-**Summary:** Enterprise LLM agents can dramatically improve workplace productivity, but their core capability, retrieving and using internal context to act on a user's behalf, also creates new risks for sensitive information leakage.
-
-**Why it matters:** We introduce CI-Work, a Contextual Integrity (CI)-grounded benchmark that simulates enterprise workflows across five information-flow directions and evaluates whether agents can convey essential conte
-
-**Link:** [http://arxiv.org/abs/2604.21308v1](http://arxiv.org/abs/2604.21308v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Nemobot Games: Crafting Strategic AI Gaming Agents for Interactive Learning with Large Language Models
-
-**Summary:** This paper introduces a new paradigm for AI game programming, leveraging large language models (LLMs) to extend and operationalize Claude Shannon's taxonomy of game-playing machines.
-
-**Why it matters:** Central to this paradigm is Nemobot, an interactive agentic engineering environment that enables users to create, customize, and deploy LLM-powered game agents while actively engaging with AI-driven s
-
-**Link:** [http://arxiv.org/abs/2604.21896v1](http://arxiv.org/abs/2604.21896v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-## Crypto / Web3
-
-### 1. John Ternus and Apple’s Hardware-Defined Future, SpaceXAI and Cursor
-
-**Summary:** The elevation of John Ternus suggests that Apple's future is about hardware differentiation; then, the SpaceX-Cursor deal makes a lot of sense.
-
-**Why it matters:** New development in john ternus and apple’s hardware-defined future, spacexai and cursor.
-
-**Link:** [https://stratechery.com/2026/john-ternus-and-apples-hardware-defined-future-spacexai-and-cursor/](https://stratechery.com/2026/john-ternus-and-apples-hardware-defined-future-spacexai-and-cursor/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. On the algebra of Koopman eigenfunctions and on some of their infinities
-
-**Summary:** For continuous-time dynamical systems with reversible trajectories, the nowhere-vanishing eigenfunctions of the Koopman operator of the system form a multiplicative group.
-
-**Why it matters:** Here, we exploit this property to accelerate the systematic numerical computation of the eigenspaces of the operator.
-
-**Link:** [http://arxiv.org/abs/2604.21825v1](http://arxiv.org/abs/2604.21825v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. Metaplanet issues $50 million in zero-interest bonds to buy more bitcoin
-
-**Summary:** In the first quarter of this year, Metaplanet purchased 5,075 BTC, bringing its total to 40,177 BTC as of March 31.
-
-**Why it matters:** New development in metaplanet issues $50 million in zero-interest bonds to buy more bitcoin.
-
-**Link:** [https://www.theblock.co/post/398740/metaplanet-issues-bonds-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398740/metaplanet-issues-bonds-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Fluent launches Ethereum Layer 2 mainnet and BLEND token with $50 million day-one liquidity
-
-**Summary:** Fluent launched its Ethereum Layer 2 mainnet alongside its BLEND token and a native stablecoin with $50 million in day-one liquidity.
-
-**Why it matters:** New development in fluent launches ethereum layer 2 mainnet and blend token with $50 million day-one liquidity.
-
-**Link:** [https://www.theblock.co/post/398756/fluent-launches-ethereum-layer-2-mainnet-and-blend-token-with-50-million-day-one-liquidity?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398756/fluent-launches-ethereum-layer-2-mainnet-and-blend-token-with-50-million-day-one-liquidity?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Aave proposes 25,000 ETH contribution to DeFi United to plug Kelp DAO exploit hole
-
-**Summary:** Protocols and individual DeFi users have collectively pledged enough to cover the Kelp DAO exploit losses.
-
-**Why it matters:** New development in aave proposes 25,000 eth contribution to defi united to plug kelp dao exploit hole.
-
-**Link:** [https://www.theblock.co/post/398863/aave-proposes-25000-eth-contribution-defi-united-plug-kelp-dao-exploit-hole?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398863/aave-proposes-25000-eth-contribution-defi-united-plug-kelp-dao-exploit-hole?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-## Markets / Tech / Finance
-
-### 1. Compliance Moral Hazard and the Backfiring Mandate
-
-**Summary:** Competing firms that serve shared customer populations face a fundamental information aggregation problem: each firm holds fragmented signals about risky customers, but individual incentives impede efficient collective detection.
-
-**Why it matters:** We develop a mechanism design framework for decentralized risk analytics, grounded in anti-money laundering in banking networks.
-
-**Link:** [http://arxiv.org/abs/2604.21789v1](http://arxiv.org/abs/2604.21789v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Misinformation Span Detection in Videos via Audio Transcripts
-
-**Summary:** Online misinformation is one of the most challenging issues lately, yielding severe consequences, including political polarization, attacks on democracy, and public health risks.
-
-**Why it matters:** Misinformation manifests in any platform with a large user base, including online social networks and messaging apps.
-
-**Link:** [http://arxiv.org/abs/2604.21767v1](http://arxiv.org/abs/2604.21767v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. CrossCommitVuln-Bench: A Dataset of Multi-Commit Python Vulnerabilities Invisible to Per-Commit Static Analysis
-
-**Summary:** We present CrossCommitVuln-Bench, a curated benchmark of 15 real-world Python vulnerabilities (CVEs) in which the exploitable condition was introduced across multiple commits - each individually benign to per-commit static analysis - but collectively
-
-**Why it matters:** We manually annotate each CVE with its contributing commit chain, a structured rationale for why each commit evades per-commit analysis, and baseline evaluations using Semgrep and Bandit in both per-c
-
-**Link:** [http://arxiv.org/abs/2604.21917v1](http://arxiv.org/abs/2604.21917v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. 2026.17: He Came, He Saw, He Cooked
-
-**Summary:** The best Stratechery content from the week of April 27, 2026, including the end of the Tim Cook era, Cursor and SpaceX, and the various fronts of Cold War 2.0.
-
-**Why it matters:** New development in 2026.17.
-
-**Link:** [https://stratechery.com/2026/he-came-he-saw-he-cooked/](https://stratechery.com/2026/he-came-he-saw-he-cooked/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 5. Amazon-Backed X-Energy Climbs 27% After $1.02 Billion US IPO
-
-**Summary:** X-Energy Inc.
-
-**Why it matters:** shares closed 27% above their IPO price, after the nuclear energy firm raised $1.02 billion in an upsized US initial public offering.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-04-24/amazon-backed-x-energy-climbs-31-after-1-02-billion-us-ipo](https://www.bloomberg.com/news/articles/2026-04-24/amazon-backed-x-energy-climbs-31-after-1-02-billion-us-ipo) | Source: Bloomberg Markets
-
-**Confidence:** MED
-
-
-## Deep Cuts
-
-### 1. Tool Attention Is All You Need: Dynamic Tool Gating and Lazy Schema Loading for Eliminating the MCP/Tools Tax in Scalable Agentic Workflows
-
-**Summary:** The Model Context Protocol (MCP) has become a common interface for connecting large language model (LLM) agents to external tools, but its reliance on stateless, eager schema injection imposes a hidden per-turn overhead the MCP Tax or Tools Tax that 
-
-**Why it matters:** This payload inflates the key-value cache, is associated with reasoning degradation as context utilization approaches published fracture points around
-
-**Link:** [http://arxiv.org/abs/2604.21816v1](http://arxiv.org/abs/2604.21816v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Fine-Tuning Regimes Define Distinct Continual Learning Problems
-
-**Summary:** Continual learning (CL) studies how models acquire tasks sequentially while retaining previously learned knowledge.
-
-**Why it matters:** Despite substantial progress in benchmarking CL methods, comparative evaluations typically keep the fine-tuning regime fixed.
-
-**Link:** [http://arxiv.org/abs/2604.21927v1](http://arxiv.org/abs/2604.21927v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Locating acts of mechanistic reasoning in student team conversations with mechanistic machine learning
-
-**Summary:** STEM education researchers are often interested in identifying moments of students' mechanistic reasoning for deeper analysis, but have limited capacity to search through many team conversation transcripts to find segments with a high concentration o
-
-**Why it matters:** We offer a solution in the form of an interpretable machine learning model that outputs time-varying probabilities that individual students are engaging in acts of mechanistic reasoning, leveraging ev
-
-**Link:** [http://arxiv.org/abs/2604.21870v1](http://arxiv.org/abs/2604.21870v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.21766v1](http://arxiv.org/abs/2604.21766v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. MathDuels: Evaluating LLMs as Problem Posers and Solvers
+### 2. From If-Statements to ML Pipelines: Revisiting Bias in Code-Generation
 
-**Summary:** As frontier language models attain near-ceiling performance on static mathematical benchmarks, existing evaluations are increasingly unable to differentiate model capabilities, largely because they cast models solely as solvers of fixed problem sets.
+**Summary:** Prior work evaluates code generation bias primarily through simple conditional statements, which represent only a narrow slice of real-world programming and reveal solely overt, explicitly encoded bias.
 
-**Why it matters:** We introduce MathDuels, a self-play benchmark in which models occupy dual roles: each authors math problems under adversarial prompting and solves problems authored by every other participant.
+**Why it matters:** We demonstrate that this approach dramatically underestimates bias in practice by examining a more realistic task: generating machine learning (ML) pipelines.
 
-**Link:** [http://arxiv.org/abs/2604.21916v1](http://arxiv.org/abs/2604.21916v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.21716v1](http://arxiv.org/abs/2604.21716v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. Black-Box Skill Stealing Attack from Proprietary LLM Agents: An Empirical Study
+
+**Summary:** LLM agents increasingly rely on skills to encapsulate reusable capabilities via progressively disclosed instructions.
+
+**Why it matters:** High-quality skills inject expert knowledge into general-purpose models, improving performance on specialized tasks.
+
+**Link:** [http://arxiv.org/abs/2604.21829v1](http://arxiv.org/abs/2604.21829v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Machine Behavior in Relational Moral Dilemmas: Moral Rightness, Predicted Human Behavior, and Model Decisions
+### 4. Stealthy Backdoor Attacks against LLMs Based on Natural Style Triggers
 
-**Summary:** Human moral judgment is context-dependent and modulated by interpersonal relationships.
+**Summary:** The growing application of large language models (LLMs) in safety-critical domains has raised urgent concerns about their security.
 
-**Why it matters:** As large language models (LLMs) increasingly function as decision-support systems, determining whether they encode these social nuances is critical.
+**Why it matters:** Many recent studies have demonstrated the feasibility of backdoor attacks against LLMs.
 
-**Link:** [http://arxiv.org/abs/2604.21871v1](http://arxiv.org/abs/2604.21871v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.21700v1](http://arxiv.org/abs/2604.21700v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. A Sociotechnical, Practitioner-Centered Approach to Technology Adoption in Cybersecurity Operations: An LLM Case
+
+**Summary:** Technology for security operations centers (SOCs) has a storied history of slow adoption due to concerns about trust and reliability.
+
+**Why it matters:** These concerns are amplified with artificial intelligence, particularly large language models (LLMs), which exhibit issues such as hallucinations and inconsistent outputs.
+
+**Link:** [http://arxiv.org/abs/2604.21679v1](http://arxiv.org/abs/2604.21679v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+## Crypto / Web3
+
+### 1. Latest “quantum computer breaks the math behind Bitcoin” headlines massively exaggerate risk
+
+**Summary:** On Apr.
+
+**Why it matters:** 24, Project Eleven awarded its Q-Day Prize to Giancarlo Lelli, a researcher who used publicly accessible quantum hardware to derive a 15-bit elliptic curve private key from its public key.
+
+**Link:** [https://cryptoslate.com/latest-quantum-computer-breaks-the-math-behind-bitcoin-headlines-massively-exaggerate-risk/](https://cryptoslate.com/latest-quantum-computer-breaks-the-math-behind-bitcoin-headlines-massively-exaggerate-risk/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 2. Ethereum Foundation sells nearly $24 million of ETH to Tom Lee’s Bitmine
+
+**Summary:** Bitmine Immersion also spent about $10 million when it bought 5,000 ETH from the Ethereum Foundation last month.
+
+**Why it matters:** New development in ethereum foundation sells nearly $24 million of eth to tom lee’s bitmine.
+
+**Link:** [https://www.theblock.co/post/398819/ethereum-foundation-sells-nearly-24-million-of-eth-to-tom-lees-bitmine?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/398819/ethereum-foundation-sells-nearly-24-million-of-eth-to-tom-lees-bitmine?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. The world’s central banks are now treating stablecoins like a real multi-trillion dollar monetary threat
+
+**Summary:** The world's central banks stopped arguing about whether stablecoins are risky long ago.
+
+**Why it matters:** Their main concern now is about who will control them and how.
+
+**Link:** [https://cryptoslate.com/the-worlds-central-banks-are-now-treating-stablecoins-like-a-real-monetary-threat/](https://cryptoslate.com/the-worlds-central-banks-are-now-treating-stablecoins-like-a-real-monetary-threat/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Ethereum’s 4 consecutive weeks of price rallies fuel bullish bets of $3200
+
+**Summary:** Ethereum traders are rebuilding bullish exposure to the second-largest cryptocurrency, with derivatives markets showing renewed demand for upside bets.
+
+**Why it matters:** According to CryptoSlate's data, ETH has gained about 11% this month on the back of a four-week stretch of gains, its longest in nearly a year.
+
+**Link:** [https://cryptoslate.com/ethereums-4-consecutive-week-rallies-fuel-bullish-bets-of-3200/](https://cryptoslate.com/ethereums-4-consecutive-week-rallies-fuel-bullish-bets-of-3200/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Bitcoin ends week resilient around $78,000 as Trump’s new rhetoric sent oil price back above $100
+
+**Summary:** Bitcoin held near $78,000 on Friday as oil prices climbed past $100 a barrel, testing whether the largest digital asset can sustain its April rebound while the US-Iran conflict keeps energy markets on edge.
+
+**Why it matters:** The move came after President Donald Trump escalated his rhetoric over the Strait of Hormuz, saying the US Navy controlled the [&#8230;] The post Bit
+
+**Link:** [https://cryptoslate.com/bitcoin-is-showing-resilience-above-78000-after-trumps-new-rhetoric-sends-oil-price-back-above-100/](https://cryptoslate.com/bitcoin-is-showing-resilience-above-78000-after-trumps-new-rhetoric-sends-oil-price-back-above-100/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. Construction Costs Rarely Fall
+
+**Summary:** Not long ago we looked at construction productivity trends for the US and for countries around the world.
+
+**Why it matters:** We found that in the U.S., and in most other large, wealthy countries, construction productivity is stagnant or declining.
+
+**Link:** [https://www.construction-physics.com/p/construction-costs-rarely-fall](https://www.construction-physics.com/p/construction-costs-rarely-fall) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 2. Daily Jumble Answers
+
+**Summary:** 3 days ago · Daily Jumble Answers JumbleAnswers.com is your go-to destination for solving all your daily Jumble puzzles with ease and accuracy.
+
+**Why it matters:** Whether you’re stuck on a tricky word scramble or just …
+
+**Link:** [https://jumbleanswers.com/](https://jumbleanswers.com/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 3. Trump “not happy” with prediction markets – says world is a “casino” as Special Forces soldier arrested for insider trading on Polymarket
+
+**Summary:** Federal prosecutors have charged Gannon Ken Van Dyke, an active-duty U.S.
+
+**Why it matters:** Army soldier who the indictment says has served as a U.S.
+
+**Link:** [https://cryptoslate.com/trump-not-happy-with-crypto-prediction-markets-saying-the-world-is-a-casino-as-special-forces-soldier-arrested-for-insider-trading-on-polymarket/](https://cryptoslate.com/trump-not-happy-with-crypto-prediction-markets-saying-the-world-is-a-casino-as-special-forces-soldier-arrested-for-insider-trading-on-polymarket/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 4. ‘He Has the Market in a Chokehold’: Stocks Swing as Trump Posts
+
+**Summary:** There are lots of things that can move the stock market, from economic data, to Federal Reserve pronouncements, to corporate developments.
+
+**Why it matters:** But for the past 15 months, traders’ fortunes have been largely tethered to the whims of a single person: President Donald Trump.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-04-25/-he-has-the-market-in-a-chokehold-stocks-swing-as-trump-posts](https://www.bloomberg.com/news/articles/2026-04-25/-he-has-the-market-in-a-chokehold-stocks-swing-as-trump-posts) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. What the Fed Can Do About Anthropic’s Latest System
+
+**Summary:** Anthropic says its newest AI system can detect serious cybersecurity risks, but the new technology is so powerful that the company is holding back public release.
+
+**Why it matters:** The nearly autonomous system can detect banking software vulnerabilities and spawn sub-agents that operate without human oversight at unprecedented speed.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-04-25/what-the-fed-can-do-about-anthropic-s-latest-system-video](https://www.bloomberg.com/news/videos/2026-04-25/what-the-fed-can-do-about-anthropic-s-latest-system-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Regulation`
+
+
+## Deep Cuts
+
+### 1. Mitigate or Fail: How Risk Management Shapes Cybersecurity Competency
+
+**Summary:** Contemporary cybersecurity governance assumes that professionals apply risk reasoning.
+
+**Why it matters:** Yet major organisational failures persist despite investment in tools, staffing, and credentials.
+
+**Link:** [http://arxiv.org/abs/2604.21604v1](http://arxiv.org/abs/2604.21604v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
+
+
+### 2. When Prompts Override Vision: Prompt-Induced Hallucinations in LVLMs
+
+**Summary:** Despite impressive progress in capabilities of large vision-language models (LVLMs), these systems remain vulnerable to hallucinations, i.e., outputs that are not grounded in the visual input.
+
+**Why it matters:** Prior work has attributed hallucinations in LVLMs to factors such as limitations of the vision backbone or the dominance of the language component, yet the relative importance of these factors remains
+
+**Link:** [http://arxiv.org/abs/2604.21911v1](http://arxiv.org/abs/2604.21911v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 3. GiVA: Gradient-Informed Bases for Vector-Based Adaptation
+
+**Summary:** As model sizes continue to grow, parameter-efficient fine-tuning has emerged as a powerful alternative to full fine-tuning.
+
+**Why it matters:** While LoRA is widely adopted among these methods, recent research has explored vector-based adaptation methods due to their extreme parameter efficiency.
+
+**Link:** [http://arxiv.org/abs/2604.21901v1](http://arxiv.org/abs/2604.21901v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. A Multimodal Text- and Graph-Based Approach for Open-Domain Event Extraction from Documents
+
+**Summary:** Event extraction is essential for event understanding and analysis.
+
+**Why it matters:** It supports tasks such as document summarization and decision-making in emergency scenarios.
+
+**Link:** [http://arxiv.org/abs/2604.21885v1](http://arxiv.org/abs/2604.21885v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
+
+
+### 5. Addressing Image Authenticity When Cameras Use Generative AI
+
+**Summary:** The ability of generative AI (GenAI) methods to photorealistically alter camera images has raised awareness about the authenticity of images shared online.
+
+**Why it matters:** Interestingly, images captured directly by our cameras are considered authentic and faithful.
+
+**Link:** [http://arxiv.org/abs/2604.21879v1](http://arxiv.org/abs/2604.21879v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-26. Items are ranked by automated relevance scoring; verify before acting.*
