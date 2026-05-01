@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-04-30
+# Daily Edge Brief — 2026-05-01
 
 ## TL;DR
 
-- arXiv:2604.26507v1 Announce Type: new Abstract: Background & Objectives: In the last decade, Machine learning research has grown rapidly, but large models are reaching their soft limits demonstrating diminishing returns and still lack solid reasoning [Reasoning]
-- arXiv:2604.26378v1 Announce Type: new Abstract: Post-training quantization (PTQ) has become an important technique for reducing the inference cost of Large Language Models (LLMs). [LLM]
-- arXiv:2604.26522v1 Announce Type: new Abstract: Large Language Model (LLM)-based agents exhibit systemic failures in compositional generalization, limiting their robustness in interactive environments. [LLM]
-- arXiv:2604.25943v1 Announce Type: cross Abstract: Efficient and stable solution of partial differential equations (PDEs) is central to scientific and engineering applications, yet existing numerical solvers rely heavily on matrix based discretization 
-- arXiv:2604.25972v1 Announce Type: cross Abstract: In multi-agent reinforcement learning (MARL), the integration of a communication mechanism, allowing agents to better learn to coordinate their actions and converge on their objectives by sharing info 
-- Security-critical software is routinely audited by tools that reason about vulnerabilities as repository-local code patterns. [Reasoning] [Security] [DeFi] [Regulation]
+- arXiv:2604.26999v1 Announce Type: new Abstract: Physics-informed neural networks (PINNs) approximate solutions of partial differential equations (PDEs) by embedding physical laws into the loss function. [DeFi]
+- arXiv:2604.27007v1 Announce Type: new Abstract: We provide a causal analysis of Binary Spiking Neural Networks (BSNNs) to explain their behavior. [DeFi]
+- arXiv:2604.27092v1 Announce Type: new Abstract: Scientific research has long been human-led, driving new knowledge and transformative technologies through the continual revision of questions, methods and claims as evidence accumulates. [LLM] [DeFi]
+- arXiv:2604.27253v1 Announce Type: new Abstract: Recent advances in multimodal large language models (LLMs) have revolutionized web agents that can automate complex tasks on websites. [LLM] [Multimodal]
+- LLM agents are expected to complete end-to-end units of work across software tools, business services, and local workspaces. [LLM]
+- arXiv:2604.27292v1 Announce Type: new Abstract: Every system that performs effects has two boundaries: what it can do (expressiveness) and what governance covers (governance). [DeFi]
 
 ## AI Research
 
-### 1. Auto-Relational Reasoning
+### 1. Compositional Meta-Learning for Mitigating Task Heterogeneity in Physics-Informed Neural Networks
 
-**Summary:** arXiv:2604.26507v1 Announce Type: new Abstract: Background & Objectives: In the last decade, Machine learning research has grown rapidly, but large models are reaching their soft limits demonstrating diminishing returns and still lack solid reasoning
+**Summary:** arXiv:2604.26999v1 Announce Type: new Abstract: Physics-informed neural networks (PINNs) approximate solutions of partial differential equations (PDEs) by embedding physical laws into the loss function.
 
-**Why it matters:** These limits could be surpassed through synergistic combination of Machine Learning scalability and rigid reasoning.
+**Why it matters:** In parameterized PDE families, variations in coefficients or boundary/initial conditions define distinct tasks.
 
-**Link:** [https://arxiv.org/abs/2604.26507](https://arxiv.org/abs/2604.26507) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 2. CoQuant: Joint Weight-Activation Subspace Projection for Mixed-Precision LLMs
-
-**Summary:** arXiv:2604.26378v1 Announce Type: new Abstract: Post-training quantization (PTQ) has become an important technique for reducing the inference cost of Large Language Models (LLMs).
-
-**Why it matters:** While recent mixed-precision methods improve ultra-low bit quantization by preserving critical subspaces in high precision, they typically construct these subspaces relying solely on activation statis
-
-**Link:** [https://arxiv.org/abs/2604.26378](https://arxiv.org/abs/2604.26378) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. AGEL-Comp: A Neuro-Symbolic Framework for Compositional Generalization in Interactive Agents
-
-**Summary:** arXiv:2604.26522v1 Announce Type: new Abstract: Large Language Model (LLM)-based agents exhibit systemic failures in compositional generalization, limiting their robustness in interactive environments.
-
-**Why it matters:** This work introduces AGEL-Comp, a neuro-symbolic AI agent architecture designed to address this challenge by grounding actions of the agent.
-
-**Link:** [https://arxiv.org/abs/2604.26522](https://arxiv.org/abs/2604.26522) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. A Randomized PDE Energy driven Iterative Framework for Efficient and Stable PDE Solutions
-
-**Summary:** arXiv:2604.25943v1 Announce Type: cross Abstract: Efficient and stable solution of partial differential equations (PDEs) is central to scientific and engineering applications, yet existing numerical solvers rely heavily on matrix based discretization
-
-**Why it matters:** In this work, we proposes a PDE energy driven framework that solves PDEs through physically constrained diffusion iterations, without relying on cl
-
-**Link:** [https://arxiv.org/abs/2604.25943](https://arxiv.org/abs/2604.25943) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. A Survey of Multi-Agent Deep Reinforcement Learning with Graph Neural Network-Based Communication
-
-**Summary:** arXiv:2604.25972v1 Announce Type: cross Abstract: In multi-agent reinforcement learning (MARL), the integration of a communication mechanism, allowing agents to better learn to coordinate their actions and converge on their objectives by sharing info
-
-**Why it matters:** Based on an interaction graph, a subclass of methods employs graph neural networks (GNNs) to learn the communication, enabling agents to improve their internal representations by enriching them with i
-
-**Link:** [https://arxiv.org/abs/2604.25972](https://arxiv.org/abs/2604.25972) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-## Crypto / Web3
-
-### 1. Beyond Code Reasoning: A Specification-Anchored Audit Framework for Expert-Augmented Security Verification
-
-**Summary:** Security-critical software is routinely audited by tools that reason about vulnerabilities as repository-local code patterns.
-
-**Why it matters:** Yet specification-governed systems -- protocol stacks, consensus implementations, cryptographic libraries -- are constrained by invariants and correctness conditions defined in natural-language specif
-
-**Link:** [http://arxiv.org/abs/2604.26495v1](http://arxiv.org/abs/2604.26495v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Security` `DeFi` `Regulation`
-
-
-### 2. Cheeger--Hodge Contrastive Learning for Structurally Robust Graph Representation Learning
-
-**Summary:** arXiv:2604.26301v1 Announce Type: new Abstract: Graph Contrastive Learning (GCL) has emerged as a prominent framework for unsupervised graph representation learning.
-
-**Why it matters:** However, relying on augmentation design alone to define the invariances learned by GCL can be brittle under structural perturbations.
-
-**Link:** [https://arxiv.org/abs/2604.26301](https://arxiv.org/abs/2604.26301) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2604.26999](https://arxiv.org/abs/2604.26999) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Can Cross-Layer Design Bridge Security and Efficiency? A Robust Authentication Framework for Healthcare Information Exchange Systems
+### 2. Binary Spiking Neural Networks as Causal Models
 
-**Summary:** As healthcare systems become increasingly interconnected, ensuring secure and continuous device authentication in health information exchange (HIE) networks is critical to safeguarding patient data and clinical operations.
+**Summary:** arXiv:2604.27007v1 Announce Type: new Abstract: We provide a causal analysis of Binary Spiking Neural Networks (BSNNs) to explain their behavior.
 
-**Why it matters:** In this context, this paper proposes a novel cross-layer authentication scheme for HIE networks that integrates cryptographic mechanisms with physical (PHY) layer-based authentication to ensure reliab
+**Why it matters:** We formally define a BSNN and represent its spiking activity as a binary causal model.
 
-**Link:** [http://arxiv.org/abs/2604.26339v1](http://arxiv.org/abs/2604.26339v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.27007](https://arxiv.org/abs/2604.27007) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. GenDetect: Generalizing Reactive Detection for Resilience Against Imitative DeFi Attack Cascade
-
-**Summary:** As blockchain ecosystems grow, financially motivated attackers increasingly exploit decentralized finance (DeFi) protocols, causing frequent and severe losses.
-
-**Why it matters:** Unlike conventional cyberattacks, DeFi exploits propagate rapidly due to the transparent and composable nature of smart contracts.
-
-**Link:** [http://arxiv.org/abs/2604.26094v1](http://arxiv.org/abs/2604.26094v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Catching the Fly: Practical Challenges in Making Blockchain FlyClient Real
+### 3. End-to-end autonomous scientific discovery on a real optical platform
 
-**Summary:** FlyClient is a lightweight blockchain verification protocol that enables proof-of-work validation using minimal data, making it ideal for resource-constrained environments like mobile wallets, Internet-of-Things devices or cross-chain bridges impleme
+**Summary:** arXiv:2604.27092v1 Announce Type: new Abstract: Scientific research has long been human-led, driving new knowledge and transformative technologies through the continual revision of questions, methods and claims as evidence accumulates.
 
-**Why it matters:** Despite its strong potential for enabling lightweight blockchain verification, FlyClient protocol is still in the experimental stages, with limited real-world deployments and performance evaluations u
+**Why it matters:** Although large language model (LLM)-based agents are beginning to move beyond assisting predefined research workflows, none has yet demonstrated end-to-end autonomous discovery in a real physical syst
 
-**Link:** [http://arxiv.org/abs/2604.26736v1](http://arxiv.org/abs/2604.26736v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2604.27092](https://arxiv.org/abs/2604.27092) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. AutoSurfer -- Teaching Web Agents through Comprehensive Surfing, Learning, and Modeling
+
+**Summary:** arXiv:2604.27253v1 Announce Type: new Abstract: Recent advances in multimodal large language models (LLMs) have revolutionized web agents that can automate complex tasks on websites.
+
+**Why it matters:** However, their accuracy remains limited by the scarcity of high-quality web trajectory training data.
+
+**Link:** [https://arxiv.org/abs/2604.27253](https://arxiv.org/abs/2604.27253) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 5. Claw-Eval-Live: A Live Agent Benchmark for Evolving Real-World Workflows
+
+**Summary:** LLM agents are expected to complete end-to-end units of work across software tools, business services, and local workspaces.
+
+**Why it matters:** Yet many agent benchmarks freeze a curated task set at release time and grade mainly the final response, making it difficult to evaluate agents against evolving workflow demand or verify whether a tas
+
+**Link:** [http://arxiv.org/abs/2604.28139v1](http://arxiv.org/abs/2604.28139v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+## Crypto / Web3
+
+### 1. The Two Boundaries: Why Behavioral AI Governance Fails Structurally
+
+**Summary:** arXiv:2604.27292v1 Announce Type: new Abstract: Every system that performs effects has two boundaries: what it can do (expressiveness) and what governance covers (governance).
+
+**Why it matters:** In nearly all deployed AI systems, these boundaries are defined independently, creating three regions: governed capabilities (the only useful region), ungoverned capabilities (risk), and governance po
+
+**Link:** [https://arxiv.org/abs/2604.27292](https://arxiv.org/abs/2604.27292) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. Visa is quietly building stablecoins into mainstream payment plumbing without you knowing
+
+**Summary:** Visa said its settlement pilot for stablecoins now supports nine blockchains and has reached a run rate of $7 billion a year.
+
+**Why it matters:** The company announced on April 29 that it added Arc, Base, Canton, Polygon and Tempo to a pilot that already used Avalanche, Ethereum, Solana and Stellar.
+
+**Link:** [https://cryptoslate.com/visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-you-knowing/](https://cryptoslate.com/visa-is-quietly-building-stablecoins-into-mainstream-payment-plumbing-without-you-knowing/) | Source: CryptoSlate
 
 **Confidence:** MED
+
+
+### 3. Meta’s USDC pilot shows how stablecoins could capture billions in creator payouts
+
+**Summary:** Libra launched in 2019, rebranded to Diem, and sold its blockchain assets to Silvergate Bank in 2022, three years of work that ended when regulators pushed back, and bank partners withdrew.
+
+**Why it matters:** On Apr.
+
+**Link:** [https://cryptoslate.com/metas-usdc-pilot-shows-how-stablecoins-could-capture-billions-in-creator-payouts/](https://cryptoslate.com/metas-usdc-pilot-shows-how-stablecoins-could-capture-billions-in-creator-payouts/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Crypto market structure bill nears May push as ethics disputes and Trump ties cloud path forward
+
+**Summary:** Crypto legislation is gaining momentum, with lawmakers eyeing a potential mid-May markup—even as key disputes remain unresolved.
+
+**Why it matters:** New development in crypto market structure bill nears may push as ethics disputes and trump ties cloud path forward.
+
+**Link:** [https://www.theblock.co/post/399680/crypto-market-structure-bill-nears-may-push-as-ethics-disputes-and-trump-ties-cloud-path-forward?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399680/crypto-market-structure-bill-nears-may-push-as-ethics-disputes-and-trump-ties-cloud-path-forward?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Microstructure`
+
+
+### 5. Here’s why Bitcoin is stuck below $80,000 and what Powell’s FOMC meeting did for BTC price
+
+**Summary:** Bitcoin entered yesterday's Fed decision already capped below a dense on-chain supply zone, and Fed Chair Jerome Powell's press conference gave buyers little reason to push through it.
+
+**Why it matters:** The Federal Reserve kept the target range at 3.5%-3.75% and explicitly linked elevated inflation to higher global energy prices, citing the tensions in the Middle East as [&#8230;] The post <a href="h
+
+**Link:** [https://cryptoslate.com/heres-why-bitcoin-is-stuck-below-80000-and-what-powells-fomc-meeting-did-for-btc-price/](https://cryptoslate.com/heres-why-bitcoin-is-stuck-below-80000-and-what-powells-fomc-meeting-did-for-btc-price/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. Calibrated Surprise: An Information-Theoretic Account of Creative Quality
+### 1. AdaBFL: Multi-Layer Defensive Adaptive Aggregation for Bzantine-Robust Federated Learning
 
-**Summary:** arXiv:2604.26269v1 Announce Type: new Abstract: The essence of good creative writing is calibrated surprise: when constraints from all relevant dimensions act together, the feasible solution space collapses into a narrow region, and the surviving cho
+**Summary:** Federated learning (FL) is a popular distributed learning paradigm in machine learning, which enables multiple clients to collaboratively train models under the guidance of a server without exposing private client data.
 
-**Why it matters:** "Calibrated" has a precise meaning: the author's intent, the reader's reasonable expectation, and the logic of reality converge.
+**Why it matters:** However, FL's decentralized nature makes it vulnerable to poisoning attacks, where malicious clients can submit corrupted models to manipulate the system.
 
-**Link:** [https://arxiv.org/abs/2604.26269](https://arxiv.org/abs/2604.26269) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.27434v1](http://arxiv.org/abs/2604.27434v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. OMEGA: Optimizing Machine Learning by Evaluating Generated Algorithms
-
-**Summary:** arXiv:2604.26211v1 Announce Type: new Abstract: In order to automate AI research we introduce a full, end-to-end framework, OMEGA: Optimizing Machine learning by Evaluating Generated Algorithms, that starts at idea generation and ends with executable
-
-**Why it matters:** Our system combines structured meta-prompt engineering with executable code generation to create new ML classifiers.
-
-**Link:** [https://arxiv.org/abs/2604.26211](https://arxiv.org/abs/2604.26211) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
-### 3. Preventing Distinguishability between Multiplication and Squaring Operations
+### 2. Mapping the Methodological Space of Classroom Interaction Research: Scale, Duration, and Modality in an Age of AI
 
-**Summary:** Scalar multiplication kP is a critical operation in Elliptic Curve Cryptosystems (ECC), often targeted by Side-Channel Analysis (SCA).
+**Summary:** Research on classroom interaction has long been divided between large-scale observation and in-depth ethnographic work.
 
-**Why it matters:** Despite strategies based on atomic patterns to enhance security, the binary kP algorithms remain susceptible to simple SCA due to energy consumption variations in field multipliers during passing two 
+**Why it matters:** We propose a framework mapping this methodological space along three dimensions--scale, duration, and modality--where a study's position shapes what it reveals and obscures.
 
-**Link:** [http://arxiv.org/abs/2604.26536v1](http://arxiv.org/abs/2604.26536v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 4. Recent Advances in mm-Wave and Sub-THz/THz Oscillators for FutureG Technologies
-
-**Summary:** This paper provides a concise yet comprehensive review of recent advancements in millimeter-wave (mm-wave) oscillators below 100 GHz and sub-terahertz (sub-THz/THz) oscillators above 100 GHz for next-generation computing and communication systems, in
-
-**Why it matters:** Various design approaches, including CMOS, SiGe, and III-V semiconductor technologies, are explored in terms of performance metrics such as phase noise, output power, efficiency, frequency tunability,
-
-**Link:** [http://arxiv.org/abs/2604.26903v1](http://arxiv.org/abs/2604.26903v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.28098v1](http://arxiv.org/abs/2604.28098v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Quantum Gatekeeper: Multi-Factor Context-Bound Image Steganography with VQC Based Key Derivation on Quantum Hardware
+### 3. Towards Neuro-symbolic Causal Rule Synthesis, Verification, and Evaluation Grounded in Legal and Safety Principles
 
-**Summary:** This paper presents Quantum Gatekeeper, a context-bound image steganography framework where successful payload recovery depends on both cryptographic decryption and the reconstruction of a precise extraction path.
+**Summary:** Rule-based systems remain central in safety-critical domains but often struggle with scalability, brittleness, and goal misspecification.
 
-**Why it matters:** The system integrates lossless least significant bit (LSB) embedding with a deterministic variational quantum circuit (VQC)-derived gate key, multi-factor contextual binding, and authenticated encrypt
+**Why it matters:** These limitations can lead to reward hacking and failures in formal verification, as AI systems tend to optimize for narrow objectives.
 
-**Link:** [http://arxiv.org/abs/2604.26413v1](http://arxiv.org/abs/2604.26413v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.28087v1](http://arxiv.org/abs/2604.28087v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Learning Rate Engineering: From Coarse Single Parameter to Layered Evolution
+
+**Summary:** arXiv:2604.27295v1 Announce Type: new Abstract: Learning rate scheduling has evolved from the single global fixed rate of early SGD to sophisticated layer-wise adaptive strategies.
+
+**Why it matters:** We systematize this evolution into five generations: (Gen1) global fixed learning rates, (Gen2) global scheduling, (Gen3) parameter-level adaptation, (Gen4) layer-level differentiation, and (Gen5) joi
+
+**Link:** [https://arxiv.org/abs/2604.27295](https://arxiv.org/abs/2604.27295) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. End-to-End Evaluation and Governance of an EHR-Embedded AI Agent for Clinicians
+
+**Summary:** arXiv:2604.27309v1 Announce Type: new Abstract: Clinical AI systems require not just point-in-time evaluation but continuous governance: the ongoing practice of monitoring, evaluating, iterating, and re-evaluating performance throughout deployment.
+
+**Why it matters:** We present an end-to-end framework of governance that integrates rubric validation, live deployment feedback, technical performance monitoring, and cost tracking, with controlled experimentation gatin
+
+**Link:** [https://arxiv.org/abs/2604.27309](https://arxiv.org/abs/2604.27309) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. MATH-PT: A Math Reasoning Benchmark for European and Brazilian Portuguese
+### 1. Stable Behavior, Limited Variation: Persona Validity in LLM Agents for Urban Sentiment Perception
 
-**Summary:** arXiv:2604.25926v1 Announce Type: new Abstract: The use of large language models (LLMs) for complex mathematical reasoning is an emergent area of research, with fast progress in methods, models, and benchmark datasets.
+**Summary:** Large Language Models (LLMs) are increasingly used as proxies for human perception in urban analysis, yet it remains unclear whether persona prompting produces meaningful and reproducible behavioral diversity.
 
-**Why it matters:** However, most mathematical reasoning evaluations exhibit a significant linguistic bias, with the vast majority of benchmark datasets being exclusively in English or (at best) translated from English.
+**Why it matters:** We investigate whether distinct personas influence urban sentiment judgments generated by multimodal LLMs.
 
-**Link:** [https://arxiv.org/abs/2604.25926](https://arxiv.org/abs/2604.25926) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2604.28048v1](http://arxiv.org/abs/2604.28048v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. CogRAG+: Cognitive-Level Guided Diagnosis and Remediation of Memory and Reasoning Deficiencies in Professional Exam QA
-
-**Summary:** arXiv:2604.25928v1 Announce Type: new Abstract: Professional domain knowledge underpins human civilization, serving as both the basis for industry entry and the core of complex decision-making and problem-solving.
-
-**Why it matters:** However, existing large language models often suffer from opaque inference processes in which retrieval and reasoning are tightly entangled, causing knowledge gaps and reasoning inconsistencies in pro
-
-**Link:** [https://arxiv.org/abs/2604.25928](https://arxiv.org/abs/2604.25928) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. MemOVCD: Training-Free Open-Vocabulary Change Detection via Cross-Temporal Memory Reasoning and Global-Local Adaptive Rectification
+### 2. Can AI Be a Good Peer Reviewer? A Survey of Peer Review Process, Evaluation, and the Future
 
-**Summary:** Open-vocabulary change detection aims to identify semantic changes in bi-temporal remote sensing images without predefined categories.
+**Summary:** Peer review is a multi-stage process involving reviews, rebuttals, meta-reviews, final decisions, and subsequent manuscript revisions.
 
-**Why it matters:** Recent methods combine foundation models such as SAM, DINO and CLIP, but typically process each timestamp independently or interact only at the final comparison stage.
+**Why it matters:** Recent advances in large language models (LLMs) have motivated methods that assist or automate different stages of this pipeline.
 
-**Link:** [http://arxiv.org/abs/2604.26774v1](http://arxiv.org/abs/2604.26774v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
-
-
-### 4. Learning Over-Relaxation Policies for ADMM with Convergence Guarantees
-
-**Summary:** The Alternating Direction Method of Multipliers (ADMM) is a widely used method for structured convex optimization, and its practical performance depends strongly on the choice of penalty and relaxation parameters.
-
-**Why it matters:** Motivated by settings such as Model Predictive Control (MPC), where one repeatedly solves related optimization problems with fixed structure and changing parameter values, we propose learning online u
-
-**Link:** [http://arxiv.org/abs/2604.26932v1](http://arxiv.org/abs/2604.26932v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. ClassEval-Pro: A Cross-Domain Benchmark for Class-Level Code Generation
-
-**Summary:** LLMs have achieved strong results on both function-level code synthesis and repository-level code modification, yet a capability that falls between these two extremes -- compositional code creation, i.e., building a complete, internally structured cl
-
-**Why it matters:** Current evaluations are either confined to isolated functions or rely on manually curated class-level tasks that are expensive to scale and increasingly susceptible to data contamination.
-
-**Link:** [http://arxiv.org/abs/2604.26923v1](http://arxiv.org/abs/2604.26923v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.27924v1](http://arxiv.org/abs/2604.27924v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 3. METASYMBO: Multi-Agent Language-Guided Metamaterial Discovery via Symbolic Latent Evolution
+
+**Summary:** arXiv:2604.27300v1 Announce Type: new Abstract: Metamaterial discovery seeks microstructured materials whose geometry induces targeted mechanical behavior.
+
+**Why it matters:** Existing inverse-design methods can efficiently generate candidates, but they typically require explicit numerical property targets and are less suitable for early-stage exploration, where researchers
+
+**Link:** [https://arxiv.org/abs/2604.27300](https://arxiv.org/abs/2604.27300) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Microstructure`
+
+
+### 4. Fidelity, Diversity, and Privacy: A Multi-Dimensional LLM Evaluation for Clinical Data Augmentation
+
+**Summary:** arXiv:2604.27014v1 Announce Type: new Abstract: The scarcity of high-quality annotated medical data, particularly in mental health, poses a significant bottleneck for training robust machine learning models.
+
+**Why it matters:** Privacy regulations restrict data sharing, making synthetic data generation a promising alternative.
+
+**Link:** [https://arxiv.org/abs/2604.27014](https://arxiv.org/abs/2604.27014) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Exploring the Limits of Pruning: Task-Specific Neurons, Model Collapse, and Recovery in Task-Specific Large Language Models
+
+**Summary:** arXiv:2604.27115v1 Announce Type: new Abstract: Neuron pruning is widely used to reduce the computational cost and parameter footprint of large language models, yet it remains unclear whether neurons in task-specific models contribute uniformly to ta
+
+**Why it matters:** In this work, we provide empirical evidence for the existence and importance of task-specific neurons through a systematic pruning study on language models specialized for mathematical reasoning and c
+
+**Link:** [https://arxiv.org/abs/2604.27115](https://arxiv.org/abs/2604.27115) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-04-30. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-01. Items are ranked by automated relevance scoring; verify before acting.*
