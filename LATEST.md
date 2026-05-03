@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-02
+# Daily Edge Brief — 2026-05-03
 
 ## TL;DR
 
-- Electroencephalogram (EEG) signals are vital for automated seizure detection, but their inherent noise makes robust representation learning challenging. [LLM] [Reasoning]
-- Efficient exploration is a central problem in reinforcement learning and is often formalized as maximizing the entropy of the state-action occupancy measure. [LLM]
-- Multivector retrieval models achieve state-of-the-art effectiveness through fine-grained token-level representations, but their deployment incurs substantial computational and memory costs. [DeFi]
-- Solving practical multi-depot vehicle routing problems (MDVRP) is a challenging optimization task central to modern logistics, increasingly driven by e-commerce. 
-- Latent reasoning offers a more efficient alternative to explicit reasoning by compressing intermediate reasoning into continuous representations and substantially shortening reasoning chains. [Reasoning]
-- EF said the funds will go towards operations, activities, protocol R&amp;D, ecosystem development, community grant funding and more. 
+- Numerous metascience studies and other initiatives have begun to monitor the prevalence of open science practices when it is more important to understand the 'downstream' effects or impacts of open science. [LLM]
+- With the widespread adoption of large language models (LLMs), understanding their personality representation mechanisms has become critical. [LLM]
+- Renewed public attention on the identity of Bitcoin's pseudonymous creator has sharpened focus on the Satoshi overhang, commonly framed as a tail risk for bitcoin. 
+- Large Language Model (LLM) watermarking is crucial for establishing the provenance of machine-generated text, but most existing methods rely on a centralized trust model. [LLM]
+- Most familiar equilibrium concepts, such as Nash and correlated equilibrium, guarantee only that no single player can improve their utility by deviating unilaterally. 
+- Bitcoin headed into the Federal Reserve's rate decision this week after failing to cleanly reclaim $80,000, with the institutional bid that fueled its April recovery now visibly softening. [DeFi] [Rates]
 
 ## AI Research
 
-### 1. LLM as Clinical Graph Structure Refiner: Enhancing Representation Learning in EEG Seizure Diagnosis
+### 1. Measuring research data reuse in scholarly publications using generative artificial intelligence: Open Science Indicator development and preliminary results
 
-**Summary:** Electroencephalogram (EEG) signals are vital for automated seizure detection, but their inherent noise makes robust representation learning challenging.
+**Summary:** Numerous metascience studies and other initiatives have begun to monitor the prevalence of open science practices when it is more important to understand the 'downstream' effects or impacts of open science.
 
-**Why it matters:** Existing graph construction methods, whether correlation-based or learning-based, often generate redundant or irrelevant edges due to the noisy nature of EEG data.
+**Why it matters:** PLOS and DataSeer have developed a new LLM-based indicator to measure an important effect of open science: the reuse of research data.
 
-**Link:** [http://arxiv.org/abs/2604.28178v1](http://arxiv.org/abs/2604.28178v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Global Optimality for Constrained Exploration via Penalty Regularization
-
-**Summary:** Efficient exploration is a central problem in reinforcement learning and is often formalized as maximizing the entropy of the state-action occupancy measure.
-
-**Why it matters:** While unconstrained maximum-entropy exploration is relatively well understood, real-world exploration is often constrained by safety, resource, or imitation requirements.
-
-**Link:** [http://arxiv.org/abs/2604.28144v1](http://arxiv.org/abs/2604.28144v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.28061v1](http://arxiv.org/abs/2604.28061v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Efficient Multivector Retrieval with Token-Aware Clustering and Hierarchical Indexing
+### 2. DPN-LE: Dual Personality Neuron Localization and Editing for Large Language Models
 
-**Summary:** Multivector retrieval models achieve state-of-the-art effectiveness through fine-grained token-level representations, but their deployment incurs substantial computational and memory costs.
+**Summary:** With the widespread adoption of large language models (LLMs), understanding their personality representation mechanisms has become critical.
 
-**Why it matters:** Current solutions, based on the well-known k-means clustering algorithm, group similar vectors together to enable both effective compression and efficient retrieval.
+**Why it matters:** As a novel paradigm in Personality Editing, most existing methods employ neuron-editing to locate and modify LLM neurons, requiring changes to numerous neurons and leading to significant performance d
 
-**Link:** [http://arxiv.org/abs/2604.28142v1](http://arxiv.org/abs/2604.28142v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.27929v1](http://arxiv.org/abs/2604.27929v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. FiLMMeD: Feature-wise Linear Modulation for Cross-Problem Multi-Depot Vehicle Routing
+### 3. The Satoshi Overhang: Why the Bear Case is Bounded
 
-**Summary:** Solving practical multi-depot vehicle routing problems (MDVRP) is a challenging optimization task central to modern logistics, increasingly driven by e-commerce.
+**Summary:** Renewed public attention on the identity of Bitcoin's pseudonymous creator has sharpened focus on the Satoshi overhang, commonly framed as a tail risk for bitcoin.
 
-**Why it matters:** To address the MDVRP's computational complexity, neural-based combinatorial optimization methods offer a promising scalable alternative to traditional approaches.
+**Why it matters:** This paper argues that the mechanical downside of a disposition is bounded well below the existential-loss framing, and that the terminal states most consistent with sixteen years of holder behavior a
 
-**Link:** [http://arxiv.org/abs/2604.28102v1](http://arxiv.org/abs/2604.28102v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.27694v1](http://arxiv.org/abs/2604.27694v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Latent-GRPO: Group Relative Policy Optimization for Latent Reasoning
+### 4. VOW: Verifiable and Oblivious Watermark Detection for Large Language Models
 
-**Summary:** Latent reasoning offers a more efficient alternative to explicit reasoning by compressing intermediate reasoning into continuous representations and substantially shortening reasoning chains.
+**Summary:** Large Language Model (LLM) watermarking is crucial for establishing the provenance of machine-generated text, but most existing methods rely on a centralized trust model.
 
-**Why it matters:** However, existing latent reasoning methods mainly focus on supervised learning, and reinforcement learning in latent space remains highly unstable.
+**Why it matters:** This model forces users to reveal potentially sensitive text to a provider for detection and offers no way to verify the integrity of the result.
 
-**Link:** [http://arxiv.org/abs/2604.27998v1](http://arxiv.org/abs/2604.27998v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.27666v1](http://arxiv.org/abs/2604.27666v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Computing Equilibrium beyond Unilateral Deviation
+
+**Summary:** Most familiar equilibrium concepts, such as Nash and correlated equilibrium, guarantee only that no single player can improve their utility by deviating unilaterally.
+
+**Why it matters:** They offer no guarantees against profitable coordinated deviations by coalitions.
+
+**Link:** [http://arxiv.org/abs/2604.28186v1](http://arxiv.org/abs/2604.28186v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Ethereum Foundation’s recent ETH sales to Tom Lee’s Bitmine hit $47 million after latest deal
+### 1. Bitcoin’s next breakout will depend on whether investors treat $80K as relief, resistance, or the start of a new recovery
 
-**Summary:** EF said the funds will go towards operations, activities, protocol R&amp;D, ecosystem development, community grant funding and more.
+**Summary:** Bitcoin headed into the Federal Reserve's rate decision this week after failing to cleanly reclaim $80,000, with the institutional bid that fueled its April recovery now visibly softening.
 
-**Why it matters:** New development in ethereum foundation’s recent eth sales to tom lee’s bitmine hit $47 million after latest deal.
+**Why it matters:** Spot ETF flows have been volatile, the price is sitting below the on-chain levels that define whether recent buyers are profitable, and Jerome Powell's press conference was [&#8230;] The post <a href=
 
-**Link:** [https://www.theblock.co/post/399751/ethereum-foundation-eth-sales-tom-lees-bitmine-47-million-after-latest-deal?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399751/ethereum-foundation-eth-sales-tom-lees-bitmine-47-million-after-latest-deal?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoins-next-breakout-will-depend-on-whether-investors-treat-80k-as-relief-resistance-or-the-start-of-a-new-recovery/](https://cryptoslate.com/bitcoins-next-breakout-will-depend-on-whether-investors-treat-80k-as-relief-resistance-or-the-start-of-a-new-recovery/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 2. The GENIUS Act opened the door for stablecoins, but regulators want to narrow it
+
+**Summary:** Stablecoin issuers spent years asking Washington for clear rules, and now those rules are becoming the industry’s biggest barrier to entry.
+
+**Why it matters:** The GENIUS Act gave dollar-backed tokens something crypto had wanted since stablecoins became a serious part of the market: a legal home in the US.
+
+**Link:** [https://cryptoslate.com/the-genius-act-opened-the-door-for-stablecoins-but-regulators-want-to-narrow-it/](https://cryptoslate.com/the-genius-act-opened-the-door-for-stablecoins-but-regulators-want-to-narrow-it/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Adam ‘Not Satoshi’ Back Is at Peace With Wall Street Crypto Era
+
+**Summary:** Adam Back has spent weeks being asked yet again, in various forums and by various people, whether he is the inventor of Bitcoin.
+
+**Why it matters:** New development in adam ‘not satoshi’ back is at peace with wall street crypto era.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-05-02/adam-not-satoshi-back-is-at-peace-with-wall-street-crypto-era](https://www.bloomberg.com/news/articles/2026-05-02/adam-not-satoshi-back-is-at-peace-with-wall-street-crypto-era) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
-### 2. Arbitrum DAO starts vote to release 30,766 frozen ETH to DeFi United, following Kelp DAO attack
+### 4. Top 10 On-Chain Derivatives Tokens (2026) The crypto - Binance
 
-**Summary:** The Arbitrum Security Council froze 30,766 ETH that the Kelp DAO attacker had moved to an Arbitrum One address.
+**Summary:** The crypto derivatives market is already larger than spot trading.
 
-**Why it matters:** New development in arbitrum dao starts vote to release 30,766 frozen eth to defi united, following kelp dao attack.
+**Why it matters:** But here’s the real shift happening: 👉 Trading is moving on-chain Instead of relying on centralized exchanges, traders are increasingly …
 
-**Link:** [https://www.theblock.co/post/399681/arbitrum-dao-starts-vote-to-release-30766-frozen-eth-to-defi-united-following-kelp-dao-attack?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399681/arbitrum-dao-starts-vote-to-release-30766-frozen-eth-to-defi-united-following-kelp-dao-attack?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.binance.com/en/square/post/305350191568753](https://www.binance.com/en/square/post/305350191568753) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 3. Crypto hacks hit record high in April as exploits kept piling up
-
-**Summary:** With the end of April in sight, another exploit involving dormant Ethereum mainnet addresses appears to have occurred.
-
-**Why it matters:** New development in crypto hacks hit record high in april as exploits kept piling up.
-
-**Link:** [https://www.theblock.co/post/399666/crypto-hacks-hit-record-high-in-april-as-exploits-kept-piling-up?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399666/crypto-hacks-hit-record-high-in-april-as-exploits-kept-piling-up?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
 
 
-### 4. Someone just drained long-forgotten dormant Ethereum wallets, and the cause may trace back years
+### 5. On-Chain Derivatives Are Outpacing CEXs in 2026: Here's How
 
-**Summary:** Hundreds of Ethereum wallets that had sat untouched for years were drained into the same tagged address, turning old key exposure into this week’s sharpest crypto security warning.
+**Summary:** Mar 12, 2026 · Discover how on-chain derivatives are overtaking centralized exchanges in 2026 with faster trades, self custody, lower fees, and growing liquidity.
 
-**Why it matters:** On Apr.
+**Why it matters:** New development in on-chain derivatives are outpacing cexs in 2026.
 
-**Link:** [https://cryptoslate.com/someone-drained-long-forgotten-ethereum-wallets-and-the-cause-may-trace-back-years/](https://cryptoslate.com/someone-drained-long-forgotten-ethereum-wallets-and-the-cause-may-trace-back-years/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Crypto onramping solution Fun raises $72 million Series A co-led by Multicoin Capital and SignalFire
-
-**Summary:** Fun powers deposits, withdrawals, and settlement flows for some of crypto’s leading apps, including Polymarket, Lighter, and Aave.
-
-**Why it matters:** New development in crypto onramping solution fun raises $72 million series a co-led by multicoin capital and signalfire.
-
-**Link:** [https://www.theblock.co/post/399726/crypto-onramping-solution-fun-raises-72-million-series-a-co-led-by-multicoin-capital-and-signalfire?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399726/crypto-onramping-solution-fun-raises-72-million-series-a-co-led-by-multicoin-capital-and-signalfire?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.cryptonewsz.com/blog/on-chain-derivatives-outpacing-cex-2026/](https://www.cryptonewsz.com/blog/on-chain-derivatives-outpacing-cex-2026/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Splitting Argumentation Frameworks with Collective Attacks and Supports
+### 1. One Single Hub Text Breaks CLIP: Identifying Vulnerabilities in Cross-Modal Encoders via Hubness
 
-**Summary:** This work proposes novel splitting techniques for argumentation formalisms that incorporate supports between defeasible elements.
+**Summary:** The hubness problem, in which hub embeddings are close to many unrelated examples, occurs often in high-dimensional embedding spaces and may pose a practical threat for purposes such as information retrieval and automatic evaluation metrics.
 
-**Why it matters:** We base our studies on bipolar set-based argumentation frameworks (BSAFs) which generalize argumentation frameworks with collective attacks (SETAFs), as well as bipolar argumentation frameworks (BAFs)
+**Why it matters:** In particular, since cross-modal similarity between text and images cannot be calculated by direct comparisons, such as string matching, cross-modal encoders that project different modalities into a s
 
-**Link:** [http://arxiv.org/abs/2604.28112v1](http://arxiv.org/abs/2604.28112v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Intel Earnings, Intel’s Differentiation?, Whither Terafab
-
-**Summary:** Intel's earnings were very impressive, but the chief driver was a structural shift in demand for CPUs for AI.
-
-**Why it matters:** Plus, what is going on with Terafab?
-
-**Link:** [https://stratechery.com/2026/intel-earnings-intels-differentiation-whither-terafab/](https://stratechery.com/2026/intel-earnings-intels-differentiation-whither-terafab/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2604.27674v1](http://arxiv.org/abs/2604.27674v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. How an Oil Refinery Works
+### 2. SBN Explorer: An Empirical Study of Cryptographic Boolean Networks
 
-**Summary:** Though wind and solar continue to carve out larger and larger shares of world energy supply, the modern world still runs on petroleum, and will continue to do so for the foreseeable future.
+**Summary:** Boolean circuits form the foundational computational substrate of symmetric cryptography, yet the exploration of their architectural design space has remained largely confined to a handful of canonical paradigms - SPN, Feistel networks, and their imm
 
-**Why it matters:** New development in how an oil refinery works.
+**Why it matters:** This paper takes a deliberately broader perspective by formalizing the design space of cryptographic Boolean systems through six independent binary structural constraints: Stratification, Acyclicity, 
 
-**Link:** [https://www.construction-physics.com/p/how-an-oil-refinery-works](https://www.construction-physics.com/p/how-an-oil-refinery-works) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 4. Ease of dependency distance minimization in star-like structures
-
-**Summary:** The syntactic structure of a sentence can be represented as a tree where edges indicate syntactic dependencies between words.
-
-**Why it matters:** When that structure is a star, it has been demonstrated that the head should be placed in the middle of the linear arrangement according to the principle of syntactic dependency distance minimization.
-
-**Link:** [http://arxiv.org/abs/2604.28034v1](http://arxiv.org/abs/2604.28034v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2604.27560v1](http://arxiv.org/abs/2604.27560v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Variational and Majorization Principles in Lattice Reduction
+### 3. We need RSS for sharing abundant vibe-coded apps
 
-**Summary:** Lattice reduction smooths the Gram-Schmidt profile, and we use majorization to describe the local swap mechanism behind that smoothing.
+**Summary:** We need RSS for sharing abundant vibe-coded apps Matt Webb: I would love an RSS web feed for all those various tools and apps pages, each item with an “Install” button.
 
-**Why it matters:** In this language, each non-degenerate Lovász swap acts as a T-transform on the log-norm profile.
+**Why it matters:** (But install to where?) The lesson here is that when vibe-coding accelerates app development, apps become more personal, more situated, and more frequent.
 
-**Link:** [http://arxiv.org/abs/2604.27801v1](http://arxiv.org/abs/2604.27801v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Apr/30/rss-vibe-coded-apps/#atom-everything](https://simonwillison.net/2026/Apr/30/rss-vibe-coded-apps/#atom-everything) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-## Deep Cuts
+### 4. 2026.18: Long-term, Peripheral & Myopic Visions
 
-### 1. MM-StanceDet: Retrieval-Augmented Multi-modal Multi-agent Stance Detection
+**Summary:** The best Stratechery content from the week of April 27, 2026, including Amazon and AI, the future of AR devices, and Beijing's myopia.
 
-**Summary:** Multimodal Stance Detection (MSD) is crucial for understanding public discourse, yet effectively fusing text and image, especially with conflicting signals, remains challenging.
+**Why it matters:** New development in 2026.18.
 
-**Why it matters:** Existing methods often face difficulties with contextual grounding, cross-modal interpretation ambiguity, and single-pass reasoning fragility.
+**Link:** [https://stratechery.com/2026/long-term-peripheral-myopic-visions/](https://stratechery.com/2026/long-term-peripheral-myopic-visions/) | Source: Stratechery by Ben Thompson
 
-**Link:** [http://arxiv.org/abs/2604.27934v1](http://arxiv.org/abs/2604.27934v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED
 
 
-### 2. Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists
+### 5. iNaturalist Sightings
 
-**Summary:** Existing research infrastructure is fundamentally document-centric, providing citation links between papers but lacking explicit representations of methodological evolution.
+**Summary:** Tool: iNaturalist Sightings I wanted to see my iNaturalist observations - across two separate accounts - grouped by when they occurred.
 
-**Why it matters:** In particular, it does not capture the structured relationships that explain how and why research methods emerge, adapt, and build upon one another.
+**Why it matters:** I'm camping this weekend so I built this entirely on my phone using Claude Code for web.
 
-**Link:** [http://arxiv.org/abs/2604.28158v1](http://arxiv.org/abs/2604.28158v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. PRISM: Pre-alignment via Black-box On-policy Distillation for Multimodal Reinforcement Learning
-
-**Summary:** The standard post-training recipe for large multimodal models (LMMs) applies supervised fine-tuning (SFT) on curated demonstrations followed by reinforcement learning with verifiable rewards (RLVR).
-
-**Why it matters:** However, SFT introduces distributional drift that neither preserves the model's original capabilities nor faithfully matches the supervision distribution.
-
-**Link:** [http://arxiv.org/abs/2604.28123v1](http://arxiv.org/abs/2604.28123v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 4. Characterizing the Consistency of the Emergent Misalignment Persona
-
-**Summary:** Fine-tuning large language models (LLMs) on narrowly misaligned data generalizes to broadly misaligned behavior, a phenomenon termed emergent misalignment (EM).
-
-**Why it matters:** While prior work has found a correlation between harmful behavior and self-assessment in emergently misaligned models, it remains unclear how consistent this correspondence is across tasks and whether
-
-**Link:** [http://arxiv.org/abs/2604.28082v1](http://arxiv.org/abs/2604.28082v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/May/1/inat-sightings/#atom-everything](https://simonwillison.net/2026/May/1/inat-sightings/#atom-everything) | Source: Simon Willison's Weblog
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Exploration Hacking: Can LLMs Learn to Resist RL Training?
+## Deep Cuts
 
-**Summary:** Reinforcement learning (RL) has become essential to the post-training of large language models (LLMs) for reasoning, agentic capabilities and alignment.
+### 1. Synthetic Computers at Scale for Long-Horizon Productivity Simulation
 
-**Why it matters:** Successful RL relies on sufficient exploration of diverse actions by the model during training, which creates a potential failure mode: a model could strategically alter its exploration during trainin
+**Summary:** Realistic long-horizon productivity work is strongly conditioned on user-specific computer environments, where much of the work context is stored and organized through directory structures and content-rich artifacts.
 
-**Link:** [http://arxiv.org/abs/2604.28182v1](http://arxiv.org/abs/2604.28182v1) | Source: arXiv
+**Why it matters:** To scale synthetic data creation for such productivity scenarios, we introduce Synthetic Computers at Scale, a scalable methodology for creating such environments with realistic folder hierarchies and
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
+**Link:** [http://arxiv.org/abs/2604.28181v1](http://arxiv.org/abs/2604.28181v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. PhyCo: Learning Controllable Physical Priors for Generative Motion
+
+**Summary:** Modern video diffusion models excel at appearance synthesis but still struggle with physical consistency: objects drift, collisions lack realistic rebound, and material responses seldom match their underlying properties.
+
+**Why it matters:** We present PhyCo, a framework that introduces continuous, interpretable, and physically grounded control into video generation.
+
+**Link:** [http://arxiv.org/abs/2604.28169v1](http://arxiv.org/abs/2604.28169v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. FlexiTac: A Low-Cost, Open-Source, Scalable Tactile Sensing Solution for Robotic Systems
+
+**Summary:** We present FlexiTac, a low-cost, open-source, and scalable piezoresistive tactile sensing solution designed for robotic end-effectors.
+
+**Why it matters:** FlexiTac is a practical "plug-in" module consisting of (i) thin, flexible tactile sensor pads that provide dense tactile signals and (ii) a compact multi-channel readout board that streams synchronize
+
+**Link:** [http://arxiv.org/abs/2604.28156v1](http://arxiv.org/abs/2604.28156v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Open Source` `Robotics`
+
+
+### 4. DEFault++: Automated Fault Detection, Categorization, and Diagnosis for Transformer Architectures
+
+**Summary:** Transformer models are widely deployed in critical AI applications, yet faults in their attention mechanisms, projections, and other internal components often degrade behavior silently without raising runtime errors.
+
+**Why it matters:** Existing fault diagnosis techniques often target generic deep neural networks and cannot identify which transformer component is responsible for an observed symptom.
+
+**Link:** [http://arxiv.org/abs/2604.28118v1](http://arxiv.org/abs/2604.28118v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. TopBench: A Benchmark for Implicit Prediction and Reasoning over Tabular Question Answering
+
+**Summary:** Large Language Models (LLMs) have advanced Table Question Answering, where most queries can be answered by extracting information or simple aggregation.
+
+**Why it matters:** However, a common class of real-world queries is implicitly predictive, requiring the inference of unobserved answers from historical patterns rather than mere retrieval.
+
+**Link:** [http://arxiv.org/abs/2604.28076v1](http://arxiv.org/abs/2604.28076v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-02. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-03. Items are ranked by automated relevance scoring; verify before acting.*
