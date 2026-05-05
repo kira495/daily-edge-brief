@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-04
+# Daily Edge Brief — 2026-05-05
 
 ## TL;DR
 
-- Recent multi-bit watermarking methods for large language models (LLMs) prioritize capacity over reliability, often conflating decoding with detection. [LLM]
-- arXiv:2605.00140v1 Announce Type: new Abstract: We present Activation Residual Hessian Quantization (ARHQ), a post-training weight splitting method designed to mitigate error propagation in low-bit activation-weight quantization. [LLM]
-- arXiv:2605.00257v1 Announce Type: new Abstract: The inception of Large Language Models (LLMs) has catalyzed AI adoption in the finance sector, yet their reliability in complex, jurisdiction-specific tasks like Indian Chartered Accountancy (CA) remain [LLM] [Reasoning] [Scaling] [Regulation]
-- arXiv:2605.00270v1 Announce Type: new Abstract: Standard methods for aggregating natural language judgments, such as majority voting, often fail to produce logically consistent results when applied to high-conflict domains, treating differing opinion [LLM] [Reasoning]
-- Fine-tuning LLMs is necessary for various dedicated downstream tasks, but classic backpropagation-based fine-tuning methods require substantial GPU memory. [LLM] [Regulation]
-- For a risk-averse finite-horizon Markov Decision Problem, we introduce a special class of Markov coherent risk measures, called mini-batch measures. [DeFi]
+- arXiv:2605.01106v1 Announce Type: new Abstract: Speculative decoding accelerates autoregressive inference by drafting candidate tokens with a fast model and verifying them in parallel with the target. [LLM] [Security]
+- arXiv:2605.00136v1 Announce Type: new Abstract: Tool-augmented reasoning has become a popular direction for LLM-based agents, and it is widely assumed to improve reasoning and reliability. [LLM] [Reasoning]
+- arXiv:2605.00412v1 Announce Type: new Abstract: World models have recently re-emerged as a central paradigm for embodied intelligence, robotics, autonomous driving, and model-based reinforcement learning. [Robotics]
+- arXiv:2605.00425v1 Announce Type: new Abstract: Reinforcement learning (RL) has significantly advanced the ability of large language model (LLM) agents to interact with environments and solve multi-turn tasks. [LLM]
+- Continuous latent-space reasoning offers a compact alternative to textual chain-of-thought for multimodal models, enabling high-dimensional visual evidence to be integrated without explicit reasoning tokens. [LLM] [Reasoning] [Multimodal]
+- arXiv:2605.00440v1 Announce Type: new Abstract: The evolution of artificial intelligence (AI) has rendered the boundary between humanity and computational machinery increasingly ambiguous. [DeFi]
 
 ## AI Research
 
-### 1. Block-wise Codeword Embedding for Reliable Multi-bit Text Watermarking
+### 1. Component-Aware Self-Speculative Decoding in Hybrid Language Models
 
-**Summary:** Recent multi-bit watermarking methods for large language models (LLMs) prioritize capacity over reliability, often conflating decoding with detection.
+**Summary:** arXiv:2605.01106v1 Announce Type: new Abstract: Speculative decoding accelerates autoregressive inference by drafting candidate tokens with a fast model and verifying them in parallel with the target.
 
-**Why it matters:** Our analysis reveals that existing ECC-based extractors suffer from catastrophic false positive rates (FPR), and applying rejection thresholds merely collapses detection sensitivity (TPR) to random gu
+**Why it matters:** Self-speculative methods avoid the need for an external drafter but have been studied exclusively in homogeneous Transformer architectures.
 
-**Link:** [http://arxiv.org/abs/2605.00348v1](http://arxiv.org/abs/2605.00348v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.01106](https://arxiv.org/abs/2605.01106) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Technical Report: Activation Residual Hessian Quantization (ARHQ) for Low-Bit LLM Quantization
-
-**Summary:** arXiv:2605.00140v1 Announce Type: new Abstract: We present Activation Residual Hessian Quantization (ARHQ), a post-training weight splitting method designed to mitigate error propagation in low-bit activation-weight quantization.
-
-**Why it matters:** By constructing an input-side residual Hessian from activation quantization residuals (G_x), ARHQ analytically identifies and isolates error-sensitive weight directions into a high-precision low-rank 
-
-**Link:** [https://arxiv.org/abs/2605.00140](https://arxiv.org/abs/2605.00140) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 3. Retrieval-Augmented Reasoning for Chartered Accountancy
+### 2. Are Tools All We Need? Unveiling the Tool-Use Tax in LLM Agents
 
-**Summary:** arXiv:2605.00257v1 Announce Type: new Abstract: The inception of Large Language Models (LLMs) has catalyzed AI adoption in the finance sector, yet their reliability in complex, jurisdiction-specific tasks like Indian Chartered Accountancy (CA) remain
+**Summary:** arXiv:2605.00136v1 Announce Type: new Abstract: Tool-augmented reasoning has become a popular direction for LLM-based agents, and it is widely assumed to improve reasoning and reliability.
 
-**Why it matters:** The models display difficulty in executing numerical tasks which require multiple steps while also needing advanced knowledge about legal regulations and the method of scaling their operations is not 
+**Why it matters:** However, we demonstrate that this consensus does not always hold: in the presence of semantic distractors, tool-augmented reasoning does not necessarily outperform native CoT.
 
-**Link:** [https://arxiv.org/abs/2605.00257](https://arxiv.org/abs/2605.00257) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Regulation`
-
-
-### 4. Are You the A-hole? A Fair, Multi-Perspective Ethical Reasoning Framework
-
-**Summary:** arXiv:2605.00270v1 Announce Type: new Abstract: Standard methods for aggregating natural language judgments, such as majority voting, often fail to produce logically consistent results when applied to high-conflict domains, treating differing opinion
-
-**Why it matters:** We propose a neuro-symbolic aggregation framework that formalizes conflict resolution through Weighted Maximum Satisfiability (MaxSAT).
-
-**Link:** [https://arxiv.org/abs/2605.00270](https://arxiv.org/abs/2605.00270) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.00136](https://arxiv.org/abs/2605.00136) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. AdaMeZO: Adam-style Zeroth-Order Optimizer for LLM Fine-tuning Without Maintaining the Moments
+### 3. Physically Native World Models: A Hamiltonian Perspective on Generative World Modeling
 
-**Summary:** Fine-tuning LLMs is necessary for various dedicated downstream tasks, but classic backpropagation-based fine-tuning methods require substantial GPU memory.
+**Summary:** arXiv:2605.00412v1 Announce Type: new Abstract: World models have recently re-emerged as a central paradigm for embodied intelligence, robotics, autonomous driving, and model-based reinforcement learning.
 
-**Why it matters:** To this end, a recent work, MeZO, which relies solely on forward passes to fine-tune LLMs, significantly reduces GPU requirements at the cost of slower convergence due to its indifference to loss land
+**Why it matters:** However, current world model research is often dominated by three partially separated routes: 2D video-generative models that emphasize visual future synthesis, 3D scene-centric models that emphasize 
 
-**Link:** [http://arxiv.org/abs/2605.00650v1](http://arxiv.org/abs/2605.00650v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.00412](https://arxiv.org/abs/2605.00412) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. AEM: Adaptive Entropy Modulation for Multi-Turn Agentic Reinforcement Learning
+
+**Summary:** arXiv:2605.00425v1 Announce Type: new Abstract: Reinforcement learning (RL) has significantly advanced the ability of large language model (LLM) agents to interact with environments and solve multi-turn tasks.
+
+**Why it matters:** Yet effective training remains challenging, as sparse, outcome-only rewards make it difficult to assign credit to individual steps in an agent's action trajectory.
+
+**Link:** [https://arxiv.org/abs/2605.00425](https://arxiv.org/abs/2605.00425) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Visual Latents Know More Than They Say: Unsilencing Latent Reasoning in MLLMs
+
+**Summary:** Continuous latent-space reasoning offers a compact alternative to textual chain-of-thought for multimodal models, enabling high-dimensional visual evidence to be integrated without explicit reasoning tokens.
+
+**Why it matters:** However, we identify a previously overlooked optimization pathology in existing latent visual reasoning methods: although visual latents become semantically enriched during training, their contributio
+
+**Link:** [http://arxiv.org/abs/2605.02735v1](http://arxiv.org/abs/2605.02735v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Reinforcement Learning with Markov Risk Measures and Multipattern Risk Approximation
+### 1. On the Role of Artificial Intelligence in Human-Machine Symbiosis
 
-**Summary:** For a risk-averse finite-horizon Markov Decision Problem, we introduce a special class of Markov coherent risk measures, called mini-batch measures.
+**Summary:** arXiv:2605.00440v1 Announce Type: new Abstract: The evolution of artificial intelligence (AI) has rendered the boundary between humanity and computational machinery increasingly ambiguous.
 
-**Why it matters:** We also define the class of multipattern risk-averse problems that generalizes the class of linear systems.
+**Why it matters:** In the presence of more interwoven relationships within human-machine symbiosis, the very notion of AI-generated information becomes difficult to define, as such information arises not from either hum
 
-**Link:** [http://arxiv.org/abs/2605.00654v1](http://arxiv.org/abs/2605.00654v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.00440](https://arxiv.org/abs/2605.00440) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. SAVGO: Learning State-Action Value Geometry with Cosine Similarity for Continuous Control
+### 2. Continual Learning of Feedback-based Molecular Communication
 
-**Summary:** While representation and similarity learning have improved the sample efficiency of Reinforcement Learning (RL), they are rarely used to shape policy updates directly in the action space.
+**Summary:** arXiv:2605.01020v1 Announce Type: new Abstract: This paper proposes and evaluates a new performance estimation method that leverages continual learning (CL) algorithms to carry out sequential simulation experiments for a feedback-based molecular comm
 
-**Why it matters:** To bridge this gap, a geometry-aware RL algorithm that explicitly incorporates value-based similarity into the policy update, State-Action Value Geometry Optimization (SAVGO), is proposed.
+**Why it matters:** As the protocol is sequentially examined in various experimental settings, the proposed CL-based performance estimators incrementally learn a series of unexperienced estimation tasks without compromis
 
-**Link:** [http://arxiv.org/abs/2605.00787v1](http://arxiv.org/abs/2605.00787v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. H-RAG at SemEval-2026 Task 8: Hierarchical Parent-Child Retrieval for Multi-Turn RAG Conversations
-
-**Summary:** We present H-RAG, our submission to SemEval-2026 Task 8 (MTRAGEval), addressing both Task A (Retrieval) and Task C (Generation with Retrieved Passages).
-
-**Why it matters:** Task A evaluates standalone retrieval quality, while Task C assesses end-to-end retrieval-augmented generation (RAG) in multi-turn conversational settings, requiring both accurate answer generation an
-
-**Link:** [http://arxiv.org/abs/2605.00631v1](http://arxiv.org/abs/2605.00631v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.01020](https://arxiv.org/abs/2605.01020) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. North Korea terrorism creditors move to seize Arbitrum-frozen Kelp DAO ETH ahead of DeFi United vote
+### 3. Adaptive Interpolation-Synthesis for Motion In-Betweening on Keyframe-Based Animation
 
-**Summary:** The plaintiffs are not Kelp DAO hack victims but families holding three unsatisfied terrorism judgments against North Korea looking to collect on debts.
+**Summary:** Motion in-betweening is one of the most artistically demanding and time consuming stages of 3D animation, where the expressivity and rhythm of motion are defined.
 
-**Why it matters:** New development in north korea terrorism creditors move to seize arbitrum-frozen kelp dao eth ahead of defi united vote.
+**Why it matters:** The level of creative control it requires makes it a major production bottleneck, underscoring the need for intelligent tools that assist animators in this process.
 
-**Link:** [https://www.theblock.co/post/399819/north-korea-terrorism-creditors-move-to-seize-arbitrum-frozen-kelp-dao-eth-ahead-of-defi-united-vote?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/399819/north-korea-terrorism-creditors-move-to-seize-arbitrum-frozen-kelp-dao-eth-ahead-of-defi-united-vote?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.02742v1](http://arxiv.org/abs/2605.02742v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security` `DeFi`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. A Tether-linked billionaire poured £22M into UK politics – Now new donation rules may close the door
+### 4. Instance-Aware Parameter Configuration in Bilevel Late Acceptance Hill Climbing for the Electric Capacitated Vehicle Routing Problem
 
-**Summary:** Christopher Harborne is British-born, Cambridge-educated, and has lived in Thailand since 1996.
+**Summary:** arXiv:2605.00572v1 Announce Type: new Abstract: Algorithm performance in combinatorial optimization is highly sensitive to parameter settings, while a single globally tuned configuration often fails to exploit the heterogeneity of instances.
 
-**Why it matters:** He goes by the Thai name Chakrit Sakunkrit, holds Thai citizenship, and controls a reported 12% stake in Tether, the stablecoin issuer behind roughly $184 billion in circulating USDT.
+**Why it matters:** This limitation is particularly evident in the Electric Capacitated Vehicle Routing Problem, where instances differ in structure, demand patterns, and energy constraints.
 
-**Link:** [https://cryptoslate.com/a-tether-linked-billionaire-poured-22m-into-uk-politics-now-new-donation-rules-may-close-the-door/](https://cryptoslate.com/a-tether-linked-billionaire-poured-22m-into-uk-politics-now-new-donation-rules-may-close-the-door/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2605.00572](https://arxiv.org/abs/2605.00572) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. If GameStop buys eBay, Bitcoin payments could suddenly have a 135M-buyer marketplace test case
+
+**Summary:** GameStop's unsolicited $55.5 billion bid for eBay could give the video game retailer a far larger e-commerce platform, a broader resale network, and a potential opening to test whether Bitcoin can move beyond corporate treasuries into consumer paymen
+
+**Why it matters:** On May 4, GameStop offered $125 a share for eBay in a cash-and-stock proposal that values the [&#8230;] The post <a href="https://cryptoslate.com/if-gamestop-buys-ebay-bitcoin-payments-could-suddenly-
+
+**Link:** [https://cryptoslate.com/if-gamestop-buys-ebay-bitcoin-payments-could-suddenly-have-a-135m-buyer-marketplace-test-case/](https://cryptoslate.com/if-gamestop-buys-ebay-bitcoin-payments-could-suddenly-have-a-135m-buyer-marketplace-test-case/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Human-in-the-Loop Meta Bayesian Optimization for Fusion Energy and Scientific Applications
+### 1. Hierarchical Federated Learning for Networked AI: From Communication Saving to Architecture-Aware Design
 
-**Summary:** arXiv:2605.00068v1 Announce Type: new Abstract: Inertial Confinement Fusion (ICF) holds transformative promise for sustainable, near-limitless clean energy, yet remains constrained by prohibitively high costs and limited experimental opportunities.
+**Summary:** arXiv:2605.00931v1 Announce Type: new Abstract: Federated learning (FL) is fundamentally a distributed optimization problem executed by communicating agents with local data, local computation, and partial system visibility.
 
-**Why it matters:** This paper presents Human-in-the-Loop Meta Bayesian Optimization (HL-MBO), a framework that integrates expert knowledge with few-shot, uncertainty-aware machine learning to accelerate discovery in dat
+**Why it matters:** Once FL is viewed through that lens, hierarchy is not merely a scalability mechanism.
 
-**Link:** [https://arxiv.org/abs/2605.00068](https://arxiv.org/abs/2605.00068) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.00931](https://arxiv.org/abs/2605.00931) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Smart Profit-Aware Crop Advisory System: Kisan AI
-
-**Summary:** arXiv:2605.00133v1 Announce Type: new Abstract: Modern crop advisory systems exhibit a critical limitation termed economic blindness.
-
-**Why it matters:** These systems primarily optimize for biological yield, often overlooking market price, which can lead farmers toward agronomically sound yet financially unviable decisions.
-
-**Link:** [https://arxiv.org/abs/2605.00133](https://arxiv.org/abs/2605.00133) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
-### 3. Randomized Subspace Nesterov Accelerated Gradient
+### 2. Google Earnings, Meta Earnings
 
-**Summary:** Randomized-subspace methods reduce the cost of first-order optimization by using only low-dimensional projected-gradient information, a feature that is attractive in forward-mode automatic differentiation and communication-limited settings.
+**Summary:** Wall Street loved Google's earnings, and hated Meta's, even though the latter's core business was more impressive.
 
-**Why it matters:** While Nesterov acceleration is well understood for full-gradient and coordinate-based methods, obtaining accelerated methods for general subspace sketches that use only projected-gradient information 
+**Why it matters:** The difference is that Google is monetizing its investments now (and it might be all Anthropic).
 
-**Link:** [http://arxiv.org/abs/2605.00740v1](http://arxiv.org/abs/2605.00740v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/google-earnings-meta-earnings/](https://stratechery.com/2026/google-earnings-meta-earnings/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. Polaris: Coupled Orbital Polar Embeddings for Hierarchical Concept Learning
+### 3. Federated Reinforcement Learning for Efficient Mobile Crowdsensing under Incomplete Information
 
-**Summary:** arXiv:2605.00265v1 Announce Type: new Abstract: Real-world knowledge is often organized as hierarchies such as product taxonomies, medical ontologies, and label trees, yet learning hierarchical representations is challenging due to asymmetric structu
+**Summary:** Mobile crowdsensing (MCS) is a distributed sensing architecture that utilizes existing sensors on mobile units (MUs) to perform sensing tasks.
 
-**Why it matters:** We introduce Polaris, a polar hyperspherical embedding framework that separates semanticity from hierarchy using angular geometry and radius, enabling the learning of meaning and structure without int
+**Why it matters:** A mobile crowdsensing platform (MCSP) publishes the sensing tasks and the MUs decide whether to participate in exchange for money.
 
-**Link:** [https://arxiv.org/abs/2605.00265](https://arxiv.org/abs/2605.00265) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.02705v1](http://arxiv.org/abs/2605.02705v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
+
+
+### 4. Synthetic Users, Real Differences: an Evaluation Framework for User Simulation in Multi-Turn Conversations
+
+**Summary:** There is growing interest in exploring user simulation as an alternative to gathering and scoring real user-chatbot interactions for AI chatbot evaluation.
+
+**Why it matters:** For this purpose, it is important to ensure the realism of the simulation, i.e., the extent to which simulated dialogues reflect real dialogues users have with chatbots.
+
+**Link:** [http://arxiv.org/abs/2605.02624v1](http://arxiv.org/abs/2605.02624v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Persona-Grounded Safety Evaluation of AI Companions in Multi-Turn Conversations
+### 5. Virtual Scanning for NSCLC Histology: Investigating the Discriminatory Power of Synthetic PET
 
-**Summary:** arXiv:2605.00227v1 Announce Type: new Abstract: There are growing concerns about the risks posed by AI companion applications designed for emotional engagement.
+**Summary:** Accurate histological differentiation between adenocarcinoma (ADC) and squamous cell carcinoma (SCC) is critical for personalized treatment in non-small cell lung cancer (NSCLC).
 
-**Why it matters:** Existing safety evaluations often rely on self-reported user data or interviews, offering limited insights into real-time dynamics.
+**Why it matters:** While [$^{18}$F]FDG PET/CT is a standard tool for the clinical evaluation of lung cancer, its utility is often limited by high costs and radiation exposure.
 
-**Link:** [https://arxiv.org/abs/2605.00227](https://arxiv.org/abs/2605.00227) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.02746v1](http://arxiv.org/abs/2605.02746v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Smart Ensemble Learning Framework for Predicting Groundwater Heavy Metal Pollution
+### 1. Reinforcement Learning for LLM-based Multi-Agent Systems through Orchestration Traces
 
-**Summary:** arXiv:2605.00056v1 Announce Type: new Abstract: Groundwater in the Densu Basin is increasingly threatened by heavy metal contamination, but conventional methods fail to capture the statistical complexity and spatial heterogeneity of pollution indicat
+**Summary:** As large language model (LLM) agents evolve from isolated tool users into coordinated teams, reinforcement learning (RL) must optimize not only individual actions but also how work is spawned, delegated, communicated, aggregated, and stopped.
 
-**Why it matters:** A key challenge is modelling the Heavy Metal Pollution Index (HPI), which is typically skewed and affected by correlated contaminants, leading to biased predictions without transformation.
+**Why it matters:** This paper studies RL for LLM-based multi-agent systems through orchestration traces: temporal interaction graphs whose events include sub-agent spawning, delegation, communication, tool use, return, 
 
-**Link:** [https://arxiv.org/abs/2605.00056](https://arxiv.org/abs/2605.00056) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. NLPOpt-Net: A Learning Method for Nonlinear Optimization with Feasibility Guarantees
-
-**Summary:** arXiv:2605.00260v1 Announce Type: new Abstract: Nonlinear Parametric Optimization Network (NLPOpt-Net) is an unsupervised learning architecture to solve constrained nonlinear programs (NLP).
-
-**Why it matters:** Given the structure of an NLP, it learns the parametric solution maps with guaranteed constraint satisfaction.
-
-**Link:** [https://arxiv.org/abs/2605.00260](https://arxiv.org/abs/2605.00260) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. MemRouter: Memory-as-Embedding Routing for Long-Term Conversational Agents
-
-**Summary:** arXiv:2605.00356v1 Announce Type: new Abstract: Long-term conversational agents must decide which turns to store in external memory, yet recent systems rely on autoregressive LLM generation at every turn to make that decision.
-
-**Why it matters:** We present MemRouter, a write-side memory router that decouples memory admission from the downstream answer backbone and replaces per-turn memory-management decoding with an embedding-based routing po
-
-**Link:** [https://arxiv.org/abs/2605.00356](https://arxiv.org/abs/2605.00356) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.02801v1](http://arxiv.org/abs/2605.02801v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding
+### 2. Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding
 
-**Summary:** Graphical User Interface (GUI) grounding maps natural language instructions to the visual coordinates of target elements and serves as a core capability for autonomous GUI agents.
+**Summary:** arXiv:2605.00642v1 Announce Type: new Abstract: Graphical User Interface (GUI) grounding maps natural language instructions to the visual coordinates of target elements and serves as a core capability for autonomous GUI agents.
 
 **Why it matters:** Recent reinforcement learning methods (e.g., GRPO) have achieved strong performance, but they rely on expensive multiple rollouts and suffer from sparse signals on hard samples.
 
-**Link:** [http://arxiv.org/abs/2605.00642v1](http://arxiv.org/abs/2605.00642v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.00642](https://arxiv.org/abs/2605.00642) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. When LLMs Stop Following Steps: A Diagnostic Study of Procedural Execution in Language Models
+### 3. Enhancing RL Generalizability in Robotics through SHAP Analysis of Algorithms and Hyperparameters
 
-**Summary:** Large language models (LLMs) often achieve strong performance on reasoning benchmarks, but final-answer accuracy alone does not show whether they faithfully execute the procedure specified in a prompt.
+**Summary:** Despite significant advances in Reinforcement Learning (RL), model performance remains highly sensitive to algorithm and hyperparameter configurations, while generalization gaps across environments complicate real-world deployment.
 
-**Why it matters:** We study this question through a controlled diagnostic benchmark for procedural execution, where models are given a step-wise arithmetic algorithm and two numeric inputs, and must return the final com
+**Why it matters:** Although prior work has studied RL generalization, the relative contribution of specific configurations to the generalization gap has not been quantitatively decomposed and systematically leveraged fo
 
-**Link:** [http://arxiv.org/abs/2605.00817v1](http://arxiv.org/abs/2605.00817v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.02867v1](http://arxiv.org/abs/2605.02867v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. FunFuzz: An LLM-Powered Evolutionary Fuzzing Framework
+
+**Summary:** Modern fuzzers increasingly use Large Language Models (LLMs) to generate structured inputs, but LLM-driven fuzzing is sensitive to prompt initialization and sampling variance, which can reduce exploration efficiency and lead to redundant inputs.
+
+**Why it matters:** We present FunFuzz, a multi-island evolutionary fuzzing framework that runs several isolated searches in parallel and periodically migrates high-value candidates to maintain diversity.
+
+**Link:** [http://arxiv.org/abs/2605.02789v1](http://arxiv.org/abs/2605.02789v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection
+
+**Summary:** SemEval-2026 Task 10 is focused on conspiracy detection.
+
+**Why it matters:** Specifically, the goal is to detect whether a Reddit comment expresses a conspiracy belief.
+
+**Link:** [http://arxiv.org/abs/2605.02712v1](http://arxiv.org/abs/2605.02712v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-05. Items are ranked by automated relevance scoring; verify before acting.*
