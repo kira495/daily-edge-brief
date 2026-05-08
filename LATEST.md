@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-07
+# Daily Edge Brief — 2026-05-08
 
 ## TL;DR
 
-- arXiv:2605.04065v1 Announce Type: new Abstract: Unsupervised reinforcement learning (RL) has emerged as a promising paradigm for enabling self-improvement in large language models (LLMs). [LLM] [Reasoning]
-- arXiv:2605.04066v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) is an essential paradigm that enhances the reasoning capabilities of Large Language Models (LLMs). [LLM] [Reasoning]
-- This paper describes our system submitted to SemEval-2026 Task 11: Disentangling Content and Formal Reasoning in Large Language Models. [LLM] [Reasoning]
-- arXiv:2605.03195v1 Announce Type: new Abstract: Modern coding agents increasingly delegate specialized subtasks to subagents, which are smaller, focused agentic loops that handle narrow responsibilities like search, debugging or terminal execution. [LLM]
-- arXiv:2605.03227v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated strong capabilities in natural language understanding and reasoning. [LLM] [Reasoning]
-- Decentralized finance (DeFi) protocols now intermediate over USD 100 billion in value, including regulated stablecoins and tokenized assets deployed as collateral, yet no widely adopted framework operationalizes risk assessment at the rigor instituti [DeFi]
+- arXiv:2605.05653v1 Announce Type: new Abstract: Mechanistic interpretability has revealed how concepts are encoded in large language models (LLMs), but emotional content remains poorly understood at the mechanistic level. [LLM] [Open Source]
+- arXiv:2605.05478v1 Announce Type: new Abstract: Transfer learning in reinforcement learning (RL) seeks to accelerate learning in new tasks by leveraging knowledge from related sources. [LLM] [Reasoning]
+- arXiv:2605.05485v1 Announce Type: new Abstract: LLMs can solve program synthesis tasks but remain inefficient and unreliable on hard instances requiring large combinatorial search. [LLM] [Reasoning]
+- arXiv:2605.05532v1 Announce Type: new Abstract: This paper evaluates whether a domain trained Small Language Model (SLM) can outperform frontier Large Language Models on structured contract extraction at radically lower cost. [LLM]
+- arXiv:2605.05676v1 Announce Type: new Abstract: Recently, the prominent performance of large language models (LLMs) has been largely driven by multi-task instruct-tuning. [LLM]
+- arXiv:2605.05475v1 Announce Type: new Abstract: As AI systems increasingly exhibit autonomous, goal-directed, and long-horizon behavior, users lack a standardized way to detect the degree to which a system functions like an intentional actor for gove [DeFi]
 
 ## AI Research
 
-### 1. Free Energy-Driven Reinforcement Learning with Adaptive Advantage Shaping for Unsupervised Reasoning in LLMs
+### 1. Negative Before Positive: Asymmetric Valence Processing in Large Language Models
 
-**Summary:** arXiv:2605.04065v1 Announce Type: new Abstract: Unsupervised reinforcement learning (RL) has emerged as a promising paradigm for enabling self-improvement in large language models (LLMs).
+**Summary:** arXiv:2605.05653v1 Announce Type: new Abstract: Mechanistic interpretability has revealed how concepts are encoded in large language models (LLMs), but emotional content remains poorly understood at the mechanistic level.
 
-**Why it matters:** However, existing unsupervised RL-based methods often lack the capacity to adapt to the model's evolving reasoning capabilities during training.
+**Why it matters:** We study whether LLMs process emotional valence through dedicated internal structure or through surface token matching.
 
-**Link:** [https://arxiv.org/abs/2605.04065](https://arxiv.org/abs/2605.04065) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.05653](https://arxiv.org/abs/2605.05653) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Adapt to Thrive! Adaptive Power-Mean Policy Optimization for Improved LLM Reasoning
-
-**Summary:** arXiv:2605.04066v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) is an essential paradigm that enhances the reasoning capabilities of Large Language Models (LLMs).
-
-**Why it matters:** However, existing methods typically rely on static policy optimization schemes that misalign with the model's evolving reasoning capabilities.
-
-**Link:** [https://arxiv.org/abs/2605.04066](https://arxiv.org/abs/2605.04066) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
 
 
-### 3. UFAL-CUNI at SemEval-2026 Task 11: An Efficient Modular Neuro-symbolic Method for Syllogistic Reasoning
+### 2. LANTERN: LLM-Augmented Neurosymbolic Transfer with Experience-Gated Reasoning Networks
 
-**Summary:** This paper describes our system submitted to SemEval-2026 Task 11: Disentangling Content and Formal Reasoning in Large Language Models.
+**Summary:** arXiv:2605.05478v1 Announce Type: new Abstract: Transfer learning in reinforcement learning (RL) seeks to accelerate learning in new tasks by leveraging knowledge from related sources.
 
-**Why it matters:** We present an efficient modular neuro-symbolic approach, combining a symbolic prover with small reasoning LLMs (4B parameters).
+**Why it matters:** Existing neurosymbolic transfer methods, however, typically rely on manually specified task automata, assume a single source task, and use fixed knowledge-integration mechanisms that cannot adapt to v
 
-**Link:** [http://arxiv.org/abs/2605.04941v1](http://arxiv.org/abs/2605.04941v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.05478](https://arxiv.org/abs/2605.05478) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Terminus-4B: Can a Smaller Model Replace Frontier LLMs at Agentic Execution Tasks?
+### 3. ReaComp: Compiling LLM Reasoning into Symbolic Solvers for Efficient Program Synthesis
 
-**Summary:** arXiv:2605.03195v1 Announce Type: new Abstract: Modern coding agents increasingly delegate specialized subtasks to subagents, which are smaller, focused agentic loops that handle narrow responsibilities like search, debugging or terminal execution.
+**Summary:** arXiv:2605.05485v1 Announce Type: new Abstract: LLMs can solve program synthesis tasks but remain inefficient and unreliable on hard instances requiring large combinatorial search.
 
-**Why it matters:** This architectural pattern keeps the main agent's context window clean by isolating verbose outputs (e.g.
+**Why it matters:** Given a small set of reasoning traces, we use coding agents to compile them into reusable symbolic program synthesizers over constrained DSLs.
 
-**Link:** [https://arxiv.org/abs/2605.03195](https://arxiv.org/abs/2605.03195) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.05485](https://arxiv.org/abs/2605.05485) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. A Few Good Clauses: Comparing LLMs vs Domain-Trained Small Language Models on Structured Contract Extraction
+
+**Summary:** arXiv:2605.05532v1 Announce Type: new Abstract: This paper evaluates whether a domain trained Small Language Model (SLM) can outperform frontier Large Language Models on structured contract extraction at radically lower cost.
+
+**Why it matters:** We test Olava Extract, a self hosted legal domain Mixture of Experts model, against five frontier models.
+
+**Link:** [https://arxiv.org/abs/2605.05532](https://arxiv.org/abs/2605.05532) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Evaluating Prompting and Execution-Based Methods for Deterministic Computation in LLMs
+### 5. Decomposing the Basic Abilities of Large Language Models: Mitigating Cross-Task Interference in Multi-Task Instruct-Tuning
 
-**Summary:** arXiv:2605.03227v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated strong capabilities in natural language understanding and reasoning.
+**Summary:** arXiv:2605.05676v1 Announce Type: new Abstract: Recently, the prominent performance of large language models (LLMs) has been largely driven by multi-task instruct-tuning.
 
-**Why it matters:** However, their ability to perform exact, deterministic computation remains unclear.
+**Why it matters:** Unfortunately, this training paradigm suffers from a key issue, named cross-task interference, due to conflicting gradients over shared parameters among different tasks.
 
-**Link:** [https://arxiv.org/abs/2605.03227](https://arxiv.org/abs/2605.03227) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.05676](https://arxiv.org/abs/2605.05676) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Toward a Risk Assessment Framework for Institutional DeFi: A Nine-Dimension Approach
+### 1. Intentionality is a Design Decision: Measuring Functional Intentionality for Accountable AI Systems
 
-**Summary:** Decentralized finance (DeFi) protocols now intermediate over USD 100 billion in value, including regulated stablecoins and tokenized assets deployed as collateral, yet no widely adopted framework operationalizes risk assessment at the rigor instituti
+**Summary:** arXiv:2605.05475v1 Announce Type: new Abstract: As AI systems increasingly exhibit autonomous, goal-directed, and long-horizon behavior, users lack a standardized way to detect the degree to which a system functions like an intentional actor for gove
 
-**Why it matters:** Existing approaches emphasize protocol-specific parameter optimization or conceptual taxonomies without providing explainable, composability-aware, and structurally independent assessment methodologie
+**Why it matters:** This position paper defines intentionality not as consciousness, but as a behavioral profile characterized by purpose, foresight, volition, temporal commitment, and coherence - criteria long used in l
 
-**Link:** [http://arxiv.org/abs/2605.05145v1](http://arxiv.org/abs/2605.05145v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.05475](https://arxiv.org/abs/2605.05475) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Telegraph English: Semantic Prompt Compression via Structured Symbolic Rewriting
+### 2. Differentiable Parameter Optimization for DAEs with State-Dependent Events
 
-**Summary:** arXiv:2605.04426v1 Announce Type: new Abstract: We introduce Telegraph English (TE), a prompt-compression protocol that rewrites natural language into a symbol-rich, formally-structured dialect.
+**Summary:** arXiv:2605.05395v1 Announce Type: new Abstract: Differential-algebraic equations (DAEs) with state-dependent events arise in systems whose continuous dynamics are constrained by algebraic equations and interrupted by mode changes, switching logic, im
 
-**Why it matters:** Where token-deletion methods such as LLMLingua-2 train a classifier to delete low-importance tokens at a fixed ratio, TE performs a full semantic rewrite: it decomposes the input into atomic fact line
+**Why it matters:** Gradient-based parameter learning for such systems is challenging because algebraic variables are implicitly defined, event times depend on the parameters, and reset maps introduce discontinuities.
 
-**Link:** [https://arxiv.org/abs/2605.04426](https://arxiv.org/abs/2605.04426) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.05395](https://arxiv.org/abs/2605.05395) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. SWAN: Semantic Watermarking with Abstract Meaning Representation
-
-**Summary:** arXiv:2605.04305v1 Announce Type: new Abstract: We introduce SWAN (Semantic Watermarking with Abstract Meaning Representation), a novel framework that embeds watermark signatures into the semantic structure of a sentence using Abstract Meaning Repres
-
-**Why it matters:** In contrast to existing watermarking methods, which typically encode signatures by adjusting token selection preferences during text generation, SWAN embeds the signature directly in the sentence's se
-
-**Link:** [https://arxiv.org/abs/2605.04305](https://arxiv.org/abs/2605.04305) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Probabilistic Atomic Swaps for Bitcoin and Friends
+### 3. AdaGATE: Adaptive Gap-Aware Token-Efficient Evidence Assembly for Multi-Hop Retrieval-Augmented Generation
 
-**Summary:** Atomic swaps are a fundamental primitive for the trustless exchange of digital assets across blockchains: they guarantee that either both parties receive the agreed assets or neither party transfers.
+**Summary:** arXiv:2605.05245v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) remains brittle on multi-hop questions in realistic deployment settings, where retrieved evidence may be noisy or redundant and only limited context can be passed to
 
-**Why it matters:** While this all-or-nothing guarantee is powerful, it also imposes an inherent determinism that rules out exchanges whose intended outcome is probabilistic.
+**Why it matters:** Existing controllers address parts of this problem, but typically either expand context additively, select from a fixed top-k set, or optimize relevance without explicitly repairing missing bridge fac
 
-**Link:** [http://arxiv.org/abs/2605.04975v1](http://arxiv.org/abs/2605.04975v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.05245](https://arxiv.org/abs/2605.05245) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Long-Term Risks of IoT Devices: The Case of the Smart Fridge
+### 4. Behind the Scenes Hardening Firefox with Claude Mythos Preview
 
-**Summary:** Replacing conventional devices with smart ones has many advantages, e.g., a seamless integration of physical objects into the users digital environment or improved modes of use.
+**Summary:** Behind the Scenes Hardening Firefox with Claude Mythos Preview Fascinating, in-depth details on how Mozilla used their access to the Claude Mythos preview to locate and then fix hundreds of vulnerabilities in Firefox: Suddenly, the bugs are very good
 
-**Why it matters:** However, if a conventional device is replaced by a smart device, its IT components can cause risks, that shorten the life of the device.
+**Why it matters:** New development in behind the scenes hardening firefox with claude mythos preview.
 
-**Link:** [http://arxiv.org/abs/2605.04787v1](http://arxiv.org/abs/2605.04787v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything](https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Open Source` `Regulation`
+
+
+### 5. If the bear market bottom is in, when will Bitcoin price reach a new all-time high above $126k?
+
+**Summary:** With Bitcoin trading near $82,000, a move back into price-discovery territory depends on whether ETF buyers keep absorbing supply while macro pressure remains contained.
+
+**Why it matters:** That is the practical answer to the two questions shaping the rest of 2026: when can Bitcoin reach a new all-time high, and is the market bottom already in?
+
+**Link:** [https://cryptoslate.com/if-the-bear-market-bottom-is-in-when-will-bitcoin-price-reach-a-new-all-time-high/](https://cryptoslate.com/if-the-bear-market-bottom-is-in-when-will-bitcoin-price-reach-a-new-all-time-high/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Adaptive Dual-Path Framework for Covert Semantic Communication
+### 1. UniPool: A Globally Shared Expert Pool for Mixture-of-Experts
 
-**Summary:** arXiv:2605.03423v1 Announce Type: new Abstract: This paper proposes a novel adaptive dual-path framework for covert semantic communication (SemCom), which integrates covert information transmission with task-oriented semantic coding.
+**Summary:** Modern Mixture-of-Experts (MoE) architectures allocate expert capacity through a rigid per-layer rule: each transformer layer owns a separate expert set.
 
-**Why it matters:** Unlike conventional covert communication methods that embed hidden messages through power-domain signal superposition, our framework embeds covert data within task-specific features via semantic-level
+**Why it matters:** This convention couples depth scaling with linear expert-parameter growth and assumes that every layer needs isolated expert capacity.
 
-**Link:** [https://arxiv.org/abs/2605.03423](https://arxiv.org/abs/2605.03423) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06665v1](http://arxiv.org/abs/2605.06665v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Stop Automating Peer Review Without Rigorous Evaluation
-
-**Summary:** arXiv:2605.03202v1 Announce Type: new Abstract: Large language models offer a tempting solution to address the peer review crisis.
-
-**Why it matters:** This position paper argues that today's AI systems should not be used to produce paper reviews.
-
-**Link:** [https://arxiv.org/abs/2605.03202](https://arxiv.org/abs/2605.03202) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. Human-AI Co-Mentorship in Project-Based Learning: A Case Study in Financial Forecasting
+### 2. Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation
 
-**Summary:** This paper reflects on a AI research project carried out by a team of high-school and early-undergraduate students under the mentorship of graduate researchers and ably assisted by AI tools.
+**Summary:** We propose a simplified human-in-the-loop workflow for second language (L2) Korean morphosyntactic annotation by leveraging agreement between two domain-adapted parsers.
 
-**Why it matters:** We share our experience in not only on the learning experience for the high school students, but also on how AI tools accelerated the process that enabled the high school students to focus on higher o
+**Why it matters:** We first evaluate whether parser agreement can serve as a proxy for annotation correctness by comparing it with independent human judgments.
 
-**Link:** [http://arxiv.org/abs/2605.05144v1](http://arxiv.org/abs/2605.05144v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Vol-Mark: A Watermark for 3D Medical Volume Data Via Cubic Difference Expansion and Contrastive Learning
-
-**Summary:** Today, advances in medical technology extensively utilize 3D volume data for accurate and efficient diagnostics.
-
-**Why it matters:** However, sharing these data across networks in telemedicine poses significant security risks of data tampering and unauthorized copying.
-
-**Link:** [http://arxiv.org/abs/2605.04705v1](http://arxiv.org/abs/2605.04705v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06625v1](http://arxiv.org/abs/2605.06625v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Efficient Handwriting-Based Alzheimer,s Disease Diagnosis Using a Low-Rank Mixture of Experts Deep Learning Framework
+### 3. AlphaCrafter: A Full-Stack Multi-Agent Framework for Cross-Sectional Quantitative Trading
 
-**Summary:** arXiv:2605.04079v1 Announce Type: new Abstract: Early and reliable detection of Alzheimer's disease (AD) is crucial for timely clinical intervention and improved patient management.
+**Summary:** arXiv:2605.05580v1 Announce Type: new Abstract: Financial markets are inherently non-stationary, driven by complex interactions among macroeconomic regimes, microstructural frictions, and behavioral dynamics.
 
-**Why it matters:** It also supports the evaluation of emerging therapeutic strategies.
+**Why it matters:** Building quantitative strategies that remain profitable demands the continuous coupling of factor discovery, regime-adaptive selection, and risk-constrained execution.
 
-**Link:** [https://arxiv.org/abs/2605.04079](https://arxiv.org/abs/2605.04079) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.05580](https://arxiv.org/abs/2605.05580) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Forecasting Green Skill Demand in the Automotive Industry: Evidence from Online Job Postings
+
+**Summary:** arXiv:2605.05280v1 Announce Type: new Abstract: The global transition toward sustainable economies is reshaping labor markets, yet systematic methods for identifying and forecasting green skills remain limited.
+
+**Why it matters:** This study presents a computational framework to measure and predict green skill demand using online job postings from Mexico's automotive industry, which contributes about 4% of national GDP.
+
+**Link:** [https://arxiv.org/abs/2605.05280](https://arxiv.org/abs/2605.05280) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 5. On the Security of Research Artifacts
+
+**Summary:** Research artifacts are widely shared to support reproducibility, and artifact evaluation (AE) has become common at many leading conferences.
+
+**Why it matters:** However, AE mainly checks whether artifacts work as claimed and can be reproduced.
+
+**Link:** [http://arxiv.org/abs/2605.06508v1](http://arxiv.org/abs/2605.06508v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Deep Cuts
 
-### 1. Where Paths Split: Localized, Calibrated Control of Moral Reasoning in Large Language Models
+### 1. BAMI: Training-Free Bias Mitigation in GUI Grounding
 
-**Summary:** arXiv:2605.03609v1 Announce Type: new Abstract: Large language models often display heterogeneous moral preferences across settings.
+**Summary:** GUI grounding is a critical capability for enabling GUI agents to execute tasks such as clicking and dragging.
 
-**Why it matters:** We study inference-time steering toward a desired ethical framework while preserving general competence.
+**Why it matters:** However, in complex scenarios like the ScreenSpot-Pro benchmark, existing models often suffer from suboptimal performance.
 
-**Link:** [https://arxiv.org/abs/2605.03609](https://arxiv.org/abs/2605.03609) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. AdapShot: Adaptive Many-Shot In-Context Learning with Semantic-Aware KV Cache Reuse
-
-**Summary:** arXiv:2605.03644v1 Announce Type: new Abstract: Many-Shot In-Context Learning (ICL) has emerged as a promising paradigm, leveraging extensive examples to unlock the reasoning potential of Large Language Models (LLMs).
-
-**Why it matters:** However, existing methods typically rely on a predetermined, fixed number of shots.
-
-**Link:** [https://arxiv.org/abs/2605.03644](https://arxiv.org/abs/2605.03644) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. A Self-Attentive Meta-Optimizer with Group-Adaptive Learning Rates and Weight Decay
-
-**Summary:** arXiv:2605.04055v1 Announce Type: new Abstract: Adaptive optimizers like AdamW apply uniform hyperparameters across all parameter groups, ignoring heterogeneous optimization dynamics across layers and modules.
-
-**Why it matters:** We address this limitation by proposing MetaAdamW - a new optimizer that integrates a self-attention mechanism to dynamically modulate per-group learning rates and weight decay.
-
-**Link:** [https://arxiv.org/abs/2605.04055](https://arxiv.org/abs/2605.04055) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06664v1](http://arxiv.org/abs/2605.06664v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Designing a double deep reinforcement learning selection tool for resilient demand prediction
+### 2. StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction
 
-**Summary:** arXiv:2605.04068v1 Announce Type: new Abstract: The use of artificial intelligence in supply chain forecasting has attracted many scientific studies for several decades.
+**Summary:** Large language models (LLMs) are increasingly used as interactive agents, but optimizing them for long-horizon decision making remains difficult because current methods are largely purely reactive, which weakens both exploration and credit assignment
 
-**Why it matters:** However, the process of selecting an appropriate forecasting solution becomes a daunting task.
+**Why it matters:** In this work, we present Strategic Trajectory Abstraction (StraTA), a simple framework that introduces an explicit trajectory-level strategy into agentic reinforcement learning (RL).
 
-**Link:** [https://arxiv.org/abs/2605.04068](https://arxiv.org/abs/2605.04068) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06642v1](http://arxiv.org/abs/2605.06642v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. LAWS: Learning from Actual Workloads Symbolically -- A Self-Certifying Parametrized Cache Architecture for Neural Inference, Robotics, and Edge Deployment
+### 3. UniSD: Towards a Unified Self-Distillation Framework for Large Language Models
 
-**Summary:** arXiv:2605.04069v1 Announce Type: new Abstract: We introduce LAWS (Learning from Actual Workloads Symbolically), a self-certifying inference caching architecture that builds a growing library of certified expert functions from deployment observations
+**Summary:** Self-distillation (SD) offers a promising path for adapting large language models (LLMs) without relying on stronger external teachers.
 
-**Why it matters:** Each expert covers a region of input space defined by a node in the Probabilistic Language Trie (PLT) of the base model and carries a formal error bound holding uniformly over all inputs.
+**Why it matters:** However, SD in autoregressive LLMs remains challenging because self-generated trajectories are free-form, correctness is task-dependent, and plausible rationales can still provide unstable or unreliab
 
-**Link:** [https://arxiv.org/abs/2605.04069](https://arxiv.org/abs/2605.04069) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06597v1](http://arxiv.org/abs/2605.06597v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Fine-Tuning Small Language Models for Solution-Oriented Windows Event Log Analysis
+
+**Summary:** Large language models (LLMs) have shown promise for event log analysis, but their high computational requirements, reliance on cloud infrastructure, and security concerns limit practical deployment.
+
+**Why it matters:** In addition, most existing approaches focus only on the identification of the problem and do not provide actionable remediation.
+
+**Link:** [http://arxiv.org/abs/2605.06330v1](http://arxiv.org/abs/2605.06330v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling` `Regulation`
+
+
+### 5. PRISM: Perception Reasoning Interleaved for Sequential Decision Making
+
+**Summary:** arXiv:2605.05407v1 Announce Type: new Abstract: Scaling LLM-based embodied agents from text-only environments to complex multimodal settings remains a major challenge.
+
+**Why it matters:** Recent work identifies a perception-reasoning-decision gap in standalone Vision-Language Models (VLMs), which often overlook task-critical information.
+
+**Link:** [https://arxiv.org/abs/2605.05407](https://arxiv.org/abs/2605.05407) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Robotics`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-07. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-08. Items are ranked by automated relevance scoring; verify before acting.*
