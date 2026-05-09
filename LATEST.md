@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-08
+# Daily Edge Brief — 2026-05-09
 
 ## TL;DR
 
-- arXiv:2605.05653v1 Announce Type: new Abstract: Mechanistic interpretability has revealed how concepts are encoded in large language models (LLMs), but emotional content remains poorly understood at the mechanistic level. [LLM] [Open Source]
-- arXiv:2605.05478v1 Announce Type: new Abstract: Transfer learning in reinforcement learning (RL) seeks to accelerate learning in new tasks by leveraging knowledge from related sources. [LLM] [Reasoning]
-- arXiv:2605.05485v1 Announce Type: new Abstract: LLMs can solve program synthesis tasks but remain inefficient and unreliable on hard instances requiring large combinatorial search. [LLM] [Reasoning]
-- arXiv:2605.05532v1 Announce Type: new Abstract: This paper evaluates whether a domain trained Small Language Model (SLM) can outperform frontier Large Language Models on structured contract extraction at radically lower cost. [LLM]
-- arXiv:2605.05676v1 Announce Type: new Abstract: Recently, the prominent performance of large language models (LLMs) has been largely driven by multi-task instruct-tuning. [LLM]
-- arXiv:2605.05475v1 Announce Type: new Abstract: As AI systems increasingly exhibit autonomous, goal-directed, and long-horizon behavior, users lack a standardized way to detect the degree to which a system functions like an intentional actor for gove [DeFi]
+- Large Language Models (LLMs) demonstrate strong capabilities for solving scientific and mathematical problems, yet they struggle to produce valid, challenging, and novel problems - an essential component for advancing LLM training and enabling autono [LLM] [Reasoning] [Security] [DeFi]
+- We introduce Recursive Agent Optimization (RAO), a reinforcement learning approach for training recursive agents: agents that can spawn and delegate sub-tasks to new instantiations of themselves recursively. [Scaling]
+- LLM-based agents are increasingly deployed to handle streaming tasks, yet they often remain one-off problem solvers that fail to learn from past interactions. [LLM]
+- Recent LLM-based agents have closed substantial portions of the scientific discovery loop in software-only machine-learning research, in chemistry, and in biology. [LLM] [Open Source]
+- For artistic applications, video generation requires fine-grained control over both performance and cinematography, i.e., the actor's motion and the camera trajectory. 
+- Apr 13, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of atoms. [DeFi]
 
 ## AI Research
 
-### 1. Negative Before Positive: Asymmetric Valence Processing in Large Language Models
+### 1. Verifier-Backed Hard Problem Generation for Mathematical Reasoning
 
-**Summary:** arXiv:2605.05653v1 Announce Type: new Abstract: Mechanistic interpretability has revealed how concepts are encoded in large language models (LLMs), but emotional content remains poorly understood at the mechanistic level.
+**Summary:** Large Language Models (LLMs) demonstrate strong capabilities for solving scientific and mathematical problems, yet they struggle to produce valid, challenging, and novel problems - an essential component for advancing LLM training and enabling autono
 
-**Why it matters:** We study whether LLMs process emotional valence through dedicated internal structure or through surface token matching.
+**Why it matters:** Existing problem generation approaches either depend on expensive human expert involvement or adopt naive self-play paradigms, which frequently yield invalid problems due to reward hacking.
 
-**Link:** [https://arxiv.org/abs/2605.05653](https://arxiv.org/abs/2605.05653) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06660v1](http://arxiv.org/abs/2605.06660v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `DeFi`
 
 
-### 2. LANTERN: LLM-Augmented Neurosymbolic Transfer with Experience-Gated Reasoning Networks
+### 2. Recursive Agent Optimization
 
-**Summary:** arXiv:2605.05478v1 Announce Type: new Abstract: Transfer learning in reinforcement learning (RL) seeks to accelerate learning in new tasks by leveraging knowledge from related sources.
+**Summary:** We introduce Recursive Agent Optimization (RAO), a reinforcement learning approach for training recursive agents: agents that can spawn and delegate sub-tasks to new instantiations of themselves recursively.
 
-**Why it matters:** Existing neurosymbolic transfer methods, however, typically rely on manually specified task automata, assume a single source task, and use fixed knowledge-integration mechanisms that cannot adapt to v
+**Why it matters:** Recursive agents implement an inference-time scaling algorithm that naturally allows agents to scale to longer contexts and generalize to more difficult problems via divide-and-conquer.
 
-**Link:** [https://arxiv.org/abs/2605.05478](https://arxiv.org/abs/2605.05478) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. ReaComp: Compiling LLM Reasoning into Symbolic Solvers for Efficient Program Synthesis
-
-**Summary:** arXiv:2605.05485v1 Announce Type: new Abstract: LLMs can solve program synthesis tasks but remain inefficient and unreliable on hard instances requiring large combinatorial search.
-
-**Why it matters:** Given a small set of reasoning traces, we use coding agents to compile them into reusable symbolic program synthesizers over constrained DSLs.
-
-**Link:** [https://arxiv.org/abs/2605.05485](https://arxiv.org/abs/2605.05485) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. A Few Good Clauses: Comparing LLMs vs Domain-Trained Small Language Models on Structured Contract Extraction
-
-**Summary:** arXiv:2605.05532v1 Announce Type: new Abstract: This paper evaluates whether a domain trained Small Language Model (SLM) can outperform frontier Large Language Models on structured contract extraction at radically lower cost.
-
-**Why it matters:** We test Olava Extract, a self hosted legal domain Mixture of Experts model, against five frontier models.
-
-**Link:** [https://arxiv.org/abs/2605.05532](https://arxiv.org/abs/2605.05532) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Decomposing the Basic Abilities of Large Language Models: Mitigating Cross-Task Interference in Multi-Task Instruct-Tuning
-
-**Summary:** arXiv:2605.05676v1 Announce Type: new Abstract: Recently, the prominent performance of large language models (LLMs) has been largely driven by multi-task instruct-tuning.
-
-**Why it matters:** Unfortunately, this training paradigm suffers from a key issue, named cross-task interference, due to conflicting gradients over shared parameters among different tasks.
-
-**Link:** [https://arxiv.org/abs/2605.05676](https://arxiv.org/abs/2605.05676) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-## Crypto / Web3
-
-### 1. Intentionality is a Design Decision: Measuring Functional Intentionality for Accountable AI Systems
-
-**Summary:** arXiv:2605.05475v1 Announce Type: new Abstract: As AI systems increasingly exhibit autonomous, goal-directed, and long-horizon behavior, users lack a standardized way to detect the degree to which a system functions like an intentional actor for gove
-
-**Why it matters:** This position paper defines intentionality not as consciousness, but as a behavioral profile characterized by purpose, foresight, volition, temporal commitment, and coherence - criteria long used in l
-
-**Link:** [https://arxiv.org/abs/2605.05475](https://arxiv.org/abs/2605.05475) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Differentiable Parameter Optimization for DAEs with State-Dependent Events
-
-**Summary:** arXiv:2605.05395v1 Announce Type: new Abstract: Differential-algebraic equations (DAEs) with state-dependent events arise in systems whose continuous dynamics are constrained by algebraic equations and interrupted by mode changes, switching logic, im
-
-**Why it matters:** Gradient-based parameter learning for such systems is challenging because algebraic variables are implicitly defined, event times depend on the parameters, and reset maps introduce discontinuities.
-
-**Link:** [https://arxiv.org/abs/2605.05395](https://arxiv.org/abs/2605.05395) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. AdaGATE: Adaptive Gap-Aware Token-Efficient Evidence Assembly for Multi-Hop Retrieval-Augmented Generation
-
-**Summary:** arXiv:2605.05245v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) remains brittle on multi-hop questions in realistic deployment settings, where retrieved evidence may be noisy or redundant and only limited context can be passed to
-
-**Why it matters:** Existing controllers address parts of this problem, but typically either expand context additively, select from a fixed top-k set, or optimize relevance without explicitly repairing missing bridge fac
-
-**Link:** [https://arxiv.org/abs/2605.05245](https://arxiv.org/abs/2605.05245) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Behind the Scenes Hardening Firefox with Claude Mythos Preview
-
-**Summary:** Behind the Scenes Hardening Firefox with Claude Mythos Preview Fascinating, in-depth details on how Mozilla used their access to the Claude Mythos preview to locate and then fix hundreds of vulnerabilities in Firefox: Suddenly, the bugs are very good
-
-**Why it matters:** New development in behind the scenes hardening firefox with claude mythos preview.
-
-**Link:** [https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything](https://simonwillison.net/2026/May/7/firefox-claude-mythos/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Open Source` `Regulation`
-
-
-### 5. If the bear market bottom is in, when will Bitcoin price reach a new all-time high above $126k?
-
-**Summary:** With Bitcoin trading near $82,000, a move back into price-discovery territory depends on whether ETF buyers keep absorbing supply while macro pressure remains contained.
-
-**Why it matters:** That is the practical answer to the two questions shaping the rest of 2026: when can Bitcoin reach a new all-time high, and is the market bottom already in?
-
-**Link:** [https://cryptoslate.com/if-the-bear-market-bottom-is-in-when-will-bitcoin-price-reach-a-new-all-time-high/](https://cryptoslate.com/if-the-bear-market-bottom-is-in-when-will-bitcoin-price-reach-a-new-all-time-high/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. UniPool: A Globally Shared Expert Pool for Mixture-of-Experts
-
-**Summary:** Modern Mixture-of-Experts (MoE) architectures allocate expert capacity through a rigid per-layer rule: each transformer layer owns a separate expert set.
-
-**Why it matters:** This convention couples depth scaling with linear expert-parameter growth and assumes that every layer needs isolated expert capacity.
-
-**Link:** [http://arxiv.org/abs/2605.06665v1](http://arxiv.org/abs/2605.06665v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06639v1](http://arxiv.org/abs/2605.06639v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Scaling`
 
 
-### 2. Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation
+### 3. SkillOS: Learning Skill Curation for Self-Evolving Agents
 
-**Summary:** We propose a simplified human-in-the-loop workflow for second language (L2) Korean morphosyntactic annotation by leveraging agreement between two domain-adapted parsers.
+**Summary:** LLM-based agents are increasingly deployed to handle streaming tasks, yet they often remain one-off problem solvers that fail to learn from past interactions.
 
-**Why it matters:** We first evaluate whether parser agreement can serve as a proxy for annotation correctness by comparing it with independent human judgments.
+**Why it matters:** Reusable skills distilled from experience provide a natural substrate for self-evolution, where high-quality skill curation serves as the key bottleneck.
 
-**Link:** [http://arxiv.org/abs/2605.06625v1](http://arxiv.org/abs/2605.06625v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06614v1](http://arxiv.org/abs/2605.06614v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. AlphaCrafter: A Full-Stack Multi-Agent Framework for Cross-Sectional Quantitative Trading
-
-**Summary:** arXiv:2605.05580v1 Announce Type: new Abstract: Financial markets are inherently non-stationary, driven by complex interactions among macroeconomic regimes, microstructural frictions, and behavioral dynamics.
-
-**Why it matters:** Building quantitative strategies that remain profitable demands the continuous coupling of factor discovery, regime-adaptive selection, and risk-constrained execution.
-
-**Link:** [https://arxiv.org/abs/2605.05580](https://arxiv.org/abs/2605.05580) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Forecasting Green Skill Demand in the Automotive Industry: Evidence from Online Job Postings
+### 4. AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery with Physics-Aware AI Agents
 
-**Summary:** arXiv:2605.05280v1 Announce Type: new Abstract: The global transition toward sustainable economies is reshaping labor markets, yet systematic methods for identifying and forecasting green skills remain limited.
+**Summary:** Recent LLM-based agents have closed substantial portions of the scientific discovery loop in software-only machine-learning research, in chemistry, and in biology.
 
-**Why it matters:** This study presents a computational framework to measure and predict green skill demand using online job postings from Mexico's automotive industry, which contributes about 4% of national GDP.
+**Why it matters:** Extending the same loop to high-fidelity physical simulators is harder, because solver completion does not imply physical validity and many failure modes appear only in field-level imagery rather than
 
-**Link:** [https://arxiv.org/abs/2605.05280](https://arxiv.org/abs/2605.05280) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.06607v1](http://arxiv.org/abs/2605.06607v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
+
+
+### 5. ActCam: Zero-Shot Joint Camera and 3D Motion Control for Video Generation
+
+**Summary:** For artistic applications, video generation requires fine-grained control over both performance and cinematography, i.e., the actor's motion and the camera trajectory.
+
+**Why it matters:** We present ActCam, a zero-shot method for video generation that jointly transfers character motion from a driving video into a new scene and enables per-frame control of intrinsic and extrinsic camera
+
+**Link:** [http://arxiv.org/abs/2605.06667v1](http://arxiv.org/abs/2605.06667v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. On the Security of Research Artifacts
+## Crypto / Web3
 
-**Summary:** Research artifacts are widely shared to support reproducibility, and artifact evaluation (AE) has become common at many leading conferences.
+### 1. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
 
-**Why it matters:** However, AE mainly checks whether artifacts work as claimed and can be reproduced.
+**Summary:** Apr 13, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of atoms.
 
-**Link:** [http://arxiv.org/abs/2605.06508v1](http://arxiv.org/abs/2605.06508v1) | Source: arXiv
+**Why it matters:** One method of releasing nuclear energy is by controlled …
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. Senator Warren presses Meta over stablecoin trial ahead of 2026 rollout plans
+
+**Summary:** Senator Elizabeth Warren questioned Meta over its stablecoin trial, citing Libra risks and 2026 integration plans.
+
+**Why it matters:** New development in senator warren presses meta over stablecoin trial ahead of 2026 rollout plans.
+
+**Link:** [https://www.theblock.co/post/400556/senator-warren-presses-meta-over-stablecoin-trial-ahead-of-2026-rollout-plans?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400556/senator-warren-presses-meta-over-stablecoin-trial-ahead-of-2026-rollout-plans?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. Ethereum loses 10% of its DeFi market share as rival chains close in
+
+**Summary:** Ethereum's share of the total value locked (TVL) in DeFi compressed from 63.5% at the start of 2025 to around 54% as of May 7, hovering near the lowest level recorded since May 2025.
+
+**Why it matters:** DefiLlama puts Ethereum's current TVL at $45.4 billion, while the chains absorbing share have each staked out a distinct function, such [&#8230;] The post Ethereum loses 10% of its DeFi market share a
+
+**Link:** [https://cryptoslate.com/ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in/](https://cryptoslate.com/ethereum-loses-10-of-its-defi-market-share-as-rival-chains-close-in/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. Bitcoin miners using AI as a bear market escape plan just got a new rival in Elon Musk
+
+**Summary:** Elon Musk’s SpaceX has turned one of the world’s largest artificial intelligence clusters into a commercial compute product, creating a new challenge for Bitcoin miners racing to recast themselves as AI infrastructure companies.
+
+**Why it matters:** Anthropic said it reached a deal to use the full computing power of SpaceX’s Colossus 1 facility in Memphis, Tennessee, giving the [&#8230;] The post <a href="https://cryptoslate.com/bitcoin-miners-us
+
+**Link:** [https://cryptoslate.com/bitcoin-miners-using-ai-as-a-bear-market-escape-plan-just-got-a-new-rival-in-elon-musk/](https://cryptoslate.com/bitcoin-miners-using-ai-as-a-bear-market-escape-plan-just-got-a-new-rival-in-elon-musk/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. What is DeFi? - Coinbase
+
+**Summary:** DeFi (or “decentralized finance”) is an umbrella term for financial services on public blockchains, primarily Ethereum.
+
+**Why it matters:** With DeFi, you can do …
+
+**Link:** [https://www.coinbase.com/learn/crypto-basics/what-is-defi](https://www.coinbase.com/learn/crypto-basics/what-is-defi) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. Hybrid Quantum-Classical GANs for the Generation of Adversarial Network Flows
+
+**Summary:** Classical generative adversarial networks (GANs) have been applied to generate adversarial network traffic capable of attacking intrusion detection systems, but they suffer from shortcomings such as the need for large amounts of high-dimensional data
+
+**Why it matters:** In this work, we propose a hybrid quantum-classical GAN (QC-GAN) framework where a variational quantum generator is used to generate synthetic network traffic flows mimicking malicious traffic usi
+
+**Link:** [http://arxiv.org/abs/2605.06629v1](http://arxiv.org/abs/2605.06629v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. 2026.19: Earning & Spending
+
+**Summary:** The best Stratechery content from the week of May 4, 2026, including what we learned from Big Tech's first quarter, a conversation with Joanna Stern, and asking what's next for the Boston Celtics.
+
+**Why it matters:** New development in 2026.19.
+
+**Link:** [https://stratechery.com/2026/earning-spending/](https://stratechery.com/2026/earning-spending/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 3. An Interview with Joanna Stern About Living With AI
+
+**Summary:** An interview with Joanna Stern about her new book about living with AI, and starting her own media company.
+
+**Why it matters:** New development in an interview with joanna stern about living with ai.
+
+**Link:** [https://stratechery.com/2026/an-interview-with-joanna-stern-about-living-with-ai/](https://stratechery.com/2026/an-interview-with-joanna-stern-about-living-with-ai/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 4. How Long Do We Wait for New Inventions?
+
+**Summary:** Mostly not very long
+
+**Why it matters:** New development in how long do we wait for new inventions?.
+
+**Link:** [https://www.construction-physics.com/p/how-long-do-we-wait-for-new-inventions](https://www.construction-physics.com/p/how-long-do-we-wait-for-new-inventions) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 5. Next week’s CLARITY Act markup could fall apart over Trump family crypto ethics fight
+
+**Summary:** The CLARITY Act is finally moving toward a long-awaited Senate Banking Committee markup next week, but its path is being complicated by a fight over whether Congress should impose new ethics restrictions on federal officials and elected leaders invol
+
+**Why it matters:** On May 7, crypto journalist Eleanor Terrett reported that the draft text [&#8230;] The post <a href="https://cryptoslate.com/next-weeks-clarity-act-markup-could-fall-apart-over-trump-family-crypto-eth
+
+**Link:** [https://cryptoslate.com/next-weeks-clarity-act-markup-could-fall-apart-over-trump-family-crypto-ethics-fight/](https://cryptoslate.com/next-weeks-clarity-act-markup-could-fall-apart-over-trump-family-crypto-ethics-fight/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. BAMI: Training-Free Bias Mitigation in GUI Grounding
+### 1. Are We Making Progress in Multimodal Domain Generalization? A Comprehensive Benchmark Study
 
-**Summary:** GUI grounding is a critical capability for enabling GUI agents to execute tasks such as clicking and dragging.
+**Summary:** Despite the growing popularity of Multimodal Domain Generalization (MMDG) for enhancing model robustness, it remains unclear whether reported performance gains reflect genuine algorithmic progress or are artifacts of inconsistent evaluation protocols
 
-**Why it matters:** However, in complex scenarios like the ScreenSpot-Pro benchmark, existing models often suffer from suboptimal performance.
+**Why it matters:** Current research is fragmented, with studies varying significantly across datasets, modality configurations, and experimental settings.
 
-**Link:** [http://arxiv.org/abs/2605.06664v1](http://arxiv.org/abs/2605.06664v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06643v1](http://arxiv.org/abs/2605.06643v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 2. StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction
+### 2. GlazyBench: A Benchmark for Ceramic Glaze Property Prediction and Image Generation
 
-**Summary:** Large language models (LLMs) are increasingly used as interactive agents, but optimizing them for long-horizon decision making remains difficult because current methods are largely purely reactive, which weakens both exploration and credit assignment
+**Summary:** Developing ceramic glazes is a costly, time-consuming process of trial and error due to complex chemistry, placing a significant burden on independent artists.
 
-**Why it matters:** In this work, we present Strategic Trajectory Abstraction (StraTA), a simple framework that introduces an explicit trajectory-level strategy into agentic reinforcement learning (RL).
+**Why it matters:** While recent advances in multimodal AI offer a modern solution, the field lacks the large-scale datasets required to train these models.
 
-**Link:** [http://arxiv.org/abs/2605.06642v1](http://arxiv.org/abs/2605.06642v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06641v1](http://arxiv.org/abs/2605.06641v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 3. Can RL Teach Long-Horizon Reasoning to LLMs? Expressiveness Is Key
+
+**Summary:** Reinforcement learning (RL) has been applied to improve large language model (LLM) reasoning, yet the systematic study of how training scales with task difficulty has been hampered by the lack of controlled, scalable environments.
+
+**Why it matters:** We introduce ScaleLogic, a synthetic logical reasoning framework that offers independent control over two axes of difficulty: the depth of the required proof planning (i.e., the horizon) and the expre
+
+**Link:** [http://arxiv.org/abs/2605.06638v1](http://arxiv.org/abs/2605.06638v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Why Global LLM Leaderboards Are Misleading: Small Portfolios for Heterogeneous Supervised ML
+
+**Summary:** Ranking LLMs via pairwise human feedback underpins current leaderboards for open-ended tasks, such as creative writing and problem-solving.
+
+**Why it matters:** We analyze ~89K comparisons in 116 languages from 52 LLMs from Arena, and show that the best-fit global Bradley-Terry (BT) ranking is misleading.
+
+**Link:** [http://arxiv.org/abs/2605.06656v1](http://arxiv.org/abs/2605.06656v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. UniSD: Towards a Unified Self-Distillation Framework for Large Language Models
+### 5. SoftSAE: Dynamic Top-K Selection for Adaptive Sparse Autoencoders
 
-**Summary:** Self-distillation (SD) offers a promising path for adapting large language models (LLMs) without relying on stronger external teachers.
+**Summary:** Sparse Autoencoders (SAEs) have become an important tool in mechanistic interpretability, helping to analyze internal representations in both Large Language Models (LLMs) and Vision Transformers (ViTs).
 
-**Why it matters:** However, SD in autoregressive LLMs remains challenging because self-generated trajectories are free-form, correctness is task-dependent, and plausible rationales can still provide unstable or unreliab
+**Why it matters:** By decomposing polysemantic activations into sparse sets of monosemantic features, SAEs aim to translate neural network computations into human-understandable concepts.
 
-**Link:** [http://arxiv.org/abs/2605.06597v1](http://arxiv.org/abs/2605.06597v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.06610v1](http://arxiv.org/abs/2605.06610v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Fine-Tuning Small Language Models for Solution-Oriented Windows Event Log Analysis
-
-**Summary:** Large language models (LLMs) have shown promise for event log analysis, but their high computational requirements, reliance on cloud infrastructure, and security concerns limit practical deployment.
-
-**Why it matters:** In addition, most existing approaches focus only on the identification of the problem and do not provide actionable remediation.
-
-**Link:** [http://arxiv.org/abs/2605.06330v1](http://arxiv.org/abs/2605.06330v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Regulation`
-
-
-### 5. PRISM: Perception Reasoning Interleaved for Sequential Decision Making
-
-**Summary:** arXiv:2605.05407v1 Announce Type: new Abstract: Scaling LLM-based embodied agents from text-only environments to complex multimodal settings remains a major challenge.
-
-**Why it matters:** Recent work identifies a perception-reasoning-decision gap in standalone Vision-Language Models (VLMs), which often overlook task-critical information.
-
-**Link:** [https://arxiv.org/abs/2605.05407](https://arxiv.org/abs/2605.05407) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Robotics`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-09. Items are ranked by automated relevance scoring; verify before acting.*
