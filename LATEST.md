@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-10
+# Daily Edge Brief — 2026-05-11
 
 ## TL;DR
 
-- Watermark radioactivity testing type of methods can detect whether a model was trained on watermarked documents, and have become key tools for protecting data ownership in the fine-tuning of large language models (LLMs). [LLM] [Rates]
-- Autonomous LLM agents face a critical security risk known as workflow hijacking, where attackers subtly alter tool and skill invocations. [LLM] [Regulation]
-- The rapid emergence of generative image models has led to the development of specialized watermarking techniques, particularly in-generation methods such as seed-based embedding. [DeFi] [Regulation]
-- Reinforcement learning with verifiable rewards (RLVR), due to the deterministic verification, becomes a dominant paradigm for enhancing the reasoning ability of large language models (LLMs). [LLM] [Reasoning]
-- Large Language Model (LLM) agents are increasingly expected to maintain coherent, long-term personalized memory, yet current benchmarks primarily measure static fact retrieval, overlooking the ability to revise stored beliefs when new evidence emerge [LLM] [Reasoning]
-- Vibes are on the upswing a week after lawmakers reached a compromise on what had become a major sticking point in passing crypto legislation. 
+- Recent efforts to improve the reasoning abilities of Large Language Models (LLMs) have focused on integrating formal logic solvers within neurosymbolic frameworks. [LLM] [Reasoning]
+- arXiv:2605.06772v1 Announce Type: new Abstract: As large language models (LLMs) show increasing promise on research-level physics reasoning tasks and agentic AI becomes more common, a practical question emerges: How does the interaction between resea [LLM] [Reasoning]
+- arXiv:2605.07106v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have made remarkable progress on vision-language reasoning, yet most methods still compress visual evidence into discrete textual thoughts, creating an informati [LLM] [Reasoning] [Multimodal]
+- arXiv:2605.07153v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in LLM reasoning, but whether it can also improve direct recall of parametric knowledge remains an open question. [LLM] [Reasoning]
+- Recent event-based image reconstruction methods predominantly rely on Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) to process complementary event information. 
+- Measuring the breadth of a word's meaning, or its spread across contexts, has become feasible with contextualized token embeddings. 
 
 ## AI Research
 
-### 1. FedAttr: Towards Privacy-preserving Client-Level Attribution in Federated LLM Fine-tuning
+### 1. Abductive Reasoning with Probabilistic Commonsense
 
-**Summary:** Watermark radioactivity testing type of methods can detect whether a model was trained on watermarked documents, and have become key tools for protecting data ownership in the fine-tuning of large language models (LLMs).
+**Summary:** Recent efforts to improve the reasoning abilities of Large Language Models (LLMs) have focused on integrating formal logic solvers within neurosymbolic frameworks.
 
-**Why it matters:** Existing works have proved their effectiveness in centralized LLM fine-tuning.
+**Why it matters:** A key challenge is that formal solvers lack commonsense world knowledge, preventing them from making reasoning steps that humans find obvious.
 
-**Link:** [http://arxiv.org/abs/2605.06596v1](http://arxiv.org/abs/2605.06596v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Rates`
-
-
-### 2. ClawGuard: Out-of-Band Detection of LLM Agent Workflow Hijacking via EM Side Channel
-
-**Summary:** Autonomous LLM agents face a critical security risk known as workflow hijacking, where attackers subtly alter tool and skill invocations.
-
-**Why it matters:** Existing defenses rely on host-internal telemetry (such as audit logs), which can be forged if the host OS is compromised.
-
-**Link:** [http://arxiv.org/abs/2605.06205v1](http://arxiv.org/abs/2605.06205v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 3. Secure Seed-Based Multi-bit Watermarking for Diffusion Models from First Principles
-
-**Summary:** The rapid emergence of generative image models has led to the development of specialized watermarking techniques, particularly in-generation methods such as seed-based embedding.
-
-**Why it matters:** However, current evaluations in this area remain largely empirical, making them heavily reliant on the specific model architectures used for generation and inversion.
-
-**Link:** [http://arxiv.org/abs/2605.06153v1](http://arxiv.org/abs/2605.06153v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 4. Beyond Negative Rollouts: Positive-Only Policy Optimization with Implicit Negative Gradients
-
-**Summary:** Reinforcement learning with verifiable rewards (RLVR), due to the deterministic verification, becomes a dominant paradigm for enhancing the reasoning ability of large language models (LLMs).
-
-**Why it matters:** The community witnesses the rapid change from the Proximal Policy Optimization (PPO) to Group Relative Policy Optimization (GRPO), in which GRPO reduces the complicated advantage estimation with simpl
-
-**Link:** [http://arxiv.org/abs/2605.06650v1](http://arxiv.org/abs/2605.06650v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.08011v1](http://arxiv.org/abs/2605.08011v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?
+### 2. When Does Critique Improve AI-Assisted Theoretical Physics? SCALAR: Structured Critic--Actor Loop for Agentic Reasoning
 
-**Summary:** Large Language Model (LLM) agents are increasingly expected to maintain coherent, long-term personalized memory, yet current benchmarks primarily measure static fact retrieval, overlooking the ability to revise stored beliefs when new evidence emerge
+**Summary:** arXiv:2605.06772v1 Announce Type: new Abstract: As large language models (LLMs) show increasing promise on research-level physics reasoning tasks and agentic AI becomes more common, a practical question emerges: How does the interaction between resea
 
-**Why it matters:** We identify a critical and underexplored failure mode, Implicit Conflict: a later observation invalidates an earlier memory without explicit negation, requiring contextual inference and commonsense re
+**Why it matters:** We study this using SCALAR (Structured Critic--Actor Loop for AI Reasoning), an Actor--Critic--Judge pipeline applied to quantum field theory and string theory problems.
 
-**Link:** [http://arxiv.org/abs/2605.06527v1](http://arxiv.org/abs/2605.06527v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06772](https://arxiv.org/abs/2605.06772) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Retrieve, Integrate, and Synthesize: Spatial-Semantic Grounded Latent Visual Reasoning
+
+**Summary:** arXiv:2605.07106v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have made remarkable progress on vision-language reasoning, yet most methods still compress visual evidence into discrete textual thoughts, creating an informati
+
+**Why it matters:** Recent latent visual reasoning methods attempt to reason in continuous hidden states, but we find that they suffer from insufficient manifold compatibility: latent trajectories drift away from pretrai
+
+**Link:** [https://arxiv.org/abs/2605.07106](https://arxiv.org/abs/2605.07106) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 4. Beyond Reasoning: Reinforcement Learning Unlocks Parametric Knowledge in LLMs
+
+**Summary:** arXiv:2605.07153v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in LLM reasoning, but whether it can also improve direct recall of parametric knowledge remains an open question.
+
+**Why it matters:** We study this question in a controlled zero-shot, one-hop, closed-book QA setting with no chain-of-thought, training only on binary correctness rewards and applying fact-level train-test deduplication
+
+**Link:** [https://arxiv.org/abs/2605.07153](https://arxiv.org/abs/2605.07153) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. EmambaIR: Efficient Visual State Space Model for Event-guided Image Reconstruction
+
+**Summary:** Recent event-based image reconstruction methods predominantly rely on Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) to process complementary event information.
+
+**Why it matters:** However, these architectures face fundamental limitations: CNNs often fail to capture global feature correlations, whereas ViTs incur quadratic computational complexity (e.g., $O(n^2)$), hindering the
+
+**Link:** [http://arxiv.org/abs/2605.08073v1](http://arxiv.org/abs/2605.08073v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. ‘Shifted the vibes:’ Stablecoin deal revives crypto bill despite lingering ethics disputes
+### 1. Accurate and Efficient Statistical Testing for Word Semantic Breadth
 
-**Summary:** Vibes are on the upswing a week after lawmakers reached a compromise on what had become a major sticking point in passing crypto legislation.
+**Summary:** Measuring the breadth of a word's meaning, or its spread across contexts, has become feasible with contextualized token embeddings.
 
-**Why it matters:** New development in ‘shifted the vibes.
+**Why it matters:** A word type can be represented as a cloud of token vectors, with dispersion-based statistics serving as proxies for contextual diversity (Nagata and Tanaka-Ishii, ACL2025).
 
-**Link:** [https://www.theblock.co/post/400608/shifted-vibes-stablecoin-deal-revives-crypto-bill-despite-lingering-ethics-disputes?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400608/shifted-vibes-stablecoin-deal-revives-crypto-bill-despite-lingering-ethics-disputes?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Second Bitcoin ETF issuer predicts BTC hitting $1M – but cuts timeline to within the next US Presidential term
-
-**Summary:** Matthew Sigel of VanEck said Bitcoin could reach $1 million by the next US Presidential term.
-
-**Why it matters:** That puts a 1,150% increase as a 2031 target inside a market that is still trying to prove it can hold the $80,000 area.
-
-**Link:** [https://cryptoslate.com/bitcoin-etf-issuer-vaneck-predicts-bitcoin-hitting-1m-during-the-next-presidential-term/](https://cryptoslate.com/bitcoin-etf-issuer-vaneck-predicts-bitcoin-hitting-1m-during-the-next-presidential-term/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Arbitrum’s $71 million in ETH cleared for Aave transfer as North Korea terrorism creditors retain legal claim
-
-**Summary:** The order shields anyone who votes on the transfer from being held in violation of the freeze, though the ultimate fate of the funds remains unclear.
-
-**Why it matters:** New development in arbitrum’s $71 million in eth cleared for aave transfer as north korea terrorism creditors retain legal claim.
-
-**Link:** [https://www.theblock.co/post/400642/arbitrums-71-million-in-eth-cleared-for-aave-transfer-as-north-korea-terrorism-creditors-retain-legal-claim?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400642/arbitrums-71-million-in-eth-cleared-for-aave-transfer-as-north-korea-terrorism-creditors-retain-legal-claim?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.08048v1](http://arxiv.org/abs/2605.08048v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Bitcoin rally cools as April jobs fails to break macro ceiling with Iran tensions and ETF outflows in play
+### 2. GRASP -- Graph-Based Anomaly Detection Through Self-Supervised Classification
 
-**Summary:** Bitcoin holds near $80,200 after April nonfarm payrolls beat expectations as Iran tensions and ETF outflows check the rally.
+**Summary:** Advanced persistent threat (APT) attacks remain difficult to detect due to their stealth, adaptability, and use of legitimate system components.
 
-**Why it matters:** New development in bitcoin rally cools as april jobs fails to break macro ceiling with iran tensions and etf outflows in play.
+**Why it matters:** Provenance-based intrusion detection systems (PIDS) offer a promising defense by capturing detailed relationships between system components and actions.
 
-**Link:** [https://www.theblock.co/post/400567/bitcoin-rally-cools-as-april-jobs-fails-to-break-macro-ceiling-with-iran-tensions-and-etf-outflows-in-play?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400567/bitcoin-rally-cools-as-april-jobs-fails-to-break-macro-ceiling-with-iran-tensions-and-etf-outflows-in-play?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.07812v1](http://arxiv.org/abs/2605.07812v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Resilience of IEC 61850 Sampled Values-Based Protection Systems Under Coordinated False Data Injections
+
+**Summary:** This paper assesses the resilience of IEC 61850 digital substations under False Data Injection Attacks (FDIAs) targeting the Sampled Values (SV) protocol.
+
+**Why it matters:** The multicast nature of SV, while enabling time-critical automation, exposes substations to cyber intrusions capable of disrupting protection functions and causing large-scale outages.
+
+**Link:** [http://arxiv.org/abs/2605.07535v1](http://arxiv.org/abs/2605.07535v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Taiwan news anchor indicted for allegedly taking crypto payments from China to produce propaganda, bribe soldiers
+### 4. Bitcoin whale address moves $41 million in BTC after 12-year dormancy: onchain data
 
-**Summary:** Taiwan prosecutors indicted a news anchor for allegedly accepting crypto payments from an "overseas hostile force" to produce news shows.
+**Summary:** During the 12 years of inactivity, the value of 500 BTC has appreciated 89-fold, from $457,070 to $40.6 million.
 
-**Why it matters:** New development in taiwan news anchor indicted for allegedly taking crypto payments from china to produce propaganda, bribe soldiers.
+**Why it matters:** New development in bitcoin whale address moves $41 million in btc after 12-year dormancy.
 
-**Link:** [https://www.theblock.co/post/400533/taiwan-news-anchor-crypto-scandal?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400533/taiwan-news-anchor-crypto-scandal?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/400659/bitcoin-whale-moves-41-million?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400659/bitcoin-whale-moves-41-million?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
+
+
+### 5. After the $16.5 billion in exploits, DeFi is now being forced toward the controls it once resisted
+
+**Summary:** The rsETH crisis resulted in $200 million in bad debt on Aave's books, despite not a single line of its contracts misbehaving.
+
+**Why it matters:** On Apr.
+
+**Link:** [https://cryptoslate.com/after-the-16-5-billion-in-exploits-defi-now-forced-toward-the-controls-it-once-resisted/](https://cryptoslate.com/after-the-16-5-billion-in-exploits-defi-now-forced-toward-the-controls-it-once-resisted/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Scaling`
 
 
 ## Markets / Tech / Finance
 
-### 1. CLAD: A Clustered Label-Agnostic Federated Learning Framework for Joint Anomaly Detection and Attack Classification
+### 1. Robustness of Refugee-Matching Gains to Off-Policy Evaluation Choices
 
-**Summary:** The rapid expansion of the Internet of Things (IoT) and Industrial IoT (IIoT) has created a massive, heterogeneous attack surface that challenges traditional network security mechanisms.
+**Summary:** arXiv:2605.06686v1 Announce Type: new Abstract: Previous research has investigated the potential of refugee matching for boosting refugee outcomes, first considered by Bansak et al.
 
-**Why it matters:** While Federated Learning (FL) offers a privacy-preserving alternative to centralized Intrusion Detection Systems (IDS), standard approaches struggle to generalize across diverse device behaviors and t
+**Why it matters:** (2018).
 
-**Link:** [http://arxiv.org/abs/2605.06571v1](http://arxiv.org/abs/2605.06571v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06686](https://arxiv.org/abs/2605.06686) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 2. Gaming the Metric, Not the Harm: Certifying Safety Audits against Strategic Platform Manipulation
-
-**Summary:** Online-safety regulation under the UK Online Safety Act and the EU Digital Services Act increasingly treats scalar metrics as compliance evidence.
-
-**Why it matters:** Once announced, such a metric also becomes an optimization target: a strategic platform can improve its score by routing recommendations through semantically equivalent content variants, without reduc
-
-**Link:** [http://arxiv.org/abs/2605.06324v1](http://arxiv.org/abs/2605.06324v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation` `Robotics`
+**Confidence:** MED
 
 
-### 3. Privacy by Postprocessing the Discrete Laplace Mechanism
+### 2. Semantic State Abstraction Interfaces for LLM-Augmented Portfolio Decisions: Multi-Axis News Decomposition and RL Diagnostics
 
-**Summary:** We show that an "old dog", the classical discrete Laplace (aka.~geometric) mechanism, can "perform new tricks": 1.
+**Summary:** arXiv:2605.06730v1 Announce Type: new Abstract: We introduce Semantic State Abstraction Interfaces (SSAI): a methodological template for mapping sparse unstructured text into $K$ auditable, named coordinates with neutral defaults on no-news days, des
 
-**Why it matters:** It can be post-processed to yield a simple, unbiased estimator of any subexponential function $f$ of the original data, giving a simple, discrete, multivariate version of the recent unbiasing result f
+**Why it matters:** Our contribution is the framework and its evaluation protocol, not a claim that SSAI outperforms denser alternatives.
 
-**Link:** [http://arxiv.org/abs/2605.06502v1](http://arxiv.org/abs/2605.06502v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06730](https://arxiv.org/abs/2605.06730) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Trade-off Functions for DP-SGD with Subsampling based on Random Shuffling: Tight Upper and Lower Bounds
-
-**Summary:** We derive a tight analysis of the trade-off function for Differentially Private Stochastic Gradient Descent (DP-SGD) with subsampling based on random shuffling within the $f$-DP framework.
-
-**Why it matters:** Our analysis covers the regime $σ {3/ M}$, where $σ$ is the noise multiplier and $M$ is the number of rounds within a single epoch.
-
-**Link:** [http://arxiv.org/abs/2605.06259v1](http://arxiv.org/abs/2605.06259v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Toward Space-Based Public Key Systems: Enabling Secure Space Communications through In-Orbit Trust Services
+### 3. STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification
 
-**Summary:** The New Space era has led to a rapid increase in satellites operated by independent entities in near-Earth orbit.
+**Summary:** arXiv:2605.06736v1 Announce Type: new Abstract: Accurate sleep stage classification across datasets remains challenging due to variability in EEG channel montages, sampling rates, recording environments, and subject populations.
 
-**Why it matters:** This shift enables richer space services but also requires secure, near-real-time coordination, making efficient authentication of space assets critical for next-generation missions.
+**Why it matters:** Although deep learning has shown considerable promise for automated sleep staging, most existing cross-dataset methods rely on one-dimensional EEG signal representations, whereas the use of two-dimens
 
-**Link:** [http://arxiv.org/abs/2605.05948v1](http://arxiv.org/abs/2605.05948v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06736](https://arxiv.org/abs/2605.06736) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED
+
+
+### 4. Towards Apples to Apples for AI Evaluations: From Real-World Use Cases to Evaluation Scenarios
+
+**Summary:** AI measurement science has a wide variety of methodologies and measurements for comparing AI systems, resulting in what often appear to be "apples-to-oranges" comparisons across AI evaluations.
+
+**Why it matters:** To move toward "apples-to-apples" comparisons in real-world AI evaluations, this work advocates for methodological transparency in evaluation scenarios, operational grounding, and human-centered desig
+
+**Link:** [http://arxiv.org/abs/2605.07986v1](http://arxiv.org/abs/2605.07986v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Penalty-Based First-Order Methods for Bilevel Optimization with Minimax and Constrained Lower-Level Problems
+
+**Summary:** We study a class of bilevel optimization problems in which both the upper- and lower-level problems have minimax structures.
+
+**Why it matters:** This setting captures a broad range of emerging applications.
+
+**Link:** [http://arxiv.org/abs/2605.08006v1](http://arxiv.org/abs/2605.08006v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Pop Quiz Attack: Black-box Membership Inference Attacks Against Large Language Models
+### 1. The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents
 
-**Summary:** Large language models (LLMs) show strong performance across many applications, but their ability to memorize and potentially reveal training data raises serious privacy concerns.
+**Summary:** Context window expansion is often treated as a straightforward capability upgrade for LLMs, but we find it systematically fails in multi-agent social dilemmas.
 
-**Why it matters:** We introduce the PopQuiz Attack, a black-box membership inference attack that tests whether a model can recall specific training examples.
+**Why it matters:** Across 7 LLMs and 4 games over 500 rounds, expanding accessible history degrades cooperation in 18 of 28 model--game settings, a pattern we term the memory curse.
 
-**Link:** [http://arxiv.org/abs/2605.06423v1](http://arxiv.org/abs/2605.06423v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.08060v1](http://arxiv.org/abs/2605.08060v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Constraining Host-Level Abuse in Self-Hosted Computer-Use Agents via TEE-Backed Isolation
-
-**Summary:** Self-hosted computer-use agents (SHCUAs), such as OpenClaw, combine natural-language interaction with direct access to host-side resources, including browsers, files, scripts, system commands, and external communication channels.
-
-**Why it matters:** While useful for automating real tasks, this capability also creates a host-level abuse surface: a legitimately deployed agent may be steered toward unsafe operations through malicious messages, indir
-
-**Link:** [http://arxiv.org/abs/2605.06393v1](http://arxiv.org/abs/2605.06393v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Stateful Agent Backdoor
+### 2. Hidden Coalitions in Multi-Agent AI: A Spectral Diagnostic from Internal Representations
 
-**Summary:** Existing backdoor attacks on Large Language Model-based agents remain stateless, executing fixed behaviors confined to a single session.
+**Summary:** arXiv:2605.06696v1 Announce Type: new Abstract: Collections of interacting AI agents can form coalitions, creating emergent group-level organization that is critical for AI safety and alignment.
 
-**Why it matters:** We propose a stateful agent backdoor that extends the attack lifecycle across multiple sessions under permission isolation.
+**Why it matters:** However, observing agent behavior alone is often insufficient to distinguish genuine informational coupling from spurious similarity, as consequential coalitions may form at the level of internal repr
 
-**Link:** [http://arxiv.org/abs/2605.06158v1](http://arxiv.org/abs/2605.06158v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Concept-Based Abductive and Contrastive Explanations for Behaviors of Vision Models
-
-**Summary:** *Concept-based explanations* offer a promising approach for explaining the predictions of deep neural networks in terms of high-level, human-understandable concepts.
-
-**Why it matters:** However, existing methods either do not establish a causal connection between the concepts and model predictions or are limited in expressivity and only able to infer causal explanations involving sin
-
-**Link:** [http://arxiv.org/abs/2605.06640v1](http://arxiv.org/abs/2605.06640v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06696](https://arxiv.org/abs/2605.06696) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems
+### 3. Randomness is sometimes necessary for coordination
 
-**Summary:** Large language model (LLM)-based Multi-agent systems (MAS) have shown promise in tackling complex collaborative tasks, where agents are typically orchestrated via role-specific prompts.
+**Summary:** arXiv:2605.06825v1 Announce Type: new Abstract: Full parameter sharing is standard in cooperative multi-agent reinforcement learning (MARL) for homogeneous agents.
 
-**Why it matters:** While the quality of these prompts is pivotal, jointly optimizing them across interacting agents remains a non-trivial challenge, primarily due to the misalignment between local agent objectives and h
+**Why it matters:** Under permutation-symmetric observations, however, a shared deterministic policy outputs identical action distributions for every agent, making role differentiation impossible.
 
-**Link:** [http://arxiv.org/abs/2605.06623v1](http://arxiv.org/abs/2605.06623v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.06825](https://arxiv.org/abs/2605.06825) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. Extracting Search Trees from LLM Reasoning Traces Reveals Myopic Planning
+
+**Summary:** arXiv:2605.06840v1 Announce Type: new Abstract: Large language models (LLMs), especially reasoning models, generate extended chain-of-thought (CoT) reasoning that often contains explicit deliberation over future outcomes.
+
+**Why it matters:** Yet whether this deliberation constitutes genuine planning, how it is structured, and what aspects of it drive performance remain poorly understood.
+
+**Link:** [https://arxiv.org/abs/2605.06840](https://arxiv.org/abs/2605.06840) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. How Well Do LLMs Perform on the Simplest Long-Chain Reasoning Tasks: An Empirical Study on the Equivalence Class Problem
+
+**Summary:** arXiv:2605.06882v1 Announce Type: new Abstract: Large Language Models (LLMs) have achieved great improvements in recent years.
+
+**Why it matters:** Nevertheless, it still remains unclear how good LLMs are for reasoning tasks, especially for long-chain ones.
+
+**Link:** [https://arxiv.org/abs/2605.06882](https://arxiv.org/abs/2605.06882) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-10. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-11. Items are ranked by automated relevance scoring; verify before acting.*
