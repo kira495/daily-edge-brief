@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-11
+# Daily Edge Brief — 2026-05-12
 
 ## TL;DR
 
-- Recent efforts to improve the reasoning abilities of Large Language Models (LLMs) have focused on integrating formal logic solvers within neurosymbolic frameworks. [LLM] [Reasoning]
-- arXiv:2605.06772v1 Announce Type: new Abstract: As large language models (LLMs) show increasing promise on research-level physics reasoning tasks and agentic AI becomes more common, a practical question emerges: How does the interaction between resea [LLM] [Reasoning]
-- arXiv:2605.07106v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have made remarkable progress on vision-language reasoning, yet most methods still compress visual evidence into discrete textual thoughts, creating an informati [LLM] [Reasoning] [Multimodal]
-- arXiv:2605.07153v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in LLM reasoning, but whether it can also improve direct recall of parametric knowledge remains an open question. [LLM] [Reasoning]
-- Recent event-based image reconstruction methods predominantly rely on Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) to process complementary event information. 
-- Measuring the breadth of a word's meaning, or its spread across contexts, has become feasible with contextualized token embeddings. 
+- arXiv:2605.08477v1 Announce Type: new Abstract: Explicit planning is a critical capability for LLM-based agents solving complex data-centric tasks, which require precise tool calling over external data sources. [LLM] [Reasoning]
+- arXiv:2605.08374v1 Announce Type: new Abstract: Episodic memory allows LLM agents to accumulate and retrieve experience, but current methods treat each memory independently, i.e., evaluating retrieval quality in isolation without accounting for the d [LLM]
+- arXiv:2605.08401v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have demonstrated remarkable reasoning capabilities, largely stimulated by Reinforcement Learning with Verifiable Rewards (RLVR). [LLM] [Reasoning]
+- arXiv:2605.08503v1 Announce Type: new Abstract: Interactive narrative tasks require LLMs to sustain a coherent, evolving story while adapting to a user over multiple turns. [LLM]
+- Large language model agents increasingly rely on external skills to solve complex tasks, where skills act as modular units that extend their capabilities beyond what parametric memory alone supports. [LLM]
+- AI pentesting agents are increasingly credible as offensive security systems, but current benchmarks still provide limited guidance on which will perform best in real-world targets. [Security] [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. Abductive Reasoning with Probabilistic Commonsense
+### 1. Do Agents Need to Plan Step-by-Step? Rethinking Planning Horizon in Data-Centric Tool Calling
 
-**Summary:** Recent efforts to improve the reasoning abilities of Large Language Models (LLMs) have focused on integrating formal logic solvers within neurosymbolic frameworks.
+**Summary:** arXiv:2605.08477v1 Announce Type: new Abstract: Explicit planning is a critical capability for LLM-based agents solving complex data-centric tasks, which require precise tool calling over external data sources.
 
-**Why it matters:** A key challenge is that formal solvers lack commonsense world knowledge, preventing them from making reasoning steps that humans find obvious.
+**Why it matters:** Existing strategies fall into two paradigms based on planning horizon: (1) full-horizon (FH), which generates a complete plan before execution, and (2) single-step horizon (SH), which interleaves each
 
-**Link:** [http://arxiv.org/abs/2605.08011v1](http://arxiv.org/abs/2605.08011v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. When Does Critique Improve AI-Assisted Theoretical Physics? SCALAR: Structured Critic--Actor Loop for Agentic Reasoning
-
-**Summary:** arXiv:2605.06772v1 Announce Type: new Abstract: As large language models (LLMs) show increasing promise on research-level physics reasoning tasks and agentic AI becomes more common, a practical question emerges: How does the interaction between resea
-
-**Why it matters:** We study this using SCALAR (Structured Critic--Actor Loop for AI Reasoning), an Actor--Critic--Judge pipeline applied to quantum field theory and string theory problems.
-
-**Link:** [https://arxiv.org/abs/2605.06772](https://arxiv.org/abs/2605.06772) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.08477](https://arxiv.org/abs/2605.08477) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Retrieve, Integrate, and Synthesize: Spatial-Semantic Grounded Latent Visual Reasoning
+### 2. MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs
 
-**Summary:** arXiv:2605.07106v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have made remarkable progress on vision-language reasoning, yet most methods still compress visual evidence into discrete textual thoughts, creating an informati
+**Summary:** arXiv:2605.08374v1 Announce Type: new Abstract: Episodic memory allows LLM agents to accumulate and retrieve experience, but current methods treat each memory independently, i.e., evaluating retrieval quality in isolation without accounting for the d
 
-**Why it matters:** Recent latent visual reasoning methods attempt to reason in continuous hidden states, but we find that they suffer from insufficient manifold compatibility: latent trajectories drift away from pretrai
+**Why it matters:** We introduce MemQ, which applies TD($$) eligibility traces to memory Q-values, propagating credit backward through a provenance DAG that records which memories we
 
-**Link:** [https://arxiv.org/abs/2605.07106](https://arxiv.org/abs/2605.07106) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. Beyond Reasoning: Reinforcement Learning Unlocks Parametric Knowledge in LLMs
-
-**Summary:** arXiv:2605.07153v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in LLM reasoning, but whether it can also improve direct recall of parametric knowledge remains an open question.
-
-**Why it matters:** We study this question in a controlled zero-shot, one-hop, closed-book QA setting with no chain-of-thought, training only on binary correctness rewards and applying fact-level train-test deduplication
-
-**Link:** [https://arxiv.org/abs/2605.07153](https://arxiv.org/abs/2605.07153) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. EmambaIR: Efficient Visual State Space Model for Event-guided Image Reconstruction
-
-**Summary:** Recent event-based image reconstruction methods predominantly rely on Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) to process complementary event information.
-
-**Why it matters:** However, these architectures face fundamental limitations: CNNs often fail to capture global feature correlations, whereas ViTs incur quadratic computational complexity (e.g., $O(n^2)$), hindering the
-
-**Link:** [http://arxiv.org/abs/2605.08073v1](http://arxiv.org/abs/2605.08073v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-## Crypto / Web3
-
-### 1. Accurate and Efficient Statistical Testing for Word Semantic Breadth
-
-**Summary:** Measuring the breadth of a word's meaning, or its spread across contexts, has become feasible with contextualized token embeddings.
-
-**Why it matters:** A word type can be represented as a cloud of token vectors, with dispersion-based statistics serving as proxies for contextual diversity (Nagata and Tanaka-Ishii, ACL2025).
-
-**Link:** [http://arxiv.org/abs/2605.08048v1](http://arxiv.org/abs/2605.08048v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. GRASP -- Graph-Based Anomaly Detection Through Self-Supervised Classification
-
-**Summary:** Advanced persistent threat (APT) attacks remain difficult to detect due to their stealth, adaptability, and use of legitimate system components.
-
-**Why it matters:** Provenance-based intrusion detection systems (PIDS) offer a promising defense by capturing detailed relationships between system components and actions.
-
-**Link:** [http://arxiv.org/abs/2605.07812v1](http://arxiv.org/abs/2605.07812v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Resilience of IEC 61850 Sampled Values-Based Protection Systems Under Coordinated False Data Injections
-
-**Summary:** This paper assesses the resilience of IEC 61850 digital substations under False Data Injection Attacks (FDIAs) targeting the Sampled Values (SV) protocol.
-
-**Why it matters:** The multicast nature of SV, while enabling time-critical automation, exposes substations to cyber intrusions capable of disrupting protection functions and causing large-scale outages.
-
-**Link:** [http://arxiv.org/abs/2605.07535v1](http://arxiv.org/abs/2605.07535v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Bitcoin whale address moves $41 million in BTC after 12-year dormancy: onchain data
-
-**Summary:** During the 12 years of inactivity, the value of 500 BTC has appreciated 89-fold, from $457,070 to $40.6 million.
-
-**Why it matters:** New development in bitcoin whale address moves $41 million in btc after 12-year dormancy.
-
-**Link:** [https://www.theblock.co/post/400659/bitcoin-whale-moves-41-million?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/400659/bitcoin-whale-moves-41-million?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. After the $16.5 billion in exploits, DeFi is now being forced toward the controls it once resisted
-
-**Summary:** The rsETH crisis resulted in $200 million in bad debt on Aave's books, despite not a single line of its contracts misbehaving.
-
-**Why it matters:** On Apr.
-
-**Link:** [https://cryptoslate.com/after-the-16-5-billion-in-exploits-defi-now-forced-toward-the-controls-it-once-resisted/](https://cryptoslate.com/after-the-16-5-billion-in-exploits-defi-now-forced-toward-the-controls-it-once-resisted/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Security` `DeFi` `Scaling`
-
-
-## Markets / Tech / Finance
-
-### 1. Robustness of Refugee-Matching Gains to Off-Policy Evaluation Choices
-
-**Summary:** arXiv:2605.06686v1 Announce Type: new Abstract: Previous research has investigated the potential of refugee matching for boosting refugee outcomes, first considered by Bansak et al.
-
-**Why it matters:** (2018).
-
-**Link:** [https://arxiv.org/abs/2605.06686](https://arxiv.org/abs/2605.06686) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Semantic State Abstraction Interfaces for LLM-Augmented Portfolio Decisions: Multi-Axis News Decomposition and RL Diagnostics
-
-**Summary:** arXiv:2605.06730v1 Announce Type: new Abstract: We introduce Semantic State Abstraction Interfaces (SSAI): a methodological template for mapping sparse unstructured text into $K$ auditable, named coordinates with neutral defaults on no-news days, des
-
-**Why it matters:** Our contribution is the framework and its evaluation protocol, not a claim that SSAI outperforms denser alternatives.
-
-**Link:** [https://arxiv.org/abs/2605.06730](https://arxiv.org/abs/2605.06730) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.08374](https://arxiv.org/abs/2605.08374) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. STDA-Net: Spectrogram-Based Domain Adaptation for cross-dataset Sleep Stage Classification
+### 3. AIPO: : Learning to Reason from Active Interaction
 
-**Summary:** arXiv:2605.06736v1 Announce Type: new Abstract: Accurate sleep stage classification across datasets remains challenging due to variability in EEG channel montages, sampling rates, recording environments, and subject populations.
+**Summary:** arXiv:2605.08401v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have demonstrated remarkable reasoning capabilities, largely stimulated by Reinforcement Learning with Verifiable Rewards (RLVR).
 
-**Why it matters:** Although deep learning has shown considerable promise for automated sleep staging, most existing cross-dataset methods rely on one-dimensional EEG signal representations, whereas the use of two-dimens
+**Why it matters:** However, existing RL algorithms face a fundamental limitation: their exploration remains largely constrained by the inherent capability boundary of the policy model.
 
-**Link:** [https://arxiv.org/abs/2605.06736](https://arxiv.org/abs/2605.06736) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.08401](https://arxiv.org/abs/2605.08401) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. NARRA-Gym for Evaluating Interactive Narrative Agents
+
+**Summary:** arXiv:2605.08503v1 Announce Type: new Abstract: Interactive narrative tasks require LLMs to sustain a coherent, evolving story while adapting to a user over multiple turns.
+
+**Why it matters:** However, suitable benchmarks for this setting are limited: existing evaluations often focus on static prompts, isolated story generations, or post-hoc ratings, and therefore miss whether models can jo
+
+**Link:** [https://arxiv.org/abs/2605.08503](https://arxiv.org/abs/2605.08503) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning
+
+**Summary:** Large language model agents increasingly rely on external skills to solve complex tasks, where skills act as modular units that extend their capabilities beyond what parametric memory alone supports.
+
+**Why it matters:** Existing methods assume external skills either accumulate as persistent guidance or internalized into the policy, eventually leading to zero-skill inference.
+
+**Link:** [http://arxiv.org/abs/2605.10923v1](http://arxiv.org/abs/2605.10923v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+## Crypto / Web3
+
+### 1. From Controlled to the Wild: Evaluation of Pentesting Agents for the Real-World
+
+**Summary:** AI pentesting agents are increasingly credible as offensive security systems, but current benchmarks still provide limited guidance on which will perform best in real-world targets.
+
+**Why it matters:** Existing evaluation protocols assess and optimize for predefined goals such as capture-the-flag, remote code execution, exploit reproduction, or trajectory similarity, in simplified or narrow settings
+
+**Link:** [http://arxiv.org/abs/2605.10834v1](http://arxiv.org/abs/2605.10834v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
+
+
+### 2. 100,000+ Movie Reviews from Kazakhstan: Russian, Kazakh, and Code-Switched Texts
+
+**Summary:** arXiv:2605.08600v1 Announce Type: new Abstract: We present a new publicly available corpus of 100,502 movie reviews from Kazakhstan collected from kino.kz, spanning 2001-2025 and covering 4,943 unique titles.
+
+**Why it matters:** The dataset is multilingual, consisting mainly of Russian reviews alongside Kazakh and code-switched texts.
+
+**Link:** [https://arxiv.org/abs/2605.08600](https://arxiv.org/abs/2605.08600) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. L2BEAT - The state of the layer two ecosystem
+
+**Summary:** L2BEAT is an analytics and research website about Ethereum layer 2 scaling.
+
+**Why it matters:** Here you will find in depth comparison of major protocols live on Ethereum today.Understand the risks of Ethereum scaling solutions using L2BEAT’s assessments.Track total value secured across Ethereum
+
+**Link:** [https://l2beat.com/scaling/summary](https://l2beat.com/scaling/summary) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 4. Your AI Use Is Breaking My Brain
+
+**Summary:** Your AI Use Is Breaking My Brain Excellent, angry piece by Jason Koebler on how AI writing online is becoming impossible to avoid, filtering it is mentally exhausting and it's even starting to distort regular human writing styles.
+
+**Why it matters:** I particularly liked his use of the term "Zombie Internet" to define a different, more insidious alternative to the "Dead Internet" (which is just bots talking to eac
+
+**Link:** [https://simonwillison.net/2026/May/11/zombie-internet/#atom-everything](https://simonwillison.net/2026/May/11/zombie-internet/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Ethereum L2s: Rollup Interoperability & L3 Race
+
+**Summary:** Dec 10, 2025 · Explore Ethereum's evolving L2 landscape.
+
+**Why it matters:** Dive deep into rollup interoperability, the L3 race, and the future of a modular blockchain.
+
+**Link:** [https://www.cryptonium.cloud/articles/ethereum-l2-landscape-rollup-interoperability-l3-race](https://www.cryptonium.cloud/articles/ethereum-l2-landscape-rollup-interoperability-l3-race) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 4. Towards Apples to Apples for AI Evaluations: From Real-World Use Cases to Evaluation Scenarios
+## Markets / Tech / Finance
 
-**Summary:** AI measurement science has a wide variety of methodologies and measurements for comparing AI systems, resulting in what often appear to be "apples-to-oranges" comparisons across AI evaluations.
+### 1. Do Foundation Model Embeddings Improve Cross-Country Crop Yield Generalisation? A Leave-One-Country-Out Evaluation in Sub-Saharan Africa
 
-**Why it matters:** To move toward "apples-to-apples" comparisons in real-world AI evaluations, this work advocates for methodological transparency in evaluation scenarios, operational grounding, and human-centered desig
+**Summary:** arXiv:2605.08113v1 Announce Type: new Abstract: Accurate predictions of smallholder maize yields across national boundaries are critical for food security planning in sub-Saharan Africa, yet most published benchmarks report within-country performance
 
-**Link:** [http://arxiv.org/abs/2605.07986v1](http://arxiv.org/abs/2605.07986v1) | Source: arXiv
+**Why it matters:** This paper evaluates whether geospatial foundation model embeddings, specifically Prithvi-EO-1.0-100M and ViT-Base, outperform traditional Sentinel-2 spectral features under a Leave-One-Country-Out cr
+
+**Link:** [https://arxiv.org/abs/2605.08113](https://arxiv.org/abs/2605.08113) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 2. Revisiting the syntax of imperatives in Yemeni Arabic: An Agree across phases approach
+
+**Summary:** arXiv:2605.08447v1 Announce Type: new Abstract: This article revisits the syntax of imperatives in Yemeni Arabic proposing an Agree acros phases (AAP) approach.
+
+**Why it matters:** I argue that the AAP approach successfully accounts for both simple and complex imperative constructions, including A'-chain structures, by establishing a close interactions between syntax and discour
+
+**Link:** [https://arxiv.org/abs/2605.08447](https://arxiv.org/abs/2605.08447) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Penalty-Based First-Order Methods for Bilevel Optimization with Minimax and Constrained Lower-Level Problems
+### 3. Additive Atomic Forests for Symbolic Function and Antiderivative Discovery
 
-**Summary:** We study a class of bilevel optimization problems in which both the upper- and lower-level problems have minimax structures.
+**Summary:** arXiv:2605.08130v1 Announce Type: new Abstract: We present a framework for the simultaneous symbolic recovery of a function and its antiderivative from data.
 
-**Why it matters:** This setting captures a broad range of emerging applications.
+**Why it matters:** The framework rests on three ideas.
 
-**Link:** [http://arxiv.org/abs/2605.08006v1](http://arxiv.org/abs/2605.08006v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.08130](https://arxiv.org/abs/2605.08130) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 4. Quoting New York Times Editors’ Note
+
+**Summary:** This article was updated after The Times learned that a remark attributed to Pierre Poilievre, the Conservative leader, was in fact an A.I.-generated summary of his views about Canadian politics that A.I.
+
+**Why it matters:** rendered as a quotation.
+
+**Link:** [https://simonwillison.net/2026/May/10/new-york-times-editors-note/#atom-everything](https://simonwillison.net/2026/May/10/new-york-times-editors-note/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+### 5. China's Growth Story Has Shifted, KKR's McVey Says
+
+**Summary:** Henry McVey, KKR Head of Global Macro and Asset Allocation and CIO of the firm's Balance Sheet, says industrialization, robotics, and the green economy are now driving China's growth.
+
+**Why it matters:** He believes investors should focus on relative value in AI, and notes that valuations in China have become attractive.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-05-12/china-s-growth-story-has-shifted-kkr-s-mcvey-says-video](https://www.bloomberg.com/news/videos/2026-05-12/china-s-growth-story-has-shifted-kkr-s-mcvey-says-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Security` `Robotics`
 
 
 ## Deep Cuts
 
-### 1. The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents
+### 1. OracleTSC: Oracle-Informed Reward Hurdle and Uncertainty Regularization for Traffic Signal Control
 
-**Summary:** Context window expansion is often treated as a straightforward capability upgrade for LLMs, but we find it systematically fails in multi-agent social dilemmas.
+**Summary:** arXiv:2605.08516v1 Announce Type: new Abstract: Transparent decision-making is essential for traffic signal control (TSC) systems to earn public trust.
 
-**Why it matters:** Across 7 LLMs and 4 games over 500 rounds, expanding accessible history degrades cooperation in 18 of 28 model--game settings, a pattern we term the memory curse.
+**Why it matters:** However, traditional reinforcement learning-based TSC methods function as black boxes with limited interpretability.
 
-**Link:** [http://arxiv.org/abs/2605.08060v1](http://arxiv.org/abs/2605.08060v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Hidden Coalitions in Multi-Agent AI: A Spectral Diagnostic from Internal Representations
-
-**Summary:** arXiv:2605.06696v1 Announce Type: new Abstract: Collections of interacting AI agents can form coalitions, creating emergent group-level organization that is critical for AI safety and alignment.
-
-**Why it matters:** However, observing agent behavior alone is often insufficient to distinguish genuine informational coupling from spurious similarity, as consequential coalitions may form at the level of internal repr
-
-**Link:** [https://arxiv.org/abs/2605.06696](https://arxiv.org/abs/2605.06696) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Randomness is sometimes necessary for coordination
-
-**Summary:** arXiv:2605.06825v1 Announce Type: new Abstract: Full parameter sharing is standard in cooperative multi-agent reinforcement learning (MARL) for homogeneous agents.
-
-**Why it matters:** Under permutation-symmetric observations, however, a shared deterministic policy outputs identical action distributions for every agent, making role differentiation impossible.
-
-**Link:** [https://arxiv.org/abs/2605.06825](https://arxiv.org/abs/2605.06825) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Extracting Search Trees from LLM Reasoning Traces Reveals Myopic Planning
-
-**Summary:** arXiv:2605.06840v1 Announce Type: new Abstract: Large language models (LLMs), especially reasoning models, generate extended chain-of-thought (CoT) reasoning that often contains explicit deliberation over future outcomes.
-
-**Why it matters:** Yet whether this deliberation constitutes genuine planning, how it is structured, and what aspects of it drive performance remain poorly understood.
-
-**Link:** [https://arxiv.org/abs/2605.06840](https://arxiv.org/abs/2605.06840) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.08516](https://arxiv.org/abs/2605.08516) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. How Well Do LLMs Perform on the Simplest Long-Chain Reasoning Tasks: An Empirical Study on the Equivalence Class Problem
+### 2. Reinforcement learning for inverse structural design and rapid laser cutting of kirigami prototypes
 
-**Summary:** arXiv:2605.06882v1 Announce Type: new Abstract: Large Language Models (LLMs) have achieved great improvements in recent years.
+**Summary:** arXiv:2605.08098v1 Announce Type: new Abstract: Kirigami is an increasingly useful fabrication method to produce shape-programmable metamaterial structures.
 
-**Why it matters:** Nevertheless, it still remains unclear how good LLMs are for reasoning tasks, especially for long-chain ones.
+**Why it matters:** However, inverse design remains difficult because deployment is nonlinear, and feasible cut layouts must satisfy discrete compatibility rules, avoid overlap, and map one target shape to valid designs.
 
-**Link:** [https://arxiv.org/abs/2605.06882](https://arxiv.org/abs/2605.06882) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.08098](https://arxiv.org/abs/2605.08098) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. BenchCAD: A Comprehensive, Industry-Standard Benchmark for Programmatic CAD
+
+**Summary:** Industrial Computer-Aided Design (CAD) code generation requires models to produce executable parametric programs from visual or textual inputs.
+
+**Why it matters:** Beyond recognizing the outer shape of a part, this task involves understanding its 3D structure, inferring engineering parameters, and choosing CAD operations that reflect how the part would be design
+
+**Link:** [http://arxiv.org/abs/2605.10865v1](http://arxiv.org/abs/2605.10865v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
+
+
+### 4. Auto-Rubric as Reward: From Implicit Preferences to Explicit Multimodal Generative Criteria
+
+**Summary:** arXiv:2605.08354v1 Announce Type: new Abstract: Aligning multimodal generative models with human preferences demands reward signals that respect the compositional, multi-dimensional structure of human judgment.
+
+**Why it matters:** Prevailing RLHF approaches reduce this structure to scalar or pairwise labels, collapsing nuanced preferences into opaque parametric proxies and exposing vulnerabilities to reward hacking.
+
+**Link:** [https://arxiv.org/abs/2605.08354](https://arxiv.org/abs/2605.08354) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `Multimodal`
+
+
+### 5. SkillLens: Adaptive Multi-Granularity Skill Reuse for Cost-Efficient LLM Agents
+
+**Summary:** arXiv:2605.08386v1 Announce Type: new Abstract: Skill libraries have become a practical way for LLM agents to reuse procedural experience across tasks.
+
+**Why it matters:** However, existing systems typically treat skills as flat, single-resolution prompt blocks.
+
+**Link:** [https://arxiv.org/abs/2605.08386](https://arxiv.org/abs/2605.08386) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-12. Items are ranked by automated relevance scoring; verify before acting.*
