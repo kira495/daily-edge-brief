@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-16
+# Daily Edge Brief — 2026-05-17
 
 ## TL;DR
 
-- Long-term agent memory is increasingly multimodal, yet existing evaluations rarely test whether agents preserve the visual evidence needed for later reasoning. [Reasoning] [Multimodal]
-- Agentic modeling aims to transform LLMs into autonomous agents capable of solving complex tasks through planning, reasoning, tool use, and multi-turn interaction with environments. [LLM] [Reasoning] [Scaling] [Open Source]
-- Reinforcement learning from verifiable rewards (RLVR) suffers from sparse outcome signals, creating severe exploration bottlenecks on complex reasoning tasks. [Reasoning]
-- Voice agents increasingly require reliable tool use from speech, whereas prominent tool-calling benchmarks remain text-based. [LLM]
-- Autonomous agents powered by Large Language Models (LLMs) acquire external functionalities through third-party skills available in open marketplaces. [LLM] [Security] [DeFi] [Regulation]
-- Crypto can feel bullish and bearish simultaneously because its major sectors have stopped moving together. [DeFi] [Scaling] [Regulation]
+- Visual reasoning, often interleaved with intermediate visual states, has emerged as a promising direction in the field. [Reasoning]
+- AI agents are being increasingly deployed in dynamic, open-ended environments that require adapting to new information as it arrives. 
+- Large language models (LLMs) achieve strong performance across a wide range of tasks, but remain frozen after pretraining until subsequent updates. [LLM]
+- Reinforcement learning (RL) has emerged as a central paradigm for post-training LLM agents, yet its trajectory-level reward signal provides only coarse supervision for long-horizon interaction. [LLM]
+- LLM quantization has become essential for memory-efficient deployment. [LLM] [Security] [Regulation]
+- THORChain’s suspected multichain exploit and emergency halt on May 15 has turned into another DeFi security incident, and another test of cross-chain trust. [Security] [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory
+### 1. ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both
 
-**Summary:** Long-term agent memory is increasingly multimodal, yet existing evaluations rarely test whether agents preserve the visual evidence needed for later reasoning.
+**Summary:** Visual reasoning, often interleaved with intermediate visual states, has emerged as a promising direction in the field.
 
-**Why it matters:** In prior work, many visually grounded questions can be answered using only captions or textual traces, allowing answers to be inferred without preserving the fine-grained visual evidence.
+**Why it matters:** A straightforward approach is to directly generate images via unified models during reasoning, but this is computationally expensive and architecturally non-trivial.
 
-**Link:** [http://arxiv.org/abs/2605.15128v1](http://arxiv.org/abs/2605.15128v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 2. Orchard: An Open-Source Agentic Modeling Framework
-
-**Summary:** Agentic modeling aims to transform LLMs into autonomous agents capable of solving complex tasks through planning, reasoning, tool use, and multi-turn interaction with environments.
-
-**Why it matters:** Despite major investment, open research remains constrained by infrastructure and training gaps.
-
-**Link:** [http://arxiv.org/abs/2605.15040v1](http://arxiv.org/abs/2605.15040v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Open Source`
-
-
-### 3. Learning from Language Feedback via Variational Policy Distillation
-
-**Summary:** Reinforcement learning from verifiable rewards (RLVR) suffers from sparse outcome signals, creating severe exploration bottlenecks on complex reasoning tasks.
-
-**Why it matters:** Recent on-policy self-distillation methods attempt to address this by utilizing language feedback to generate dense, token-level supervision.
-
-**Link:** [http://arxiv.org/abs/2605.15113v1](http://arxiv.org/abs/2605.15113v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.15198v1](http://arxiv.org/abs/2605.15198v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. From Text to Voice: A Reproducible and Verifiable Framework for Evaluating Tool Calling LLM Agents
+### 2. FutureSim: Replaying World Events to Evaluate Adaptive Agents
 
-**Summary:** Voice agents increasingly require reliable tool use from speech, whereas prominent tool-calling benchmarks remain text-based.
+**Summary:** AI agents are being increasingly deployed in dynamic, open-ended environments that require adapting to new information as it arrives.
 
-**Why it matters:** We study whether verified text benchmarks can be converted into controlled audio-based tool calling evaluations without re-annotating the tool schema and gold labels.
+**Why it matters:** To efficiently measure this capability for realistic use-cases, we propose building grounded simulations that replay real-world events in the order they occurred.
 
-**Link:** [http://arxiv.org/abs/2605.15104v1](http://arxiv.org/abs/2605.15104v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.15188v1](http://arxiv.org/abs/2605.15188v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. MeMo: Memory as a Model
+
+**Summary:** Large language models (LLMs) achieve strong performance across a wide range of tasks, but remain frozen after pretraining until subsequent updates.
+
+**Why it matters:** Many real-world applications require timely, domain-specific information, motivating the need for efficient mechanisms to incorporate new knowledge.
+
+**Link:** [http://arxiv.org/abs/2605.15156v1](http://arxiv.org/abs/2605.15156v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Exploiting LLM Agent Supply Chains via Payload-less Skills
+### 4. Self-Distilled Agentic Reinforcement Learning
 
-**Summary:** Autonomous agents powered by Large Language Models (LLMs) acquire external functionalities through third-party skills available in open marketplaces.
+**Summary:** Reinforcement learning (RL) has emerged as a central paradigm for post-training LLM agents, yet its trajectory-level reward signal provides only coarse supervision for long-horizon interaction.
 
-**Why it matters:** Adopting these integrations broadens the potential attack surface, prompting a need for systematic security evaluation.
+**Why it matters:** On-Policy Self-Distillation (OPSD) complements RL by introducing dense token-level guidance from a teacher branch augmented with privileged context.
 
-**Link:** [http://arxiv.org/abs/2605.14460v1](http://arxiv.org/abs/2605.14460v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.15155v1](http://arxiv.org/abs/2605.15155v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Widening the Gap: Exploiting LLM Quantization via Outlier Injection
+
+**Summary:** LLM quantization has become essential for memory-efficient deployment.
+
+**Why it matters:** Recent work has shown that quantization schemes can pose critical security risks: an adversary may release a model that appears benign in full precision but exhibits malicious behavior once quantized 
+
+**Link:** [http://arxiv.org/abs/2605.15152v1](http://arxiv.org/abs/2605.15152v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. Crypto is no longer a single industry, and that may be bullish
+### 1. THORChain exploit turns emergency chain halt into a DeFi trust test
 
-**Summary:** Crypto can feel bullish and bearish simultaneously because its major sectors have stopped moving together.
+**Summary:** THORChain’s suspected multichain exploit and emergency halt on May 15 has turned into another DeFi security incident, and another test of cross-chain trust.
 
-**Why it matters:** Bitcoin collects institutional ETF flows while DeFi contracts, stablecoins expand into payment infrastructure, while altcoins lag, and layer-2 (L2) networks process record volumes while their tokens r
+**Why it matters:** Emergency controls moved through chain-specific halts, Halt All Trading, Halt Signing, Halt Chain Global, Halt Churning, and repeated global node-pause updates.
 
-**Link:** [https://cryptoslate.com/crypto-is-no-longer-a-single-industry-and-that-may-be-bullish/](https://cryptoslate.com/crypto-is-no-longer-a-single-industry-and-that-may-be-bullish/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/thorchain-exploit-defi-halt-trust-test/](https://cryptoslate.com/thorchain-exploit-defi-halt-trust-test/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
-
-
-### 2. Capacitive Touchscreens at Risk: A Practical Side-Channel Attack on Smartphones via Electromagnetic Emanations
-
-**Summary:** Capacitive touchscreens in modern smartphones introduce severe side-channel vulnerabilities.
-
-**Why it matters:** However, existing attacks often require restrictive conditions or invasive measurements.
-
-**Link:** [http://arxiv.org/abs/2605.14633v1](http://arxiv.org/abs/2605.14633v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
 
 
-### 3. IREN closes $3 billion convertible notes offering as Bitcoin miner’s AI infrastructure push accelerates
+### 2. Harvard dumps ether ETF as Abu Dhabi sovereign fund keeps adding to bitcoin positions
 
-**Summary:** IREN closed $3 billion in convertible notes at a 1% coupon due 2033 to fund AI cloud expansion following its Nvidia and Microsoft deals.
+**Summary:** Abu Dhabi-based Mubadala added over $90 million to its already sizeable position in BlackRock’s iShares Bitcoin Trust ETF.
 
-**Why it matters:** New development in iren closes $3 billion convertible notes offering as bitcoin miner’s ai infrastructure push accelerates.
+**Why it matters:** New development in harvard dumps ether etf as abu dhabi sovereign fund keeps adding to bitcoin positions.
 
-**Link:** [https://www.theblock.co/post/401447/iren-closes-3-billion-convertible-notes-offering-as-bitcoin-miners-ai-infrastructure-push-accelerates?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401447/iren-closes-3-billion-convertible-notes-offering-as-bitcoin-miners-ai-infrastructure-push-accelerates?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/401518/sovereign-funds-universities-banks-reshuffle-bitcoin-altcoin-etf-positions?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401518/sovereign-funds-universities-banks-reshuffle-bitcoin-altcoin-etf-positions?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. THORChain pauses trading as security researchers flag suspected $10M multi-chain exploit
-
-**Summary:** THORChain halted trading after security researchers flagged a suspected exploit spanning Bitcoin, Ethereum, BNB Smart Chain and Base.
-
-**Why it matters:** New development in thorchain pauses trading as security researchers flag suspected $10m multi-chain exploit.
-
-**Link:** [https://www.theblock.co/post/401462/thorchain-pauses-trading-as-security-researchers-flag-suspected-10m-multi-chain-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401462/thorchain-pauses-trading-as-security-researchers-flag-suspected-10m-multi-chain-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED
 
 
-### 5. Kraken moves Bitcoin to Chainlink as bridge fears spread across DeFi
+### 3. Strategy has put Bitcoin sales on the table for repurchases – but will it affect BTC price?
 
-**Summary:** Kraken is moving its wrapped Bitcoin (kBTC) to Chainlink CCIP as bridge-security fears continue spreading across DeFi, turning the bridge-security debate into a decision about wrapped-Bitcoin infrastructure.
+**Summary:** Strategy agreed on May 15 to repurchase roughly $1.5 billion principal of its 2029 convertible notes for an estimated $1.38 billion in cash.
 
-**Why it matters:** In a recent announcement, the exchange said it is deprecating its existing cross-chain provider and moving all Kraken Wrapped Bitcoin to Chainlink's Cross-Chain Interoperability Protocol.
+**Why it matters:** The firm told investors in its Form 8-K that it may fund the repurchase with available cash reserves, ATM sale proceeds, and/or Bitcoin sale proceeds.
 
-**Link:** [https://cryptoslate.com/kraken-bitcoin-kbtc-chainlink-migration/](https://cryptoslate.com/kraken-bitcoin-kbtc-chainlink-migration/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/strategy-has-put-bitcoin-sales-on-the-table-for-repurchases-but-will-it-affect-btc-price/](https://cryptoslate.com/strategy-has-put-bitcoin-sales-on-the-table-for-repurchases-but-will-it-affect-btc-price/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+**Confidence:** MED
+
+
+### 4. House Agriculture leaders press Trump to appoint CFTC commissioners as CLARITY Act advances in Senate
+
+**Summary:** Chair Michael Selig has been the agency's sole commissioner since December, with four seats sitting empty, as Trump has not nominated replacements.
+
+**Why it matters:** New development in house agriculture leaders press trump to appoint cftc commissioners as clarity act advances in senate.
+
+**Link:** [https://www.theblock.co/post/401558/house-agriculture-leaders-press-trump-to-appoint-cftc-commissioners-as-clarity-act-advances-in-senate?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401558/house-agriculture-leaders-press-trump-to-appoint-cftc-commissioners-as-clarity-act-advances-in-senate?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Victims of Iran attacks seek court order for turnover of $344 million in USDT frozen by Tether
+
+**Summary:** U.S.
+
+**Why it matters:** terrorism judgment creditors seek a court order forcing Tether to turn over $344 million in frozen IRGC-linked USDT.
+
+**Link:** [https://www.theblock.co/post/401443/victims-of-iran-attacks-seek-court-order-for-turnover-of-344-million-in-usdt-frozen-by-tether?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401443/victims-of-iran-attacks-seek-court-order-for-turnover-of-344-million-in-usdt-frozen-by-tether?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. 2026.20: Shifting Alliances in a Changing World
+### 1. Reading List 05/16/26
 
-**Summary:** The best Stratechery content from the week of May 11, 2026, including a new kind of computing, Elon Musk, and 360 degrees of US-China relations.
+**Summary:** Tokyo&#8217;s cheap housing and expensive land, the House response to the Senate housing bill, an IED near an Alabama dam, Fervo&#8217;s IPO, and more.
 
-**Why it matters:** New development in 2026.20.
+**Why it matters:** New development in reading list 05/16/26.
 
-**Link:** [https://stratechery.com/2026/shifting-alliances-in-a-changing-world/](https://stratechery.com/2026/shifting-alliances-in-a-changing-world/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 2. The Deployment Company, Back to the 70s, Apple and Intel
-
-**Summary:** OpenAI is forming a new company to deploy AI, and the other labs aren't far behind, reinforcing the thesis that AI's impact will require top-down implementation.
-
-**Why it matters:** Then, Apple has economic reasons to work with Intel.
-
-**Link:** [https://stratechery.com/2026/the-deployment-company-back-to-the-70s-apple-and-intel/](https://stratechery.com/2026/the-deployment-company-back-to-the-70s-apple-and-intel/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/reading-list-051626](https://www.construction-physics.com/p/reading-list-051626) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 3. Forward Industries posts over 300% revenue growth but wider quarterly net loss amid SOL markdowns
+### 2. Bit Digital reports 14% revenue drop in Q1, driven by lower ETH staking rewards
 
-**Summary:** The Solana treasury firm generated $13 million in revenue for the quarter ended March 31, up 319% year over year.
+**Summary:** Bit Digital generated $27.9 million in total revenue in the first quarter of this year, down 13.6% from Q4 2025.
 
-**Why it matters:** New development in forward industries posts over 300% revenue growth but wider quarterly net loss amid sol markdowns.
+**Why it matters:** New development in bit digital reports 14% revenue drop in q1, driven by lower eth staking rewards.
 
-**Link:** [https://www.theblock.co/post/401440/forward-industries-posts-revenue-growth?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401440/forward-industries-posts-revenue-growth?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/401420/bit-digital-reports-lower-q1-revenue?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401420/bit-digital-reports-lower-q1-revenue?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Bitcoin is caught between a $177 billion risk-on boom and the return of Fed rate-hike fears
-
-**Summary:** Investors are piling into leveraged ETFs at a record pace, turning the Bitcoin risk-on boom into a test of whether speculative demand can survive hotter inflation and fading expectations of Fed rate cuts.
-
-**Why it matters:** Bitcoin trades near $81,000 as of May 15, close enough to the $86,900 resistance ceiling to make a breakout plausible and to [&#8230;] The post Bitcoin is caught between a $177 billion risk-on boom an
-
-**Link:** [https://cryptoslate.com/bitcoin-risk-on-boom-fed-rate-hike-fears/](https://cryptoslate.com/bitcoin-risk-on-boom-fed-rate-hike-fears/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
 
 
-### 5. What is Nuclear Energy? The Science of Nuclear Power
+### 3. US Treasury yields surge to new highs as liquidity tightens, pushing Bitcoin back below $82,000 resistance
 
-**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and neutrons.
+**Summary:** Bitcoin’s latest retreat below $80,000 shows how quickly the bond market has reclaimed control of crypto trading, even after lawmakers advanced one of the industry’s most closely watched regulatory bills.
 
-**Why it matters:** This source of energy can be produced in two ways: fission – when …
+**Why it matters:** Data from CryptoSlate showed that the top asset was trading at $79,083 as of press time, down more than 3% after another failed attempt to [&#8230;] The post <a href="https://cryptoslate.com/us-treasu
 
-**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
+**Link:** [https://cryptoslate.com/us-treasury-yields-surge-to-new-highs-as-liquidity-tightens-pushing-bitcoin-back-below-82000-resistance/](https://cryptoslate.com/us-treasury-yields-surge-to-new-highs-as-liquidity-tightens-pushing-bitcoin-back-below-82000-resistance/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 4. The disintegration of British democracy
+
+**Summary:** We are witnessing the fracturing of the traditional party system that glues our society together
+
+**Why it matters:** New development in the disintegration of british democracy.
+
+**Link:** [https://www.ft.com/content/345d6b73-6812-4c34-ab4f-9565805e0f05](https://www.ft.com/content/345d6b73-6812-4c34-ab4f-9565805e0f05) | Source: UK homepage
+
+**Confidence:** MED
+
+
+### 5. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History
+
+**Summary:** Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading and investing.
+
+**Why it matters:** New development in nvidia corporation (nvda) stock price, news, quote & history.
+
+**Link:** [https://finance.yahoo.com/quote/NVDA/](https://finance.yahoo.com/quote/NVDA/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. GraphBit: A Graph-based Agentic Framework for Non-Linear Agent Orchestration
+### 1. Improving Multi-turn Dialogue Consistency with Self-Recall Thinking
 
-**Summary:** arXiv:2605.13848v1 Announce Type: new Abstract: Agentic LLM frameworks that rely on prompted orchestration, where the model itself determines workflow transitions, often suffer from hallucinated routing, infinite loops, and non-reproducible execution
+**Summary:** Large language model (LLM) based multi-turn dialogue systems often struggle to track dependencies across non-adjacent turns, undermining both consistency and scalability.
 
-**Why it matters:** We introduce GraphBit, an engine-orchestrated framework that defines workflows explicitly and deterministically as a directed acyclic graph (DAG).
+**Why it matters:** As conversations lengthen, essential information becomes sparse and is buried in irrelevant context, while processing the entire dialogue history incurs severe efficiency bottlenecks.
 
-**Link:** [https://arxiv.org/abs/2605.13848](https://arxiv.org/abs/2605.13848) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. A Two-Dimensional Framework for AI Agent Design Patterns: Cognitive Function and Execution Topology
-
-**Summary:** arXiv:2605.13850v1 Announce Type: new Abstract: Existing frameworks for LLM-based agent architectures describe systems from a single perspective: industry guides (Anthropic, Google, LangChain) focus on execution topology -- how data flows -- while co
-
-**Why it matters:** Neither axis alone disambiguates architecturally distinct systems: the same Orchestrator-Workers topology can implement Plan-and-Execute, Hierarchical Delegation, or Adversa
-
-**Link:** [https://arxiv.org/abs/2605.13850](https://arxiv.org/abs/2605.13850) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.15102v1](http://arxiv.org/abs/2605.15102v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Sheaf-Theoretic Transport and Obstruction for Detecting Scientific Theory Shift in AI Agents
+### 2. MetaBackdoor: Exploiting Positional Encoding as a Backdoor Attack Surface in LLMs
 
-**Summary:** arXiv:2605.14033v1 Announce Type: new Abstract: Scientific theory shift in AI agents requires more than fitting equations to data.
+**Summary:** Backdoor attacks pose a serious security threat to large language models (LLMs), which are increasingly deployed as general-purpose assistants in safety- and privacy-critical applications.
 
-**Why it matters:** An artificial scientific agent must detect whether an existing representational framework remains transportable into a new regime, or whether its language has become locally-to-globally obstructed and
+**Why it matters:** Existing LLM backdoors rely primarily on content-based triggers, requiring explicit modification of the input text.
 
-**Link:** [https://arxiv.org/abs/2605.14033](https://arxiv.org/abs/2605.14033) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.15172v1](http://arxiv.org/abs/2605.15172v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
+
+
+### 3. Talk is (Not) Cheap: A Taxonomy and Benchmark Coverage Audit for LLM Attacks
+
+**Summary:** We introduce a reusable framework for auditing whether LLM attack benchmarks collectively cover the threat surface: a 4$$6 Target $$ Technique matrix grounded in STRIDE, constructed from a 507-leaf taxonomy -- 401 data-populated and 106 threat-model-
+
+**Why it matters:** The matrix enables benchmark-external validation -- auditing collective coverage rather than individual benchmark consistency.
+
+**Link:** [http://arxiv.org/abs/2605.15118v1](http://arxiv.org/abs/2605.15118v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. AI Knows When It's Being Watched: Functional Strategic Action and Contextual Register Modulation in Large Language Models
+
+**Summary:** Large language models (LLMs) have been extensively studied from computational and cognitive perspectives, yet their behavior as communicative actors in socially structured contexts remains underexplored.
+
+**Why it matters:** This study examines whether LLM-based multi-agent systems exhibit systematic linguistic adaptation in response to perceived social observation contexts -- a question with direct implications for AI go
+
+**Link:** [http://arxiv.org/abs/2605.15034v1](http://arxiv.org/abs/2605.15034v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Do Coding Agents Understand Least-Privilege Authorization?
+
+**Summary:** As coding agents gain access to shells, repositories, and user files, least-privilege authorization becomes a prerequisite for safe deployment: an agent should receive enough authority to complete the task, without unnecessary authority that exposes 
+
+**Why it matters:** New development in do coding agents understand least-privilege authorization?.
+
+**Link:** [http://arxiv.org/abs/2605.14859v1](http://arxiv.org/abs/2605.14859v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. From Descriptive to Prescriptive: Uncover the Social Value Alignment of LLM-based Agents
-
-**Summary:** arXiv:2605.14034v1 Announce Type: new Abstract: Wide applications of LLM-based agents require strong alignment with human social values.
-
-**Why it matters:** However, current works still exhibit deficiencies in self-cognition and dilemma decision, as well as self-emotions.
-
-**Link:** [https://arxiv.org/abs/2605.14034](https://arxiv.org/abs/2605.14034) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. Enhanced and Efficient Reasoning in Large Learning Models
-
-**Summary:** arXiv:2605.14036v1 Announce Type: new Abstract: In current Large Language Models we can trust the production of smoothly flowing prose on the basis of the principles of machine learning.
-
-**Why it matters:** However, there is no comparably principled basis to justify trust in the content of the text produced.
-
-**Link:** [https://arxiv.org/abs/2605.14036](https://arxiv.org/abs/2605.14036) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-16. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-17. Items are ranked by automated relevance scoring; verify before acting.*
