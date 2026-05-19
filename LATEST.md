@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-18
+# Daily Edge Brief — 2026-05-19
 
 ## TL;DR
 
-- Memory systems often organize user-agent interactions as retrievable external memory and are crucial for long-running agents by overcoming the limited context windows of LLMs. [LLM]
-- arXiv:2605.15400v1 Announce Type: new Abstract: While AI agents are rapidly advancing from isolated tools to interactive collaborators, data-driven human-machine teaming (HMT) methods remain costly in their reliance on human interaction data across d [DeFi]
-- arXiv:2605.15513v1 Announce Type: new Abstract: Parallel reasoning, where a generator samples many candidate solutions and an aggregator selects the best, is one of the most effective forms of test-time scaling in large language models, and pairwise  [LLM] [Reasoning] [Scaling]
-- arXiv:2605.15542v1 Announce Type: new Abstract: GUI agents powered by Multimodal Large Language Models (MLLMs) have demonstrated impressive capability in understanding and executing user instructions. [LLM] [Multimodal]
-- arXiv:2605.15282v1 Announce Type: new Abstract: Literary translation requires balancing target-language fluency with faithfulness to the source. [LLM]
-- Peckshield flagged that the Verus-Ethereum bridge has been drained for 103.6 tBTC, 1,625 ETH, and 147,000 USDC. [Security]
+- arXiv:2605.16986v1 Announce Type: new Abstract: LLM agents benefit from reusable skills, yet test-time tasks often require guidance more specific than a static skill library can provide. [LLM]
+- As LLM agents are increasingly built around reusable skills, a central challenge is no longer only whether agents can use provided skills, but whether they can generate correct, reusable, and executable skills from repositories and documents. [LLM]
+- arXiv:2605.16727v1 Announce Type: new Abstract: We introduce PopuLoRA, a population-based asymmetric self-play framework for reinforcement learning with verifiable rewards (RLVR) post-training of LLMs. [LLM] [Reasoning] [DeFi]
+- arXiv:2605.16757v1 Announce Type: new Abstract: Multi-agent language systems are often built as hand-designed workflows, where agents are assigned semantic roles and communication protocols are specified in advance. [LLM]
+- arXiv:2605.16909v1 Announce Type: new Abstract: Tool-using agents are increasingly expected to operate across realistic professional workflows, where they must interpret multimodal inputs, coordinate external tools, inspect intermediate artifacts, an [Reasoning] [Multimodal]
+- Offline reinforcement learning struggles with distributional shift and constrained performance due to static dataset limitations, while online RL demands prohibitive environment interactions. 
 
 ## AI Research
 
-### 1. RecMem: Recurrence-based Memory Consolidation for Efficient and Effective Long-Running LLM Agents
+### 1. Skills on the Fly: Test-Time Adaptive Skill Synthesis for LLM Agents
 
-**Summary:** Memory systems often organize user-agent interactions as retrievable external memory and are crucial for long-running agents by overcoming the limited context windows of LLMs.
+**Summary:** arXiv:2605.16986v1 Announce Type: new Abstract: LLM agents benefit from reusable skills, yet test-time tasks often require guidance more specific than a static skill library can provide.
 
-**Why it matters:** However, existing memory systems invoke LLMs to process every incoming interaction for memory extraction, and such an eager memory consolidation scheme leads to substantial token consumption.
+**Why it matters:** We propose SkillTTA, a Test-Time Adaptive Skill Synthesis method that retrieves a small set of training trajectories relevant to the current task and synthesizes them into a temporary, task-specific t
 
-**Link:** [http://arxiv.org/abs/2605.16045v1](http://arxiv.org/abs/2605.16045v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.16986](https://arxiv.org/abs/2605.16986) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. SkillGenBench: Benchmarking Skill Generation Pipelines for LLM Agents
+
+**Summary:** As LLM agents are increasingly built around reusable skills, a central challenge is no longer only whether agents can use provided skills, but whether they can generate correct, reusable, and executable skills from repositories and documents.
+
+**Why it matters:** Existing benchmarks primarily evaluate the efficacy of given skills or the ability of agents to solve downstream tasks from raw context, but they do not isolate skill generation itself as the object o
+
+**Link:** [http://arxiv.org/abs/2605.18693v1](http://arxiv.org/abs/2605.18693v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Beyond Partner Diversity: An Influence-Based Team Steering Framework for Zero-Shot Human-Machine Teaming
+### 3. PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play
 
-**Summary:** arXiv:2605.15400v1 Announce Type: new Abstract: While AI agents are rapidly advancing from isolated tools to interactive collaborators, data-driven human-machine teaming (HMT) methods remain costly in their reliance on human interaction data across d
+**Summary:** arXiv:2605.16727v1 Announce Type: new Abstract: We introduce PopuLoRA, a population-based asymmetric self-play framework for reinforcement learning with verifiable rewards (RLVR) post-training of LLMs.
 
-**Why it matters:** Zero-shot coordination (ZSC) addresses this bottleneck by simulating diverse partner populations to approximate how unseen partners might behave.
+**Why it matters:** Teachers and students are specialised LoRA adapters on a shared frozen base: teachers propose problems, matched students solve them under a programmatic verifier, and cross-evaluation between sub-popu
 
-**Link:** [https://arxiv.org/abs/2605.15400](https://arxiv.org/abs/2605.15400) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.16727](https://arxiv.org/abs/2605.16727) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. CAPS: Cascaded Adaptive Pairwise Selection for Efficient Parallel Reasoning
-
-**Summary:** arXiv:2605.15513v1 Announce Type: new Abstract: Parallel reasoning, where a generator samples many candidate solutions and an aggregator selects the best, is one of the most effective forms of test-time scaling in large language models, and pairwise 
-
-**Why it matters:** Yet pairwise verification carries a heavy cost: each judgment reads two complete solutions in full, and existing methods perform tens of such judgments per problem regardless of wheth
-
-**Link:** [https://arxiv.org/abs/2605.15513](https://arxiv.org/abs/2605.15513) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 4. DRS-GUI: Dynamic Region Search for Training-Free GUI Grounding
+### 4. NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning
 
-**Summary:** arXiv:2605.15542v1 Announce Type: new Abstract: GUI agents powered by Multimodal Large Language Models (MLLMs) have demonstrated impressive capability in understanding and executing user instructions.
+**Summary:** arXiv:2605.16757v1 Announce Type: new Abstract: Multi-agent language systems are often built as hand-designed workflows, where agents are assigned semantic roles and communication protocols are specified in advance.
 
-**Why it matters:** However, accurately grounding instruction-relevant elements from high-resolution screenshots cluttered with irrelevant UI components remains challenging for existing approaches.
+**Why it matters:** We propose NeuroMAS, a method that first treats a multi-agent language system as a trainable and scalable neural-network-like architecture with LLM agents as nodes and intermediate textual signals as 
 
-**Link:** [https://arxiv.org/abs/2605.15542](https://arxiv.org/abs/2605.15542) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 5. Fluency and Faithfulness in Human and Machine Literary Translation
-
-**Summary:** arXiv:2605.15282v1 Announce Type: new Abstract: Literary translation requires balancing target-language fluency with faithfulness to the source.
-
-**Why it matters:** Recent large language models (LLMs) often produce fluent translations, but it remains unclear whether fluency corresponds to semantic preservation in literary text.
-
-**Link:** [https://arxiv.org/abs/2605.15282](https://arxiv.org/abs/2605.15282) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.16757](https://arxiv.org/abs/2605.16757) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. TOBench: A Task-Oriented Omni-Modal Benchmark for Real-World Tool-Using Agents
+
+**Summary:** arXiv:2605.16909v1 Announce Type: new Abstract: Tool-using agents are increasingly expected to operate across realistic professional workflows, where they must interpret multimodal inputs, coordinate external tools, inspect intermediate artifacts, an
+
+**Why it matters:** Existing benchmarks, however, often evaluate tool use, computer use, and multimodal reasoning in isolation, leaving a gap between benchmark settings and end-to-end omni-modal tool use in the re
+
+**Link:** [https://arxiv.org/abs/2605.16909](https://arxiv.org/abs/2605.16909) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Ongoing exploit drains $11.6 million from Verus-Ethereum bridge: Blockaid
+### 1. COOPO: Cyclic Offline-Online Policy Optimization Algorithm
 
-**Summary:** Peckshield flagged that the Verus-Ethereum bridge has been drained for 103.6 tBTC, 1,625 ETH, and 147,000 USDC.
+**Summary:** Offline reinforcement learning struggles with distributional shift and constrained performance due to static dataset limitations, while online RL demands prohibitive environment interactions.
 
-**Why it matters:** New development in ongoing exploit drains $11.6 million from verus-ethereum bridge.
+**Why it matters:** The recent advent of hybrid offline-to-online methods bridges these domains but suffers from distribution drift during transitions and catastrophic forgetting of offline knowledge.
 
-**Link:** [https://www.theblock.co/post/401571/verus-ethereum-bridge-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401571/verus-ethereum-bridge-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. XRP’s bullish signals are building, but price action has yet to follow
-
-**Summary:** Institutional appetite for XRP is accelerating across multiple fronts, yet the digital asset’s price continues to struggle amid broad market consolidation.
-
-**Why it matters:** CryptoSlate data show XRP has fallen more than 5% over the past 24 hours to $1.40, extending a pullback that contrasts with improving activity across several market indicators.
-
-**Link:** [https://cryptoslate.com/xrps-bullish-signals-are-building-but-price-action-has-yet-to-follow/](https://cryptoslate.com/xrps-bullish-signals-are-building-but-price-action-has-yet-to-follow/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2605.18675v1](http://arxiv.org/abs/2605.18675v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Strategy to retire $1.5 billion in convertible notes at a discount, may sell bitcoin to fund buyback
+### 2. PIXLRelight: Controllable Relighting via Intrinsic Conditioning
 
-**Summary:** Strategy is buying back $1.5 billion of its 2029 convertible notes for $1.38 billion, potentially selling bitcoin to fund the deal.
+**Summary:** We present PIXLRelight, a feed-forward approach for physically controllable single-image relighting.
 
-**Why it matters:** New development in strategy to retire $1.5 billion in convertible notes at a discount, may sell bitcoin to fund buyback.
+**Why it matters:** Existing methods either provide limited lighting control (e.g.
 
-**Link:** [https://www.theblock.co/post/401482/strategy-to-retire-1-5-billion-in-convertible-notes-at-a-discount-may-sell-bitcoin-to-fund-buyback?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401482/strategy-to-retire-1-5-billion-in-convertible-notes-at-a-discount-may-sell-bitcoin-to-fund-buyback?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.18735v1](http://arxiv.org/abs/2605.18735v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. DARTIC: Decentralized Anonymous Reputation at Scale for Trustworthy Crowdsourcing
+
+**Summary:** On-chain crowdsourcing leverages blockchain's decentralization, transparency, and tamper-resistance to build trustworthy and verifiable Web3 crowdsourced services.
+
+**Why it matters:** However, existing decentralized reputation frameworks do not reconcile anonymity, reputation binding, and scalability.
+
+**Link:** [http://arxiv.org/abs/2605.18146v1](http://arxiv.org/abs/2605.18146v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. CLARITY Act is not law yet, but the markup is a major retail adoption trust catalyst
+### 4. Bitwise to add HYPE to balance sheet using fees from Hyperliquid ETF
 
-**Summary:** The Senate Banking Committee advanced the Digital Asset Market Clarity Act by a 15-9 vote, and the National Cryptocurrency Association (NCA) says the vote's most enduring effect may be the signal that Washington is building a defined regulatory frame
+**Summary:** Hyperliquid now regularly beats out Ethereum and Solana in weekly blockchain fee generation, driven largely by perpetual futures.
 
-**Why it matters:** The bill still needs a Senate floor vote, and Democrats have raised objections [&#8230;] The post CLARITY Act i
+**Why it matters:** New development in bitwise to add hype to balance sheet using fees from hyperliquid etf.
 
-**Link:** [https://cryptoslate.com/clarity-act-is-not-law-yet-but-the-markup-is-a-retail-trust-catalyst/](https://cryptoslate.com/clarity-act-is-not-law-yet-but-the-markup-is-a-retail-trust-catalyst/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. A major bank just moved its stablecoin strategy into Wall Street’s hidden financing machine
-
-**Summary:** Societe Generale plans to bring SG-FORGE's EUR CoinVertible and USD CoinVertible to Canton Network as part of a push into collateral, repo financing, and settlement.
-
-**Why it matters:** The May 13 move puts the French bank's stablecoin effort closer to the operating layer of institutional markets.
-
-**Link:** [https://cryptoslate.com/societe-generale-stablecoins-canton-repo-collateral/](https://cryptoslate.com/societe-generale-stablecoins-canton-repo-collateral/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/401688/bitwise-add-hype-balance-sheet-fees-hyperliquid-etf?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401688/bitwise-add-hype-balance-sheet-fees-hyperliquid-etf?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
+
+
+### 5. Bridging the Cybersecurity Gap Between Web2 and Web3 - An Incident-Based Analysis of Organizational and Application-Level Security Failures
+
+**Summary:** The rapid adoption of Web3 infrastructures has led to a growing number of security incidents affecting cryptocurrency exchanges, custody services and blockchain-based platforms.
+
+**Why it matters:** While existing research predominantly focuses on vulnerabilities in smart contracts and blockchain protocols, a substantial portion of real-world losses originates from off-chain systems, organization
+
+**Link:** [http://arxiv.org/abs/2605.18484v1](http://arxiv.org/abs/2605.18484v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Position: Artificial Intelligence Needs Meta Intelligence -- the Case for Metacognitive AI
+### 1. AdaGraph: A Graph-Native Clustering Algorithm That Overcomes the Curse of Dimensionality and Enables Scientific Discovery
 
-**Summary:** arXiv:2605.15567v1 Announce Type: new Abstract: This position paper argues for metacognition as a general design principle for creating more accurate, secure, and efficient AI.
+**Summary:** arXiv:2605.16320v1 Announce Type: new Abstract: We present AdaGraph, a graph-native clustering algorithm born from the Structure-Centric Machine Learning (SC-ML) paradigm -- a new field of unsupervised learning that replaces geometry-centric (distanc
 
-**Why it matters:** The metacognitive solution involves systems monitoring their own states and judiciously allocating resources depending on each problem instance's difficulty or cost of mistakes.
+**Why it matters:** AdaGraph operates entirely within the kNN graph topology, a representation that retains meaningful relational structure i
 
-**Link:** [https://arxiv.org/abs/2605.15567](https://arxiv.org/abs/2605.15567) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. BAPR: Bayesian amnesic piecewise-robust reinforcement learning for non-stationary continuous control
-
-**Summary:** Real-world control systems frequently operate under piecewise stationary conditions, where dynamics remain stable for extended periods before undergoing abrupt regime changes.
-
-**Why it matters:** Standard robust RL methods face a fundamental dilemma: a globally conservative policy wastes performance during stable periods, while a locally adaptive policy risks catastrophic failure when the regi
-
-**Link:** [http://arxiv.org/abs/2605.16170v1](http://arxiv.org/abs/2605.16170v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.16320](https://arxiv.org/abs/2605.16320) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Entropic Auto-Encoding via Implicit Free-Energy Minimization
+### 2. Data Center Discontent, Understanding the Opposition, Fixing the Problem
 
-**Summary:** Despite their ubiquity, variational autoencoders (VAEs) inherently suffer from posterior collapse, a failure mode in which latent variables are effectively ignored.
+**Summary:** There are understandable reasons for people to oppose data centers; the only solution that will work is simply paying them off.
 
-**Why it matters:** This failure arises because explicit prior imposition drives optimization toward loss landscape regions corresponding to uninformative latent representations.
+**Why it matters:** New development in data center discontent, understanding the opposition, fixing the problem.
 
-**Link:** [http://arxiv.org/abs/2605.16164v1](http://arxiv.org/abs/2605.16164v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. The Privacy Price of Tail-Risk Learning: Effective Tail Sample Size in Differentially Private CVaR Optimization
-
-**Summary:** Differential privacy changes the effective sample size governing CVaR learning.
-
-**Why it matters:** For tail mass $τ$, the privacy-relevant sample size is not $n$, but $nτ$; equivalently, the effective private tail sample size is $εnτ$.
-
-**Link:** [http://arxiv.org/abs/2605.16219v1](http://arxiv.org/abs/2605.16219v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/data-center-discontent-understanding-the-opposition-fixing-the-problem/](https://stratechery.com/2026/data-center-discontent-understanding-the-opposition-fixing-the-problem/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 5. Bitcoin has one level left before macro pressure opens the path to $75k as Treasury yields extend two-day correction
+### 3. Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection
 
-**Summary:** Bitcoin touched $77,711 intraday before recovering to near $78,225, spending a second consecutive session under macro stress as US Treasury yields held near multi-month highs.
+**Summary:** Federated learning for intrusion detection rests on a flawed premise: that every participating institution contributes equally to the shared model.
 
-**Why it matters:** The 10-year yield reached 4.599%, while the 30-year climbed 11.8 basis points to 5.131%, its highest level since May 2025.
+**Why it matters:** In practice, a financial institution with mature security controls and low vulnerability exposure produces fundamentally different data than a government agency running with weaker controls and higher
 
-**Link:** [https://cryptoslate.com/bitcoin-macro-pressure-path-to-75000-treasury-yields-extend-correction/](https://cryptoslate.com/bitcoin-macro-pressure-path-to-75000-treasury-yields-extend-correction/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2605.18647v1](http://arxiv.org/abs/2605.18647v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Rates` `Regulation`
+
+
+### 4. Sublinear Risk-Limiting Audits from Direct Ballot Selection and Statistical Ballot Manifests
+
+**Summary:** Risk-limiting audits (RLAs) are post-election auditing procedures that rigorously guarantee a specified maximum probability that an incorrect electoral outcome will not be detected.
+
+**Why it matters:** Aside from ready access to physical ballots, known RLAs require a software-independent accounting of the sizes of each ballot batch, called a ballot manifest.
+
+**Link:** [http://arxiv.org/abs/2605.18670v1](http://arxiv.org/abs/2605.18670v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Bitcoin faces Treasury yield pressure as Japan sells nearly $30 billion of US debt
+
+**Summary:** Bitcoin faces renewed Treasury yield pressure after Japanese investors sold $29.6 billion of US government, agency, and local authority debt in the first quarter, the largest quarterly net sale since the second quarter of 2022.
+
+**Why it matters:** As Bloomberg reported, the catalyst was an abrupt turnaround in Federal Reserve rate expectations when oil prices jumped, making existing [&#8230;] The post Bitcoin faces Treasury yield pre
+
+**Link:** [https://cryptoslate.com/bitcoin-treasury-yields-japan-selling/](https://cryptoslate.com/bitcoin-treasury-yields-japan-selling/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
 
 
 ## Deep Cuts
 
-### 1. Syntax Without Semantics: Teaching Large Language Models to Code in an Unseen Language
+### 1. PropGuard: Safeguarding LLM-MAS via Propagation-Aware Exploration and Remediation
 
-**Summary:** arXiv:2605.15607v1 Announce Type: new Abstract: Large language models (LLMs) achieve high pass rates on code generation benchmarks, yet whether they can transfer this ability to languages absent from pretraining remains poorly understood.
+**Summary:** arXiv:2605.16346v1 Announce Type: new Abstract: LLM-based multi-agent systems (LLM-MAS) have become a promising paradigm for solving complex tasks through role specialization, tool use, memory, and collaborative reasoning.
 
-**Why it matters:** We introduce PyLang, a minimal imperative language absent from all pretraining corpora, and evaluate frontier models zero-shot and fine-tuned Qwen3 (4B, 8B, 32B) on 352 problems.
+**Why it matters:** However, these interactions create new security risks that malicious instructions injected through messages, tools, or memories can propagate across agents and rounds, causing system-level compromise.
 
-**Link:** [https://arxiv.org/abs/2605.15607](https://arxiv.org/abs/2605.15607) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.16346](https://arxiv.org/abs/2605.16346) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Optimized Three-Dimensional Photovoltaic Structures with LLM guided Tree Search
-
-**Summary:** We present a case study for how AI coding systems can be used to generate novel scientific hypotheses.
-
-**Why it matters:** We combine a generic coding agent (Google's AntiGravity) with an LLM-driven tree search algorithm (Empirical Research Assistance / ERA) to autonomously generate high-efficiency three-dimensional photo
-
-**Link:** [http://arxiv.org/abs/2605.16191v1](http://arxiv.org/abs/2605.16191v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
 
 
-### 3. SkillSmith: Compiling Agent Skills into Boundary-Guided Runtime Interfaces
+### 2. Counterparty Modeling is Not Strategy: The Limits of LLM Negotiators
 
-**Summary:** arXiv:2605.15215v1 Announce Type: new Abstract: Recently, skills have been widely adopted in large language model (LLM)-based agent systems across various domains.
+**Summary:** arXiv:2605.16575v1 Announce Type: new Abstract: Negotiation requires more than inferring what the other side wants: it requires using that information to make advantageous offers and counteroffers over multiple turns.
 
-**Why it matters:** In existing frameworks, skills are typically injected into the agent reasoning loop as contextual guidance once matched to a runtime task, enabling specialized task-solving capabilities.
+**Why it matters:** We study whether large language model (LLM) agents do this in a controlled multi-attribute bargaining environment.
 
-**Link:** [https://arxiv.org/abs/2605.15215](https://arxiv.org/abs/2605.15215) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Solvita: Enhancing Large Language Models for Competitive Programming via Agentic Evolution
-
-**Summary:** arXiv:2605.15301v1 Announce Type: new Abstract: Large language models (LLMs) still struggle with the rigorous reasoning demands of hard competitive programming.
-
-**Why it matters:** While recent multi-agent frameworks attempt to bridge this reliability gap, they remain fundamentally stateless: they rely on static retrieval and discard the valuable problem-solving and debugging ex
-
-**Link:** [https://arxiv.org/abs/2605.15301](https://arxiv.org/abs/2605.15301) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 5. Belief Engine: Configurable and Inspectable Stance Dynamics in Multi-Agent LLM Deliberation
-
-**Summary:** arXiv:2605.15343v1 Announce Type: new Abstract: LLM-based agents are increasingly used to simulate deliberative interactions such as negotiation, conflict resolution, and multi-turn opinion exchange.
-
-**Why it matters:** Yet generated transcripts often do not reveal why an agent's stance changes: movement may reflect evidence uptake, anchoring, role drift, echoing, or changed prompt and retrieval context.
-
-**Link:** [https://arxiv.org/abs/2605.15343](https://arxiv.org/abs/2605.15343) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.16575](https://arxiv.org/abs/2605.16575) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Sketch Then Paint: Hierarchical Reinforcement Learning for Diffusion Multi-Modal Large Language Models
+
+**Summary:** arXiv:2605.16842v1 Announce Type: new Abstract: Diffusion Multi-Modal Large Language Models (dMLLMs) are powerful for image generation, but optimizing them through reinforcement learning (RL) remains a major challenge.
+
+**Why it matters:** One primary difficulty is that a single image can be generated through many different unmasking sequences, which makes calculating importance ratios often intractable.
+
+**Link:** [https://arxiv.org/abs/2605.16842](https://arxiv.org/abs/2605.16842) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. A Structural Threshold in Decision Capacity Governs Collapse in Self-Play Reinforcement Learning
+
+**Summary:** arXiv:2605.16315v1 Announce Type: new Abstract: We show that a threshold in decision capacity determines whether self-play reinforcement learning agents collapse under asymmetric rule perturbations.
+
+**Why it matters:** Across poker variants, matrix games, a dice game, and multiple learning algorithms, eliminating all positive-reach contingent decisions causes rapid convergence to a deterministic exploitation attract
+
+**Link:** [https://arxiv.org/abs/2605.16315](https://arxiv.org/abs/2605.16315) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL
+
+**Summary:** Equipping LLMs with tool-use capabilities via Agentic Reinforcement Learning (Agentic RL) is bottlenecked by two challenges: the lack of scalable, robust execution environments and the scarcity of realistic training data that captures implicit human 
+
+**Why it matters:** Existing approaches depend on costly real-world APIs, hallucination-prone LLM simulators, or synthetic environments that are often single-turn or depend on pre-collected documents.
+
+**Link:** [http://arxiv.org/abs/2605.18703v1](http://arxiv.org/abs/2605.18703v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-19. Items are ranked by automated relevance scoring; verify before acting.*
