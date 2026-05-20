@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-19
+# Daily Edge Brief — 2026-05-20
 
 ## TL;DR
 
-- arXiv:2605.16986v1 Announce Type: new Abstract: LLM agents benefit from reusable skills, yet test-time tasks often require guidance more specific than a static skill library can provide. [LLM]
-- As LLM agents are increasingly built around reusable skills, a central challenge is no longer only whether agents can use provided skills, but whether they can generate correct, reusable, and executable skills from repositories and documents. [LLM]
-- arXiv:2605.16727v1 Announce Type: new Abstract: We introduce PopuLoRA, a population-based asymmetric self-play framework for reinforcement learning with verifiable rewards (RLVR) post-training of LLMs. [LLM] [Reasoning] [DeFi]
-- arXiv:2605.16757v1 Announce Type: new Abstract: Multi-agent language systems are often built as hand-designed workflows, where agents are assigned semantic roles and communication protocols are specified in advance. [LLM]
-- arXiv:2605.16909v1 Announce Type: new Abstract: Tool-using agents are increasingly expected to operate across realistic professional workflows, where they must interpret multimodal inputs, coordinate external tools, inspect intermediate artifacts, an [Reasoning] [Multimodal]
-- Offline reinforcement learning struggles with distributional shift and constrained performance due to static dataset limitations, while online RL demands prohibitive environment interactions. 
+- arXiv:2605.19461v1 Announce Type: new Abstract: On-policy reinforcement learning methods like GRPO suffer from mode collapse: they exhibit reduced solution diversity, concentrating probability mass on a single solution once discovered and ceasing exp [Reasoning]
+- arXiv:2605.19228v1 Announce Type: new Abstract: Large Language Models have achieved strong performance on reasoning tasks with objective answers by generating step-by-step solutions, but diagnosing where a multi-step reasoning trace might fail remain [LLM] [Reasoning]
+- arXiv:2605.19358v1 Announce Type: new Abstract: Entropy-based deep reasoning has emerged as a promising direction for improving the reasoning capabilities of Large Language Models (LLMs), but existing methods often either increase response length ind [LLM] [Reasoning]
+- arXiv:2605.19035v1 Announce Type: new Abstract: The rapid advancement of Large Language Models has given rise to autonomous LLM-based agents capable of complex reasoning and execution. [LLM] [Reasoning]
+- arXiv:2605.19447v1 Announce Type: new Abstract: Reinforcement learning can train LLM agents from sparse task rewards, but long-horizon credit assignment remains challenging: a single success-or-failure signal must be distributed across many actions. [LLM] [Scaling]
+- arXiv:2605.19264v1 Announce Type: new Abstract: Voting methods weighted by stakes are the fundamental governance paradigm in Proof-of-Stake (PoS) blockchains. 
 
 ## AI Research
 
-### 1. Skills on the Fly: Test-Time Adaptive Skill Synthesis for LLM Agents
+### 1. Beyond Mode Collapse: Distribution Matching for Diverse Reasoning
 
-**Summary:** arXiv:2605.16986v1 Announce Type: new Abstract: LLM agents benefit from reusable skills, yet test-time tasks often require guidance more specific than a static skill library can provide.
+**Summary:** arXiv:2605.19461v1 Announce Type: new Abstract: On-policy reinforcement learning methods like GRPO suffer from mode collapse: they exhibit reduced solution diversity, concentrating probability mass on a single solution once discovered and ceasing exp
 
-**Why it matters:** We propose SkillTTA, a Test-Time Adaptive Skill Synthesis method that retrieves a small set of training trajectories relevant to the current task and synthesizes them into a temporary, task-specific t
+**Why it matters:** We show this stems from reverse KL minimization's mode-seeking behavior, which reinforces the first high-reward trajectory found rather than maintaining a distribution over multiple diverse solutions.
 
-**Link:** [https://arxiv.org/abs/2605.16986](https://arxiv.org/abs/2605.16986) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.19461](https://arxiv.org/abs/2605.19461) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. SkillGenBench: Benchmarking Skill Generation Pipelines for LLM Agents
-
-**Summary:** As LLM agents are increasingly built around reusable skills, a central challenge is no longer only whether agents can use provided skills, but whether they can generate correct, reusable, and executable skills from repositories and documents.
-
-**Why it matters:** Existing benchmarks primarily evaluate the efficacy of given skills or the ability of agents to solve downstream tasks from raw context, but they do not isolate skill generation itself as the object o
-
-**Link:** [http://arxiv.org/abs/2605.18693v1](http://arxiv.org/abs/2605.18693v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play
+### 2. Diagnosing Multi-step Reasoning Failures in Black-box LLMs via Stepwise Confidence Attribution
 
-**Summary:** arXiv:2605.16727v1 Announce Type: new Abstract: We introduce PopuLoRA, a population-based asymmetric self-play framework for reinforcement learning with verifiable rewards (RLVR) post-training of LLMs.
+**Summary:** arXiv:2605.19228v1 Announce Type: new Abstract: Large Language Models have achieved strong performance on reasoning tasks with objective answers by generating step-by-step solutions, but diagnosing where a multi-step reasoning trace might fail remain
 
-**Why it matters:** Teachers and students are specialised LoRA adapters on a shared frozen base: teachers propose problems, matched students solve them under a programmatic verifier, and cross-evaluation between sub-popu
+**Why it matters:** Confidence estimation offers a diagnostic signal, yet existing methods are restricted to final answers or require internal model access.
 
-**Link:** [https://arxiv.org/abs/2605.16727](https://arxiv.org/abs/2605.16727) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.19228](https://arxiv.org/abs/2605.19228) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 4. NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning
-
-**Summary:** arXiv:2605.16757v1 Announce Type: new Abstract: Multi-agent language systems are often built as hand-designed workflows, where agents are assigned semantic roles and communication protocols are specified in advance.
-
-**Why it matters:** We propose NeuroMAS, a method that first treats a multi-agent language system as a trainable and scalable neural-network-like architecture with LLM agents as nodes and intermediate textual signals as 
-
-**Link:** [https://arxiv.org/abs/2605.16757](https://arxiv.org/abs/2605.16757) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. TOBench: A Task-Oriented Omni-Modal Benchmark for Real-World Tool-Using Agents
+### 3. Taming the Thinker: Conditional Entropy Shaping for Adaptive LLM Reasoning
 
-**Summary:** arXiv:2605.16909v1 Announce Type: new Abstract: Tool-using agents are increasingly expected to operate across realistic professional workflows, where they must interpret multimodal inputs, coordinate external tools, inspect intermediate artifacts, an
+**Summary:** arXiv:2605.19358v1 Announce Type: new Abstract: Entropy-based deep reasoning has emerged as a promising direction for improving the reasoning capabilities of Large Language Models (LLMs), but existing methods often either increase response length ind
 
-**Why it matters:** Existing benchmarks, however, often evaluate tool use, computer use, and multimodal reasoning in isolation, leaving a gap between benchmark settings and end-to-end omni-modal tool use in the re
+**Why it matters:** To better balance this trade-off, we introduce Conditional Entropy Shaping (CES), a framework that dynamically controls token-level response entropy, enabling LLMs to produce concise soluti
 
-**Link:** [https://arxiv.org/abs/2605.16909](https://arxiv.org/abs/2605.16909) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.19358](https://arxiv.org/abs/2605.19358) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Trustworthy Agent Network: Trust in Agent Networks Must Be Baked In, Not Bolted On
+
+**Summary:** arXiv:2605.19035v1 Announce Type: new Abstract: The rapid advancement of Large Language Models has given rise to autonomous LLM-based agents capable of complex reasoning and execution.
+
+**Why it matters:** As these agents transition from isolated operation to collaborative ecosystems, we witness the emergence of the Agent-to-Agent (A2A) network, a paradigm where heterogeneous agents autonomously coordin
+
+**Link:** [https://arxiv.org/abs/2605.19035](https://arxiv.org/abs/2605.19035) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. What and When to Distill: Selective Hindsight Distillation for Multi-Turn Agents
+
+**Summary:** arXiv:2605.19447v1 Announce Type: new Abstract: Reinforcement learning can train LLM agents from sparse task rewards, but long-horizon credit assignment remains challenging: a single success-or-failure signal must be distributed across many actions.
+
+**Why it matters:** Existing methods rely on trajectory-level rewards or proxy signals, without fully leveraging per-step environmental feedback.
+
+**Link:** [https://arxiv.org/abs/2605.19447](https://arxiv.org/abs/2605.19447) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. COOPO: Cyclic Offline-Online Policy Optimization Algorithm
+### 1. Swimming with Whales: Analysis of Power Imbalances in Stake-Weighted Governance
 
-**Summary:** Offline reinforcement learning struggles with distributional shift and constrained performance due to static dataset limitations, while online RL demands prohibitive environment interactions.
+**Summary:** arXiv:2605.19264v1 Announce Type: new Abstract: Voting methods weighted by stakes are the fundamental governance paradigm in Proof-of-Stake (PoS) blockchains.
 
-**Why it matters:** The recent advent of hybrid offline-to-online methods bridges these domains but suffers from distribution drift during transitions and catastrophic forgetting of offline knowledge.
+**Why it matters:** Such a paradigm is known to be prone to power distortions: a few users possessing large stakes may completely control decision making, even without owning the totality of the stakes.
 
-**Link:** [http://arxiv.org/abs/2605.18675v1](http://arxiv.org/abs/2605.18675v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. PIXLRelight: Controllable Relighting via Intrinsic Conditioning
-
-**Summary:** We present PIXLRelight, a feed-forward approach for physically controllable single-image relighting.
-
-**Why it matters:** Existing methods either provide limited lighting control (e.g.
-
-**Link:** [http://arxiv.org/abs/2605.18735v1](http://arxiv.org/abs/2605.18735v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.19264](https://arxiv.org/abs/2605.19264) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. DARTIC: Decentralized Anonymous Reputation at Scale for Trustworthy Crowdsourcing
+### 2. BiRD: A Bidirectional Ranking Defense Mechanism for Retrieval Augmented Generation
 
-**Summary:** On-chain crowdsourcing leverages blockchain's decentralization, transparency, and tamper-resistance to build trustworthy and verifiable Web3 crowdsourced services.
+**Summary:** The growing adoption of Retrieval-Augmented Generation (RAG) has led to a rise in adversarial attacks.
 
-**Why it matters:** However, existing decentralized reputation frameworks do not reconcile anonymity, reputation binding, and scalability.
+**Why it matters:** Existing defenses, relying on semantic analysis or voting, face a trade-off between high computational cost and limited robustness under strong poisoning attacks.
 
-**Link:** [http://arxiv.org/abs/2605.18146v1](http://arxiv.org/abs/2605.18146v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.20123v1](http://arxiv.org/abs/2605.20123v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Bitwise to add HYPE to balance sheet using fees from Hyperliquid ETF
+### 3. Security Analysis of Bitcoin's V2 Transport Protocol: Exploiting Design Implications for Sustained Eclipse and Downgrade Attacks
 
-**Summary:** Hyperliquid now regularly beats out Ethereum and Solana in weekly blockchain fee generation, driven largely by perpetual futures.
+**Summary:** Bitcoin recently introduced a new protocol for the encryption of peer-to-peer (P2P) communication.
 
-**Why it matters:** New development in bitwise to add hype to balance sheet using fees from hyperliquid etf.
+**Why it matters:** The protocol, known as V2 P2P transport, represents a big step towards securing the overlay network against various previously-known attack vectors.
 
-**Link:** [https://www.theblock.co/post/401688/bitwise-add-hype-balance-sheet-fees-hyperliquid-etf?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/401688/bitwise-add-hype-balance-sheet-fees-hyperliquid-etf?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.19715v1](http://arxiv.org/abs/2605.19715v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 5. Bridging the Cybersecurity Gap Between Web2 and Web3 - An Incident-Based Analysis of Organizational and Application-Level Security Failures
+### 4. Not all uncertainty is alike: volatility, stochasticity, and exploration
 
-**Summary:** The rapid adoption of Web3 infrastructures has led to a growing number of security incidents affecting cryptocurrency exchanges, custody services and blockchain-based platforms.
+**Summary:** arXiv:2605.19215v1 Announce Type: new Abstract: Adaptive decision-making in biological and artificial intelligence requires balancing the exploitation of known outcomes with the exploration of uncertain alternatives.
 
-**Why it matters:** While existing research predominantly focuses on vulnerabilities in smart contracts and blockchain protocols, a substantial portion of real-world losses originates from off-chain systems, organization
+**Why it matters:** Although prior work suggests that uncertainty generally promotes exploration, it has typically treated distinct sources of environmental uncertainty as equivalent.
 
-**Link:** [http://arxiv.org/abs/2605.18484v1](http://arxiv.org/abs/2605.18484v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. AdaGraph: A Graph-Native Clustering Algorithm That Overcomes the Curse of Dimensionality and Enables Scientific Discovery
-
-**Summary:** arXiv:2605.16320v1 Announce Type: new Abstract: We present AdaGraph, a graph-native clustering algorithm born from the Structure-Centric Machine Learning (SC-ML) paradigm -- a new field of unsupervised learning that replaces geometry-centric (distanc
-
-**Why it matters:** AdaGraph operates entirely within the kNN graph topology, a representation that retains meaningful relational structure i
-
-**Link:** [https://arxiv.org/abs/2605.16320](https://arxiv.org/abs/2605.16320) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Data Center Discontent, Understanding the Opposition, Fixing the Problem
-
-**Summary:** There are understandable reasons for people to oppose data centers; the only solution that will work is simply paying them off.
-
-**Why it matters:** New development in data center discontent, understanding the opposition, fixing the problem.
-
-**Link:** [https://stratechery.com/2026/data-center-discontent-understanding-the-opposition-fixing-the-problem/](https://stratechery.com/2026/data-center-discontent-understanding-the-opposition-fixing-the-problem/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 3. Federated Naive Bayes with Real Mixture of Gaussians and Institutional Governance Regularization for Network Intrusion Detection
-
-**Summary:** Federated learning for intrusion detection rests on a flawed premise: that every participating institution contributes equally to the shared model.
-
-**Why it matters:** In practice, a financial institution with mature security controls and low vulnerability exposure produces fundamentally different data than a government agency running with weaker controls and higher
-
-**Link:** [http://arxiv.org/abs/2605.18647v1](http://arxiv.org/abs/2605.18647v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Rates` `Regulation`
-
-
-### 4. Sublinear Risk-Limiting Audits from Direct Ballot Selection and Statistical Ballot Manifests
-
-**Summary:** Risk-limiting audits (RLAs) are post-election auditing procedures that rigorously guarantee a specified maximum probability that an incorrect electoral outcome will not be detected.
-
-**Why it matters:** Aside from ready access to physical ballots, known RLAs require a software-independent accounting of the sizes of each ballot batch, called a ballot manifest.
-
-**Link:** [http://arxiv.org/abs/2605.18670v1](http://arxiv.org/abs/2605.18670v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Bitcoin faces Treasury yield pressure as Japan sells nearly $30 billion of US debt
-
-**Summary:** Bitcoin faces renewed Treasury yield pressure after Japanese investors sold $29.6 billion of US government, agency, and local authority debt in the first quarter, the largest quarterly net sale since the second quarter of 2022.
-
-**Why it matters:** As Bloomberg reported, the catalyst was an abrupt turnaround in Federal Reserve rate expectations when oil prices jumped, making existing [&#8230;] The post Bitcoin faces Treasury yield pre
-
-**Link:** [https://cryptoslate.com/bitcoin-treasury-yields-japan-selling/](https://cryptoslate.com/bitcoin-treasury-yields-japan-selling/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
-
-
-## Deep Cuts
-
-### 1. PropGuard: Safeguarding LLM-MAS via Propagation-Aware Exploration and Remediation
-
-**Summary:** arXiv:2605.16346v1 Announce Type: new Abstract: LLM-based multi-agent systems (LLM-MAS) have become a promising paradigm for solving complex tasks through role specialization, tool use, memory, and collaborative reasoning.
-
-**Why it matters:** However, these interactions create new security risks that malicious instructions injected through messages, tools, or memories can propagate across agents and rounds, causing system-level compromise.
-
-**Link:** [https://arxiv.org/abs/2605.16346](https://arxiv.org/abs/2605.16346) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 2. Counterparty Modeling is Not Strategy: The Limits of LLM Negotiators
-
-**Summary:** arXiv:2605.16575v1 Announce Type: new Abstract: Negotiation requires more than inferring what the other side wants: it requires using that information to make advantageous offers and counteroffers over multiple turns.
-
-**Why it matters:** We study whether large language model (LLM) agents do this in a controlled multi-attribute bargaining environment.
-
-**Link:** [https://arxiv.org/abs/2605.16575](https://arxiv.org/abs/2605.16575) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Sketch Then Paint: Hierarchical Reinforcement Learning for Diffusion Multi-Modal Large Language Models
-
-**Summary:** arXiv:2605.16842v1 Announce Type: new Abstract: Diffusion Multi-Modal Large Language Models (dMLLMs) are powerful for image generation, but optimizing them through reinforcement learning (RL) remains a major challenge.
-
-**Why it matters:** One primary difficulty is that a single image can be generated through many different unmasking sequences, which makes calculating importance ratios often intractable.
-
-**Link:** [https://arxiv.org/abs/2605.16842](https://arxiv.org/abs/2605.16842) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. A Structural Threshold in Decision Capacity Governs Collapse in Self-Play Reinforcement Learning
-
-**Summary:** arXiv:2605.16315v1 Announce Type: new Abstract: We show that a threshold in decision capacity determines whether self-play reinforcement learning agents collapse under asymmetric rule perturbations.
-
-**Why it matters:** Across poker variants, matrix games, a dice game, and multiple learning algorithms, eliminating all positive-reach contingent decisions causes rapid convergence to a deterministic exploitation attract
-
-**Link:** [https://arxiv.org/abs/2605.16315](https://arxiv.org/abs/2605.16315) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.19215](https://arxiv.org/abs/2605.19215) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 5. EnvFactory: Scaling Tool-Use Agents via Executable Environments Synthesis and Robust RL
+### 5. Locked Out at 8,000 Miles: Why UK-China Partnership Students Are Suffering
 
-**Summary:** Equipping LLMs with tool-use capabilities via Agentic Reinforcement Learning (Agentic RL) is bottlenecked by two challenges: the lack of scalable, robust execution environments and the scarcity of realistic training data that captures implicit human 
+**Summary:** University cybersecurity protocols have intensified dramatically in response to rising threats of data breaches, ransomware, and credential theft.
 
-**Why it matters:** Existing approaches depend on costly real-world APIs, hallucination-prone LLM simulators, or synthetic environments that are often single-turn or depend on pre-collected documents.
+**Why it matters:** While necessary, these measures have created a parallel crisis of accessibility - even for students physically on campus.
 
-**Link:** [http://arxiv.org/abs/2605.18703v1](http://arxiv.org/abs/2605.18703v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.19367v1](http://arxiv.org/abs/2605.19367v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. XAI FL-IDS: A Federated Learning and SHAP-Based Explainable Framework for Distributed Intrusion Detection Systems
+
+**Summary:** An Intrusion Detection System (IDS) is vital in cybersecurity, detecting unauthorized activity across networks.
+
+**Why it matters:** With attacks on network layers increasing, stronger IDSs are needed.
+
+**Link:** [http://arxiv.org/abs/2605.19448v1](http://arxiv.org/abs/2605.19448v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+
+
+### 2. Dimensional Balance Improves Large Scale Spatiotemporal Prediction Performance
+
+**Summary:** arXiv:2605.18793v1 Announce Type: new Abstract: Accurate spatiotemporal pattern analysis is critical in fields such as urban traffic, meteorology, and public health monitoring.
+
+**Why it matters:** However, existing methods face performance bottlenecks, typically yielding only incremental gains and often exhibiting limited cross-domain transferability.
+
+**Link:** [https://arxiv.org/abs/2605.18793](https://arxiv.org/abs/2605.18793) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Multi-Pedestrian Safety Warning at Urban Intersections Use Case of Digital Twin
+
+**Summary:** arXiv:2605.18823v1 Announce Type: new Abstract: Digital twins (DTs) for urban transportation systems have gained increasing attention; however, their systematic evaluation in safety-critical scenarios remains limited.
+
+**Why it matters:** This paper presents a multi-pedestrian safety warning system at urban intersections enabled by a tightly coupled physical-digital twin framework.
+
+**Link:** [https://arxiv.org/abs/2605.18823](https://arxiv.org/abs/2605.18823) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. FiLark: a streaming-first software framework for end-to-end exploration, annotation, and algorithm integration in distributed acoustic sensing
+
+**Summary:** Distributed acoustic sensing (DAS) systems generate continuous, ultra-high-channel-count data streams at rates that exceed the capabilities of conventional batch-oriented analysis frameworks.
+
+**Why it matters:** As a result, essential tasks such as interactive exploration of long-duration recordings, scalable event annotation, and real-time algorithm-in-the-loop monitoring remain inadequately supported by wor
+
+**Link:** [http://arxiv.org/abs/2605.20132v1](http://arxiv.org/abs/2605.20132v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. Accurate Evaluation of Quickest Changepoint Detectors via Non-parametric Survival Analysis
+
+**Summary:** arXiv:2605.18798v1 Announce Type: new Abstract: We propose non-parametric estimators for the average run length (ARL) and average detection delay (ADD) in quickest changepoint detection (QCD) under finite and irregular sequence lengths.
+
+**Why it matters:** Although ARL and ADD are widely used as optimality criteria in theoretical and simulation studies, their application to real-world datasets is hindered by limited and irregular sequence lengths.
+
+**Link:** [https://arxiv.org/abs/2605.18798](https://arxiv.org/abs/2605.18798) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. Generative Auto-Bidding with Unified Modeling and Exploration
+
+**Summary:** arXiv:2605.19457v1 Announce Type: new Abstract: Automated bidding is central to modern digital advertising.
+
+**Why it matters:** Early rule-based methods lacked adaptability, while subsequent Reinforcement Learning approaches modeled bidding as a Markov Decision Process but struggled with long-term dependencies.
+
+**Link:** [https://arxiv.org/abs/2605.19457](https://arxiv.org/abs/2605.19457) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory
+
+**Summary:** To enable reliable long-term interaction, LLM agents require a memory system that can faithfully store, efficiently retrieve, and deeply reason over accumulated dialogue history.
+
+**Why it matters:** Most existing methods adopt an extracted fact based paradigm: handcrafted static prompts compress raw dialogues into atomic facts, which are then stored, matched, and injected into downstream reasonin
+
+**Link:** [http://arxiv.org/abs/2605.19952v1](http://arxiv.org/abs/2605.19952v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. AgentNLQ: A General-Purpose Agent for Natural Language to SQL
+
+**Summary:** arXiv:2605.19010v1 Announce Type: new Abstract: Natural language to SQL (NL2SQL) conversion is an important problem for researchers and enterprises due to the ubiquitous importance of relational databases in broad-ranging practical problems.
+
+**Why it matters:** Despite the rapid advancements in the capabilities of LLMs, NL2SQL has not reached parity in accuracy with human expert SQL writers, hence needing additional improvements in NL2SQL algorithms.
+
+**Link:** [https://arxiv.org/abs/2605.19010](https://arxiv.org/abs/2605.19010) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. AQuaUI: Visual Token Reduction for GUI Agents with Adaptive Quadtrees
+
+**Summary:** arXiv:2605.19260v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) have recently emerged as promising backbones for GUI-agent models, where high-resolution GUI screenshots are introduced to the prompts at each iteration step.
+
+**Why it matters:** However, these screenshots exhibit highly non-uniform spatial information density: large regions may carry little information and are visually homogeneous, while key text and icons may require high vi
+
+**Link:** [https://arxiv.org/abs/2605.19260](https://arxiv.org/abs/2605.19260) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 5. PRISM: A Benchmark for Programmatic Spatial-Temporal Reasoning
+
+**Summary:** arXiv:2605.19382v1 Announce Type: new Abstract: Programmatic video generation through code offers geometric precision and temporal coherence beyond pixel-level diffusion models, yet rigorously evaluating whether language models can produce spatially 
+
+**Why it matters:** We introduce PRISM, a large-scale benchmark of 10,372 human-calibrated instruction-code pairs (20 times larger than prior programmatic video generation benchmarks), grounded in real-world knowledge v
+
+**Link:** [https://arxiv.org/abs/2605.19382](https://arxiv.org/abs/2605.19382) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-20. Items are ranked by automated relevance scoring; verify before acting.*
