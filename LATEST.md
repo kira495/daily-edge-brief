@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-21
+# Daily Edge Brief — 2026-05-22
 
 ## TL;DR
 
-- arXiv:2605.20591v1 Announce Type: new Abstract: Medical large language models (LLMs), including custom medical GPTs (MedGPTs) and open-source models, are increasingly deployed on web platforms to provide clinical guidance. [LLM] [Open Source] [Regulation]
-- Metaphor requires a language model to resolve a token whose contextual meaning diverges from its basic literal sense. [LLM]
-- arXiv:2605.20247v1 Announce Type: new Abstract: Catastrophic forgetting remains a major obstacle to continual learning in large language models (LLMs) and vision--language models (VLMs). [LLM] [Scaling]
-- arXiv:2605.20268v1 Announce Type: new Abstract: Real-world time series come with text: metadata, descriptions, news, reports. [LLM] [Multimodal]
-- arXiv:2605.20616v1 Announce Type: new Abstract: Language agents increasingly operate over streams of related tasks, yet existing memory systems struggle to convert accumulated experience into reusable knowledge. 
-- arXiv:2605.20240v1 Announce Type: new Abstract: Battery health diagnostics today rely overwhelmingly on electrochemical signals measured at the cell terminals. 
+- Large language models (LLMs) increasingly excel at mathematical reasoning, but their unreliability limits their utility in mathematics research. [LLM] [Reasoning]
+- arXiv:2605.21168v1 Announce Type: new Abstract: Safety-critical scenarios are central to evaluating autonomous driving systems, yet their rarity in naturalistic logs makes simulation-based stress testing indispensable. [DeFi]
+- arXiv:2605.21493v1 Announce Type: new Abstract: The ability to detect out-of-distribution (OOD) inputs is fundamental to safe deployment of machine learning systems. 
+- arXiv:2605.21850v1 Announce Type: new Abstract: Recent development of agents has renewed demand for long-context reasoning capacity of LLMs. [LLM] [Reasoning]
+- arXiv:2605.22003v1 Announce Type: new Abstract: Sentiment analysis, also referred to as opinion mining, primarily tries to extract opinion from any text-based data. 
+- The 84.01% figure strengthens the BTCFi security case, but miner revenue and usage remain unresolved. [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. Do No Harm? Hallucination and Actor-Level Abuse in Web-Deployed Medical Large Language Models
+### 1. Advancing Mathematics Research with AI-Driven Formal Proof Search
 
-**Summary:** arXiv:2605.20591v1 Announce Type: new Abstract: Medical large language models (LLMs), including custom medical GPTs (MedGPTs) and open-source models, are increasingly deployed on web platforms to provide clinical guidance.
+**Summary:** Large language models (LLMs) increasingly excel at mathematical reasoning, but their unreliability limits their utility in mathematics research.
 
-**Why it matters:** However, they pose risks of hallucination, policy noncompliance, and unsafe design.
+**Why it matters:** A mitigation is using LLMs to generate formal proofs in languages like Lean.
 
-**Link:** [https://arxiv.org/abs/2605.20591](https://arxiv.org/abs/2605.20591) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.22763v1](http://arxiv.org/abs/2605.22763v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Open Source` `Regulation`
-
-
-### 2. Post-Hoc Understanding of Metaphor Processing in Decoder-Only Language Models via Conditional Scale Entropy
-
-**Summary:** Metaphor requires a language model to resolve a token whose contextual meaning diverges from its basic literal sense.
-
-**Why it matters:** Understanding how transformer models organize this reinterpretation across depth remains an open problem in mechanistic interpretability.
-
-**Link:** [http://arxiv.org/abs/2605.21391v1](http://arxiv.org/abs/2605.21391v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. CP-MoE: Consistency-Preserving Mixture-of-Experts for Continual Learning
+### 2. ScenePilot: Controllable Boundary-Driven Critical Scenario Generation for Autonomous Driving
 
-**Summary:** arXiv:2605.20247v1 Announce Type: new Abstract: Catastrophic forgetting remains a major obstacle to continual learning in large language models (LLMs) and vision--language models (VLMs).
+**Summary:** arXiv:2605.21168v1 Announce Type: new Abstract: Safety-critical scenarios are central to evaluating autonomous driving systems, yet their rarity in naturalistic logs makes simulation-based stress testing indispensable.
 
-**Why it matters:** Although Mixture-of-Experts (MoE) architectures offer an efficient path to scaling, existing LoRA-based MoE continual learning methods still face a fundamental trade-off: they either isolate experts t
+**Why it matters:** Most scenario generation methods treat surrounding agents as adversaries, but they either (i) induce failures without explicitly modeling vehicle-road physical limits, yielding visually extreme yet ph
 
-**Link:** [https://arxiv.org/abs/2605.20247](https://arxiv.org/abs/2605.20247) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.21168](https://arxiv.org/abs/2605.21168) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 4. Chronicle: A Multimodal Foundation Model for Joint Language and Time Series Understanding
-
-**Summary:** arXiv:2605.20268v1 Announce Type: new Abstract: Real-world time series come with text: metadata, descriptions, news, reports.
-
-**Why it matters:** Yet time series foundation models process numerical sequences in isolation, and the multimodal text-and-time-series models that attempt to bridge the two all adapt a pretrained language model post hoc
-
-**Link:** [https://arxiv.org/abs/2605.20268](https://arxiv.org/abs/2605.20268) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents
+### 3. Don't Collapse Your Features: Why CenterLoss Hurts OOD Detection and Multi-Scale Mahalanobis Wins
 
-**Summary:** arXiv:2605.20616v1 Announce Type: new Abstract: Language agents increasingly operate over streams of related tasks, yet existing memory systems struggle to convert accumulated experience into reusable knowledge.
+**Summary:** arXiv:2605.21493v1 Announce Type: new Abstract: The ability to detect out-of-distribution (OOD) inputs is fundamental to safe deployment of machine learning systems.
 
-**Why it matters:** Retrieval-augmented and structured memory methods record per-session observations effectively, but often couple acquisition and consolidation into a single online process, leaving the agent without a 
+**Why it matters:** Yet, current methods often rely on feature representations that are optimised solely for classification accuracy, neglecting the distinct requirements of epistemic uncertainty.
 
-**Link:** [https://arxiv.org/abs/2605.20616](https://arxiv.org/abs/2605.20616) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.21493](https://arxiv.org/abs/2605.21493) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. ACC: Compiling Agent Trajectories for Long-Context Training
+
+**Summary:** arXiv:2605.21850v1 Announce Type: new Abstract: Recent development of agents has renewed demand for long-context reasoning capacity of LLMs.
+
+**Why it matters:** However, training LLMs for this capacity requires costly long-document curation or heuristic context synthesis.
+
+**Link:** [https://arxiv.org/abs/2605.21850](https://arxiv.org/abs/2605.21850) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. From TF-IDF to Transformers: A Comparative and Ensemble Approach to Sentiment Classification
+
+**Summary:** arXiv:2605.22003v1 Announce Type: new Abstract: Sentiment analysis, also referred to as opinion mining, primarily tries to extract opinion from any text-based data.
+
+**Why it matters:** In the context of movie reviews and critics, sentimental analysis can be a helpful tool to predict whether a movie review is generally positive or negative.
+
+**Link:** [https://arxiv.org/abs/2605.22003](https://arxiv.org/abs/2605.22003) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. MagBridge-Battery: A Synthetic Bridge Dataset for Li-ion Magnetometry and State-of-Health Diagnostics
+### 1. 84% of BTC hashrate secured Bitcoin DeFi in Q1, but miners saw little fee upside
 
-**Summary:** arXiv:2605.20240v1 Announce Type: new Abstract: Battery health diagnostics today rely overwhelmingly on electrochemical signals measured at the cell terminals.
+**Summary:** The 84.01% figure strengthens the BTCFi security case, but miner revenue and usage remain unresolved.
 
-**Why it matters:** A parallel literature has shown that magnetic sensing can resolve information that terminal-only measurements miss, but method development is limited by the absence, to the best of our knowledge, of p
+**Why it matters:** The post 84% of BTC hashrate secured Bitcoin DeFi in Q1, but miners saw little fee upside appeared first on CryptoSlate.
 
-**Link:** [https://arxiv.org/abs/2605.20240](https://arxiv.org/abs/2605.20240) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/bitcoin-defi-rootstock-hashrate/](https://cryptoslate.com/bitcoin-defi-rootstock-hashrate/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 2. Findings of the Fifth Shared Task on Multilingual Coreference Resolution: Expanding Datasets for Long-Range Entities
-
-**Summary:** This paper describes the fifth edition of the Shared Task on Multilingual Coreference Resolution, held in conjunction with the CODI-CRAC 2026 workshop.
-
-**Why it matters:** Building on previous iterations, the task required participants to develop systems capable of mention identification and identity-based coreference clustering.
-
-**Link:** [http://arxiv.org/abs/2605.21369v1](http://arxiv.org/abs/2605.21369v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 3. Image Encryption via Data-Identified Discrete Chaotic Maps
+### 2. Semiconductor | Definition, Examples, Types, Uses, Materials, Devices ...
 
-**Summary:** In this work, we propose a data-driven image encryption framework that identifies chaotic maps directly from data using the SINDy-PI algorithm.
+**Summary:** May 5, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an insulator.
 
-**Why it matters:** Unlike conventional encryption schemes relying on predefined maps, our method learns the full explicit dynamics -- including cross-terms and higher-order nonlinearities -- from observational data.
+**Why it matters:** Semiconductors are employed in the manufacture of various …
 
-**Link:** [http://arxiv.org/abs/2605.21118v1](http://arxiv.org/abs/2605.21118v1) | Source: arXiv
+**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Ark: Offchain Transaction Batching in Bitcoin
+### 3. Ethereum Layer 2 Zero Network to wind down, joining string of protocols shuttering operations
 
-**Summary:** Bitcoin is the cryptocurrency with the largest market capitalisation, but its widespread adoption is fundamentally limited by the scalability constraints of its consensus algorithm, which requires every transaction to be confirmed onchain.
+**Summary:** Resources will be redirected to focus on growing Zerion's API and wallet service, the team said in a Thursday statement.
 
-**Why it matters:** To address this, several Layer-2 scalability solutions have been proposed to move payments offchain -- most notably, the Lightning Network.
+**Why it matters:** New development in ethereum layer 2 zero network to wind down, joining string of protocols shuttering operations.
 
-**Link:** [http://arxiv.org/abs/2605.20952v1](http://arxiv.org/abs/2605.20952v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/402296/zero-network-wind-down?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402296/zero-network-wind-down?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Catching a Moving Subspace: Low-Rank Bandits Beyond Stationarity
+### 4. Former EF developer Dankrad Feist suggests $1 billion raise to form new Ethereum advocacy group
 
-**Summary:** arXiv:2605.20269v1 Announce Type: new Abstract: Many bandit deployments (recommendation, clinical dosing, ad targeting) share two facts prior work handles only in isolation: rewards live on a low-dimensional latent subspace, and that subspace drifts.
+**Summary:** The Ethereum Foundation is a non-profit stewarding the development of the world's second-largest blockchain.
 
-**Why it matters:** Stationary low-rank bandits exploit rank but break under subspace change; non-stationary linear bandits adapt to drift but pay ambient rate ${O}(d{T})$.
+**Why it matters:** New development in former ef developer dankrad feist suggests $1 billion raise to form new ethereum advocacy group.
 
-**Link:** [https://arxiv.org/abs/2605.20269](https://arxiv.org/abs/2605.20269) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.theblock.co/post/402271/former-ef-developer-dankrad-feist-suggests-1-billion-raise-new-ethereum-advocacy-group?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402271/former-ef-developer-dankrad-feist-suggests-1-billion-raise-new-ethereum-advocacy-group?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Why do Bitcoin traders care so much about the 200-day moving average?
+
+**Summary:** Bitcoin price reached $82,400 on May 20 and ran into a line on a chart.
+
+**Why it matters:** Up 37% from its April lows, BTC stalled at the 200-day moving average, pulled back to as low as $76,000, and left the market wondering what the rejection showed about the market's underlying structure
+
+**Link:** [https://cryptoslate.com/why-bitcoin-traders-care-200-day-moving-average/](https://cryptoslate.com/why-bitcoin-traders-care-200-day-moving-average/) | Source: CryptoSlate
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Verifiable Provenance and Watermarking for Generative AI: An Evidentiary Framework for International Operational Law and Domestic Courts
+### 1. ArabDiscrim: A Decade-Long Arabic Facebook Corpus on Racism and Discrimination
 
-**Summary:** Generative artificial intelligence now synthesizes photorealistic imagery, audio, and video at a cost that defeats traditional forensic intuition.
+**Summary:** arXiv:2605.22081v1 Announce Type: new Abstract: We present ArabDiscrim, a decade-long lexical resource and corpus of 293K public Arabic Facebook posts (2014--2024) discussing racism and discrimination.
 
-**Why it matters:** The legal consequences span three regimes studied so far in isolation: international operational law, domestic procedure, and product regulation.
+**Why it matters:** Unlike existing Twitter-centric datasets, ArabDiscrim integrates platform-native engagement signals, including reactions, shares, comments, and page metadata, enabling joint analysis of language and a
 
-**Link:** [http://arxiv.org/abs/2605.21002v1](http://arxiv.org/abs/2605.21002v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22081](https://arxiv.org/abs/2605.22081) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `ZK` `Regulation`
-
-
-### 2. OmniISR: A Unified Framework for Centralized and Federated Learning via Intermediate Supervision and Regularization
-
-**Summary:** arXiv:2605.20276v1 Announce Type: new Abstract: The global deployment of edge intelligence operates across heterogeneous legal frameworks.
-
-**Why it matters:** While some regions permit centralized learning (CL) via cloud data aggregation, others enforce strict data localization, necessitating federated learning (FL).
-
-**Link:** [https://arxiv.org/abs/2605.20276](https://arxiv.org/abs/2605.20276) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
 
 
-### 3. FedCritic: Serverless Federated Critic Learning-based Resource Allocation for Multi-Cell OFDMA in 6G
+### 2. Beyond Single Slot: Joint Optimization for Multi-Slot Guaranteed Display Advertising
 
-**Summary:** In sixth-generation (6G) ultra-dense networks, aggressive frequency reuse amplifies inter-cell interference (ICI), making multi-cell orthogonal frequency-division multiple access (OFDMA) scheduling and power control strongly coupled across neighborin
+**Summary:** arXiv:2605.21556v1 Announce Type: new Abstract: Guaranteed display advertising is crucial for platform monetization, yet existing methods often operate under a single-slot assumption, limiting their ability to optimize allocation across multi-slot pa
 
-**Why it matters:** We study distributed downlink resource management -- joint subcarrier scheduling and power allocation -- under interference coupling and long-term per-user quality-of-service (QoS) minimum-rate constr
+**Why it matters:** In this paper, we propose a novel joint optimization framework for multi-slot GD allocation, addressing key challenges such as slot-level redundancy, contract imbalance, and exposure concentration.
 
-**Link:** [http://arxiv.org/abs/2605.21418v1](http://arxiv.org/abs/2605.21418v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.21556](https://arxiv.org/abs/2605.21556) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Scaling`
-
-
-### 4. Privacy-Preserving Distributed Optimization Under Time Constraints Using Secure Multi-Party Computation and Evolutionary Algorithms
-
-**Summary:** In distributed optimization, multiple parties collaborate to find an optimal solution to a problem.
-
-**Why it matters:** Privacy-preserving distributed optimization uses techniques, such as secure multi-party computation (MPC), to protect the private inputs of each party.
-
-**Link:** [http://arxiv.org/abs/2605.20944v1](http://arxiv.org/abs/2605.20944v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED
 
 
-### 5. Retrieval-Augmented Long-Context Translation for Cultural Image Captioning: Gators submission for AmericasNLP 2026 shared task
+### 3. Embedding-Based Federated Learning with Runtime Governance for Iron Deficiency Prediction
 
-**Summary:** arXiv:2605.20626v1 Announce Type: new Abstract: We present the University of Florida Gators submission to the AmericasNLP 2026 shared task on cultural image captioning for Indigenous languages.
+**Summary:** arXiv:2605.21563v1 Announce Type: new Abstract: Recent reviews find that the vast majority of published healthcare federated learning (FL) studies never reach real-world deployment.
 
-**Why it matters:** Our two-stage pipeline generates a Spanish intermediate caption with Qwen2.5-VL, then produces the target-language caption using retrieval-augmented many-shot prompting with Gemini 2.5 Flash.
+**Why it matters:** We developed an embedding-based FL pipeline for iron deficiency prediction from routine full blood count (FBC) data and deployed it across real institutional environments at Amsterdam University Medic
 
-**Link:** [https://arxiv.org/abs/2605.20626](https://arxiv.org/abs/2605.20626) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.21563](https://arxiv.org/abs/2605.21563) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 4. AgForce Enables Antigen-conditioned Generative Antibody Design
+
+**Summary:** arXiv:2605.21610v1 Announce Type: new Abstract: Antibody design methods condition on antigen structure to generate complementarity-determining regions (CDR), yet a systematic evaluation of baseline methods reveals that they largely ignore the antigen
+
+**Why it matters:** We identify three failure modes that explain this behavior.
+
+**Link:** [https://arxiv.org/abs/2605.21610](https://arxiv.org/abs/2605.21610) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Mahjax: A GPU-Accelerated Mahjong Simulator for Reinforcement Learning in JAX
+
+**Summary:** arXiv:2605.20577v1 Announce Type: new Abstract: Riichi Mahjong is a multi-player, imperfect-information game characterized by stochasticity and high-dimensional state spaces.
+
+**Why it matters:** These attributes present a unique combination of challenges that mirror complex real-world decision-making problems in reinforcement learning.
+
+**Link:** [https://arxiv.org/abs/2605.20577](https://arxiv.org/abs/2605.20577) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Leveraging LLMs for Grammar Adaptation: A Study on Metamodel-Grammar Co-Evolution
+### 1. LatentOmni: Rethinking Omni-Modal Understanding via Unified Audio-Visual Latent Reasoning
 
-**Summary:** In model-driven engineering, metamodel evolution leads to the need to adapt corresponding grammars to maintain consistency, which typically requires tedious manual work.
+**Summary:** arXiv:2605.22012v1 Announce Type: new Abstract: Joint audio-visual reasoning is essential for omnimodal understanding, yet current multimodal large language models (MLLMs) still struggle when reasoning requires fine-grained evidence from both modalit
 
-**Why it matters:** Existing rule-based methods can achieve partial automation but have limitations when handling complex grammar scenarios.
+**Why it matters:** A central limitation is that explicit text-based chain-of-thought (CoT) compresses continuous audio-visual signals into discrete tokens, weakening temporal grounding and shifting intermediate reasonin
 
-**Link:** [http://arxiv.org/abs/2605.21465v1](http://arxiv.org/abs/2605.21465v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22012](https://arxiv.org/abs/2605.22012) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents
-
-**Summary:** arXiv:2605.20246v1 Announce Type: new Abstract: Recently, vision-language model (VLM) agents have shown promising progress in open-world tasks, where successful task completion often requires multiple turns of visual perception and action execution.
-
-**Why it matters:** However, existing methods still rely primarily on Supervised Fine-Tuning (SFT) with expert demonstrations, while the advanced reinforcement learning (RL) algorithm, specifically Group Relative Policy 
-
-**Link:** [https://arxiv.org/abs/2605.20246](https://arxiv.org/abs/2605.20246) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 3. Instance Discrimination for Link Prediction
+### 2. Interaction Locality in Hierarchical Recursive Reasoning
 
-**Summary:** arXiv:2605.20257v1 Announce Type: new Abstract: Recently, instance discrimination models have emerged as a major solution for self-supervised learning.
+**Summary:** arXiv:2605.20784v1 Announce Type: new Abstract: Spatial reasoning requires both location-bound computation and location-invariant structure: agents must make local moves while preserving route, object, or constraint-level plans.
 
-**Why it matters:** Having already demonstrated its effectiveness in the image domain, instance discrimination learning is now proving equally convincing in the graph domain, in particular for node classification.
+**Why it matters:** We propose interaction locality, a task-geometry-aware framework for measuring whether information flow stays within nearby cells or semantic segments, or crosses them.
 
-**Link:** [https://arxiv.org/abs/2605.20257](https://arxiv.org/abs/2605.20257) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.20784](https://arxiv.org/abs/2605.20784) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. Residual Paving: Diagnosing the Routing Bottleneck in Selective Refusal Editing
+### 3. The Attribution Impossibility: No Feature Ranking Is Faithful, Stable, and Complete Under Collinearity
 
-**Summary:** arXiv:2605.20262v1 Announce Type: new Abstract: We study selective refusal editing as a three-way control problem: induce non-refusal on designated edit prompts while preserving benign behavior and harmful refusals outside the edit set.
+**Summary:** arXiv:2605.21492v1 Announce Type: new Abstract: No feature ranking can be simultaneously faithful, stable, and complete when features are collinear.
 
-**Why it matters:** We introduce Residual Paving, a routed residual editing method for frozen instruction-tuned transformers that separates route selectivity, whether to intervene, from residual-edit capacity, what edit 
+**Why it matters:** For collinear pairs, ranking reduces to a coin flip.
 
-**Link:** [https://arxiv.org/abs/2605.20262](https://arxiv.org/abs/2605.20262) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.21492](https://arxiv.org/abs/2605.21492) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Weasel: Out-of-Domain Generalization for Web Agents via Importance-Diversity Data Selection
+### 4. Equilibrium Propagation and Hamiltonian Inference in the Diffusive Fitzhugh-Nagumo Model
 
-**Summary:** arXiv:2605.20291v1 Announce Type: new Abstract: Large language models (LLMs) have enabled web agents that follow natural language goals through multi-step browser interactions.
+**Summary:** arXiv:2605.21568v1 Announce Type: new Abstract: In this work, we extend the Equilibrium Propagation framework to skew-gradient systems and show an equivalence between deep Energy-Based Models and Hamiltonian neural networks.
 
-**Why it matters:** However, agents fine-tuned on specific trajectories and domain often struggle to generalize out of domain, and offline training can be compute-inefficient due to noisy, redundant trajectories and long
+**Why it matters:** We focus on networks of diffusively coupled Fitzhugh-Nagumo neurons as a prototypical example.
 
-**Link:** [https://arxiv.org/abs/2605.20291](https://arxiv.org/abs/2605.20291) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.21568](https://arxiv.org/abs/2605.21568) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 5. Sem-Detect: Semantic Level Detection of AI Generated Peer-Reviews
+
+**Summary:** arXiv:2605.21713v1 Announce Type: new Abstract: How can we distinguish whether a peer review was written by a human or generated by an AI model?
+
+**Why it matters:** We argue that, in this setting, authorship should not be attributed solely from the textual features of a review, but also from the ideas, judgments, and claims it expresses.
+
+**Link:** [https://arxiv.org/abs/2605.21713](https://arxiv.org/abs/2605.21713) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-21. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-22. Items are ranked by automated relevance scoring; verify before acting.*
