@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-24
+# Daily Edge Brief — 2026-05-25
 
 ## TL;DR
 
-- Self-distillation bootstraps large language models (LLMs) by training on their own generations. [LLM]
-- Moral language is subtle and culturally variable, making it difficult to translate faithfully across languages. [LLM]
-- Background. [LLM]
-- Agentic systems are becoming more capable: agents define strategies, take actions, and interact with different environments. [LLM] [DeFi]
-- The detection of previously unseen network attacks remains a major challenge for intrusion detection systems. 
-- BlackRock's IBIT now holds $61.1 billion in net assets against $64.8 billion in cumulative inflows, a difference of roughly $3.7 billion. 
+- High-resolution (HR) image perception presents a key bottleneck for multimodal large language models (MLLMs). [LLM] [Multimodal]
+- arXiv:2605.22880v1 Announce Type: new Abstract: As large language model (LLM)-based agents increasingly participate in online discourse, red-teaming their capacity to support political influence campaigns is critical for information integrity. [LLM] [Open Source]
+- Multimodal Large Language Models have advanced visual reasoning, yet a purely textual chain of thought remains a bottleneck for questions that require fine-grained focus or view transformations. [LLM] [Reasoning] [DeFi] [Multimodal]
+- Recently, Reinforcement Learning with Verifiable Rewards (RLVR) and Test-Time Scaling (TTS) have advanced LLM code generation through executable verification. [LLM] [Scaling]
+- arXiv:2605.22875v1 Announce Type: new Abstract: We present $Research Math Agents (RMA)$, an agentic framework for automated reasoning on research-level mathematical problems. [Reasoning]
+- arXiv:2605.22898v1 Announce Type: new Abstract: Federated learning protocols face a structural trilemma: canonical server-based aggregation~mcmahan2017 creates a single point of failure and gradient inversion risk; decentralised ring-gossip alternati [Security] [Rates]
 
 ## AI Research
 
-### 1. Self-Policy Distillation via Capability-Selective Subspace Projection
+### 1. CVSearch: Empowering Multimodal LLMs with Cognitive Visual Search for High-Resolution Image Perception
 
-**Summary:** Self-distillation bootstraps large language models (LLMs) by training on their own generations.
+**Summary:** High-resolution (HR) image perception presents a key bottleneck for multimodal large language models (MLLMs).
 
-**Why it matters:** However, existing methods either rely on external signals to curate self-generated outputs (e.g., correctness filtering, execution feedback, and reward search), which are costly and unavailable for th
+**Why it matters:** While visual search offers a promising solution, existing methods struggle with the trade-off between coverage and efficiency.
 
-**Link:** [http://arxiv.org/abs/2605.22675v1](http://arxiv.org/abs/2605.22675v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.23655v1](http://arxiv.org/abs/2605.23655v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Moral Semantics Survive Machine Translation: Cross-Lingual Evidence from Moral Foundations Corpora
-
-**Summary:** Moral language is subtle and culturally variable, making it difficult to translate faithfully across languages.
-
-**Why it matters:** Idiomatic expressions, slang, and cultural references introduce hard-to-avoid translation artifacts.
-
-**Link:** [http://arxiv.org/abs/2605.22660v1](http://arxiv.org/abs/2605.22660v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. Boiling the Frog: A Multi-Turn Benchmark for Agentic Safety
+### 2. How Far Will They Go? Red-Teaming Online Influence with Large Language Models
 
-**Summary:** Background.
+**Summary:** arXiv:2605.22880v1 Announce Type: new Abstract: As large language model (LLM)-based agents increasingly participate in online discourse, red-teaming their capacity to support political influence campaigns is critical for information integrity.
 
-**Why it matters:** Traditional safety benchmarks for language models evaluate generated text: whether a model outputs toxic language, reproduces bias, or follows harmful instructions.
+**Why it matters:** In pursuit of this goal, we focus on locally deployed open-source LLMs, as opposed to frontier API-only models, given their superior alignment with the operational constraints of privacy-conscious mal
 
-**Link:** [http://arxiv.org/abs/2605.22643v1](http://arxiv.org/abs/2605.22643v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22880](https://arxiv.org/abs/2605.22880) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Agentic CLEAR: Automating Multi-Level Evaluation of LLM Agents
-
-**Summary:** Agentic systems are becoming more capable: agents define strategies, take actions, and interact with different environments.
-
-**Why it matters:** This autonomy poses serious challenges for overseeing and assessing agent behavior.
-
-**Link:** [http://arxiv.org/abs/2605.22608v1](http://arxiv.org/abs/2605.22608v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
 
 
-### 5. UNAD+: An Explainable Hybrid Framework for Unknown Network Attack Detection
+### 3. ETCHR: Editing To Clarify and Harness Reasoning
 
-**Summary:** The detection of previously unseen network attacks remains a major challenge for intrusion detection systems.
+**Summary:** Multimodal Large Language Models have advanced visual reasoning, yet a purely textual chain of thought remains a bottleneck for questions that require fine-grained focus or view transformations.
 
-**Why it matters:** Although supervised learning methods often perform well on known attack classes, they are limited when new attack types are not represented in the training data.
+**Why it matters:** The ''think with images'' paradigm narrows this gap, but existing approaches are either constrained by fixed predefined toolkits or produce noisy intermediate images from unified multimodal methods.
 
-**Link:** [http://arxiv.org/abs/2605.22621v1](http://arxiv.org/abs/2605.22621v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.23897v1](http://arxiv.org/abs/2605.23897v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
+
+
+### 4. CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test
+
+**Summary:** Recently, Reinforcement Learning with Verifiable Rewards (RLVR) and Test-Time Scaling (TTS) have advanced LLM code generation through executable verification.
+
+**Why it matters:** Yet Ground-Truth Unit Tests (GT UTs) remain a bottleneck: SOTA RLVR methods require them for costly training, while existing TTS methods lose competitiveness without them.
+
+**Link:** [http://arxiv.org/abs/2605.23491v1](http://arxiv.org/abs/2605.23491v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 5. RMA: an Agentic System for Research-Level Mathematical Problems
+
+**Summary:** arXiv:2605.22875v1 Announce Type: new Abstract: We present $Research Math Agents (RMA)$, an agentic framework for automated reasoning on research-level mathematical problems.
+
+**Why it matters:** Unlike prior studies centered on competition mathematics or formal theorem proving, RMA targets research-level mathematical problems that require long-horizon reasoning, literature grounding, and iter
+
+**Link:** [https://arxiv.org/abs/2605.22875](https://arxiv.org/abs/2605.22875) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Spot bitcoin ETFs shed $1.26 billion in worst week since late January as ether funds see 10-day outflow streak
+### 1. FIRMA: FIbonacci Ring Model Aggregation for Privacy-preserving Federated Learning
 
-**Summary:** BlackRock's IBIT now holds $61.1 billion in net assets against $64.8 billion in cumulative inflows, a difference of roughly $3.7 billion.
+**Summary:** arXiv:2605.22898v1 Announce Type: new Abstract: Federated learning protocols face a structural trilemma: canonical server-based aggregation~mcmahan2017 creates a single point of failure and gradient inversion risk; decentralised ring-gossip alternati
 
-**Why it matters:** New development in spot bitcoin etfs shed $1.26 billion in worst week since late january as ether funds see 10-day outflow streak.
+**Why it matters:** No existing protocol simultaneously achieves se
 
-**Link:** [https://www.theblock.co/post/402420/spot-bitcoin-etfs-shed-1-26-billion-in-worst-week-since-late-january-as-ether-funds-see-10-day-outflow-streak?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402420/spot-bitcoin-etfs-shed-1-26-billion-in-worst-week-since-late-january-as-ether-funds-see-10-day-outflow-streak?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2605.22898](https://arxiv.org/abs/2605.22898) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `Rates`
+
+
+### 2. Move on Muon : A Hamiltonian probability gradient flow perspective of Muon optimizer
+
+**Summary:** We develop a gradient flow on the space of probability measures defined on matrix-valued parameters induced by regularized Muon, an analytically smoothed version of the idealized Muon optimizer.
+
+**Why it matters:** The key observation is that the regularized orthogonalization map is the gradient of a smooth Fenchel-dual smoothing of the nuclear norm.
+
+**Link:** [http://arxiv.org/abs/2605.23871v1](http://arxiv.org/abs/2605.23871v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Less Effort, Shorter Proofs: Reinforcement Learning for Security Protocol Analysis in Tamarin
+
+**Summary:** Tools like Tamarin and ProVerif have achieved notable success in analyzing and verifying complex real-world protocols such as EMV, 5G, and WPA2, even detecting zero-day exploits.
+
+**Why it matters:** Despite these successes, verifying such protocols remains a time-consuming, challenging task, often requiring significant human effort and expertise.
+
+**Link:** [http://arxiv.org/abs/2605.23643v1](http://arxiv.org/abs/2605.23643v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 4. Tether’s $141 billion Treasury pile reveals the stablecoin risk now embedded in US debt
+
+**Summary:** There's a huge contradiction sitting at the center of modern American finance.
+
+**Why it matters:** The same industry regulators tried to isolate from the mainstream financial system has become one of the largest US Treasury buyers on the planet.
+
+**Link:** [https://cryptoslate.com/tethers-141-billion-treasury-pile-reveals-the-stablecoin-risk-now-embedded-in-us-debt/](https://cryptoslate.com/tethers-141-billion-treasury-pile-reveals-the-stablecoin-risk-now-embedded-in-us-debt/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. When Youth Enter the Algorithmic Wild: Discovering and Understanding Potentially Harmful Teen Videos on Douyin and Kwai
+
+**Summary:** Short-video platforms like Douyin and Kwai have become central to adolescent digital life, but they also risk exposing teens to algorithmically amplified harmful content.
+
+**Why it matters:** Despite its societal importance, the scale, mechanisms, and real-world impact of this exposure remain poorly understood.
+
+**Link:** [http://arxiv.org/abs/2605.23598v1](http://arxiv.org/abs/2605.23598v1) | Source: arXiv
 
 **Confidence:** MED
-
-
-### 2. New strategic bitcoin reserve bill drops 1 million BTC purchase target, adds 20-year lockup period
-
-**Summary:** The bill would require quarterly public proof-of-reserve disclosures and third-party audits of government bitcoin holdings.
-
-**Why it matters:** New development in new strategic bitcoin reserve bill drops 1 million btc purchase target, adds 20-year lockup period.
-
-**Link:** [https://www.theblock.co/post/402264/new-strategic-bitcoin-reserve-bill-drops-btc-purchase-target-adds-lockup?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402264/new-strategic-bitcoin-reserve-bill-drops-btc-purchase-target-adds-lockup?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 3. Verus bridge exploiter returns 4,052 ETH, retains $2.8 million bounty: onchain analyst
-
-**Summary:** An attacker transferred 4,052.4 ETH worth $8.5 million back to Verus on Friday after the team proposed a bounty framework.
-
-**Why it matters:** New development in verus bridge exploiter returns 4,052 eth, retains $2.8 million bounty.
-
-**Link:** [https://www.theblock.co/post/402319/verus-bridge-exploiter-returns-4052-eth?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402319/verus-bridge-exploiter-returns-4052-eth?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. Mark Cuban’s Bitcoin sale tests the gap between a failed hedge and a surviving monetary bet
-
-**Summary:** Mark Cuban sold most of his Bitcoin because it failed to provide a hedge when fiat confidence weakened and geopolitical risk rose.
-
-**Why it matters:** Cuban called it &#8220;not the hedge I expected it to be,&#8221; and the price record supports his frustration.
-
-**Link:** [https://cryptoslate.com/mark-cuban-says-bitcoin-failed-as-a-hedge-but-it-didnt-fail-as-bitcoin/](https://cryptoslate.com/mark-cuban-says-bitcoin-failed-as-a-hedge-but-it-didnt-fail-as-bitcoin/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Bank of England’s 24/7 settlement plan shows where tokenized finance can enter core markets
-
-**Summary:** Bitcoin trades 24 hours a day, 365 days a year, and stablecoins can cross borders in seconds on a Sunday morning.
-
-**Why it matters:** And yet, if a major UK institution needed to move collateral, settle a high-value payment, or shift liquidity between clearing houses over the weekend, much of that activity had to queue up and wait.
-
-**Link:** [https://cryptoslate.com/bank-of-englands-24-7-settlement-plan-shows-where-tokenized-finance-can-enter-core-markets/](https://cryptoslate.com/bank-of-englands-24-7-settlement-plan-shows-where-tokenized-finance-can-enter-core-markets/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. FAME: Failure-Aware Mixture-of-Experts for Message-Level Log Anomaly Detection
+### 1. BOHM: Zero-Cost Hierarchical Attribution for Compound AI Systems
 
-**Summary:** Production systems generate millions of log lines daily, yet most anomaly detectors operate at the session or window-level, flagging groups of lines rather than identifying the specific message responsible.
+**Summary:** arXiv:2605.22866v1 Announce Type: new Abstract: Compound AI systems route tasks through hierarchies of specialised components.
 
-**Why it matters:** This coarse granularity forces operators to inspect many routine lines per alert.
+**Why it matters:** Attribution is dominated by Shapley-based methods (SHAP), which decompose a coalition value function into per-component marginal contributions and require evaluation of the system on arbitrary compone
 
-**Link:** [http://arxiv.org/abs/2605.22779v1](http://arxiv.org/abs/2605.22779v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22866](https://arxiv.org/abs/2605.22866) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Evaluating Commercial AI Chatbots as News Intermediaries
+### 2. CP or DP? Why Not Both: A Case Study in the Partial Shop Scheduling Problem
 
-**Summary:** AI chatbots are rapidly shaping how people encounter the news, yet no prior study has systematically measured how accurately these systems, with their proprietary search integrations and retrieval-synthesis pipelines, handle emerging facts across lan
+**Summary:** arXiv:2605.23569v1 Announce Type: new Abstract: Dynamic Programming (DP) and Constraint Programming (CP) are well-established paradigms for solving combinatorial optimization problems.
 
-**Why it matters:** We present a 14-day (February 9-22, 2026) evaluation of six AI chatbots (Gemini 3 Flash and Pro, Grok 4, Claude 4.5 Sonnet, GPT-5 and GPT-4o mini) on 2,100 factual questions derived from same-day BBC 
+**Why it matters:** Usually, these two approaches are used separately.
 
-**Link:** [http://arxiv.org/abs/2605.22785v1](http://arxiv.org/abs/2605.22785v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.23569](https://arxiv.org/abs/2605.23569) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Innovations in Cardless Artificial Intelligence Banking: A Comprehensive Framework for Cyber Secure and Fraud Mitigation using Machine Learning Algorithms
-
-**Summary:** The advent of cardless artificial intelligence (AI) banking heralds a paradigm shift in the financial landscape, offering users unprecedented security and convenience.
-
-**Why it matters:** This paper outlines a comprehensive framework designed to enhance cybersecurity, introduce auto-generated virtual cards, and mitigate fraud risks within cardless AI banking systems.
-
-**Link:** [http://arxiv.org/abs/2605.22604v1](http://arxiv.org/abs/2605.22604v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Building Europe's Quantum Shield: The Strategic view for a Continent-Wide Quantum Key Ditribution (QKD) Infrastructure
+### 3. Solving the Aircraft Disassembly Scheduling Problem
 
-**Summary:** The fast growth of quantum computing can lead to amazing scientific breakthroughs while on the same time can be used to break today's security systems, raising new risks for existing digital systems.
+**Summary:** arXiv:2605.23592v1 Announce Type: new Abstract: Dismantling aircrafts reaching their end of life is a complex endeavour that is necessary in terms of sustainability but yields small income margins for air transport companies.
 
-**Why it matters:** Facing this challenge, the European's Union's deployement of the European Communication Infrastructure (EuroQCI) is crucial.
+**Why it matters:** An efficient scheduling of the disassembly procedure is thus crucial to ensure the profitability of the process and incentivize practice.
 
-**Link:** [http://arxiv.org/abs/2605.22332v1](http://arxiv.org/abs/2605.22332v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.23592](https://arxiv.org/abs/2605.23592) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Bitcoin’s hard-money thesis is colliding with 5% Treasury yields
+### 4. Building a privacy-preserving Federated Recommender system for mobile devices
 
-**Summary:** Bitcoin was created as a response to the kind of debt-financed monetary disorder now playing out across global bond markets.
+**Summary:** arXiv:2605.22924v1 Announce Type: new Abstract: Serving personalized content on mobile devices has traditionally required pooling sensitive user data on centralized servers, a practice increasingly at odds with modern privacy expectations and geograp
 
-**Why it matters:** The original thesis was that when governments borrowed recklessly and debased their currencies, hard-money assets would absorb the resulting demand.
+**Why it matters:** We present a two-stage federated recommendation system pipeline for mobile devices, built around a principled separation between non-sensitive user preference data and sensitive mobile context data th
 
-**Link:** [https://cryptoslate.com/the-bond-market-is-suddenly-dictating-the-future-of-bitcoin/](https://cryptoslate.com/the-bond-market-is-suddenly-dictating-the-future-of-bitcoin/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2605.22924](https://arxiv.org/abs/2605.22924) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 5. FederatedRSF : Federated Random Survival Forests for Partially Overlapping Medical Data
+
+**Summary:** arXiv:2605.22954v1 Announce Type: new Abstract: Multi-center survival prediction can improve robustness and generalizability, yet privacy regulations and institutional governance often prevent pooling patient-level clinical and genomic data across in
+
+**Why it matters:** In practice, deployment is further complicated by feature-space heterogeneity, in which sites collect different covariates or use different sequencing panels, resulting in only partially overlapping f
+
+**Link:** [https://arxiv.org/abs/2605.22954](https://arxiv.org/abs/2605.22954) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
 ## Deep Cuts
 
-### 1. The Matching Principle: A Geometric Theory of Loss Functions for Nuisance-Robust Representation Learning
+### 1. WeCon: An Efficient Weight-Conditioned Neural Solver for Multi-Objective Combinatorial Optimization Problems
 
-**Summary:** Robustness, domain adaptation, photometric and occlusion invariance, compositional generalisation, temporal robustness, alignment safety, and classical anisotropic regularisation are usually treated as separate problems with separate method families.
+**Summary:** arXiv:2605.22876v1 Announce Type: new Abstract: Existing neural solvers for Multi-Objective Combinatorial Optimization Problems (MOCOPs) commonly adopt decomposition-based strategies that scalarize an MOCOP into multiple subproblems associated with d
 
-**Why it matters:** This paper argues that much of their shared structure is one statistical problem: estimate the covariance of label-preserving deployment nuisance, then regularise the encoder Jacobian along a matrix w
+**Why it matters:** However, they either inject weights only once during decoding, limiting weight-conditioned context modeling, or primarily during encoding, causing weight-signal dilution during decoding.
 
-**Link:** [http://arxiv.org/abs/2605.22800v1](http://arxiv.org/abs/2605.22800v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. SDPM: Survival Diffusion Probabilistic Model for Continuous-Time Survival Analysis
-
-**Summary:** Survival analysis aims to estimate a time-to-event distribution from data with censored observations.
-
-**Why it matters:** Many existing methods either impose structural assumptions on the hazard function or discretize the time axis, which may limit flexibility and introduce approximation errors.
-
-**Link:** [http://arxiv.org/abs/2605.22776v1](http://arxiv.org/abs/2605.22776v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22876](https://arxiv.org/abs/2605.22876) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Reducing Political Manipulation with Consistency Training
+### 2. Query-Adaptive Semantic Chunking for Retrieval-Augmented Generation: A Dynamic Strategy with Contextual Window Expansion
 
-**Summary:** Large language models (LLMs) exhibit systematic political bias across a variety of sensitive contexts.
+**Summary:** arXiv:2605.22834v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems depend critically on document chunking quality for retrieving relevant context.
 
-**Why it matters:** We find that LLMs handle counterpart topics from opposing political sides asymmetrically.
+**Why it matters:** Fixed chunking segments documents into uniform units irrespective of semantics or user intent, producing a precision-recall trade-off unresolvable by tuning chunk size alone.
 
-**Link:** [http://arxiv.org/abs/2605.22771v1](http://arxiv.org/abs/2605.22771v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.22834](https://arxiv.org/abs/2605.22834) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 4. Cyber-Physical Anomaly Detection in IoT-Enabled Smart Grids Using Machine Learning and Metaheuristic Feature Optimization
-
-**Summary:** Modern smart grids rely on dense measurement infrastructures, communication links, and intelligent field devices.
-
-**Why it matters:** Although this improves supervision and control, it also increases vulnerability to cyber-physical disruptions.
-
-**Link:** [http://arxiv.org/abs/2605.22749v1](http://arxiv.org/abs/2605.22749v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Scaling`
+**Confidence:** MED
 
 
-### 5. Remember to be Curious: Episodic Context and Persistent Worlds for 3D Exploration
+### 3. DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge
 
-**Summary:** Exploration is a prerequisite for learning useful behaviors in sparse-reward, long-horizon tasks, particularly within 3D environments.
+**Summary:** arXiv:2605.23069v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used across diverse linguistic and cultural contexts, yet their cultural knowledge remains uneven across regions and languages.
 
-**Why it matters:** Curiosity-driven reinforcement learning addresses this via intrinsic rewards derived from the mismatch between the agent's predictive model of the world and reality.
+**Why it matters:** We present the DFKI-MLT system for SemEval-2026 Task 7 on cultural awareness, where we apply activation steering to multilingual LLMs using language vectors extracted from parallel FLORES data.
 
-**Link:** [http://arxiv.org/abs/2605.22814v1](http://arxiv.org/abs/2605.22814v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.23069](https://arxiv.org/abs/2605.23069) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks
+
+**Summary:** We study a protocol-level test for weak-label benchmarks: whether benchmark outputs change when the provided evidence is intervened on.
+
+**Why it matters:** Metadata-only shortcut checks answer a different question, namely whether outputs are predictable from metadata priors.
+
+**Link:** [http://arxiv.org/abs/2605.23701v1](http://arxiv.org/abs/2605.23701v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. NeuroNL2LTL: A Neurosymbolic Framework for Natural Language Translation of Linear Temporal Logic
+
+**Summary:** arXiv:2605.22874v1 Announce Type: new Abstract: Effectively translating between natural language (NL) and formal logics like Linear Temporal Logic (LTL) requires expertise that limits formal verification's reach in safety-critical development.
+
+**Why it matters:** Template-based approaches sacrifice expressiveness for reliability; neural methods achieve fluency but provide no correctness guarantees.
+
+**Link:** [https://arxiv.org/abs/2605.22874](https://arxiv.org/abs/2605.22874) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-24. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-25. Items are ranked by automated relevance scoring; verify before acting.*
