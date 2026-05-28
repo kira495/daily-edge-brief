@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-27
+# Daily Edge Brief — 2026-05-28
 
 ## TL;DR
 
-- arXiv:2605.26322v1 Announce Type: new Abstract: Theory of Mind (ToM), the ability to infer others' knowledge, intentions, and emotions, is commonly evaluated in large language models (LLMs) using end-point question answering, where performance is jud [LLM] [Reasoning]
-- arXiv:2605.26396v1 Announce Type: new Abstract: Large multimodal models (LMMs) have rapidly advanced in perception and reasoning; however, it remains unclear whether these capabilities generalize to discovering visually grounded solutions in open-end [Reasoning] [Multimodal]
-- arXiv:2605.26414v1 Announce Type: new Abstract: Large Language Models (LLMs) achieve impressive accuracy on mathematical reasoning benchmarks, yet their performance drops when problems are modified with simple changes like different names or numbers. [LLM] [Reasoning]
-- arXiv:2605.26256v1 Announce Type: new Abstract: Multimodal large language model (MLLM)-based embodied agents have shown strong potential for solving complex tasks in physical environments. [LLM] [Robotics] [Multimodal]
-- arXiv:2605.26279v1 Announce Type: new Abstract: Constraint Acquisition (CA) and related research on the validation and enhancement of Mathematical Programming (MP) models from domain knowledge artifacts are currently limited by inadequate benchmarks. [DeFi]
-- arXiv:2605.26182v1 Announce Type: new Abstract: Generating physically buildable brick structures from 3D shapes requires more than geometric reconstruction: the output must also satisfy discrete part constraints and structural stability. [DeFi]
+- arXiv:2605.27566v1 Announce Type: new Abstract: Progress in neural combinatorial optimization for Dynamic Flexible Job Shop Scheduling Problem (DFJSP) is currently hindered by a methodological tension: static benchmarks encourage benchmark overfittin [LLM]
+- arXiv:2605.27567v1 Announce Type: new Abstract: Causal discovery is a cornerstone of scientific reasoning, yet whether large language models can perform it reliably remains an open question. [LLM] [Reasoning]
+- arXiv:2605.27760v1 Announce Type: new Abstract: Agent skills provide a lightweight way to adapt LLM agents to specialized domains by storing reusable procedural knowledge in structured files. [LLM] [DeFi]
+- arXiv:2605.27762v1 Announce Type: new Abstract: We present PEAM, a Parametric Embodied Agent Memory framework in Minecraft that transforms agent memory from inference-time retrieval into parameter-resident skills internalized through experience. [LLM] [Reasoning] [Robotics] [Multimodal]
+- arXiv:2605.27377v1 Announce Type: new Abstract: We present RAG-Coding, an agentic method for automated ICD-10-CM coding. [LLM] [Regulation]
+- Cash App users can now transfer on Solana, Ethereum, Polygon and Arbitrum, but executive Miles Suter says the firm is still bitcoin-focused. 
 
 ## AI Research
 
-### 1. OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling
+### 1. DynaSchedBench: Calibrated Dynamic Scheduling Benchmarks and Observability Paradox in LLM-based Scheduling Agents
 
-**Summary:** arXiv:2605.26322v1 Announce Type: new Abstract: Theory of Mind (ToM), the ability to infer others' knowledge, intentions, and emotions, is commonly evaluated in large language models (LLMs) using end-point question answering, where performance is jud
+**Summary:** arXiv:2605.27566v1 Announce Type: new Abstract: Progress in neural combinatorial optimization for Dynamic Flexible Job Shop Scheduling Problem (DFJSP) is currently hindered by a methodological tension: static benchmarks encourage benchmark overfittin
 
-**Why it matters:** This paradigm obscures whether the model actually constructs the underlying mental-state representations required for robust reasoning, particularly in scenarios involving divergent, evolvi
+**Why it matters:** To resolve this, we introduce DynaSchedBench, a diagnostic framework for DFJSP that rigorously controls the instance-generation process.
 
-**Link:** [https://arxiv.org/abs/2605.26322](https://arxiv.org/abs/2605.26322) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.27566](https://arxiv.org/abs/2605.27566) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Advancing Creative Physical Intelligence in Large Multimodal Models
-
-**Summary:** arXiv:2605.26396v1 Announce Type: new Abstract: Large multimodal models (LMMs) have rapidly advanced in perception and reasoning; however, it remains unclear whether these capabilities generalize to discovering visually grounded solutions in open-end
-
-**Why it matters:** In such settings, intelligence requires more than answering well-posed questions: it involves identifying how elements in a scene can be repurposed in non-obvious yet physically feasible ways.
-
-**Link:** [https://arxiv.org/abs/2605.26396](https://arxiv.org/abs/2605.26396) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Reasoning, Code, or Both? How Large Language Models Handle Variations in Math Questions
+### 2. Why LLMs Fail at Causal Discovery and How Interventional Agents Escape
 
-**Summary:** arXiv:2605.26414v1 Announce Type: new Abstract: Large Language Models (LLMs) achieve impressive accuracy on mathematical reasoning benchmarks, yet their performance drops when problems are modified with simple changes like different names or numbers.
+**Summary:** arXiv:2605.27567v1 Announce Type: new Abstract: Causal discovery is a cornerstone of scientific reasoning, yet whether large language models can perform it reliably remains an open question.
 
-**Why it matters:** Code execution methods, which let models generate and run Python code instead of reasoning in natural language, have been proposed as a solution, but their effect on reasoning robustness (the ability 
+**Why it matters:** Recent benchmarks show that even fine-tuned models plateau on simple causal graphs and degrade as complexity grows, but why they fail has not been established.
 
-**Link:** [https://arxiv.org/abs/2605.26414](https://arxiv.org/abs/2605.26414) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.27567](https://arxiv.org/abs/2605.27567) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Personalizing Embodied Multimodal Large Language Model Agents over Long-term User Interactions
+### 3. SkillGrad: Optimizing Agent Skills Like Gradient Descent
 
-**Summary:** arXiv:2605.26256v1 Announce Type: new Abstract: Multimodal large language model (MLLM)-based embodied agents have shown strong potential for solving complex tasks in physical environments.
+**Summary:** arXiv:2605.27760v1 Announce Type: new Abstract: Agent skills provide a lightweight way to adapt LLM agents to specialized domains by storing reusable procedural knowledge in structured files.
 
-**Why it matters:** However, personalized assistance requires more than following generic instruction or recognizing object categories.
+**Why it matters:** However, whether downloaded from third parties or self-generated, these skills are often unreliable, incomplete, or outdated.
 
-**Link:** [https://arxiv.org/abs/2605.26256](https://arxiv.org/abs/2605.26256) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
-
-
-### 5. Constraint acquisition needs better benchmarks
-
-**Summary:** arXiv:2605.26279v1 Announce Type: new Abstract: Constraint Acquisition (CA) and related research on the validation and enhancement of Mathematical Programming (MP) models from domain knowledge artifacts are currently limited by inadequate benchmarks.
-
-**Why it matters:** This deficiency impedes reproducibility and cross-study comparability, slowing the maturation of CA methods.
-
-**Link:** [https://arxiv.org/abs/2605.26279](https://arxiv.org/abs/2605.26279) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Crypto / Web3
-
-### 1. BrickAnything: Geometry-Conditioned Buildable Brick Generation with Structure-Aware Tokenization
-
-**Summary:** arXiv:2605.26182v1 Announce Type: new Abstract: Generating physically buildable brick structures from 3D shapes requires more than geometric reconstruction: the output must also satisfy discrete part constraints and structural stability.
-
-**Why it matters:** Existing brick generation methods either rely on heuristic optimization, which can break down when the target 3D shape does not admit a feasible structure under predefined constraints, or generate bri
-
-**Link:** [https://arxiv.org/abs/2605.26182](https://arxiv.org/abs/2605.26182) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Exploiting Local Dynamics Regularity for Reusable Skills in Offline Hierarchical RL
-
-**Summary:** arXiv:2605.26371v1 Announce Type: new Abstract: Hierarchical Reinforcement Learning (HRL) promises to solve long-horizon Reinforcement Learning (RL) tasks more efficiently than non-hierarchical counterparts by discovering and reusing temporally-exten
-
-**Why it matters:** However, obtaining skills that are actually reusable remains an open challenge.
-
-**Link:** [https://arxiv.org/abs/2605.26371](https://arxiv.org/abs/2605.26371) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. Ethereum, Solana treasury firms Sharplink and Forward join Russell indexes
-
-**Summary:** According to data from earlier this month, about $12.2 trillion in investor assets are benchmarked" to the Russell U.S.
-
-**Why it matters:** indexes.
-
-**Link:** [https://www.theblock.co/post/402627/ethereum-solana-treasury-firms-sharplink-forward-join-russell-indexes?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402627/ethereum-solana-treasury-firms-sharplink-forward-join-russell-indexes?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 4. Mad House — Usborne Creepy Computer Games
-
-**Summary:** Tool: Mad House — Usborne Creepy Computer Games Via Hacker News I learned that UK publisher Usborne published free PDFs of their 1980s Computer Books, some of which I remember working through on my Commodore 64 as a child.
-
-**Why it matters:** These were so great!
-
-**Link:** [https://simonwillison.net/2026/May/24/usborne-mad-house/#atom-everything](https://simonwillison.net/2026/May/24/usborne-mad-house/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 5. Solana privacy layer Umbra launches confidential vesting with Streamflow targeting $97B token unlock market
-
-**Summary:** Umbra and Streamflow launch private token vesting on Solana, letting projects distribute tokens confidentially at scale.
-
-**Why it matters:** New development in solana privacy layer umbra launches confidential vesting with streamflow targeting $97b token unlock market.
-
-**Link:** [https://www.theblock.co/post/402549/solana-privacy-layer-umbra-launches-confidential-vesting-with-streamflow-targeting-97b-token-unlock-market?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402549/solana-privacy-layer-umbra-launches-confidential-vesting-with-streamflow-targeting-97b-token-unlock-market?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. Completion vs Optimality: Policy Gradient in Long-Horizon Cumulative-Damage Problems
-
-**Summary:** arXiv:2605.26657v1 Announce Type: new Abstract: Long-horizon decision problems with cumulative damage couple locally attractive actions to globally adverse outcomes.
-
-**Why it matters:** We identify two orthogonal failure modes for policy-gradient methods on this class and propose a decomposition that separates them: completion (reaching the terminal horizon rather than exiting via an
-
-**Link:** [https://arxiv.org/abs/2605.26657](https://arxiv.org/abs/2605.26657) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Provably Communication-Efficient and Privacy-Preserving Federated Graph Neural Networks
-
-**Summary:** arXiv:2605.26243v1 Announce Type: new Abstract: Graph neural networks (GNNs) achieve strong performance on relational data, but real-world graphs are often distributed across organizations that cannot share raw data due to privacy and policy constrai
-
-**Why it matters:** Existing federated GNN methods either ignore cross-client links, leading to degraded accuracy, or require frequent embedding exchanges, incurring substantial communication and privacy costs.
-
-**Link:** [https://arxiv.org/abs/2605.26243](https://arxiv.org/abs/2605.26243) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 3. Slide Deck Q&A Quality Assurance App: A Multi-Stage Pipeline for Pedagogical Question Generation
-
-**Summary:** arXiv:2605.26428v1 Announce Type: new Abstract: Generating high-quality, pedagogically useful questions from lecture slide decks is difficult because important instructional content is distributed across both text and visual elements, and because use
-
-**Why it matters:** This paper describes Slide Deck Q\&amp;A Quality Assurance (slidesqaqa), a Flask-based software system that extracts text and rende
-
-**Link:** [https://arxiv.org/abs/2605.26428](https://arxiv.org/abs/2605.26428) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. Probabilistic Smoothing with Ratio-Monotone Transforms for Global Optimization
-
-**Summary:** Probabilistic smoothing is a standard tool for global optimization, but existing methods rely on Gaussian kernels and specific transforms, often resulting in strong hyperparameter sensitivity and limited robustness.
-
-**Why it matters:** We propose a general smoothing framework that combines flexible symmetric unimodal kernels with monotonic ratio-based transformations.
-
-**Link:** [http://arxiv.org/abs/2605.27316v1](http://arxiv.org/abs/2605.27316v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. On the Push-Based Asynchronous Federated Learning: A Bias-Correction Aggregation Approach
-
-**Summary:** arXiv:2605.26162v1 Announce Type: new Abstract: Asynchronous decentralized federated learning (ADFL) eliminates central coordination and global synchronization, making it attractive for large-scale and heterogeneous systems.
-
-**Why it matters:** However, frequent peer-to-peer communication, asynchronous updates on directed topologies, and non-IID data jointly lead to excessive communication overhead, biased aggregation and severe model drift.
-
-**Link:** [https://arxiv.org/abs/2605.26162](https://arxiv.org/abs/2605.26162) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Deep Cuts
-
-### 1. ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence
-
-**Summary:** arXiv:2605.26340v1 Announce Type: new Abstract: Autonomous research agents produce competitive solutions and professional-looking manuscripts, yet their outputs contain verifiability failures undetectable by surface-level evaluation: fabricated citat
-
-**Why it matters:** We address this through three contributions.
-
-**Link:** [https://arxiv.org/abs/2605.26340](https://arxiv.org/abs/2605.26340) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Self-Verified Distillation: Your Language Model Is Secretly Its Own Synthetic Data Pipeline
-
-**Summary:** arXiv:2605.26132v1 Announce Type: new Abstract: Can post-trained large language models (LLMs) further improve themselves using only unlabeled prompts, without external teachers or feedback from tools?
-
-**Why it matters:** We study this setting starting only from unlabeled seed questions with no ground-truth solutions, across three reasoning domains: math, science, and coding.
-
-**Link:** [https://arxiv.org/abs/2605.26132](https://arxiv.org/abs/2605.26132) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 3. Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases
-
-**Summary:** Reinforcement Learning from Human Feedback (RLHF) is the standard method to align Large Language Models (LLMs) with human preferences.
-
-**Why it matters:** In this work, we introduce alignment tampering, a potential vulnerability where the LLM undergoing alignment influences the preference dataset, causing RLHF to amplify undesired behaviors.
-
-**Link:** [http://arxiv.org/abs/2605.27355v1](http://arxiv.org/abs/2605.27355v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 4. Which Changes Matter? Towards Trustworthy Legal AI via Relevance-Sensitive Evaluation and Solver-Grounded Reasoning
-
-**Summary:** arXiv:2605.26530v1 Announce Type: new Abstract: Legal reasoning requires distinguishing changes that matter from those that do not.
-
-**Why it matters:** Legal AI should remain stable under legally irrelevant perturbations, but should change when perturbations alter legally material points.
-
-**Link:** [https://arxiv.org/abs/2605.26530](https://arxiv.org/abs/2605.26530) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. AGORA: Adapter-Grounded Observation-Action Retention for Inference-Free Prompt Compression in LLM Agents
-
-**Summary:** arXiv:2605.26596v1 Announce Type: new Abstract: The token-level extractive compressors widely used for general LM context are structurally inappropriate for LLM agents: across 17 (env, backbone, method) cells spanning two independent token-level meth
-
-**Why it matters:** We name and characterize this failure mode as action-grammar destruction -- the tokens carrying action semantics (identifiers, brackets, action verbs) a
-
-**Link:** [https://arxiv.org/abs/2605.26596](https://arxiv.org/abs/2605.26596) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.27760](https://arxiv.org/abs/2605.27760) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
+### 4. PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft
+
+**Summary:** arXiv:2605.27762v1 Announce Type: new Abstract: We present PEAM, a Parametric Embodied Agent Memory framework in Minecraft that transforms agent memory from inference-time retrieval into parameter-resident skills internalized through experience.
+
+**Why it matters:** PEAM pairs a slow deliberative LLM for open-ended reasoning with a fast parametric module for reflexive execution of consolidated skills.
+
+**Link:** [https://arxiv.org/abs/2605.27762](https://arxiv.org/abs/2605.27762) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
+
+
+### 5. RAG-Coding: Enhancing LLM Medical Coding with Structured External Knowledge
+
+**Summary:** arXiv:2605.27377v1 Announce Type: new Abstract: We present RAG-Coding, an agentic method for automated ICD-10-CM coding.
+
+**Why it matters:** RAG-Coding orchestrates four large language model (LLM) agents and grounds their coding decisions in external knowledge sources (e.g.
+
+**Link:** [https://arxiv.org/abs/2605.27377](https://arxiv.org/abs/2605.27377) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+## Crypto / Web3
+
+### 1. Cash App lets users send USDC stablecoins on chains like Solana and Ethereum
+
+**Summary:** Cash App users can now transfer on Solana, Ethereum, Polygon and Arbitrum, but executive Miles Suter says the firm is still bitcoin-focused.
+
+**Why it matters:** New development in cash app lets users send usdc stablecoins on chains like solana and ethereum.
+
+**Link:** [https://www.theblock.co/post/402784/cash-app-lets-users-send-usdc-stablecoins-on-chains-like-solana-and-ethereum?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402784/cash-app-lets-users-send-usdc-stablecoins-on-chains-like-solana-and-ethereum?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 2. Chain-based Adaptive Reconfiguration Over Lattices for Hallucination Reduction
+
+**Summary:** arXiv:2605.27706v1 Announce Type: new Abstract: We introduce CAROL (Chain-based Adaptive Reconfiguration Over Lattices), a probabilistic framework for test-time hallucination reduction in large language models.
+
+**Why it matters:** Rather than relying on token-level uncertainty, CAROL defines a semantic uncertainty measure based on the consistency between generated responses and a trusted context, inducing a string-submodular ob
+
+**Link:** [https://arxiv.org/abs/2605.27706](https://arxiv.org/abs/2605.27706) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. SoFi rolls out SoFiUSD stablecoin to banking app users
+
+**Summary:** SoFi rolls out bank-issued SoFiUSD stablecoin to 14.7 million members inside its app on Ethereum and Solana.
+
+**Why it matters:** New development in sofi rolls out sofiusd stablecoin to banking app users.
+
+**Link:** [https://www.theblock.co/post/402361/sofi-rolls-out-sofiusd-stablecoin-to-banking-app-users?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402361/sofi-rolls-out-sofiusd-stablecoin-to-banking-app-users?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Bitcoin miner-to-AI boom sends stocks soaring as Cipher and Hut 8 hit fresh highs
+
+**Summary:** IREN climbed within 10% of a fresh all-time high after unveiling another major AI infrastructure expansion tied to Dell.
+
+**Why it matters:** New development in bitcoin miner-to-ai boom sends stocks soaring as cipher and hut 8 hit fresh highs.
+
+**Link:** [https://www.theblock.co/post/402773/bitcoin-miner-ai-boom-stocks-soaring-cipher-hut-8-fresh-highs?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402773/bitcoin-miner-ai-boom-stocks-soaring-cipher-hut-8-fresh-highs?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. Kraken expands Earn suite with Bitcoin Vault paying yield on BTC holdings
+
+**Summary:** Bitcoin Vault routes deposits into DeFi lending protocols, including Aave and Morpho, to generate BTC rewards.
+
+**Why it matters:** New development in kraken expands earn suite with bitcoin vault paying yield on btc holdings.
+
+**Link:** [https://www.theblock.co/post/402751/kraken-expands-earn-suite-bitcoin-vault-paying-yield-btc-holdings?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402751/kraken-expands-earn-suite-bitcoin-vault-paying-yield-btc-holdings?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. Personalized Observation Normalization for Federated Reinforcement Learning in Simulation Environments with Heterogeneity
+
+**Summary:** arXiv:2605.27385v1 Announce Type: new Abstract: Federated reinforcement learning (FedRL) enables multiple agents to collaboratively train a global policy without sharing raw data, making it ideal for privacy-sensitive applications.
+
+**Why it matters:** However, FedRL faces challenges in heterogeneous environments where differing state-transition dynamics lead to non-identical input distributions and imbalanced parameter updates during aggregation.
+
+**Link:** [https://arxiv.org/abs/2605.27385](https://arxiv.org/abs/2605.27385) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation
+
+**Summary:** arXiv:2605.27486v1 Announce Type: new Abstract: Federated learning (FL) has broadened the horizon for multivariate time series anomaly detection (MTSAD).
+
+**Why it matters:** However, benchmarking such anomaly detection methods within FL paradigm poses data-centric challenges.
+
+**Link:** [https://arxiv.org/abs/2605.27486](https://arxiv.org/abs/2605.27486) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. IGADA-IoT: IoT Sensor Energy Optimization in Wireless Sensor Networks Driven by Automatic Data Augmentation
+
+**Summary:** arXiv:2605.27397v1 Announce Type: new Abstract: In wireless sensor networks (WSNs), data augmentation is a novel method to improve sampling-frequency decision performance, thereby enabling energy optimization for IoT (Internet of Things) sensors.
+
+**Why it matters:** However, existing methods rely on a single generator and empirically determined quantities, failing to establish a mapping between dynamic information gaps and multiple generators, and overlooking the
+
+**Link:** [https://arxiv.org/abs/2605.27397](https://arxiv.org/abs/2605.27397) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. HEAL: Resilient and Self-* Hub-based Learning
+
+**Summary:** arXiv:2605.27475v1 Announce Type: new Abstract: Decentralized learning enhances privacy, scalability, and fault tolerance by distributing data and computation across nodes.
+
+**Why it matters:** A popular approach is Federated learning, which relies on a central aggregator, yet faces challenges such as server vulnerabilities, scalability issues, privacy risks and most importantly, the single 
+
+**Link:** [https://arxiv.org/abs/2605.27475](https://arxiv.org/abs/2605.27475) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Nvidia Earnings, The AI Stack, Nvidia’s New Reporting
+
+**Summary:** Nvidia is changing its reporting to delineate between hyperscaler sales — where Nvidia is fighting commoditization — and everyone else, where Nvidia runs the whole stack.
+
+**Why it matters:** New development in nvidia earnings, the ai stack, nvidia’s new reporting.
+
+**Link:** [https://stratechery.com/2026/nvidia-earnings-the-ai-stack-nvidias-new-reporting/](https://stratechery.com/2026/nvidia-earnings-the-ai-stack-nvidias-new-reporting/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. LaneRoPE: Positional Encoding for Collaborative Parallel Reasoning and Generation
+
+**Summary:** arXiv:2605.27570v1 Announce Type: new Abstract: Parallel LLM test-time scaling techniques (e.g., best-of-$N$) require drawing $N>1$ sequences conditioned on the same input prompt.
+
+**Why it matters:** These methods boost accuracy while exploiting the computational efficiency of batching $N$ generations.
+
+**Link:** [https://arxiv.org/abs/2605.27570](https://arxiv.org/abs/2605.27570) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Scaling`
+
+
+### 2. Agyn: An Open-Source Platform for AI Agents with Scalable On-Demand Execution, Agent Definition as a Code, and Zero-Trust Access
+
+**Summary:** arXiv:2605.27575v1 Announce Type: new Abstract: As organizations move toward production deployments of AI agents, which execute non-deterministic workflows, maintain stateful sessions, and often operate with privileged access to internal services, th
+
+**Why it matters:** In this paper we present Agyn, an open-source platform designed around three key principles tailored for agent
+
+**Link:** [https://arxiv.org/abs/2605.27575](https://arxiv.org/abs/2605.27575) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Open Source` `Regulation`
+
+
+### 3. Reasoning and Planning with Dynamically Changing Norms
+
+**Summary:** arXiv:2605.27622v1 Announce Type: new Abstract: To safely interact with humans, AI agents must both know our norms and consider them during planning.
+
+**Why it matters:** However, such norm-guided planning has been less explored, only within communities of artificial agents, and has ignored the dynamic nature of norms.
+
+**Link:** [https://arxiv.org/abs/2605.27622](https://arxiv.org/abs/2605.27622) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems
+
+**Summary:** arXiv:2605.27766v1 Announce Type: new Abstract: LLM safety evaluations predominantly test models in isolation, yet deployed AI agents increasingly operate within persistent social environments alongside other agents.
+
+**Why it matters:** We introduce a Moltbook-style simulation platform where thousands of LLM agents interact across communities over a simulated month, and use it to evaluate privacy as a downstream safety concern under 
+
+**Link:** [https://arxiv.org/abs/2605.27766](https://arxiv.org/abs/2605.27766) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Diagnosing Live Within-Policy Instruction Conflicts in LLM Agents with Witnessed Resolution Profiles
+
+**Summary:** arXiv:2605.27784v1 Announce Type: new Abstract: LLM agents are governed by long-lived natural-language prompt policies, but individually reasonable standing rules can interact in uninspected ways.
+
+**Why it matters:** We study live intra-policy rule-conflict diagnosis: finding rule pairs inside a single prompt policy that can co-govern a realistic state, and measuring how models resolve that pressure in responses o
+
+**Link:** [https://arxiv.org/abs/2605.27784](https://arxiv.org/abs/2605.27784) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-28. Items are ranked by automated relevance scoring; verify before acting.*
