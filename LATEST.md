@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-28
+# Daily Edge Brief — 2026-05-29
 
 ## TL;DR
 
-- arXiv:2605.27566v1 Announce Type: new Abstract: Progress in neural combinatorial optimization for Dynamic Flexible Job Shop Scheduling Problem (DFJSP) is currently hindered by a methodological tension: static benchmarks encourage benchmark overfittin [LLM]
-- arXiv:2605.27567v1 Announce Type: new Abstract: Causal discovery is a cornerstone of scientific reasoning, yet whether large language models can perform it reliably remains an open question. [LLM] [Reasoning]
-- arXiv:2605.27760v1 Announce Type: new Abstract: Agent skills provide a lightweight way to adapt LLM agents to specialized domains by storing reusable procedural knowledge in structured files. [LLM] [DeFi]
-- arXiv:2605.27762v1 Announce Type: new Abstract: We present PEAM, a Parametric Embodied Agent Memory framework in Minecraft that transforms agent memory from inference-time retrieval into parameter-resident skills internalized through experience. [LLM] [Reasoning] [Robotics] [Multimodal]
-- arXiv:2605.27377v1 Announce Type: new Abstract: We present RAG-Coding, an agentic method for automated ICD-10-CM coding. [LLM] [Regulation]
-- Cash App users can now transfer on Solana, Ethereum, Polygon and Arbitrum, but executive Miles Suter says the firm is still bitcoin-focused. 
+- Robot manipulation critically depends on perception that preserves the action-relevant aspects of a scene. [Robotics] [Multimodal]
+- arXiv:2605.29116v1 Announce Type: new Abstract: When multiple LLM agents solve the same problem, standard practice compresses each agent's reasoning into a majority vote or layered synthesis, treating agreement as the finish line. [LLM] [Reasoning]
+- arXiv:2605.28839v1 Announce Type: new Abstract: Knowledge editing methods such as ROME and MEMIT update factual associations in transformer models by modifying MLP weights. 
+- arXiv:2605.28842v1 Announce Type: new Abstract: The success of large language models (LLMs) across diverse NLP tasks has elevated the importance of reasoning chain optimization as a critical step in aligning model behavior with task objectives. [LLM] [Reasoning]
+- arXiv:2605.29025v1 Announce Type: new Abstract: Federal agencies are deploying large language models (LLMs) to categorize public comment corpora, where the model's organization of the record shapes what policymakers see and which arguments register. [LLM] [Rates]
+- arXiv:2605.29174v1 Announce Type: new Abstract: DeFi investment agents, systems that use AI for autonomous on-chain trading, have attained over USD 3 billion in combined token valuations since late 2024. [DeFi]
 
 ## AI Research
 
-### 1. DynaSchedBench: Calibrated Dynamic Scheduling Benchmarks and Observability Paradox in LLM-based Scheduling Agents
+### 1. DynaFLIP: Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation
 
-**Summary:** arXiv:2605.27566v1 Announce Type: new Abstract: Progress in neural combinatorial optimization for Dynamic Flexible Job Shop Scheduling Problem (DFJSP) is currently hindered by a methodological tension: static benchmarks encourage benchmark overfittin
+**Summary:** Robot manipulation critically depends on perception that preserves the action-relevant aspects of a scene.
 
-**Why it matters:** To resolve this, we introduce DynaSchedBench, a diagnostic framework for DFJSP that rigorously controls the instance-generation process.
+**Why it matters:** Yet most robot learning pipelines are built upon visual encoders pre-trained for static recognition or vision-language alignment, leaving motion understanding to downstream policies.
 
-**Link:** [https://arxiv.org/abs/2605.27566](https://arxiv.org/abs/2605.27566) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2605.30350v1](http://arxiv.org/abs/2605.30350v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Robotics` `Multimodal`
 
 
-### 2. Why LLMs Fail at Causal Discovery and How Interventional Agents Escape
+### 2. Beyond Consensus: Trace-Level Synthesis in Mixture of Agents
 
-**Summary:** arXiv:2605.27567v1 Announce Type: new Abstract: Causal discovery is a cornerstone of scientific reasoning, yet whether large language models can perform it reliably remains an open question.
+**Summary:** arXiv:2605.29116v1 Announce Type: new Abstract: When multiple LLM agents solve the same problem, standard practice compresses each agent's reasoning into a majority vote or layered synthesis, treating agreement as the finish line.
 
-**Why it matters:** Recent benchmarks show that even fine-tuned models plateau on simple causal graphs and degrade as complexity grows, but why they fail has not been established.
+**Why it matters:** We show this is unnecessarily lossy: an LLM aggregator that reads complete reasoning traces recovers correct solutions even when agents unanimously agree, with beneficial corrections consistently outw
 
-**Link:** [https://arxiv.org/abs/2605.27567](https://arxiv.org/abs/2605.27567) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.29116](https://arxiv.org/abs/2605.29116) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. SkillGrad: Optimizing Agent Skills Like Gradient Descent
+### 3. One Mask to Rule Them All: On Hidden Facts after Editing and How to Find Them
 
-**Summary:** arXiv:2605.27760v1 Announce Type: new Abstract: Agent skills provide a lightweight way to adapt LLM agents to specialized domains by storing reusable procedural knowledge in structured files.
+**Summary:** arXiv:2605.28839v1 Announce Type: new Abstract: Knowledge editing methods such as ROME and MEMIT update factual associations in transformer models by modifying MLP weights.
 
-**Why it matters:** However, whether downloaded from third parties or self-generated, these skills are often unreliable, incomplete, or outdated.
+**Why it matters:** While evaluated mainly by output behavior, their internal mechanism remains underexplored.
 
-**Link:** [https://arxiv.org/abs/2605.27760](https://arxiv.org/abs/2605.27760) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.28839](https://arxiv.org/abs/2605.28839) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. PEAM: Parametric Embodied Agent Memory through Contrastive Internalization of Experience in Minecraft
-
-**Summary:** arXiv:2605.27762v1 Announce Type: new Abstract: We present PEAM, a Parametric Embodied Agent Memory framework in Minecraft that transforms agent memory from inference-time retrieval into parameter-resident skills internalized through experience.
-
-**Why it matters:** PEAM pairs a slow deliberative LLM for open-ended reasoning with a fast parametric module for reflexive execution of consolidated skills.
-
-**Link:** [https://arxiv.org/abs/2605.27762](https://arxiv.org/abs/2605.27762) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
+**Confidence:** MED
 
 
-### 5. RAG-Coding: Enhancing LLM Medical Coding with Structured External Knowledge
+### 4. Thoughts-as-Planning: Latent World Models for Chain-of-Thoughts Optimization via Reinforcement Planning
 
-**Summary:** arXiv:2605.27377v1 Announce Type: new Abstract: We present RAG-Coding, an agentic method for automated ICD-10-CM coding.
+**Summary:** arXiv:2605.28842v1 Announce Type: new Abstract: The success of large language models (LLMs) across diverse NLP tasks has elevated the importance of reasoning chain optimization as a critical step in aligning model behavior with task objectives.
 
-**Why it matters:** RAG-Coding orchestrates four large language model (LLM) agents and grounds their coding decisions in external knowledge sources (e.g.
+**Why it matters:** Existing reasoning chain tuning methods often rely on black-box heuristics or gradient-free search, which lack interpretability, generalization, and sample efficiency.
 
-**Link:** [https://arxiv.org/abs/2605.27377](https://arxiv.org/abs/2605.27377) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.28842](https://arxiv.org/abs/2605.28842) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. When Models Disagree: Rethinking LLM Evaluation for Public Comment Analysis
+
+**Summary:** arXiv:2605.29025v1 Announce Type: new Abstract: Federal agencies are deploying large language models (LLMs) to categorize public comment corpora, where the model's organization of the record shapes what policymakers see and which arguments register.
+
+**Why it matters:** Standard evaluation, anchored on stance accuracy against a small validated set, cannot detect when different models produce materially different categorizations of the same public input.
+
+**Link:** [https://arxiv.org/abs/2605.29025](https://arxiv.org/abs/2605.29025) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Rates`
 
 
 ## Crypto / Web3
 
-### 1. Cash App lets users send USDC stablecoins on chains like Solana and Ethereum
+### 1. Paper Agents, Paper Gains: An Empirical Analysis of DeFi Investment Agents
 
-**Summary:** Cash App users can now transfer on Solana, Ethereum, Polygon and Arbitrum, but executive Miles Suter says the firm is still bitcoin-focused.
+**Summary:** arXiv:2605.29174v1 Announce Type: new Abstract: DeFi investment agents, systems that use AI for autonomous on-chain trading, have attained over USD 3 billion in combined token valuations since late 2024.
 
-**Why it matters:** New development in cash app lets users send usdc stablecoins on chains like solana and ethereum.
+**Why it matters:** We survey over 1,900 AI-tagged crypto projects, filter to investment-focused agents, and curate 10 representative projects spanning strategy and observability dimensions.
 
-**Link:** [https://www.theblock.co/post/402784/cash-app-lets-users-send-usdc-stablecoins-on-chains-like-solana-and-ethereum?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402784/cash-app-lets-users-send-usdc-stablecoins-on-chains-like-solana-and-ethereum?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Chain-based Adaptive Reconfiguration Over Lattices for Hallucination Reduction
-
-**Summary:** arXiv:2605.27706v1 Announce Type: new Abstract: We introduce CAROL (Chain-based Adaptive Reconfiguration Over Lattices), a probabilistic framework for test-time hallucination reduction in large language models.
-
-**Why it matters:** Rather than relying on token-level uncertainty, CAROL defines a semantic uncertainty measure based on the consistency between generated responses and a trusted context, inducing a string-submodular ob
-
-**Link:** [https://arxiv.org/abs/2605.27706](https://arxiv.org/abs/2605.27706) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 3. SoFi rolls out SoFiUSD stablecoin to banking app users
-
-**Summary:** SoFi rolls out bank-issued SoFiUSD stablecoin to 14.7 million members inside its app on Ethereum and Solana.
-
-**Why it matters:** New development in sofi rolls out sofiusd stablecoin to banking app users.
-
-**Link:** [https://www.theblock.co/post/402361/sofi-rolls-out-sofiusd-stablecoin-to-banking-app-users?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402361/sofi-rolls-out-sofiusd-stablecoin-to-banking-app-users?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Bitcoin miner-to-AI boom sends stocks soaring as Cipher and Hut 8 hit fresh highs
-
-**Summary:** IREN climbed within 10% of a fresh all-time high after unveiling another major AI infrastructure expansion tied to Dell.
-
-**Why it matters:** New development in bitcoin miner-to-ai boom sends stocks soaring as cipher and hut 8 hit fresh highs.
-
-**Link:** [https://www.theblock.co/post/402773/bitcoin-miner-ai-boom-stocks-soaring-cipher-hut-8-fresh-highs?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402773/bitcoin-miner-ai-boom-stocks-soaring-cipher-hut-8-fresh-highs?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 5. Kraken expands Earn suite with Bitcoin Vault paying yield on BTC holdings
-
-**Summary:** Bitcoin Vault routes deposits into DeFi lending protocols, including Aave and Morpho, to generate BTC rewards.
-
-**Why it matters:** New development in kraken expands earn suite with bitcoin vault paying yield on btc holdings.
-
-**Link:** [https://www.theblock.co/post/402751/kraken-expands-earn-suite-bitcoin-vault-paying-yield-btc-holdings?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402751/kraken-expands-earn-suite-bitcoin-vault-paying-yield-btc-holdings?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2605.29174](https://arxiv.org/abs/2605.29174) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
+### 2. Cycle-Space Informed Detection of Autoencoded Blind False Data Injection Attacks on Power Systems
+
+**Summary:** arXiv:2605.28912v1 Announce Type: new Abstract: The rapid growth of AI-driven data centers and large-scale energy storage systems is increasing the reliance of power system operation on real-time measurement data and automated decision-making.
+
+**Why it matters:** However, many existing detection methods rely on statistical or data-driven analysis of measurements and can fail when attackers exploit the same data structure to craft stealthy perturbations.
+
+**Link:** [https://arxiv.org/abs/2605.28912](https://arxiv.org/abs/2605.28912) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 3. CryptoQuant says bitcoin whale and dolphin accumulation stalled as demand remains weak
+
+**Summary:** Bitcoin holding structure continues to deteriorate as whale and dolphin BTC balances have stalled, CryptoQuant said.
+
+**Why it matters:** New development in cryptoquant says bitcoin whale and dolphin accumulation stalled as demand remains weak.
+
+**Link:** [https://www.theblock.co/post/402954/cryptoquant-bitcoin-whale-dolphin-accumulation-stalled-demand-weak?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402954/cryptoquant-bitcoin-whale-dolphin-accumulation-stalled-demand-weak?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Standard Chartered compares Ethereum to Amazon during 2001 dot-com bubble burst, says ETH will catch up to internal metrics
+
+**Summary:** Standard Chartered Bank has maintained its ether price targets of $4,000 by end-2026 and $40,000 by end-2030.
+
+**Why it matters:** New development in standard chartered compares ethereum to amazon during 2001 dot-com bubble burst, says eth will catch up to internal metrics.
+
+**Link:** [https://www.theblock.co/post/402864/standard-chartered-ethereum-amazon-dot-com-bubble-eth-will-catch-up?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402864/standard-chartered-ethereum-amazon-dot-com-bubble-eth-will-catch-up?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Bitcoin slips below $74k for the first time since April as on-chain data shows momentum stalling
+
+**Summary:** Bitcoin slipped below $75,000 for the second time in May, touching an intraday low near $74,200 as the market's recovery from spring lows lost momentum again.
+
+**Why it matters:** The first break came on May 23, when spot ETF outflows and forced liquidations pulled BTC to below $75,000.
+
+**Link:** [https://cryptoslate.com/bitcoin-slips-below-74000-for-the-second-time-in-may-as-on-chain-data-shows-momentum-stalling/](https://cryptoslate.com/bitcoin-slips-below-74000-for-the-second-time-in-may-as-on-chain-data-shows-momentum-stalling/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
 ## Markets / Tech / Finance
 
-### 1. Personalized Observation Normalization for Federated Reinforcement Learning in Simulation Environments with Heterogeneity
+### 1. Ultra-Reduced-Impact-Encased-Logging (URIEL): propose a new method for selective sustainable logging and post-harvest silvicultural treatment in tropical forest using airborne robotics systems
 
-**Summary:** arXiv:2605.27385v1 Announce Type: new Abstract: Federated reinforcement learning (FedRL) enables multiple agents to collaboratively train a global policy without sharing raw data, making it ideal for privacy-sensitive applications.
+**Summary:** arXiv:2605.28883v1 Announce Type: new Abstract: Tropical forests worldwide are under intense deforestation pressure driven by economic and political interests, and scientific evidence suggests this deforestation contributes to climate change.
 
-**Why it matters:** However, FedRL faces challenges in heterogeneous environments where differing state-transition dynamics lead to non-identical input distributions and imbalanced parameter updates during aggregation.
+**Why it matters:** This paper proposes a novel logging method for tropical forests, Ultra-Reduced-Impact-Encased-Logging (URIEL).
 
-**Link:** [https://arxiv.org/abs/2605.27385](https://arxiv.org/abs/2605.27385) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.28883](https://arxiv.org/abs/2605.28883) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Federated Learning for Multivariate Time Series Anomaly Detection in Industrial Automation
-
-**Summary:** arXiv:2605.27486v1 Announce Type: new Abstract: Federated learning (FL) has broadened the horizon for multivariate time series anomaly detection (MTSAD).
-
-**Why it matters:** However, benchmarking such anomaly detection methods within FL paradigm poses data-centric challenges.
-
-**Link:** [https://arxiv.org/abs/2605.27486](https://arxiv.org/abs/2605.27486) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 3. IGADA-IoT: IoT Sensor Energy Optimization in Wireless Sensor Networks Driven by Automatic Data Augmentation
+### 2. FedQHD: Closed-Form Function-Space Federated Reinforcement Learning
 
-**Summary:** arXiv:2605.27397v1 Announce Type: new Abstract: In wireless sensor networks (WSNs), data augmentation is a novel method to improve sampling-frequency decision performance, thereby enabling energy optimization for IoT (Internet of Things) sensors.
+**Summary:** arXiv:2605.29002v1 Announce Type: new Abstract: Federated reinforcement learning enables decentralized agents to collaboratively improve policies or value estimates without exchanging raw trajectories.
 
-**Why it matters:** However, existing methods rely on a single generator and empirically determined quantities, failing to establish a mapping between dynamic information gaps and multiple generators, and overlooking the
+**Why it matters:** However, FedAvg-style parameter averaging is not function-space consistent: when clients use heterogeneous encoders or even identical nonlinear networks, averaged parameters need not correspond to the
 
-**Link:** [https://arxiv.org/abs/2605.27397](https://arxiv.org/abs/2605.27397) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. HEAL: Resilient and Self-* Hub-based Learning
-
-**Summary:** arXiv:2605.27475v1 Announce Type: new Abstract: Decentralized learning enhances privacy, scalability, and fault tolerance by distributing data and computation across nodes.
-
-**Why it matters:** A popular approach is Federated learning, which relies on a central aggregator, yet faces challenges such as server vulnerabilities, scalability issues, privacy risks and most importantly, the single 
-
-**Link:** [https://arxiv.org/abs/2605.27475](https://arxiv.org/abs/2605.27475) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.29002](https://arxiv.org/abs/2605.29002) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Nvidia Earnings, The AI Stack, Nvidia’s New Reporting
+### 3. Practitioner Beliefs and Behaviors in AI-Enhanced Education: DOT Framework Survey Evidence
 
-**Summary:** Nvidia is changing its reporting to delineate between hyperscaler sales — where Nvidia is fighting commoditization — and everyone else, where Nvidia runs the whole stack.
+**Summary:** arXiv:2605.29041v1 Announce Type: new Abstract: This study reports findings from a cross-sectional survey (n = 72) of higher education practitioners examining beliefs, behaviors, and institutional conditions related to artificial intelligence (AI) in
 
-**Why it matters:** New development in nvidia earnings, the ai stack, nvidia’s new reporting.
+**Why it matters:** Grounded in the DOT Framework, which integrates design thinking and open systems theory, the study investigates AI familiarity, usage patterns, design-oriented practices, and pedagogical beliefs.
 
-**Link:** [https://stratechery.com/2026/nvidia-earnings-the-ai-stack-nvidias-new-reporting/](https://stratechery.com/2026/nvidia-earnings-the-ai-stack-nvidias-new-reporting/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2605.29041](https://arxiv.org/abs/2605.29041) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Fairness-Aware Federated Learning with Trajectory Shapley Value
+
+**Summary:** Federated learning is an emerging distributed paradigm that addresses the challenges posed by heterogeneous, privacy-sensitive data.
+
+**Why it matters:** It enables multiple clients to train a model collaboratively by aggregating their local updates at a server.
+
+**Link:** [http://arxiv.org/abs/2605.30336v1](http://arxiv.org/abs/2605.30336v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
+
+
+### 5. Sequans completes bitcoin treasury unwind, refocuses on IoT semiconductors
+
+**Summary:** Sequans said its remaining 658 BTC are now fully unrestricted after completing all convertible debt redemptions.
+
+**Why it matters:** New development in sequans completes bitcoin treasury unwind, refocuses on iot semiconductors.
+
+**Link:** [https://www.theblock.co/post/402883/sequans-completes-bitcoin-treasury-unwind-refocuses-iot-semiconductors?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402883/sequans-completes-bitcoin-treasury-unwind-refocuses-iot-semiconductors?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. LaneRoPE: Positional Encoding for Collaborative Parallel Reasoning and Generation
+### 1. ReasonOps: Operator Segmentation for LLM Reasoning Traces
 
-**Summary:** arXiv:2605.27570v1 Announce Type: new Abstract: Parallel LLM test-time scaling techniques (e.g., best-of-$N$) require drawing $N>1$ sequences conditioned on the same input prompt.
+**Summary:** arXiv:2605.29192v1 Announce Type: new Abstract: Chain-of-thought traces from large reasoning models can span tens of thousands of tokens, yet we lack a vocabulary for describing their internal structure.
 
-**Why it matters:** These methods boost accuracy while exploiting the computational efficiency of batching $N$ generations.
+**Why it matters:** Previous methods developed to analyze chain-of-thought traces are either too rigid or not expressive enough, failing to capture features across domains and models.
 
-**Link:** [https://arxiv.org/abs/2605.27570](https://arxiv.org/abs/2605.27570) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.29192](https://arxiv.org/abs/2605.29192) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Scaling`
-
-
-### 2. Agyn: An Open-Source Platform for AI Agents with Scalable On-Demand Execution, Agent Definition as a Code, and Zero-Trust Access
-
-**Summary:** arXiv:2605.27575v1 Announce Type: new Abstract: As organizations move toward production deployments of AI agents, which execute non-deterministic workflows, maintain stateful sessions, and often operate with privileged access to internal services, th
-
-**Why it matters:** In this paper we present Agyn, an open-source platform designed around three key principles tailored for agent
-
-**Link:** [https://arxiv.org/abs/2605.27575](https://arxiv.org/abs/2605.27575) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Open Source` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Reasoning and Planning with Dynamically Changing Norms
+### 2. Mechanistic origins of catastrophic forgetting: why RL preserves circuits better than SFT?
 
-**Summary:** arXiv:2605.27622v1 Announce Type: new Abstract: To safely interact with humans, AI agents must both know our norms and consider them during planning.
+**Summary:** arXiv:2605.28860v1 Announce Type: new Abstract: Fine-tuning large language models (LLMs) frequently induces catastrophic forgetting of prior capabilities.
 
-**Why it matters:** However, such norm-guided planning has been less explored, only within communities of artificial agents, and has ignored the dynamic nature of norms.
+**Why it matters:** Recent work has shown that reinforcement learning (RL) retains prior capabilities more effectively than supervised fine-tuning (SFT), attributing this to policy-gradient updates remaining closer to th
 
-**Link:** [https://arxiv.org/abs/2605.27622](https://arxiv.org/abs/2605.27622) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. Got a Secret? LLM Agents Can't Keep It: Evaluating Privacy in Multi-Agent Systems
-
-**Summary:** arXiv:2605.27766v1 Announce Type: new Abstract: LLM safety evaluations predominantly test models in isolation, yet deployed AI agents increasingly operate within persistent social environments alongside other agents.
-
-**Why it matters:** We introduce a Moltbook-style simulation platform where thousands of LLM agents interact across communities over a simulated month, and use it to evaluate privacy as a downstream safety concern under 
-
-**Link:** [https://arxiv.org/abs/2605.27766](https://arxiv.org/abs/2605.27766) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. Diagnosing Live Within-Policy Instruction Conflicts in LLM Agents with Witnessed Resolution Profiles
-
-**Summary:** arXiv:2605.27784v1 Announce Type: new Abstract: LLM agents are governed by long-lived natural-language prompt policies, but individually reasonable standing rules can interact in uninspected ways.
-
-**Why it matters:** We study live intra-policy rule-conflict diagnosis: finding rule pairs inside a single prompt policy that can co-govern a realistic state, and measuring how models resolve that pressure in responses o
-
-**Link:** [https://arxiv.org/abs/2605.27784](https://arxiv.org/abs/2605.27784) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2605.28860](https://arxiv.org/abs/2605.28860) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 3. Self-Play Reinforcement Learning under Imperfect Information in Big 2
+
+**Summary:** arXiv:2605.28863v1 Announce Type: new Abstract: Imperfect-information multiplayer games test whether agents can act under hidden information, sparse rewards, and non-stationary opponents.
+
+**Why it matters:** We study these challenges in Big 2, a four-player imperfect-information card game.
+
+**Link:** [https://arxiv.org/abs/2605.28863](https://arxiv.org/abs/2605.28863) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. TaxDistill: Improving Metagenomic Taxonomic Annotation via Distilled Genomic Foundation Models
+
+**Summary:** arXiv:2605.28868v1 Announce Type: new Abstract: Metagenomic taxonomic annotation aims to identify the microbial origins of DNA fragments in environmental samples.
+
+**Why it matters:** Traditional methods that rely on sequence similarity are often constrained by the high microbial diversity and the incompleteness of reference databases, which has motivated the development of learnin
+
+**Link:** [https://arxiv.org/abs/2605.28868](https://arxiv.org/abs/2605.28868) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. LoRe: Adaptive Interaction-Evaluation Routing with Per-Step Interaction Budgets for Iterative Graph Solvers
+
+**Summary:** arXiv:2605.29005v1 Announce Type: new Abstract: Diffusion-based neural solvers for combinatorial optimization repeatedly re-evaluate dense edge/factor interactions, making inference expensive in wall-clock time and often memory-bound at scale.
+
+**Why it matters:** Inspired by the computational methodologies of many-body physics, we introduce LoRe, a training-free, inference-time drop-in wrapper that enforces per-step interaction-evaluation budgeting: at each it
+
+**Link:** [https://arxiv.org/abs/2605.29005](https://arxiv.org/abs/2605.29005) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-28. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-29. Items are ranked by automated relevance scoring; verify before acting.*
