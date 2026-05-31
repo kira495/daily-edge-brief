@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-30
+# Daily Edge Brief — 2026-05-31
 
 ## TL;DR
 
-- Current plan-based reasoning methods improve large language models (LLMs) by inserting a planning stage before execution, giving rise to the question $$ plan $$ cot paradigm. [LLM] [Reasoning]
-- Frontier reasoning models are produced by posttraining base language models with reinforcement learning. [LLM] [Reasoning]
-- Large language model (LLM) agents increasingly leverage long term memory to support persistent and autonomous task execution. [LLM]
-- LLM-based coding assistants are seeing rapid adoption, offering substantial gains in developer productivity. [LLM] [DeFi] [Regulation]
-- Are AI agents tools, co-authors, or researchers? [LLM]
-- The Manufacturer Usage Description (MUD) standard enables enforcement of network restrictions for IoT devices based on their expected network traffic, as specified by manufacturers in an online MUD file. [DeFi] [Regulation]
+- Diffusion models have excellent capacity to model complex distributions of natural data, which has made them a popular and effective choice for posterior sampling in imaging inverse problems. 
+- Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review. [LLM]
+- Across two public LLM leaderboards, many displayed pairwise rankings do not meet a conventional paired-test resolution target under the actual paired evaluation design: 11 of 40 Open LLM Leaderboard v1 pairwise comparisons and 4 of 9 MMLU-Pro top-10  [LLM]
+- Numeric tabular datasets are the dominant data format in scientific practice, yet large language models lack native mechanisms for representing numeric datasets in a meaningful way across heterogeneous feature spaces. [LLM] [DeFi]
+- Large language models (LLMs) often solve a task when all instructions are given in a single prompt, but fail when the same information is revealed gradually across turns. [LLM]
+- The following is a guest post and opinion from Ben Nadareski, Co-founder &#038; CEO of Solstice . [Rates]
 
 ## AI Research
 
-### 1. Knowing What to Solve Before How: Preplan Empowered LLM Mathematical Reasoning
+### 1. When, why, and how do diffusion posterior samplers fail? A finite-sample lens
 
-**Summary:** Current plan-based reasoning methods improve large language models (LLMs) by inserting a planning stage before execution, giving rise to the question $$ plan $$ cot paradigm.
+**Summary:** Diffusion models have excellent capacity to model complex distributions of natural data, which has made them a popular and effective choice for posterior sampling in imaging inverse problems.
 
-**Why it matters:** While effective, a closer examination reveals an inherent paradigm-level gap: both the planning and its execution stages decide how to solve a problem, while the prior question of what to solve; recog
+**Why it matters:** Existing methods can incorporate any measurement model at inference time but must use an inexact approximation for the likelihood at intermediate timesteps for computational tractability.
 
-**Link:** [http://arxiv.org/abs/2605.30245v1](http://arxiv.org/abs/2605.30245v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.30330v1](http://arxiv.org/abs/2605.30330v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Reasoning with Sampling: Cutting at Decision Points
-
-**Summary:** Frontier reasoning models are produced by posttraining base language models with reinforcement learning.
-
-**Why it matters:** Recent work has challenged this by showing that sampling from a sharpened version of the base model's distribution, a so-called power distribution, elicits comparable reasoning without additional trai
-
-**Link:** [http://arxiv.org/abs/2605.30327v1](http://arxiv.org/abs/2605.30327v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
-### 3. Hijacking Agent Memory: Stealthy Trojan Attacks Through Conversational Interaction
+### 2. SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?
 
-**Summary:** Large language model (LLM) agents increasingly leverage long term memory to support persistent and autonomous task execution.
+**Summary:** Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review.
 
-**Why it matters:** However, this capability also introduces a new attack surface: memory poisoning, where adversaries can inject malicious information to influence future behavior.
+**Why it matters:** However, existing benchmarks rarely test a fundamental bottleneck: whether Large Language Models can judge the methodological viability of a research idea before expending time and computational resou
 
-**Link:** [http://arxiv.org/abs/2605.29960v1](http://arxiv.org/abs/2605.29960v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.30329v1](http://arxiv.org/abs/2605.30329v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Minimal Prompt Perturbations Lead to Code Vulnerabilities: Prompt Fragility and Hidden-State Signals in Coding LLMs
+### 3. Resolution Diagnostics for Paired LLM Evaluation
 
-**Summary:** LLM-based coding assistants are seeing rapid adoption, offering substantial gains in developer productivity.
+**Summary:** Across two public LLM leaderboards, many displayed pairwise rankings do not meet a conventional paired-test resolution target under the actual paired evaluation design: 11 of 40 Open LLM Leaderboard v1 pairwise comparisons and 4 of 9 MMLU-Pro top-10 
 
-**Why it matters:** As organizations increasingly ship code these agents produce, the security of that code becomes critical.
+**Why it matters:** The MMLU-Pro count rises to 6/9 under real subject-level clustering and stays at 5-6 out of 9 in 99.9% of category-bootstrap resamples.
 
-**Link:** [http://arxiv.org/abs/2605.29737v1](http://arxiv.org/abs/2605.29737v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.30315v1](http://arxiv.org/abs/2605.30315v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software
+### 4. Statistical Embeddings for Similarity, Retrieval, and Interpretable Alignment of Numeric Tabular Datasets
 
-**Summary:** Are AI agents tools, co-authors, or researchers?
+**Summary:** Numeric tabular datasets are the dominant data format in scientific practice, yet large language models lack native mechanisms for representing numeric datasets in a meaningful way across heterogeneous feature spaces.
 
-**Why it matters:** We present a quantified case study ($N=1$): a physicist supervising an AI coding agent (Claude Code, Sonnet and Opus models) over 12 work days and 57 sessions to build CLAX-PT, a differentiable one-lo
+**Why it matters:** Existing approaches either target predictive modeling over individual datasets, which requires a shared set of variable definitions, or lack mechanisms for interpretable cross-dataset alignment.
 
-**Link:** [http://arxiv.org/abs/2605.30353v1](http://arxiv.org/abs/2605.30353v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.30289v1](http://arxiv.org/abs/2605.30289v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 5. Same Evidence, Different Answers: Canonical-Context On-Policy Distillation for Multi-Turn Language Models
+
+**Summary:** Large language models (LLMs) often solve a task when all instructions are given in a single prompt, but fail when the same information is revealed gradually across turns.
+
+**Why it matters:** When a clean FULL prompt and a RAW-SHARDED conversation contain the same complete user evidence, the model should still arrive at the same answer.
+
+**Link:** [http://arxiv.org/abs/2605.30251v1](http://arxiv.org/abs/2605.30251v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. FIDEM: A Standard-Compliant Framework for Secure Binding of MUD Profiles to IoT Devices
+### 1. Crypto walked so banks could run
 
-**Summary:** The Manufacturer Usage Description (MUD) standard enables enforcement of network restrictions for IoT devices based on their expected network traffic, as specified by manufacturers in an online MUD file.
+**Summary:** The following is a guest post and opinion from Ben Nadareski, Co-founder &#038; CEO of Solstice .
 
-**Why it matters:** Devices advertise a URL pointing to this file, yet the standard does not define how to securely bind the issuing device to its profile.
+**Why it matters:** Institutions were never going to arrive in crypto the way crypto wanted them to.
 
-**Link:** [http://arxiv.org/abs/2605.29654v1](http://arxiv.org/abs/2605.29654v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/crypto-walked-so-banks-could-run/](https://cryptoslate.com/crypto-walked-so-banks-could-run/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Base launches Azul on mainnet, pushing Coinbase’s Ethereum L2 toward full decentralization
-
-**Summary:** Base has deployed its Azul upgrade on mainnet, with multiproofs and a new client stack advancing decentralization.
-
-**Why it matters:** New development in base launches azul on mainnet, pushing coinbase’s ethereum l2 toward full decentralization.
-
-**Link:** [https://www.theblock.co/post/403003/base-launches-azul-on-mainnet-pushing-coinbases-ethereum-l2-toward-full-decentralization?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403003/base-launches-azul-on-mainnet-pushing-coinbases-ethereum-l2-toward-full-decentralization?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Bitcoin perps just got a US green light, but one catch could decide everything
+### 2. VENTURE definition and meaning | Collins English Dictionary
 
-**Summary:** The CFTC has moved true Bitcoin perpetual futures from an offshore-liquidity debate into a US-regulated test case, with KalshiEX LLC now approved to list BTCPERP and Coinbase Financial Markets receiving separate staff-level relief for access to certa
+**Summary:** 10 meanings: 1.
 
-**Why it matters:** The Commission approved KalshiEX LLC's BTCPERP contract as a futures contract, allowing the CFTC-registered designated contract market to list [&#8230;] The post <a href="https://cryptoslate.com/bitco
+**Why it matters:** to expose to danger; hazard 2.
 
-**Link:** [https://cryptoslate.com/bitcoin-perps-just-got-a-us-green-light-but-one-catch-could-decide-everything/](https://cryptoslate.com/bitcoin-perps-just-got-a-us-green-light-but-one-catch-could-decide-everything/) | Source: CryptoSlate
+**Link:** [https://www.collinsdictionary.com/dictionary/english/venture](https://www.collinsdictionary.com/dictionary/english/venture) | Source: DuckDuckGo
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Tether’s USAT supply grows 540% month-over-month, latest attestation shows
+### 3. Cosmos-based Gravity Bridge drained of $5.4 million in suspected key compromise, researchers say
 
-**Summary:** Tether’s USA₮ supply grew six-fold month-over-month to over 140 million tokens, according to Anchorage Digital's latest attestation.
+**Summary:** The attacker took USDC, ether, tether and PAYG tokens before laundering a portion through ChangeNow and Binance.
 
-**Why it matters:** New development in tether’s usat supply grows 540% month-over-month, latest attestation shows.
+**Why it matters:** New development in cosmos-based gravity bridge drained of $5.4 million in suspected key compromise, researchers say.
 
-**Link:** [https://www.theblock.co/post/402933/tethers-usat-supply-grows-540-month-over-month-latest-attestation-shows?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/402933/tethers-usat-supply-grows-540-month-over-month-latest-attestation-shows?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/403108/cosmos-based-gravity-bridge-drained-of-5-4-million-in-suspected-key-compromise-researchers-say?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403108/cosmos-based-gravity-bridge-drained-of-5-4-million-in-suspected-key-compromise-researchers-say?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Have AI agents made the entire $148 billion DeFi sector unsafe?
+### 4. Onshape | Product Development Platform
 
-**Summary:** A warning from one of decentralized finance’s (DeFi) early security figures has turned a difficult stretch of hacks into a broader test of how the industry can defend itself against artificial intelligence (AI).
+**Summary:** Onshape is a product development platform that brings together all the tools needed to develop a product from conception to production.
 
-**Why it matters:** On May 27, Manuel Aráoz, co-founder and former chief technology officer of OpenZeppelin, advised investors to exit DeFi positions, including exposure to [&#8230;] The post Have AI a
+**Why it matters:** New development in onshape | product development platform.
 
-**Link:** [https://cryptoslate.com/have-ai-agents-made-the-entire-148-billion-defi-sector-unsafe/](https://cryptoslate.com/have-ai-agents-made-the-entire-148-billion-defi-sector-unsafe/) | Source: CryptoSlate
+**Link:** [https://www.onshape.com/en/](https://www.onshape.com/en/) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
+**Confidence:** MED
+
+
+### 5. Texas appoints CleanSpark exec, bitcoin miner CEO to Strategic Bitcoin Reserve committee
+
+**Summary:** Texas is seeking a custodian to transition reserve assets from Blackrock's IBIT into direct bitcoin holdings.
+
+**Why it matters:** New development in texas appoints cleanspark exec, bitcoin miner ceo to strategic bitcoin reserve committee.
+
+**Link:** [https://www.theblock.co/post/403026/texas-cleanspark-exec-bitcoin-miner-ceo-strategic-bitcoin-reserve-committee?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403026/texas-cleanspark-exec-bitcoin-miner-ceo-strategic-bitcoin-reserve-committee?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Privacy-Enhanced Zero-Order Federated Learning via xMK-CKKS over Wireless Channels
+### 1. Quoting Karen Kwok for Reuters Breakingviews
 
-**Summary:** Homomorphic encryption (HE) enables privacy-preserving aggregation in federated learning (FL) by allowing the server to operate on encrypted data without decryption.
+**Summary:** Anthropic defines “run-rate revenue” in two parts.
 
-**Why it matters:** Existing HE-over-the-air methods mainly rely on single-key HE schemes and require channel estimation or pre-equalization to compensate for wireless fading.
+**Why it matters:** Use the last 28 days of sales ⁠from customers charged on a consumption basis and multiply it by 13.
 
-**Link:** [http://arxiv.org/abs/2605.30123v1](http://arxiv.org/abs/2605.30123v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/May/31/anthropic-run-rate/#atom-everything](https://simonwillison.net/2026/May/31/anthropic-run-rate/#atom-everything) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 2. The billion-dollar infrastructure deals powering the AI boom - MSN
-
-**Summary:** Below, we’ve laid out everything we know about the biggest AI infrastructure projects, including major spending from Meta, Oracle, Microsoft, Google, and OpenAI.
-
-**Why it matters:** New development in the billion-dollar infrastructure deals powering the ai boom - msn.
-
-**Link:** [https://www.msn.com/en-us/money/other/the-billion-dollar-infrastructure-deals-powering-the-ai-boom/ar-AA1N57wc](https://www.msn.com/en-us/money/other/the-billion-dollar-infrastructure-deals-powering-the-ai-boom/ar-AA1N57wc) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. 2026.22: Luceing Their Mind
+### 2. Strategy selling? Saylor’s Bitcoin transfer to Coinbase puts his treasury model under cash pressure
 
-**Summary:** The best Stratechery content from the week of May 25, 2026, including why everyone hates Luce, how to monetize AI answers, and social mobility in China.
+**Summary:** On May 29, Strategy (formerly MicroStrategy) moved more than 411 Bitcoin to Coinbase Prime, drawing fresh scrutiny to Michael Saylor’s financing model.
 
-**Why it matters:** New development in 2026.22.
+**Why it matters:** Arkham Intelligence data showed two transfers of roughly 205.3 BTC and 206.2 BTC from Strategy-associated wallets before the coins reached the destination address.
 
-**Link:** [https://stratechery.com/2026/luceing-their-mind/](https://stratechery.com/2026/luceing-their-mind/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/strategy-selling-coinbase-bitcoin-transfer-puts-saylors-treasury-model-under-cash-pressure/](https://cryptoslate.com/strategy-selling-coinbase-bitcoin-transfer-puts-saylors-treasury-model-under-cash-pressure/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 4. Blackstone to invest $5 billion in AI infrastructure venture with ... - MSN
-
-**Summary:** Blackstone committed $5 billion to a Google-backed AI infrastructure venture.
-
-**Why it matters:** The joint venture aims to bring the first 500MW of compute capacity online by 2027.
-
-**Link:** [https://www.msn.com/en-us/money/general/blackstone-to-invest-5-billion-in-ai-infrastructure-venture-with-google-powered-by-tpu-chips/ar-AA23xMIN](https://www.msn.com/en-us/money/general/blackstone-to-invest-5-billion-in-ai-infrastructure-venture-with-google-powered-by-tpu-chips/ar-AA23xMIN) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Anthropic's run-rate revenue hits $47 billion
+### 3. Where Are the Economies of Scale in Homebuilding?
 
-**Summary:** The most interesting thing about Anthropic's $65B Series H announcement is this line (emphasis mine): Since our Series G in February, adoption has continued to grow across global enterprise customers, and our run-rate revenue crossed $47 billion earl
+**Summary:** Over the last few months we&#8217;ve examined the extent of the construction industry&#8217;s productivity problem.
 
-**Why it matters:** Anthropic have made a bit of a habit of sharing their "run-rate revenue" in this kind of announcement, which is an annu
+**Why it matters:** New development in where are the economies of scale in homebuilding?.
 
-**Link:** [https://simonwillison.net/2026/May/29/anthropic/#atom-everything](https://simonwillison.net/2026/May/29/anthropic/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://www.construction-physics.com/p/where-are-the-economies-of-scale](https://www.construction-physics.com/p/where-are-the-economies-of-scale) | Source: Construction Physics
 
 **Confidence:** MED
+
+
+### 4. The US debt machine is getting harder to stabilize – So where does Bitcoin fit in?
+
+**Summary:** The US Treasury market is the foundation of the global financial system.
+
+**Why it matters:** It determines mortgage rates, government borrowing costs, corporate lending, and the price of money across the world.
+
+**Link:** [https://cryptoslate.com/the-us-debt-machine-is-getting-harder-to-stabilize-so-where-does-bitcoin-fit-in/](https://cryptoslate.com/the-us-debt-machine-is-getting-harder-to-stabilize-so-where-does-bitcoin-fit-in/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 5. The Fed’s rate lever is breaking as bond markets stop following its lead
+
+**Summary:** For decades, the Fed stabilized the economy with one simple tool: interest rates.
+
+**Why it matters:** Raise them to cool inflation, and cut them to stimulate growth.
+
+**Link:** [https://cryptoslate.com/fed-interest-rate-lever-is-breaking/](https://cryptoslate.com/fed-interest-rate-lever-is-breaking/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations
+### 1. DP-SAPF: Saliency-Aware Parameter Fine-tuning of Public Models for Differentially Private Image Synthesis
 
-**Summary:** Printed circuit board (PCB) schematic design defines nearly all electronic hardware, but it remains manual and expertise-intensive.
+**Summary:** Differentially private (DP) image synthesis generates images that preserve the statistical characteristics of a sensitive dataset, enabling sensitive data analysis and usage while providing rigorous guarantees of privacy leakage.
 
-**Why it matters:** While generative AI has advanced digital and analog IC design, PCB schematic generation from natural-language intent is largely unexplored.
+**Why it matters:** Existing methods fine-tune public models using DP Stochastic Gradient Descent (DP-SGD) on sensitive images to generate synthetic images.
 
-**Link:** [http://arxiv.org/abs/2605.30345v1](http://arxiv.org/abs/2605.30345v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.30312v1](http://arxiv.org/abs/2605.30312v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Locally Coherent, Globally Incoherent: Bounding Compositional Incoherence in Multi-Component LLM Agents
-
-**Summary:** Multi-component LLM agents assemble probabilistic claims from components that each see only part of a joint problem; the composition can violate basic probability axioms even when every component is locally coherent.
-
-**Why it matters:** We formalise this locally coherent, globally incoherent failure via the compositional residual eps*, the L2 distance from the composed quote to the joint coherent polytope, computable at runtime from 
-
-**Link:** [http://arxiv.org/abs/2605.30335v1](http://arxiv.org/abs/2605.30335v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 3. RoboWits: Unexpected Challenges for Robotic Creative Problem Solving
+### 2. Fingerprinting Inference Systems of Large Language Models
 
-**Summary:** The ability to reason, adapt, and creatively solve problems under unexpected challenges is essential for robots operating in real-world environments.
+**Summary:** The behavior of LLMs does not depend solely on the model itself.
 
-**Why it matters:** However, current robotic benchmarks primarily emphasize skill-level execution and provide limited insight into such cognitive reasoning capabilities.
+**Why it matters:** Components of the inference system, such as the inference engine, attention backend, and hardware platform, subtly influence how inputs are processed.
 
-**Link:** [http://arxiv.org/abs/2605.30326v1](http://arxiv.org/abs/2605.30326v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.29979v1](http://arxiv.org/abs/2605.29979v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Robotics`
-
-
-### 4. Self-Trained Verification for Training- and Test-Time Self-Improvement
-
-**Summary:** Self-improvement at scale has been a longstanding goal for reasoning models, and there are two natural places to do it: at test time, through verification-refinement (V-R) loops; and at training time, through self-training methods.
-
-**Why it matters:** Both are gated by the same bottleneck: the verifier.
-
-**Link:** [http://arxiv.org/abs/2605.30290v1](http://arxiv.org/abs/2605.30290v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 5. Efficient Test-Time Finetuning of LLMs via Convex Reconstruction and Gradient Caching
+### 3. Honeyval: A Comprehensive Evaluation Framework for LLM-powered HTTP Honeypots
 
-**Summary:** Test-time finetuning (TTFT) is a rapidly evolving paradigm that adapts a language model to each prompt by retrieving related sequences, updating the model on them, and then evaluating the prompt.
+**Summary:** Honeypots are decoy systems mimicking real system components designed to defend against cyber attacks.
 
-**Why it matters:** However, TTFT is only practical if it is fast: selection and finetuning both happen per query, making each a direct bottleneck.
+**Why it matters:** Recently, LLMs increasingly serve as simulation backbones for honeypots.
 
-**Link:** [http://arxiv.org/abs/2605.30337v1](http://arxiv.org/abs/2605.30337v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2605.29963v1](http://arxiv.org/abs/2605.29963v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection
+
+**Summary:** Large language models (LLMs) can detect software vulnerabilities, but how do they actually identify vulnerable code?
+
+**Why it matters:** We address this question using mechanistic interpretability; analyzing the internal computations of a neural network to understand its reasoning process.Using Circuit Tracer on Gemma-2-2b, we trace th
+
+**Link:** [http://arxiv.org/abs/2605.29901v1](http://arxiv.org/abs/2605.29901v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
+
+
+### 5. Cert-LAS: Toward Certified Model Ownership Verification for Text-to-Image Diffusion Models via Layer-Adaptive Smoothing
+
+**Summary:** Large-scale text-to-image (T2I) diffusion models have enabled unprecedented creative applications, but their unauthorized use has raised serious intellectual property concerns, making model ownership verification (MOV) increasingly critical.
+
+**Why it matters:** We find that existing backdoor-based diffusion watermarking methods often (implicitly) assume a "faithful" verification process, namely, that the verifier can query a suspicious model and obtain the f
+
+**Link:** [http://arxiv.org/abs/2605.29809v1](http://arxiv.org/abs/2605.29809v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-30. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-31. Items are ranked by automated relevance scoring; verify before acting.*
