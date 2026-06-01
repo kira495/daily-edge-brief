@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-05-31
+# Daily Edge Brief — 2026-06-01
 
 ## TL;DR
 
-- Diffusion models have excellent capacity to model complex distributions of natural data, which has made them a popular and effective choice for posterior sampling in imaging inverse problems. 
-- Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review. [LLM]
-- Across two public LLM leaderboards, many displayed pairwise rankings do not meet a conventional paired-test resolution target under the actual paired evaluation design: 11 of 40 Open LLM Leaderboard v1 pairwise comparisons and 4 of 9 MMLU-Pro top-10  [LLM]
-- Numeric tabular datasets are the dominant data format in scientific practice, yet large language models lack native mechanisms for representing numeric datasets in a meaningful way across heterogeneous feature spaces. [LLM] [DeFi]
-- Large language models (LLMs) often solve a task when all instructions are given in a single prompt, but fail when the same information is revealed gradually across turns. [LLM]
-- The following is a guest post and opinion from Ben Nadareski, Co-founder &#038; CEO of Solstice . [Rates]
+- arXiv:2605.30621v1 Announce Type: new Abstract: LLM agents are increasingly deployed as systems built around editable external harnesses, including prompts, skills, memories and tools, that shape task execution without changing model parameters. [LLM]
+- arXiv:2605.30461v1 Announce Type: new Abstract: We present a distributed approach for constrained Multi-Agent Reinforcement Learning (MARL) that combines state-augmented policy learning with distributed consensus over dual variables. [Scaling]
+- arXiv:2605.30838v1 Announce Type: new Abstract: LLM-powered search agents enable multi-step reasoning and tool use. [LLM] [Reasoning]
+- arXiv:2605.30861v1 Announce Type: new Abstract: Post-training for reasoning models typically combines supervised fine-tuning with reinforcement learning from verifiable rewards, most commonly with GRPO. [LLM] [Reasoning]
+- arXiv:2605.30641v1 Announce Type: new Abstract: Large language models (LLMs) can reveal and amplify societal biases during chain-of-thought (CoT) generation. [LLM] [Reasoning]
+- arXiv:2605.30570v1 Announce Type: new Abstract: We investigate the application of MAP-Elites (a well-known quality diversity algorithm) to design levels for First-Person Shooter (FPS) games. [DeFi]
 
 ## AI Research
 
-### 1. When, why, and how do diffusion posterior samplers fail? A finite-sample lens
+### 1. Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents
 
-**Summary:** Diffusion models have excellent capacity to model complex distributions of natural data, which has made them a popular and effective choice for posterior sampling in imaging inverse problems.
+**Summary:** arXiv:2605.30621v1 Announce Type: new Abstract: LLM agents are increasingly deployed as systems built around editable external harnesses, including prompts, skills, memories and tools, that shape task execution without changing model parameters.
 
-**Why it matters:** Existing methods can incorporate any measurement model at inference time but must use an inexact approximation for the likelihood at intermediate timesteps for computational tractability.
+**Why it matters:** Harness self-evolution adapts such agents by updating these harnesses from execution evidence.
 
-**Link:** [http://arxiv.org/abs/2605.30330v1](http://arxiv.org/abs/2605.30330v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. SoundnessBench: Can Your AI Scientist Really Tell Good Research Ideas from Bad Ones?
-
-**Summary:** Autonomous AI research agents aim to accelerate scientific discovery by automating the research pipeline, from hypothesis generation to peer review.
-
-**Why it matters:** However, existing benchmarks rarely test a fundamental bottleneck: whether Large Language Models can judge the methodological viability of a research idea before expending time and computational resou
-
-**Link:** [http://arxiv.org/abs/2605.30329v1](http://arxiv.org/abs/2605.30329v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.30621](https://arxiv.org/abs/2605.30621) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Resolution Diagnostics for Paired LLM Evaluation
+### 2. Scalable Constrained Multi-Agent Reinforcement Learning via State Augmentation and Consensus for Separable Dynamics
 
-**Summary:** Across two public LLM leaderboards, many displayed pairwise rankings do not meet a conventional paired-test resolution target under the actual paired evaluation design: 11 of 40 Open LLM Leaderboard v1 pairwise comparisons and 4 of 9 MMLU-Pro top-10 
+**Summary:** arXiv:2605.30461v1 Announce Type: new Abstract: We present a distributed approach for constrained Multi-Agent Reinforcement Learning (MARL) that combines state-augmented policy learning with distributed consensus over dual variables.
 
-**Why it matters:** The MMLU-Pro count rises to 6/9 under real subject-level clustering and stays at 5-6 out of 9 in 99.9% of category-bootstrap resamples.
+**Why it matters:** Our method targets systems where agents have separable dynamics but must coordinate to satisfy global resource constraints, a setting in which, as we demonstrate empirically, independent learning fail
 
-**Link:** [http://arxiv.org/abs/2605.30315v1](http://arxiv.org/abs/2605.30315v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.30461](https://arxiv.org/abs/2605.30461) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Statistical Embeddings for Similarity, Retrieval, and Interpretable Alignment of Numeric Tabular Datasets
-
-**Summary:** Numeric tabular datasets are the dominant data format in scientific practice, yet large language models lack native mechanisms for representing numeric datasets in a meaningful way across heterogeneous feature spaces.
-
-**Why it matters:** Existing approaches either target predictive modeling over individual datasets, which requires a shared set of variable definitions, or lack mechanisms for interpretable cross-dataset alignment.
-
-**Link:** [http://arxiv.org/abs/2605.30289v1](http://arxiv.org/abs/2605.30289v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. Same Evidence, Different Answers: Canonical-Context On-Policy Distillation for Multi-Turn Language Models
+### 3. COMPASS: Cognitive MCTS-Guided Process Alignment for Safe Search Agents
 
-**Summary:** Large language models (LLMs) often solve a task when all instructions are given in a single prompt, but fail when the same information is revealed gradually across turns.
+**Summary:** arXiv:2605.30838v1 Announce Type: new Abstract: LLM-powered search agents enable multi-step reasoning and tool use.
 
-**Why it matters:** When a clean FULL prompt and a RAW-SHARDED conversation contain the same complete user evidence, the model should still arrive at the same answer.
+**Why it matters:** However, these capabilities introduce retrieval-induced safety degradation, as harmful intents may decompose into seemingly innocuous sub-queries that lead to unsafe outcomes.
 
-**Link:** [http://arxiv.org/abs/2605.30251v1](http://arxiv.org/abs/2605.30251v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.30838](https://arxiv.org/abs/2605.30838) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Distilling LLM Feedback for Lean Theorem Proving
+
+**Summary:** arXiv:2605.30861v1 Announce Type: new Abstract: Post-training for reasoning models typically combines supervised fine-tuning with reinforcement learning from verifiable rewards, most commonly with GRPO.
+
+**Why it matters:** However, this algorithm suffers from sparse rewards, limited exploration, and mode collapse.
+
+**Link:** [https://arxiv.org/abs/2605.30861](https://arxiv.org/abs/2605.30861) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. COFT: Counterfactual-Conformal Decoding for Fair Chain-of-Thought Reasoning in Large Language Models
+
+**Summary:** arXiv:2605.30641v1 Announce Type: new Abstract: Large language models (LLMs) can reveal and amplify societal biases during chain-of-thought (CoT) generation.
+
+**Why it matters:** We present COFT (Chain of Fair Thought), a training-free decoding method that applies token-level fairness control at decode time, with distribution-free marginal validity guarantees (under exchangeab
+
+**Link:** [https://arxiv.org/abs/2605.30641](https://arxiv.org/abs/2605.30641) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Crypto walked so banks could run
+### 1. Procedural Generation of First Person Shooter Maps using Map-Elites
 
-**Summary:** The following is a guest post and opinion from Ben Nadareski, Co-founder &#038; CEO of Solstice .
+**Summary:** arXiv:2605.30570v1 Announce Type: new Abstract: We investigate the application of MAP-Elites (a well-known quality diversity algorithm) to design levels for First-Person Shooter (FPS) games.
 
-**Why it matters:** Institutions were never going to arrive in crypto the way crypto wanted them to.
+**Why it matters:** We consider two well-known map representations (All-Black and Grid-Graph) and introduce two novel representations (Point-Line and Spatial-Layout) that improve the characterization of FPS maps.
 
-**Link:** [https://cryptoslate.com/crypto-walked-so-banks-could-run/](https://cryptoslate.com/crypto-walked-so-banks-could-run/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. VENTURE definition and meaning | Collins English Dictionary
-
-**Summary:** 10 meanings: 1.
-
-**Why it matters:** to expose to danger; hazard 2.
-
-**Link:** [https://www.collinsdictionary.com/dictionary/english/venture](https://www.collinsdictionary.com/dictionary/english/venture) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2605.30570](https://arxiv.org/abs/2605.30570) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Cosmos-based Gravity Bridge drained of $5.4 million in suspected key compromise, researchers say
+### 2. GETA: Generalized Encrypted Traffic Analysis
 
-**Summary:** The attacker took USDC, ether, tether and PAYG tokens before laundering a portion through ChangeNow and Binance.
+**Summary:** Traditional traffic analysis is being fundamentally challenged by the rapid adoption of encryption, tunnelling, and privacy-preserving protocols, which increasingly obscure packet payloads and limit the usefulness of Deep Packet Inspection (DPI).
 
-**Why it matters:** New development in cosmos-based gravity bridge drained of $5.4 million in suspected key compromise, researchers say.
+**Why it matters:** Although machine learning has advanced encrypted traffic analysis, existing approaches often remain tied to protocol-specific header features, depend on large labelled datasets, and degrade when deplo
 
-**Link:** [https://www.theblock.co/post/403108/cosmos-based-gravity-bridge-drained-of-5-4-million-in-suspected-key-compromise-researchers-say?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403108/cosmos-based-gravity-bridge-drained-of-5-4-million-in-suspected-key-compromise-researchers-say?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Onshape | Product Development Platform
-
-**Summary:** Onshape is a product development platform that brings together all the tools needed to develop a product from conception to production.
-
-**Why it matters:** New development in onshape | product development platform.
-
-**Link:** [https://www.onshape.com/en/](https://www.onshape.com/en/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2605.31277v1](http://arxiv.org/abs/2605.31277v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Texas appoints CleanSpark exec, bitcoin miner CEO to Strategic Bitcoin Reserve committee
+### 3. Free-Riding in the AI Economy: Demystifying Logic Flaws in x402-Enabled Payment Systems
 
-**Summary:** Texas is seeking a custodian to transition reserve assets from Blackrock's IBIT into direct bitcoin holdings.
+**Summary:** The agentic economy demands programmatic financial rails, positioning the x402 protocol as the de facto standard for machine-to-machine payments.
 
-**Why it matters:** New development in texas appoints cleanspark exec, bitcoin miner ceo to strategic bitcoin reserve committee.
+**Why it matters:** However, bridging synchronous HTTP requests with asynchronous blockchain finality introduces profound state synchronization challenges.
 
-**Link:** [https://www.theblock.co/post/403026/texas-cleanspark-exec-bitcoin-miner-ceo-strategic-bitcoin-reserve-committee?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403026/texas-cleanspark-exec-bitcoin-miner-ceo-strategic-bitcoin-reserve-committee?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2605.30998v1](http://arxiv.org/abs/2605.30998v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 4. Hyperliquid’s HYPE rally is bigger than a new all-time high
+
+**Summary:** The Hyperliquid HYPE rally reached a new HYPE all-time high of $68.64 on May 30, extending a month that has already delivered roughly 50% in gains and over $1.4 billion in single-day trading volume.
+
+**Why it matters:** The HYPE price move came the day after the CFTC approved KalshiEX's BTCPERP contract, the first Bitcoin perpetual futures product cleared [&#8230;] The post Hyperliquid’s HYPE rally is bigger than a n
+
+**Link:** [https://cryptoslate.com/hyperliquid-hype-rally-etf-cftc-perps/](https://cryptoslate.com/hyperliquid-hype-rally-etf-cftc-perps/) | Source: CryptoSlate
 
 **Confidence:** MED
+
+
+### 5. Digital euro is key to counter stablecoin risks, says ECB’s Schnabel
+
+**Summary:** Isabel Schnabel, an ECB board member, said Monday that central banks should respond to stablecoin risks with strong regulation and CBDCs.
+
+**Why it matters:** New development in digital euro is key to counter stablecoin risks, says ecb’s schnabel.
+
+**Link:** [https://www.theblock.co/post/403142/digital-euro-stablecoin-risks-ecb?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403142/digital-euro-stablecoin-risks-ecb?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Quoting Karen Kwok for Reuters Breakingviews
+### 1. Early Prediction of Future Behavioral Strategy from Process Traces
 
-**Summary:** Anthropic defines “run-rate revenue” in two parts.
+**Summary:** arXiv:2605.30550v1 Announce Type: new Abstract: Adaptive systems often need to make task-specific decisions about people from limited evidence: a tutor may need to anticipate how a learner will approach a new problem, a game may need to adapt when a 
 
-**Why it matters:** Use the last 28 days of sales ⁠from customers charged on a consumption basis and multiply it by 13.
+**Why it matters:** These decisions depend on person-level tendencies that shape how people solve related tasks, but such tendencies are diffi
 
-**Link:** [https://simonwillison.net/2026/May/31/anthropic-run-rate/#atom-everything](https://simonwillison.net/2026/May/31/anthropic-run-rate/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2605.30550](https://arxiv.org/abs/2605.30550) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. A Unified Framework for Gradient Aggregation in Multi-Objective Optimization
+
+**Summary:** arXiv:2605.30452v1 Announce Type: new Abstract: Many machine learning problems involve multiple inherent trade-offs that are best addressed by gradient-based multi-objective optimization (MOO) algorithms.
+
+**Why it matters:** Existing methods are often proposed with various motivations, analyzed case by case, and differ algorithmically in how the component gradients are aggregated at each step.
+
+**Link:** [https://arxiv.org/abs/2605.30452](https://arxiv.org/abs/2605.30452) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. A Novel Evaluation Metric for Unsupervised Learning in AIS-Based Maritime Anomaly Detection: MADQI
+
+**Summary:** arXiv:2605.30388v1 Announce Type: new Abstract: This paper introduces a new systematic framework for detecting anomalies in maritime Automatic Identification System (AIS) datasets.
+
+**Why it matters:** These anomalies include abnormal vessel behaviours related to speed, position jumps, time gaps, and turn angles.
+
+**Link:** [https://arxiv.org/abs/2605.30388](https://arxiv.org/abs/2605.30388) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. SPECTRA: Synthetic IR Test Collections with Relevance Oracles and Controlled Distractor Diagnostics
+
+**Summary:** Scalable information retrieval testing needs corpora that are large enough to stress index construction, ranking latency, query routing, and evaluation tooling, yet human-judged test collections remain expensive and may be unavailable when documents 
+
+**Why it matters:** This paper introduces SPECTRA, a reproducible framework for generating synthetic text corpora and retrieval test collections through a separation of latent topical structure, surface text realization,
+
+**Link:** [http://arxiv.org/abs/2605.31575v1](http://arxiv.org/abs/2605.31575v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Strategy selling? Saylor’s Bitcoin transfer to Coinbase puts his treasury model under cash pressure
+### 5. Refining Word-Based Grammatical Error Annotation for L2 Korean
 
-**Summary:** On May 29, Strategy (formerly MicroStrategy) moved more than 411 Bitcoin to Coinbase Prime, drawing fresh scrutiny to Michael Saylor’s financing model.
+**Summary:** arXiv:2605.30545v1 Announce Type: new Abstract: Korean grammatical error correction (K-GEC) presents a structural mismatch between word-based evaluation and the morpheme-level locus of many learner errors.
 
-**Why it matters:** Arkham Intelligence data showed two transfers of roughly 205.3 BTC and 206.2 BTC from Strategy-associated wallets before the coins reached the destination address.
+**Why it matters:** Postpositions and verbal endings are bound to lexical hosts, but they encode grammatical relations that must be represented in correction and evaluation.
 
-**Link:** [https://cryptoslate.com/strategy-selling-coinbase-bitcoin-transfer-puts-saylors-treasury-model-under-cash-pressure/](https://cryptoslate.com/strategy-selling-coinbase-bitcoin-transfer-puts-saylors-treasury-model-under-cash-pressure/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2605.30545](https://arxiv.org/abs/2605.30545) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. Where Are the Economies of Scale in Homebuilding?
-
-**Summary:** Over the last few months we&#8217;ve examined the extent of the construction industry&#8217;s productivity problem.
-
-**Why it matters:** New development in where are the economies of scale in homebuilding?.
-
-**Link:** [https://www.construction-physics.com/p/where-are-the-economies-of-scale](https://www.construction-physics.com/p/where-are-the-economies-of-scale) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 4. The US debt machine is getting harder to stabilize – So where does Bitcoin fit in?
-
-**Summary:** The US Treasury market is the foundation of the global financial system.
-
-**Why it matters:** It determines mortgage rates, government borrowing costs, corporate lending, and the price of money across the world.
-
-**Link:** [https://cryptoslate.com/the-us-debt-machine-is-getting-harder-to-stabilize-so-where-does-bitcoin-fit-in/](https://cryptoslate.com/the-us-debt-machine-is-getting-harder-to-stabilize-so-where-does-bitcoin-fit-in/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 5. The Fed’s rate lever is breaking as bond markets stop following its lead
-
-**Summary:** For decades, the Fed stabilized the economy with one simple tool: interest rates.
-
-**Why it matters:** Raise them to cool inflation, and cut them to stimulate growth.
-
-**Link:** [https://cryptoslate.com/fed-interest-rate-lever-is-breaking/](https://cryptoslate.com/fed-interest-rate-lever-is-breaking/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Deep Cuts
 
-### 1. DP-SAPF: Saliency-Aware Parameter Fine-tuning of Public Models for Differentially Private Image Synthesis
+### 1. Transforming and Encoding FTS for SAT Solving: What Helps, What Hurts (Extended Version)
 
-**Summary:** Differentially private (DP) image synthesis generates images that preserve the statistical characteristics of a sensitive dataset, enabling sensitive data analysis and usage while providing rigorous guarantees of privacy leakage.
+**Summary:** arXiv:2605.30563v1 Announce Type: new Abstract: Factored tasks are a classical planning representation that extends SAS+ with limited forms of disjunctive preconditions, conditional effects, and angelic nondeterminism.
 
-**Why it matters:** Existing methods fine-tune public models using DP Stochastic Gradient Descent (DP-SGD) on sensitive images to generate synthetic images.
+**Why it matters:** This allows for a more compact representation of tasks than traditional formalisms such as STRIPS or SAS+, and supports a wide range of task transformations.
 
-**Link:** [http://arxiv.org/abs/2605.30312v1](http://arxiv.org/abs/2605.30312v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Fingerprinting Inference Systems of Large Language Models
-
-**Summary:** The behavior of LLMs does not depend solely on the model itself.
-
-**Why it matters:** Components of the inference system, such as the inference engine, attention backend, and hardware platform, subtly influence how inputs are processed.
-
-**Link:** [http://arxiv.org/abs/2605.29979v1](http://arxiv.org/abs/2605.29979v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 3. Honeyval: A Comprehensive Evaluation Framework for LLM-powered HTTP Honeypots
-
-**Summary:** Honeypots are decoy systems mimicking real system components designed to defend against cyber attacks.
-
-**Why it matters:** Recently, LLMs increasingly serve as simulation backbones for honeypots.
-
-**Link:** [http://arxiv.org/abs/2605.29963v1](http://arxiv.org/abs/2605.29963v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection
-
-**Summary:** Large language models (LLMs) can detect software vulnerabilities, but how do they actually identify vulnerable code?
-
-**Why it matters:** We address this question using mechanistic interpretability; analyzing the internal computations of a neural network to understand its reasoning process.Using Circuit Tracer on Gemma-2-2b, we trace th
-
-**Link:** [http://arxiv.org/abs/2605.29901v1](http://arxiv.org/abs/2605.29901v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
-
-
-### 5. Cert-LAS: Toward Certified Model Ownership Verification for Text-to-Image Diffusion Models via Layer-Adaptive Smoothing
-
-**Summary:** Large-scale text-to-image (T2I) diffusion models have enabled unprecedented creative applications, but their unauthorized use has raised serious intellectual property concerns, making model ownership verification (MOV) increasingly critical.
-
-**Why it matters:** We find that existing backdoor-based diffusion watermarking methods often (implicitly) assume a "faithful" verification process, namely, that the verifier can query a suspicious model and obtain the f
-
-**Link:** [http://arxiv.org/abs/2605.29809v1](http://arxiv.org/abs/2605.29809v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2605.30563](https://arxiv.org/abs/2605.30563) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 2. Generating Graph-like Rules for Knowledge Graph Reasoning via Diffusion Models
+
+**Summary:** arXiv:2605.30747v1 Announce Type: new Abstract: Logical rules constitute a cornerstone of knowledge graph (KG) reasoning, valued for their interpretability and ability to model relational patterns.
+
+**Why it matters:** However, existing rule mining methods predominantly focus on simple chain-like rules and therefore neglect the richer relational information encoded in graph-like structures, such as cycles and branch
+
+**Link:** [https://arxiv.org/abs/2605.30747](https://arxiv.org/abs/2605.30747) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. BilliardPhys-Bench: Benchmarking Physical Reasoning and Visual Dynamics of Multimodal LLMs
+
+**Summary:** arXiv:2605.30900v1 Announce Type: new Abstract: Current multimodal models handle static image recognition well, but intuitive physical reasoning remains a weakness.
+
+**Why it matters:** Predicting how objects will move and interact from a single image is still difficult for these systems.
+
+**Link:** [https://arxiv.org/abs/2605.30900](https://arxiv.org/abs/2605.30900) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 4. COLLEAGUE.SKILL: Automated AI Skill Generation via Expert Knowledge Distillation
+
+**Summary:** arXiv:2605.31264v1 Announce Type: new Abstract: LLM agents are increasingly expected not only to complete isolated tasks, but also to carry bounded representations of human expertise, judgment, and interaction style.
+
+**Why it matters:** Building such person-grounded agents remains difficult because actionable knowledge associated with a person or role is usually embedded in heterogeneous traces rather than written as clean instructio
+
+**Link:** [https://arxiv.org/abs/2605.31264](https://arxiv.org/abs/2605.31264) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Can LLM Teams Play What? Where? When?
+
+**Summary:** arXiv:2605.30459v1 Announce Type: new Abstract: Large language models (LLMs) remain limited on tasks requiring indirect reasoning, cultural knowledge, and coordinated hypothesis testing.
+
+**Why it matters:** We investigate whether team-based interaction improves LLM performance in What?
+
+**Link:** [https://arxiv.org/abs/2605.30459](https://arxiv.org/abs/2605.30459) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-05-31. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-01. Items are ranked by automated relevance scoring; verify before acting.*
