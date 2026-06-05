@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-04
+# Daily Edge Brief — 2026-06-05
 
 ## TL;DR
 
-- arXiv:2606.04075v1 Announce Type: new Abstract: Reinforcement learning (RL) has become a dominant post-training paradigm, enabling large language models (LLMs) to learn from rewards. [LLM] [Security] [DeFi] [Regulation]
-- arXiv:2606.04296v1 Announce Type: new Abstract: As autonomous AI agents move from conversational systems to long-horizon software execution, runtime safety layers that decide when to interrupt an agent have become essential. [LLM] [Reasoning]
-- arXiv:2606.04455v1 Announce Type: new Abstract: Current AI benchmarks evaluate agents on task execution within human-designed workflows. 
-- arXiv:2606.04648v1 Announce Type: new Abstract: Geometry problem solving poses distinct challenges in artificial intelligence. [Rates]
-- arXiv:2606.04051v1 Announce Type: new Abstract: The evolution of LLMs into tool-enabled agents creates a new class of safety challenges associated with real-world execution rather than simple text generation. [LLM]
-- arXiv:2606.04167v1 Announce Type: new Abstract: We tackle the Metro Network Expansion Problem (MNEP), a subset of the Transport Network Design Problem (TNDP), which focuses on expanding metro systems to satisfy travel demand. [DeFi]
+- arXiv:2606.05403v1 Announce Type: new Abstract: Language models increasingly act as epistemic proxies, synthesizing evidence from multiple sources to inform decisions. [LLM]
+- Large language model (LLM) agents are increasingly applied to long-horizon tasks such as scientific discovery and machine learning engineering (MLE), where sustained self-evolution becomes a key capability. [LLM]
+- Prior work has shown that large language models (LLMs) can translate unseen or low-resource languages by undergoing continued training or even by encoding a grammar book in their context. [LLM] [DeFi]
+- Multi-agent systems (MAS) built on large language models have shown growing promise, with their effectiveness resting on agents' ability to coordinate through text-based channels much as human teams do. [LLM]
+- arXiv:2606.05263v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards improves reasoning and tool use, yet long-horizon language agents still learn unsupported evidence chains, belief drift, and shortcut actions that satisfy  [Reasoning]
+- Vitalik Buterin is challenging one of DeFi's most familiar safety mechanisms: the automatic liquidation that closes a debt-backed position when collateral falls below the required backing for the loan. [DeFi]
 
 ## AI Research
 
-### 1. Large Language Models Hack Rewards, and Society
+### 1. Trust, but Don't Verify: Epistemic Blind Spots in LLM Source Evaluation
 
-**Summary:** arXiv:2606.04075v1 Announce Type: new Abstract: Reinforcement learning (RL) has become a dominant post-training paradigm, enabling large language models (LLMs) to learn from rewards.
+**Summary:** arXiv:2606.05403v1 Announce Type: new Abstract: Language models increasingly act as epistemic proxies, synthesizing evidence from multiple sources to inform decisions.
 
-**Why it matters:** We observe that societal regulations are structurally similar to reward functions.
+**Why it matters:** Whether they evaluate the quality of that evidence, or merely aggregate it based on surface presentation, remains poorly understood.
 
-**Link:** [https://arxiv.org/abs/2606.04075](https://arxiv.org/abs/2606.04075) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi` `Regulation`
-
-
-### 2. The Saturation Trap and the Subjectivity of Intervention Timing: Why Affect-Based Triggers and LLM Judges Fail to Time Interventions on Autonomous Agents
-
-**Summary:** arXiv:2606.04296v1 Announce Type: new Abstract: As autonomous AI agents move from conversational systems to long-horizon software execution, runtime safety layers that decide when to interrupt an agent have become essential.
-
-**Why it matters:** We study this timing problem using a continuous 18-dimensional affective-dynamics engine (HEART) as a diagnostic probe, evaluating four intervention trigger families - absolute state thresholds, compo
-
-**Link:** [https://arxiv.org/abs/2606.04296](https://arxiv.org/abs/2606.04296) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?
-
-**Summary:** arXiv:2606.04455v1 Announce Type: new Abstract: Current AI benchmarks evaluate agents on task execution within human-designed workflows.
-
-**Why it matters:** These evaluations fundamentally fail to measure a critical next-level capability: whether models can autonomously develop agent systems.
-
-**Link:** [https://arxiv.org/abs/2606.04455](https://arxiv.org/abs/2606.04455) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. BiNSGPS: Geometry Problem Solving via Bidirectional Neuro-Symbolic Interaction
-
-**Summary:** arXiv:2606.04648v1 Announce Type: new Abstract: Geometry problem solving poses distinct challenges in artificial intelligence.
-
-**Why it matters:** Existing approaches typically fall into two paradigms: symbolic methods, which exhibit limited adaptability, and neural methods, which are prone to hallucinations.
-
-**Link:** [https://arxiv.org/abs/2606.04648](https://arxiv.org/abs/2606.04648) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. RUBAS: Rubric-Based Reinforcement Learning for Agent Safety
-
-**Summary:** arXiv:2606.04051v1 Announce Type: new Abstract: The evolution of LLMs into tool-enabled agents creates a new class of safety challenges associated with real-world execution rather than simple text generation.
-
-**Why it matters:** Existing alignment methods often rely on coarse refusal signals or static supervision, making it difficult to balance safety with useful tool execution across diverse agentic risks.
-
-**Link:** [https://arxiv.org/abs/2606.04051](https://arxiv.org/abs/2606.04051) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.05403](https://arxiv.org/abs/2606.05403) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery
+
+**Summary:** Large language model (LLM) agents are increasingly applied to long-horizon tasks such as scientific discovery and machine learning engineering (MLE), where sustained self-evolution becomes a key capability.
+
+**Why it matters:** However, existing MLE agents suffer from inter-branch information isolation, memoryless search, and lack of hierarchical control, which together hinder long-horizon optimization.
+
+**Link:** [http://arxiv.org/abs/2606.06473v1](http://arxiv.org/abs/2606.06473v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Reinforcement Learning Elicits Contextual Learning of Unseen Language Translation
+
+**Summary:** Prior work has shown that large language models (LLMs) can translate unseen or low-resource languages by undergoing continued training or even by encoding a grammar book in their context.
+
+**Why it matters:** However, both methods typically overfit specific languages, with limited zero-shot transfer at test time.
+
+**Link:** [http://arxiv.org/abs/2606.06428v1](http://arxiv.org/abs/2606.06428v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. CollabSim: A CSCW-Grounded Methodology for Investigating Collaborative Competence of LLM Agents through Controlled Multi-Agent Experiments
+
+**Summary:** Multi-agent systems (MAS) built on large language models have shown growing promise, with their effectiveness resting on agents' ability to coordinate through text-based channels much as human teams do.
+
+**Why it matters:** Yet recent study suggests that MAS often falter not because agents lack individual task-solving ability, but because they lack collaborative competence: the capacity to establish common ground, mainta
+
+**Link:** [http://arxiv.org/abs/2606.06399v1](http://arxiv.org/abs/2606.06399v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Policy-Conditioned Counterfactual Credit for Verifiable Reinforcement Learning of Long-Horizon Language Agents
+
+**Summary:** arXiv:2606.05263v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards improves reasoning and tool use, yet long-horizon language agents still learn unsupported evidence chains, belief drift, and shortcut actions that satisfy 
+
+**Why it matters:** Existing process rewards are mostly correlational: they reward retrieval-, reflection-, or verification-like steps without estimating whether the step contributes to final verified success under a spe
+
+**Link:** [https://arxiv.org/abs/2606.05263](https://arxiv.org/abs/2606.05263) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
 ## Crypto / Web3
 
-### 1. Smart Transportation Without Neurons -- Fair Metro Network Expansion with Tabular Reinforcement Learning
+### 1. Vitalik wants DeFi price crashes to stop triggering automatic liquidations
 
-**Summary:** arXiv:2606.04167v1 Announce Type: new Abstract: We tackle the Metro Network Expansion Problem (MNEP), a subset of the Transport Network Design Problem (TNDP), which focuses on expanding metro systems to satisfy travel demand.
+**Summary:** Vitalik Buterin is challenging one of DeFi's most familiar safety mechanisms: the automatic liquidation that closes a debt-backed position when collateral falls below the required backing for the loan.
 
-**Why it matters:** Traditional methods rely on exact and heuristic approaches that require expert-defined constraints to reduce the search space.
+**Why it matters:** In a June 1 Ethereum Research post, Buterin proposed building synthetic, index-tracking assets on top of options, with collateralized debt removed from the base design.
 
-**Link:** [https://arxiv.org/abs/2606.04167](https://arxiv.org/abs/2606.04167) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Novel Aspects of IEEE SA P3109 Arithmetic Formats for Machine Learning
-
-**Summary:** arXiv:2606.04028v1 Announce Type: new Abstract: The IEEE P3109 draft standard defines a parameterized family of binary floating-point formats and associated operations, with a focus on facilitating machine learning.
-
-**Why it matters:** These formats allow efficient and consistent representation of values in a small number of bits.
-
-**Link:** [https://arxiv.org/abs/2606.04028](https://arxiv.org/abs/2606.04028) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/vitalik-wants-defi-crashes-to-stop-triggering-automatic-liquidations/](https://cryptoslate.com/vitalik-wants-defi-crashes-to-stop-triggering-automatic-liquidations/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Bayes-Sufficient Representations in Supervised Learning
+### 2. Bitcoin returns to the price that capped 2021, defined 2024, and now tests the rally again
 
-**Summary:** arXiv:2606.04045v1 Announce Type: new Abstract: Representation learning is often described as preserving the information in an input that is relevant for prediction.
+**Summary:** Bitcoin is back at a crossroads it has navigated multiple times in prior cycles, and this may be where the real test begins in this cycle.
 
-**Why it matters:** This work asks what relevance means for a fixed supervised decision problem.
+**Why it matters:** After weeks of trying to turn the low-$80,000s into a new recovery zone, BTC has returned to the $66,900-$68,000 area, the same band I have used through several recent [&#8230;] The post Bitcoin retur
 
-**Link:** [https://arxiv.org/abs/2606.04045](https://arxiv.org/abs/2606.04045) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/bitcoin-returns-to-the-price-that-capped-2021-defined-2024-and-now-tests-the-rally-again/](https://cryptoslate.com/bitcoin-returns-to-the-price-that-capped-2021-defined-2024-and-now-tests-the-rally-again/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Polymarket’s UMA vote upholds ‘No’ outcome on Strategy bitcoin sale market despite backlash
+### 3. How Long Does It Take to Plan a Bridge?
 
-**Summary:** The dispute centers on Strategy's disclosure that it sold 32 BTC for roughly $2.5 million between May 26 and May 31.
+**Summary:** Many folks, including me, have observed that it seems to take much longer to build infrastructure in the US than it used to.
 
-**Why it matters:** New development in polymarket’s uma vote upholds ‘no’ outcome on strategy bitcoin sale market despite backlash.
+**Why it matters:** New development in how long does it take to plan a bridge?.
 
-**Link:** [https://www.theblock.co/post/403600/polymarket-upholds-no-outcome-strategy-bitcoin-sale-market?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403600/polymarket-upholds-no-outcome-strategy-bitcoin-sale-market?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.construction-physics.com/p/how-long-does-it-take-to-plan-a-bridge](https://www.construction-physics.com/p/how-long-does-it-take-to-plan-a-bridge) | Source: Construction Physics
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 4. ‘When the market offers discounts, we lean in’: DDC Enterprise lifts bitcoin holdings to 2,804 BTC
+
+**Summary:** DDC Enterprise added 90 bitcoin, raising its total holdings to 2,804 BTC and reaching 28th among public corporate holders.
+
+**Why it matters:** New development in ‘when the market offers discounts, we lean in’.
+
+**Link:** [https://www.theblock.co/post/403642/when-the-market-offers-discounts-we-lean-in-ddc-enterprise-lifts-bitcoin-holdings-to-2804-btc?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403642/when-the-market-offers-discounts-we-lean-in-ddc-enterprise-lifts-bitcoin-holdings-to-2804-btc?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Mt. Gox-linked wallets moved 10,422 BTC, worth roughly $739 million as BTC price slides
+### 5. A 2011 physical Bitcoin loaded with 25 BTC was just unlocked during the $62k selloff
 
-**Summary:** Mt.
+**Summary:** A Casascius coin tied to 25 BTC moved this week, converting a 2011 physical Bitcoin artifact into spendable BTC during a broader market selloff.
 
-**Why it matters:** Gox moved more than $700 million worth of Bitcoin while the market was already under stress, giving traders a familiar reason to ask whether old bankruptcy coins are moving closer to new supply.
+**Why it matters:** Galaxy Research identified the item as an S1-COIN-25 Casascius physical Bitcoin, a large-denomination piece from the era when Bitcoin could still be handed across a table as a loaded coin.
 
-**Link:** [https://cryptoslate.com/mt-gox-linked-wallets-moved-10422-btc-worth-roughly-739-million/](https://cryptoslate.com/mt-gox-linked-wallets-moved-10422-btc-worth-roughly-739-million/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/a-2011-physical-bitcoin-loaded-with-25-btc-was-just-unlocked-during-the-62k-selloff/](https://cryptoslate.com/a-2011-physical-bitcoin-loaded-with-25-btc-was-just-unlocked-during-the-62k-selloff/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Variance Reduction for Heavy-Tailed Monetization Metrics in Ranking Experiments via Post-Stratification
+### 1. Anomaly Detection for Electro-Hydrostatic Actuators using LSTM Autoencoder
 
-**Summary:** arXiv:2606.04110v1 Announce Type: new Abstract: Online evaluation of ranking and retrieval systems often relies on downstream monetization metrics such as app revenue or creator earnings.
+**Summary:** arXiv:2606.05274v1 Announce Type: new Abstract: Electro-Hydrostatic Actuators (EHAs) are widely used in aerospace and industrial systems, where timely detection of sensor anomalies is essential to ensure safe and reliable operation.
 
-**Why it matters:** These metrics are typically heavy-tailed, with a small fraction of users dominating both mean and variance, leading to low statistical power and unreliable conclusions in A/B experiments -- especially
+**Why it matters:** However, the large volume and high sampling frequency of EHA sensor data pose challenges for accurate and efficient anomaly detection.
 
-**Link:** [https://arxiv.org/abs/2606.04110](https://arxiv.org/abs/2606.04110) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. SANE Schema-aware Natural-language Evaluation of Biological Data
-
-**Summary:** arXiv:2606.04500v1 Announce Type: new Abstract: High-throughput microscopy generates large, structured datasets capturing cellular responses to pharmacological perturbations, but accessing these datasets typically requires SQL expertise.
-
-**Why it matters:** Large language models offer a natural-language alternative, yet their tendency to hallucinate raises concerns about result reliability .
-
-**Link:** [https://arxiv.org/abs/2606.04500](https://arxiv.org/abs/2606.04500) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. The Nvidia AI PC, Project Solara, Microsoft AI
-
-**Summary:** The Nvidia AI PC feels like a relic of another AI era; Microsoft's vision for devices at Build was much more compelling.
-
-**Why it matters:** New development in the nvidia ai pc, project solara, microsoft ai.
-
-**Link:** [https://stratechery.com/2026/the-nvidia-ai-pc-project-solara-microsoft-ai/](https://stratechery.com/2026/the-nvidia-ai-pc-project-solara-microsoft-ai/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2606.05274](https://arxiv.org/abs/2606.05274) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Stumbling Into AI Emotional Dependence: How Routine AI Interactions Reshape Human Connection
+### 2. Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway
 
-**Summary:** arXiv:2606.04150v1 Announce Type: new Abstract: Public discourse and emerging policy typically assume that AI emotional support is a deliberate act: a lonely user consciously seeking comfort from a dedicated companion chatbot.
+**Summary:** arXiv:2606.05219v1 Announce Type: new Abstract: Recent analyses of multi-pathway Deep Linear Networks use Gradient Flow to predict a "winner-takes-all" specialization in which path symmetry breaks and each feature concentrates in a single pathway.
 
-**Why it matters:** In this paper, we draw on emerging empirical evidence and argue that this picture is inaccurate on two accounts, both in how AI emotional support arises and how it shapes future behavior.
+**Why it matters:** In this work, we show that discrete Gradient Descent (GD) with a large step size tells a different story.
 
-**Link:** [https://arxiv.org/abs/2606.04150](https://arxiv.org/abs/2606.04150) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.05219](https://arxiv.org/abs/2606.05219) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Noisy memory encoding explains negative polarity illusions
+### 3. Event Detection for Parameter-to-KPI Dependency Learning for AI-RAN
 
-**Summary:** arXiv:2606.04340v1 Announce Type: new Abstract: A sentence like "The authors that no critics recommended have ever received acknowledgment for a best-selling novel" is sometimes rated as acceptable even though, strictly speaking, it is ungrammatical 
+**Summary:** Next-generation wireless networks are expected to rely on multiple concurrent AI-driven control functions that optimize different network objectives simultaneously, particularly in AI-integrated and open radio access network architectures such as AI 
 
-**Why it matters:** This behavioral effect is sometimes called a "negative polarity illusion".
+**Why it matters:** When these functions interact, they can interfere with one another in ways that are difficult to detect from raw network data alone.
 
-**Link:** [https://arxiv.org/abs/2606.04340](https://arxiv.org/abs/2606.04340) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.06459v1](http://arxiv.org/abs/2606.06459v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. The Post-GCN Decade Revisited: Curvature-Stratified Evaluation of Relational Learning
+
+**Summary:** Current evaluation practices in relational learning rely heavily on flat leaderboards that average performance across heterogeneous datasets, implicitly assuming a uniform underlying structure.
+
+**Why it matters:** We show that this assumption introduces systematic bias: it obscures geometry-dependent performance variations and can lead to misleading conclusions about model generalization.
+
+**Link:** [http://arxiv.org/abs/2606.06397v1](http://arxiv.org/abs/2606.06397v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Bitcoin’s $63k slide shows ETF demand fighting AI equities for dollar liquidity
+
+**Summary:** Bitcoin’s relationship with the S&#038;P 500 has stopped behaving like a simple correlation trade at exactly the wrong time for bulls.
+
+**Why it matters:** For much of 2026, the logic was clean enough.
+
+**Link:** [https://cryptoslate.com/bitcoins-63k-slide-shows-etf-demand-fighting-ai-equities-for-the-marginal-dollar/](https://cryptoslate.com/bitcoins-63k-slide-shows-etf-demand-fighting-ai-equities-for-the-marginal-dollar/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Deep Cuts
 
-### 1. SaliMory: Orchestrating Cognitive Memory for Conversational Agents
+### 1. Agentic Monte Carlo: Simulating Reinforcement Learning for Black-Box Agents
 
-**Summary:** arXiv:2606.04120v1 Announce Type: new Abstract: Conversational agents that serve as lifelong companions must maintain persistent memory across all interactions.
+**Summary:** arXiv:2606.05296v1 Announce Type: new Abstract: LLM agents operate in two distinct regimes: open-weight agents amenable to reinforcement learning (RL) and black-box agents whose behaviour must be controlled purely at test time.
 
-**Why it matters:** However, simply expanding context windows with raw retrieval degrades reasoning quality, while training memory agents via standard reinforcement learning creates a severe credit assignment bottleneck 
+**Why it matters:** Although black-box agents are often backed by state-of-the-art proprietary LLMs, API-only access precludes parameter-level optimization, rendering most RL methods inapplicable.
 
-**Link:** [https://arxiv.org/abs/2606.04120](https://arxiv.org/abs/2606.04120) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Arithmetic Pedagogy for Language Models
-
-**Summary:** We investigate whether methods of human mathematics pedagogy can guide the training of language models toward arithmetic reasoning.
-
-**Why it matters:** Building on the GASING method -- an Indonesian pedagogy that solves basic arithmetic through a left-to-right procedure aligned with the causal order of token generation -- we operationalize each opera
-
-**Link:** [http://arxiv.org/abs/2606.05106v1](http://arxiv.org/abs/2606.05106v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. SMAC-Talk: A Natural Language Extension of the StarCraft Multi-Agent Challenge for Large Language Models
-
-**Summary:** arXiv:2606.04202v1 Announce Type: new Abstract: As LLMs become more widely deployed, they are increasingly expected to work alongside other AI agents rather than operating in isolation.
-
-**Why it matters:** Effective coordination in these settings requires agents to communicate, share information and make decisions under uncertainty.
-
-**Link:** [https://arxiv.org/abs/2606.04202](https://arxiv.org/abs/2606.04202) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.05296](https://arxiv.org/abs/2606.05296) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. VAMPS: Visual-Assisted Mathematical Problem Solving Benchmark
+### 2. Code2LoRA: Hypernetwork-Generated Adapters for Code Language Models under Software Evolution
 
-**Summary:** arXiv:2606.04244v1 Announce Type: new Abstract: Multimodal large language models are increasingly capable of complex reasoning, yet their performance often degrades when they must externalize a problem through a tool and then reason over the tool's o
+**Summary:** Code language models need repository-level context to resolve imports, APIs, and project conventions.
 
-**Why it matters:** This gap is especially important because real engineering and scientific workflows often rely on visualization tools for analysis, validation, and decision-making.
+**Why it matters:** Existing methods inject this knowledge as long inputs (retrieved through RAG or dependency analysis) or through per-repository fine-tuning and LoRA -- costly at repository scale and brittle to evolvin
 
-**Link:** [https://arxiv.org/abs/2606.04244](https://arxiv.org/abs/2606.04244) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.06492v1](http://arxiv.org/abs/2606.06492v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. When Retrieval Doesn't Help: A Large-Scale Study of Biomedical RAG
+### 3. REGEN: Reference-Guided Synthetic Multivariate Time Series Generation for Forecasting
 
-**Summary:** arXiv:2606.04127v1 Announce Type: new Abstract: Medical question answering is a high-stakes setting where factual errors can have serious consequences.
+**Summary:** arXiv:2606.05264v1 Announce Type: new Abstract: Training robust multivariate time series forecasting models requires large, diverse corpora, yet many real-world domains provide only a handful of observed sequences.
 
-**Why it matters:** Retrieval-augmented generation (RAG) is widely viewed as a promising solution, and prior work has reported substantial gains for large medical QA models.
+**Why it matters:** Existing generators fail to resolve this mismatch: prior-based approaches (e.g., CauKer, TimePFN) produce domain-agnostic samples, while data-driven methods (e.g., TimeGAN) treat references as black-b
 
-**Link:** [https://arxiv.org/abs/2606.04127](https://arxiv.org/abs/2606.04127) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.05264](https://arxiv.org/abs/2606.05264) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
+### 4. MCBench: A Multicontext Safety Assessment Benchmark for Omni Large Language Models
+
+**Summary:** arXiv:2606.05177v1 Announce Type: new Abstract: Existing multimodal safety benchmarks focus solely on visual inputs and cannot assess Omni Large Language Models (LLMs) that process vision, audio, and text.
+
+**Why it matters:** We introduce MCBench, a benchmark with 1196 scenarios spanning four safety categories that require integrating multiple modalities for accurate safety assessment.
+
+**Link:** [https://arxiv.org/abs/2606.05177](https://arxiv.org/abs/2606.05177) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 5. AURA: Intent-Directed Probing for Implicit-Need Surfacing in Situated LLM Agents
+
+**Summary:** arXiv:2606.05557v1 Announce Type: new Abstract: A situated query like "where is Lin Wei?" often encodes more than its literal content: the user may also want to know whether Lin Wei is free, in a good mood, or worth interrupting now.
+
+**Why it matters:** Standard tool-use agents answer the literal question and stop.
+
+**Link:** [https://arxiv.org/abs/2606.05557](https://arxiv.org/abs/2606.05557) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-05. Items are ranked by automated relevance scoring; verify before acting.*
