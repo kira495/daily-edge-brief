@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-06
+# Daily Edge Brief — 2026-06-07
 
 ## TL;DR
 
-- arXiv:2606.05445v1 Announce Type: new Abstract: We dream of AI agents that can read arbitrary designs and construct real-world objects from reusable building blocks. [LLM] [Reasoning] [Multimodal]
-- LLM agents are increasingly deployed on long-horizon tasks requiring sustained reasoning over extended interaction histories. [LLM] [Reasoning]
-- Large code language models (CodeLLMs) can generate and rewrite programs, enabling functionality-preserving code mutation that may be used to create diverse malware variants and evade signature-based detection. [LLM] [Regulation]
-- arXiv:2606.05256v1 Announce Type: new Abstract: This study analyzes a publicly released dataset from a discontinued field experiment on Reddit's r/ChangeMyView. [LLM]
-- arXiv:2606.05429v1 Announce Type: new Abstract: Post-training quantization (PTQ) is critical for the efficient deployment of large language models (LLMs). [LLM] [Scaling]
-- Existing learning-based detectors for Solidity smart-contracts reduce vulnerability detection to syntactic pattern matching within single functions, yet many of the most consequential exploits (The DAO, Cream Finance) exist not in any individual func [Reasoning] [Security]
+- Reliable rubric grading requires more than accurate score prediction. [LLM] [Reasoning]
+- Many real-world competitive systems require multiple decision-makers to act simultaneously under shared constraints, limited information, and repeated interaction, as in auctions, resource allocation, and security competition. [Regulation]
+- Medical imaging artificial intelligence has achieved strong performance in isolated image interpretation, but remains poorly aligned with radiological practice, where diagnosis and follow-up rely on comparison across prior studies and analogous refer [Reasoning] [Multimodal]
+- A long-standing finding in the causal learning literature is that adults struggle to identify conjunctive causal rules, where an effect requires the simultaneous presence of multiple causes, while performing better in disjunctive settings. [LLM]
+- Large language models are increasingly used to simulate social media users and infer how individuals may respond to online discussions. [LLM]
+- Onchain analysts described the move as defensive collateral management to reduce liquidation risk, not likely a sale. 
 
 ## AI Research
 
-### 1. Brick-Composer: Using MLLMs for Assembly with Diverse Bricks
+### 1. EDIT: Evidence-Diagnosed Intervention Training for Rule-Faithful LLM Grading
 
-**Summary:** arXiv:2606.05445v1 Announce Type: new Abstract: We dream of AI agents that can read arbitrary designs and construct real-world objects from reusable building blocks.
+**Summary:** Reliable rubric grading requires more than accurate score prediction.
 
-**Why it matters:** As a first step toward this vision, we study whether multimodal large language models (MLLMs) possess the visual grounding and spatial reasoning capabilities required for brick assembly.
+**Why it matters:** Each judgement must be grounded in the mark scheme and evidence from the student answer.
 
-**Link:** [https://arxiv.org/abs/2606.05445](https://arxiv.org/abs/2606.05445) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 2. Agent Memory: Characterization and System Implications of Stateful Long-Horizon Workloads
-
-**Summary:** LLM agents are increasingly deployed on long-horizon tasks requiring sustained reasoning over extended interaction histories.
-
-**Why it matters:** Realizing this at scale requires agents to persistently store, retrieve, and update their own memory across sessions.
-
-**Link:** [http://arxiv.org/abs/2606.06448v1](http://arxiv.org/abs/2606.06448v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.06350v1](http://arxiv.org/abs/2606.06350v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. SecRL-Prune: Structured Reinforcement Learning-Based Pruning of CodeLLMs for Preserving Adversarial Code Mutation
+### 2. DNQ: Deep Nash Q-Network for Partially Observable n-Player Games
 
-**Summary:** Large code language models (CodeLLMs) can generate and rewrite programs, enabling functionality-preserving code mutation that may be used to create diverse malware variants and evade signature-based detection.
+**Summary:** Many real-world competitive systems require multiple decision-makers to act simultaneously under shared constraints, limited information, and repeated interaction, as in auctions, resource allocation, and security competition.
 
-**Why it matters:** A key security question is whether this mutation capability survives model compression, which would make deployment feasible under limited hardware budgets.
+**Why it matters:** We study multi-turn simultaneous bidding as a controlled testbed for such problems and propose DNQ, a solver-in-the-loop equilibrium supervision framework for training bidding agents.
 
-**Link:** [http://arxiv.org/abs/2606.06254v1](http://arxiv.org/abs/2606.06254v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.06480v1](http://arxiv.org/abs/2606.06480v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. How Far Did They Go? The Persuasive Tactics of Covert LLM Agents in a Discontinued Field Experiment
+### 3. A Vision-language Framework for Comparative Reasoning in Radiology
 
-**Summary:** arXiv:2606.05256v1 Announce Type: new Abstract: This study analyzes a publicly released dataset from a discontinued field experiment on Reddit's r/ChangeMyView.
+**Summary:** Medical imaging artificial intelligence has achieved strong performance in isolated image interpretation, but remains poorly aligned with radiological practice, where diagnosis and follow-up rely on comparison across prior studies and analogous refer
 
-**Why it matters:** The intervention, conducted by unknown, external researchers and halted following ethical backlash, involved undisclosed AI-generated accounts engaging users in live debate.
+**Why it matters:** Here we formulate radiological comparison as an entity-aware cross-image reasoning problem and introduce a framework that supports both reference-case retrieval and temporal comparative interpretation
 
-**Link:** [https://arxiv.org/abs/2606.05256](https://arxiv.org/abs/2606.05256) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.06407v1](http://arxiv.org/abs/2606.06407v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+
+
+### 4. Human Adults and LLMs as Scientists: Who Benefits from Active Exploration?
+
+**Summary:** A long-standing finding in the causal learning literature is that adults struggle to identify conjunctive causal rules, where an effect requires the simultaneous presence of multiple causes, while performing better in disjunctive settings.
+
+**Why it matters:** However, most demonstrations of this ``conjunctive handicap'' rely on passive observation paradigms with limited evidence, where learners have no control over evidence generation.
+
+**Link:** [http://arxiv.org/abs/2606.06464v1](http://arxiv.org/abs/2606.06464v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Minimizing the Hidden Cost of Scales: Graph-Guided Ultra-Low-Bit Quantization for Large Language Models
+### 5. Revising Context, Shifting Simulated Stance: Auditing LLM-Based Stance Simulation in Online Discussions
 
-**Summary:** arXiv:2606.05429v1 Announce Type: new Abstract: Post-training quantization (PTQ) is critical for the efficient deployment of large language models (LLMs).
+**Summary:** Large language models are increasingly used to simulate social media users and infer how individuals may respond to online discussions.
 
-**Why it matters:** Recent ultra-low-bit PTQ methods rely on rigid weight-saliency assumptions or position heuristics, introducing substantial hidden scaling overhead.
+**Why it matters:** However, it remains unclear whether these simulations reflect precise user-specific beliefs or whether they are highly sensitive to semantically independent changes in conversational contexts.
 
-**Link:** [https://arxiv.org/abs/2606.05429](https://arxiv.org/abs/2606.05429) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.06443v1](http://arxiv.org/abs/2606.06443v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. AttackPathGNN: Cross-function vulnerability detection in smart contracts using state interference graphs and conjunction pooling
+### 1. Wallet linked to Ethereum co-founder Joseph Lubin moves 110,000 ETH to defend $259 million DAI debt position
 
-**Summary:** Existing learning-based detectors for Solidity smart-contracts reduce vulnerability detection to syntactic pattern matching within single functions, yet many of the most consequential exploits (The DAO, Cream Finance) exist not in any individual func
+**Summary:** Onchain analysts described the move as defensive collateral management to reduce liquidation risk, not likely a sale.
 
-**Why it matters:** Thus, we propose AttackPathGNN, a graph neural network (GNN) that reframes detection as reasoning over explicit attack paths.
+**Why it matters:** New development in wallet linked to ethereum co-founder joseph lubin moves 110,000 eth to defend $259 million dai debt position.
 
-**Link:** [http://arxiv.org/abs/2606.05986v1](http://arxiv.org/abs/2606.05986v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Security`
-
-
-### 2. PriSrv+: Privacy and Usability-Enhanced Wireless Service Discovery with Fast and Expressive Matchmaking Encryption
-
-**Summary:** Service discovery is a fundamental process in wireless networks, enabling devices to find and communicate with services dynamically, and is critical for the seamless operation of modern systems like 5G and IoT.
-
-**Why it matters:** This paper introduces PriSrv+, an advanced privacy and usability-enhanced service discovery protocol for modern wireless networks and resource-constrained environments.
-
-**Link:** [http://arxiv.org/abs/2606.05902v1](http://arxiv.org/abs/2606.05902v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/403876/wallet-linked-to-ethereum-co-founder-joseph-lubin-moves-110000-eth-to-defend-259m-dai-debt-position?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403876/wallet-linked-to-ethereum-co-founder-joseph-lubin-moves-110000-eth-to-defend-259m-dai-debt-position?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 3. PriSrv: Privacy-Enhanced and Highly Usable Service Discovery in Wireless Communications
+### 2. Bitcoin, ether ETFs end 13- and 17-day outflow streaks as traders rotate into equity perps ahead of NFP: analysts
 
-**Summary:** Service discovery is essential in wireless communications.
+**Summary:** Bitcoin ETFs ended a 13-day outflow streak with $3M inflows, and ETH ETFs snapped a 17-day run ahead of NFP as traders rotate to equity perps.
 
-**Why it matters:** However, existing protocols provide limited privacy protection, leaking sensitive device information and opening routes to network attacks.
+**Why it matters:** New development in bitcoin, ether etfs end 13- and 17-day outflow streaks as traders rotate into equity perps ahead of nfp.
 
-**Link:** [http://arxiv.org/abs/2606.05821v1](http://arxiv.org/abs/2606.05821v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Bitcoin traders blamed Saylor’s 32 BTC sale but larger selling pressure built elsewhere
-
-**Summary:** Bitcoin traders have identified Michael Saylor as a new suspect in the latest sell-off, while the numbers tell a different story.
-
-**Why it matters:** Strategy disclosed in a June 1 Form 8-K that it sold just 32 BTC between May 26 and May 31 for $2.5 million, at an average net price of $77,135, with proceeds earmarked to [&#8230;] The post Bitcoin t
-
-**Link:** [https://cryptoslate.com/bitcoin-traders-blamed-saylors-32-btc-sale-but-larger-selling-pressure-built-elsewhere/](https://cryptoslate.com/bitcoin-traders-blamed-saylors-32-btc-sale-but-larger-selling-pressure-built-elsewhere/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/403805/bitcoin-ether-etfs-end-13-and-17-day-outflow-streaks-as-traders-rotate-into-equity-perps-ahead-of-nfp-analysts?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403805/bitcoin-ether-etfs-end-13-and-17-day-outflow-streaks-as-traders-rotate-into-equity-perps-ahead-of-nfp-analysts?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Strategy’s Saylor says Bitcoin should avoid choosing between ‘purity and adoption’ as BTC extends losses
+### 3. Grayscale says bitcoin needs other buyers to find a ‘sustainable bottom’ amid Strategy BTC sale
 
-**Summary:** Strategy Exec Chairman Michael Saylor divided the Bitcoin ecosystem into four camps, saying that each serves a necessary role.
+**Summary:** Grayscale said Strategy's ability to accumulate more bitcoin is limited at the current STRC and MSTR share prices.
 
-**Why it matters:** New development in strategy’s saylor says bitcoin should avoid choosing between ‘purity and adoption’ as btc extends losses.
+**Why it matters:** New development in grayscale says bitcoin needs other buyers to find a ‘sustainable bottom’ amid strategy btc sale.
 
-**Link:** [https://www.theblock.co/post/403818/strategy-saylor-bitcoin-avoid-choosing-purity-adoption-btc-extends-losses?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403818/strategy-saylor-bitcoin-avoid-choosing-purity-adoption-btc-extends-losses?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/403770/grayscale-other-buyers-must-step-in-for-bitcoins-price-to-find-a-sustainable-bottom-after-strategy-btc-sale?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403770/grayscale-other-buyers-must-step-in-for-bitcoins-price-to-find-a-sustainable-bottom-after-strategy-btc-sale?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
+
+
+### 4. Bitcoin price craters to $60,000 as BTC bulls get jobs report they were hoping to avoid
+
+**Summary:** The May payrolls beat was hawkish enough to pressure crypto, while government hiring and cooler yearly wage growth keep the second interpretation from being one-way.
+
+**Why it matters:** The post Bitcoin price craters to $60,000 as BTC bulls get jobs report they were hoping to avoid appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoin-price-craters-below-60000-as-btc-bulls-get-jobs-report-they-were-hoping-to-avoid/](https://cryptoslate.com/bitcoin-price-craters-below-60000-as-btc-bulls-get-jobs-report-they-were-hoping-to-avoid/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. A stablecoin tied to Strategy stock depegs putting a new DeFi dollar risk in focus as Bitcoin sells off
+
+**Summary:** Apyx's apxUSD fell below its dollar reference on June 4 as Bitcoin traded near $63,000, putting DeFi dollar peg risk back in focus.
+
+**Why it matters:** A Bitget report said the token briefly touched $0.93 during the selloff.
+
+**Link:** [https://cryptoslate.com/strategy-defi-dollar-peg-risk-bitcoin-selloff/](https://cryptoslate.com/strategy-defi-dollar-peg-risk-bitcoin-selloff/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Exploring the connection between coding habits and cognitive styles in malware developers
+### 1. Reading List 06/06/26
 
-**Summary:** Malware research primarily studies the results, the methods, and the impact.
+**Summary:** Chatbots replacing realtors, Chinese synthetic diamonds, Australian batteries, Meta&#8217;s data center tents, and more
 
-**Why it matters:** Even from an offensive security perspective, what is examined is the method, not the development strategy of the offender.
+**Why it matters:** New development in reading list 06/06/26.
 
-**Link:** [http://arxiv.org/abs/2606.05945v1](http://arxiv.org/abs/2606.05945v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Open Source` `Regulation`
-
-
-### 2. 2026.23: Power Shifts
-
-**Summary:** The best Stratechery content from the week of June 1, 2026, including Google and Microsoft, YouTubers taking over Hollywood, and a guide to the NBA Finals.
-
-**Why it matters:** New development in 2026.23.
-
-**Link:** [https://stratechery.com/2026/power-shifts/](https://stratechery.com/2026/power-shifts/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/reading-list-060626](https://www.construction-physics.com/p/reading-list-060626) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 3. micropython-wasm 0.1a2
+### 2. AI’s $800 billion spending boom is becoming Bitcoin’s Fed problem
 
-**Summary:** Release: micropython-wasm 0.1a2 I added a CLI to micropython-wasm (issue #7), inspired by the first draft of the blog entry when I realized it would be a great way to illustrate the <a href="https://simonwillison.net/2026/Jun/6/micro
+**Summary:** For the better part of two years, Wall Street has treated AI as the most bullish trade on the board, a growth engine that turbocharges earnings, underwrites stretched valuations, and promises a productivity windfall somewhere down the road.
 
-**Why it matters:** New development in micropython-wasm 0.1a2.
+**Why it matters:** However, the Fed has access to the same numbers and seems to be more inclined to treat [&#8230;] The post AI’s $800 billion spending boom is be
 
-**Link:** [https://simonwillison.net/2026/Jun/6/micropython-wasm/#atom-everything](https://simonwillison.net/2026/Jun/6/micropython-wasm/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://cryptoslate.com/the-feds-new-inflation-problem-may-be-the-ai-800-billion-spending-boom/](https://cryptoslate.com/the-feds-new-inflation-problem-may-be-the-ai-800-billion-spending-boom/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 4. Google AI - How we're making AI helpful for everyone
-
-**Summary:** Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies.
-
-**Why it matters:** New development in google ai - how we're making ai helpful for everyone.
-
-**Link:** [https://ai.google/](https://ai.google/) | Source: DuckDuckGo
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. NucNet | Independent Nuclear News
+### 3. Is the Dollar Losing Its Luster?
 
-**Summary:** 1 day ago · Visit NucNet for daily news about nuclear energy.
+**Summary:** Economist Ken Rogoff argues that the dollar’s position as the world’s dominant currency is unlikely to disappear overnight, but faces mounting pressures.
 
-**Why it matters:** NucNet is an independent news agency and information network for the global nuclear industry.
+**Why it matters:** On the international stage, the war in Iran, rising military spending, and China’s efforts to expand use of the yuan build on a trend toward a more multipolar financial system.
 
-**Link:** [https://www.nucnet.org/](https://www.nucnet.org/) | Source: DuckDuckGo
+**Link:** [https://www.bloomberg.com/news/videos/2026-06-06/is-the-dollar-losing-its-luster-video](https://www.bloomberg.com/news/videos/2026-06-06/is-the-dollar-losing-its-luster-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 4. Hyperion DeFi to unwind $29 million in HYPE deals with Felix, Native Markets as USDH sunsets
+
+**Summary:** Roughly 800,000 HYPE will return to the company's treasury for redeployment to "more profitable" strategies, per a Friday filing.
+
+**Why it matters:** New development in hyperion defi to unwind $29 million in hype deals with felix, native markets as usdh sunsets.
+
+**Link:** [https://www.theblock.co/post/403879/hyperion-defi-to-unwind-29m-in-hype-deals-with-felix-native-markets-as-usdh-sunsets?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/403879/hyperion-defi-to-unwind-29m-in-hype-deals-with-felix-native-markets-as-usdh-sunsets?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 5. China’s PBOC Adds Gold Again as Bullion Remains Under Pressure
+
+**Summary:** China’s central bank extended its gold-buying streak in May, adding to holdings as prices of the precious metal remained under pressure.
+
+**Why it matters:** New development in china’s pboc adds gold again as bullion remains under pressure.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-06-07/china-s-pboc-adds-gold-again-as-bullion-remains-under-pressure](https://www.bloomberg.com/news/articles/2026-06-07/china-s-pboc-adds-gold-again-as-bullion-remains-under-pressure) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. PSEBench: A Controllable and Verifiable Benchmark for Evaluating LLMs in Patient Safety Event Triage
+### 1. A Komi-Yazva--Russian Parallel Corpus and Evaluation Protocol for Zero- and Few-Shot LLM Translation
 
-**Summary:** arXiv:2606.05463v1 Announce Type: new Abstract: Patient safety event triage, determining whether a clinical event is reportable under jurisdiction-specific policy, is a high-stakes task typically performed manually by patient safety experts.
+**Summary:** We present the first Komi-Yazva--Russian parallel corpus together with an explicit evaluation protocol for studying LLM translation in an endangered, extremely low-resource setting.
 
-**Why it matters:** Although LLMs may support this workflow, reliable evaluation is limited by the lack of benchmarks to capture evidence-grounded policy reasoning, proactive information seeking for incomplete reports, a
+**Why it matters:** The dataset contains 457 aligned sentence pairs from 74 narrative texts and is accompanied by documented provenance, sentence-level alignment, and story identifiers that enable leakage-aware evaluatio
 
-**Link:** [https://arxiv.org/abs/2606.05463](https://arxiv.org/abs/2606.05463) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.06420v1](http://arxiv.org/abs/2606.06420v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. When Should We Protect AI? A Precautionary Framework for Consciousness Uncertainty
-
-**Summary:** arXiv:2606.05528v1 Announce Type: new Abstract: Existing frameworks assess whether AI systems might be conscious but provide no guidance on what to do with that assessment.
-
-**Why it matters:** We address this gap with a precautionary framework that maps consciousness evidence to graduated protective obligations.
-
-**Link:** [https://arxiv.org/abs/2606.05528](https://arxiv.org/abs/2606.05528) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. RREDCoT: Segment-Level Reward Redistribution for Reasoning Models
+### 2. Humans' ALMANAC: A Human Collaboration Dataset of Action-Level Mental Model Annotations for Agent Collaboration
 
-**Summary:** Recent advancements in reasoning language models have been driven by Reinforcement Learning (RL) fine-tuning.
+**Summary:** Recent advances in LLM agents have enabled complex cognitive capabilities, such as multi-step reasoning, planning, and tool use, that increasingly position these agents as human collaborators.
 
-**Why it matters:** Most often, these rely on the Group Relative Policy Optimization (GRPO) algorithm or modifications thereof to steer the models to produce Chain-of-Thought (CoT) traces.
+**Why it matters:** Effective collaboration, however, requires collaborators to continuously maintain and align mental models of their own reasoning,partners' intentions, and shared goals during the collaborative process
 
-**Link:** [http://arxiv.org/abs/2606.06475v1](http://arxiv.org/abs/2606.06475v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.06388v1](http://arxiv.org/abs/2606.06388v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. You Only Index Once: Cross-Layer Sparse Attention with Shared Routing
+### 3. Pretraining Recurrent Networks without Recurrence
 
-**Summary:** Long-context inference in modern LLMs is increasingly constrained by decoding efficiency, especially in reasoning-heavy settings where models generate long intermediate chains of thought.
+**Summary:** Training recurrent neural networks (RNNs) requires assigning credit across long sequences of computations.
 
-**Why it matters:** Existing sparse attention methods often face a practical efficiency-quality trade-off.
+**Why it matters:** Standard backpropagation through time (BPTT) addresses this problem poorly: it is sequential in time, limiting parallelism, and suffers from vanishing or exploding gradients, making long-range associa
 
-**Link:** [http://arxiv.org/abs/2606.06467v1](http://arxiv.org/abs/2606.06467v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 5. Emergent Language as an Approach to Conscious AI
-
-**Summary:** The question of whether artificial systems can be conscious remains open, in part because existing approaches either evaluate systems against theory-derived checklists (discriminative) or engineer consciousness-inspired modules directly (architectura
-
-**Why it matters:** We propose a generative methodology: emergent language (EL) in multi-agent reinforcement learning, where agents start from minimal (no language, no concept of sel
-
-**Link:** [http://arxiv.org/abs/2606.06380v1](http://arxiv.org/abs/2606.06380v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.06479v1](http://arxiv.org/abs/2606.06479v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. PC Layer: Polynomial Weight Preconditioning for Improving LLM Pre-Training
+
+**Summary:** We propose a preconditioning (PC) layer, a weight parameterization via polynomial preconditioner that ensures stable weight conditioning throughout LLM training.
+
+**Why it matters:** The PC module reshapes the singular-value spectrum of weight matrices via low-degree polynomial preconditioning.
+
+**Link:** [http://arxiv.org/abs/2606.06470v1](http://arxiv.org/abs/2606.06470v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Goedel-Architect: Streamlining Formal Theorem Proving with Blueprint Generation and Refinement
+
+**Summary:** We introduce Goedel-Architect, an agentic framework for formal theorem proving in Lean 4 centered on blueprint generation and refinement.
+
+**Why it matters:** A blueprint is a dependency graph of definitions and lemmas that builds up to the main theorem.
+
+**Link:** [http://arxiv.org/abs/2606.06468v1](http://arxiv.org/abs/2606.06468v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-06. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-07. Items are ranked by automated relevance scoring; verify before acting.*
