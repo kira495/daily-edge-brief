@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-09
+# Daily Edge Brief — 2026-06-10
 
 ## TL;DR
 
-- arXiv:2606.07603v1 Announce Type: new Abstract: Large language models (LLMs) exhibit strong reasoning capabilities, yet most LLM-based agents are statically deployed and unable to improve through task interactions. [LLM] [Reasoning]
-- Ask a pretrained biomedical language model whether "cortisol 28 ug/dL" and "stock-market volatility" are related, and it returns a cosine similarity of 0.83 on a scale where 1.0 means identical. [LLM]
-- arXiv:2606.07909v1 Announce Type: new Abstract: Modern large language model (LLM) agents can use external tools to help users solve complex tasks. [LLM]
-- Multi-agent code generation offers a promising paradigm for autonomous software development by simulating the human software engineering lifecycle. [LLM]
-- Multimodal large language models (MLLMs) achieve strong results on visual reasoning benchmarks, but answer accuracy alone does not indicate whether a model relied on the correct visual evidence. [LLM] [Reasoning] [Multimodal]
-- Provenance trees are append-only directed acyclic graphs of artifact registrations anchored on a public blockchain, recently introduced as the data substrate of operator-gated provenance infrastructure. [DeFi] [Scaling]
+- arXiv:2606.10346v1 Announce Type: new Abstract: Reinforcement learning has become a key paradigm for eliciting reasoning abilities in large language models, where exploration is crucial for discovering effective solution trajectories. [LLM] [Reasoning]
+- arXiv:2606.09868v1 Announce Type: new Abstract: As Multimodal Large Language Models (MLLMs) face growing privacy risks and regulatory constraints, machine unlearning (MU) has emerged as a crucial solution for removing sensitive data while preserving  [LLM] [Multimodal]
+- arXiv:2606.10359v1 Announce Type: new Abstract: AI agents in supply chains face a fundamental epistemic gap: large language models (LLMs) interpret policies but lack physical grounding, while reinforcement learning (RL) optimizes flows but is semanti [LLM]
+- arXiv:2606.10507v1 Announce Type: new Abstract: While Large Language Models (LLMs) have demonstrated strong capabilities as autonomous agents across a wide range of tasks, their performance often degrades in multi-turn long-horizon agentic tasks. [LLM]
+- arXiv:2606.09856v1 Announce Type: new Abstract: Post-training Large Language Models (LLMs) for reasoning typically focuses on deductive tasks such as mathematics and coding where correctness is verifiable. [LLM] [Reasoning]
+- Gaussian-process upper confidence bound (GP-UCB) and decision-estimation-coefficient (DEC) methods may appear, at first sight, to belong to different theories. [Security]
 
 ## AI Research
 
-### 1. MetaEvo: A Meta-Optimization Framework for Experience-Driven Agent Evolution
+### 1. Reasoning or Memorization? Direction-Aware Diversity Exploration in LLM Reinforcement Learning
 
-**Summary:** arXiv:2606.07603v1 Announce Type: new Abstract: Large language models (LLMs) exhibit strong reasoning capabilities, yet most LLM-based agents are statically deployed and unable to improve through task interactions.
+**Summary:** arXiv:2606.10346v1 Announce Type: new Abstract: Reinforcement learning has become a key paradigm for eliciting reasoning abilities in large language models, where exploration is crucial for discovering effective solution trajectories.
 
-**Why it matters:** Existing experience-driven methods often rely on memory or heuristics without enhancing the model's ability to learn, treating it as a passive executor and leading to early performance plateaus and li
+**Why it matters:** Existing exploration methods typically encourage diversity in semantic or gradient spaces, without distinguishing what drives this diversity.
 
-**Link:** [https://arxiv.org/abs/2606.07603](https://arxiv.org/abs/2606.07603) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.10346](https://arxiv.org/abs/2606.10346) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Correlation Is Not Enough: Embedding Human Metadata for Individual Causal Discovery
+### 2. SPACE: Source-free Proxy Anchor Concept Erasure for MLLMs
 
-**Summary:** Ask a pretrained biomedical language model whether "cortisol 28 ug/dL" and "stock-market volatility" are related, and it returns a cosine similarity of 0.83 on a scale where 1.0 means identical.
+**Summary:** arXiv:2606.09868v1 Announce Type: new Abstract: As Multimodal Large Language Models (MLLMs) face growing privacy risks and regulatory constraints, machine unlearning (MU) has emerged as a crucial solution for removing sensitive data while preserving 
 
-**Why it matters:** The two share no mechanism.
+**Why it matters:** However, existing MU methods typically rely on visual data of the target concepts, which is often unavailable due to strict data retention policies, thus creating a demand for source-free unlearning a
 
-**Link:** [http://arxiv.org/abs/2606.09672v1](http://arxiv.org/abs/2606.09672v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.09868](https://arxiv.org/abs/2606.09868) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. MemToolAgent overview with a simple restaurant booking scenario where the agent retrieves similar memories, receives feedback on an invalid time format, and generates a reflection to update its memory
-
-**Summary:** arXiv:2606.07909v1 Announce Type: new Abstract: Modern large language model (LLM) agents can use external tools to help users solve complex tasks.
-
-**Why it matters:** However, for problems that require learning from long-term historical events or from previous agent-environment interactions, LLM agents are required to use memory mechanisms to store and retrieve exp
-
-**Link:** [https://arxiv.org/abs/2606.07909](https://arxiv.org/abs/2606.07909) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 4. FASE: Fast Adaptive Semantic Entropy for Code Quality
+### 3. ReflectiChain: Epistemic Grounding in LLM-Driven World Models for Supply Chain Resilience
 
-**Summary:** Multi-agent code generation offers a promising paradigm for autonomous software development by simulating the human software engineering lifecycle.
+**Summary:** arXiv:2606.10359v1 Announce Type: new Abstract: AI agents in supply chains face a fundamental epistemic gap: large language models (LLMs) interpret policies but lack physical grounding, while reinforcement learning (RL) optimizes flows but is semanti
 
-**Why it matters:** However, system reliability remains hindered by LLM hallucinations and error propagation across interacting agents.
+**Why it matters:** We introduce REFLECTICHAIN, bridging this gap through a Generative Supply Chain World Model (SC-WM) - encoding heterogeneous supply networks into a 6-dim graph-latent space with physical conservation 
 
-**Link:** [http://arxiv.org/abs/2606.09800v1](http://arxiv.org/abs/2606.09800v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.10359](https://arxiv.org/abs/2606.10359) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Where Does the Answer Come From? Benchmarking View-Level Visual Evidence Identification in Multi-View MLLMs for Autonomous Driving
+### 4. HIPIF: Hierarchical Planning and Information Folding for Long-Horizon LLM Agent Learning
 
-**Summary:** Multimodal large language models (MLLMs) achieve strong results on visual reasoning benchmarks, but answer accuracy alone does not indicate whether a model relied on the correct visual evidence.
+**Summary:** arXiv:2606.10507v1 Announce Type: new Abstract: While Large Language Models (LLMs) have demonstrated strong capabilities as autonomous agents across a wide range of tasks, their performance often degrades in multi-turn long-horizon agentic tasks.
 
-**Why it matters:** This gap is particularly important in multi-view driving scenes used for autonomous driving, where a model can produce a plausible answer while grounding it in the wrong camera view.
+**Why it matters:** Existing methods have made progress through fine-grained credit assignment to alleviate long-horizon sparse rewards and hierarchical reinforcement learning to decompose tasks and reduce long-term depe
 
-**Link:** [http://arxiv.org/abs/2606.09644v1](http://arxiv.org/abs/2606.09644v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.10507](https://arxiv.org/abs/2606.10507) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Using Probabilistic Programs to Train Inductive Reasoning in Large Language Models
+
+**Summary:** arXiv:2606.09856v1 Announce Type: new Abstract: Post-training Large Language Models (LLMs) for reasoning typically focuses on deductive tasks such as mathematics and coding where correctness is verifiable.
+
+**Why it matters:** Yet, many real-world reasoning problems are inductive: agents must infer uncertain beliefs from sparse, ambiguous observations.
+
+**Link:** [https://arxiv.org/abs/2606.09856](https://arxiv.org/abs/2606.09856) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Parent-Hash DAG: A Cost Analysis of Constant-Time Append for On-Chain Registries
+### 1. Algorithmic and Minimax Complexities in Kernel Bandits
 
-**Summary:** Provenance trees are append-only directed acyclic graphs of artifact registrations anchored on a public blockchain, recently introduced as the data substrate of operator-gated provenance infrastructure.
+**Summary:** Gaussian-process upper confidence bound (GP-UCB) and decision-estimation-coefficient (DEC) methods may appear, at first sight, to belong to different theories.
 
-**Why it matters:** Their defining data-structural pattern is a parent-hash directed acyclic graph (PHDAG), in which each append performs a constant number of storage writes to previously-untouched slots.
+**Why it matters:** This paper places the two viewpoints in a common algorithmic-information language for frequentist RKHS bandits.
 
-**Link:** [http://arxiv.org/abs/2606.09593v1](http://arxiv.org/abs/2606.09593v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.11171v1](http://arxiv.org/abs/2606.11171v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 2. When Should an AI Scientist Stop? Verifiable Experiment Steering and Refusal for Autonomous Discovery
+### 2. Circle wants wrapped Bitcoin to look bank grade before institutions trust it as collateral
 
-**Summary:** arXiv:2606.07576v1 Announce Type: new Abstract: We present CARTOGRAPH, a verification layer for AI scientists that couples unresolved-subspace experiment steering (select), explicit ambiguity closure (resolve), and residual-based library inadequacy d
+**Summary:** cirBTC gives Circle a BTC wrapper, but the harder test is whether custody, reserves, liquidity, and redemption controls can win institutional use.
 
-**Why it matters:** Under a local linear-Gaussian bridge, raw unresolved projection is the isotropic unresolved Fisher-information trace, while CARTOGRAPH-A is the exact unresolved A-optimal rule; closed-form EIG and Box
+**Why it matters:** The post Circle wants wrapped Bitcoin to look bank grade before institutions trust it as collateral appeared first on CryptoSlate.
 
-**Link:** [https://arxiv.org/abs/2606.07576](https://arxiv.org/abs/2606.07576) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/circle-wants-wrapped-bitcoin-to-look-bank-grade-before-institutions-trust-it-as-collateral/](https://cryptoslate.com/circle-wants-wrapped-bitcoin-to-look-bank-grade-before-institutions-trust-it-as-collateral/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. A Bell-State Extension of Loop-Back Quantum Key Distribution
+### 3. Ethereum price today, ETH to USD live price, marketcap and ...
 
-**Summary:** Bidirectional quantum key distribution (QKD) protocols face persistent challenges related to classical disclosure, confinement of the signal space to predictable subspaces, and limited detectability under substitution or entanglement-swapping attacks
+**Summary:** Since its inception, Ethereum has grown to become the leading platform for decentralized applications (dApps) and decentralized finance (DeFi).
 
-**Why it matters:** In this work, we present a Bell-state extension of the Loop-Back QKD architecture that improves efficiency and detectability while preserving its defining feature of a simplified, measurement-free rem
+**Why it matters:** This revolutionary technology has transformed how we …
 
-**Link:** [http://arxiv.org/abs/2606.09723v1](http://arxiv.org/abs/2606.09723v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Bitcoin price rebound wobbles as Israel defies Trump and hits Iran, sending oil back toward $100
-
-**Summary:** Bitcoin's brief weekend rally lost its footing as a sudden resumption of military hostilities between Israel and Iran triggered a broad rotation away from risk-on investments.
-
-**Why it matters:** The geopolitical escalation, which defied explicit diplomatic pressure from Washington, sent global energy benchmarks surging and equity markets lower, leaving BTC to defend a highly fragile $60,000 b
-
-**Link:** [https://cryptoslate.com/bitcoin-price-rebound-wobbles-as-israel-defies-trump-and-hits-iran-sending-oil-back-toward-100/](https://cryptoslate.com/bitcoin-price-rebound-wobbles-as-israel-defies-trump-and-hits-iran-sending-oil-back-toward-100/) | Source: CryptoSlate
+**Link:** [https://coinmarketcap.com/currencies/ethereum/](https://coinmarketcap.com/currencies/ethereum/) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Wallets linked to Humanity Protocol drained for over $32 million, token plunges 89%: onchain analyst
+### 4. Ethereum - Wikipedia
 
-**Summary:** Out of the stolen amount, $23.7 million has been swapped for Ethereum, while around $7.9 million remains in H tokens.
+**Summary:** Development was funded by an online public crowd sale from July to August 2014, in which participants bought the Ethereum value token (ether) with another digital currency, bitcoin.
 
-**Why it matters:** New development in wallets linked to humanity protocol drained for over $32 million, token plunges 89%.
+**Why it matters:** While there was early …
 
-**Link:** [https://www.theblock.co/post/404053/humanity-protocol-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404053/humanity-protocol-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://en.m.wikipedia.org/wiki/Ethereum](https://en.m.wikipedia.org/wiki/Ethereum) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. ‘Stuck in distribution’: Bitcoin slips below $63,000 as analysts warn rallies are being sold, not bought
+
+**Summary:** Bitcoin dropped below $63,000 as analysts warn of a distribution phase dominating accumulation appetite amid institutional outflows.
+
+**Why it matters:** New development in ‘stuck in distribution’.
+
+**Link:** [https://www.theblock.co/post/404082/stuck-in-distribution-bitcoin-slips-below-63000-as-analysts-warn-rallies-are-being-sold-not-bought?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404082/stuck-in-distribution-bitcoin-slips-below-63000-as-analysts-warn-rallies-are-being-sold-not-bought?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. UNIQ: Conformal Calibration for Adaptive Conservatism in Offline Reinforcement Learning
+### 1. Conformal Risk Prediction for Non-Alcoholic Fatty Liver Disease Using Gradient Boosting with Distribution-Free Coverages
 
-**Summary:** arXiv:2606.07592v1 Announce Type: new Abstract: Offline reinforcement learning requires careful conservatism to mitigate distribution shift, yet most existing methods apply a fixed penalty uniformly across all states regardless of local data coverage
+**Summary:** arXiv:2606.09860v1 Announce Type: new Abstract: Non-alcoholic fatty liver disease (NAFLD) affects roughly 25% of global adults, posing substantial hepatic and cardiovascular risks.
 
-**Why it matters:** We present UNIQ (Uncertainty-Informed Quantile), an offline RL method that introduces state-adaptive conservatism through conformally calibrated uncertainty estimation.
+**Why it matters:** Yet, population-level screening tools remain inadequate.
 
-**Link:** [https://arxiv.org/abs/2606.07592](https://arxiv.org/abs/2606.07592) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. SRT: Super-Resolution for Time Series via Disentangled Rectified Flow
-
-**Summary:** arXiv:2606.07605v1 Announce Type: new Abstract: Fine-grained time series data with high temporal resolution is critical for accurate analytics across a wide range of applications.
-
-**Why it matters:** However, the acquisition of such data is often limited by cost and feasibility.
-
-**Link:** [https://arxiv.org/abs/2606.07605](https://arxiv.org/abs/2606.07605) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Google Buys Compute From SpaceX, Broadcom’s Outlook, Apple’s AI Politics
-
-**Summary:** Google's deal with SpaceX, and Broadcom's earnings, both seem bullish for Nvidia.
-
-**Why it matters:** Then, what I'm looking for at WWDC.
-
-**Link:** [https://stratechery.com/2026/google-buys-compute-from-spacex-broadcoms-outlook-apples-ai-politics/](https://stratechery.com/2026/google-buys-compute-from-spacex-broadcoms-outlook-apples-ai-politics/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 4. Trustworthy Smart Fabs via Professional Proxies: Scaling Safe and Sustainable by Design (SSbD) through Industrial Data Spaces
-
-**Summary:** The convergence of the 2026 European Union Safe and Sustainable by Design (SSbD) framework, Corporate Sustainability Due Diligence Directive (CSDDD), and Carbon Border Adjustment Mechanism (CBAM) introduce a severe governance bottleneck for advanced 
-
-**Why it matters:** Regulatory compliance demands have surpassed the capacity of manual corporate reporting, creating a direct conflict between multi-stakeholder transparency and corporate data privacy.
-
-**Link:** [http://arxiv.org/abs/2606.09227v1](http://arxiv.org/abs/2606.09227v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 5. The AI Epistemic Deference Index: A Continuous Measure of Sycophancy
-
-**Summary:** arXiv:2606.07897v1 Announce Type: new Abstract: Current AI models frequently exhibit epistemic sycophancy, endorsing claims to agree with a user.
-
-**Why it matters:** Existing evaluations typically measure this either by assessing what it takes to make a model shift a binary endorsement or by eliciting an explicit probability in a proposition.
-
-**Link:** [https://arxiv.org/abs/2606.07897](https://arxiv.org/abs/2606.07897) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.09860](https://arxiv.org/abs/2606.09860) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-## Deep Cuts
+### 2. Predictive Assistance and the Temporal Dynamics of Exploratory Compression
 
-### 1. Emergence via Phase Transitions: Mechanism Landscapes and Universal Convergence Across Complex Systems
+**Summary:** arXiv:2606.10094v1 Announce Type: new Abstract: Classical theories of cognition describe problem solving as exploratory search through structured problem spaces in which repeated interaction gradually compresses search into efficient representational
 
-**Summary:** arXiv:2606.07563v1 Announce Type: new Abstract: Across machine learning, biology, and physics, independently evolving systems often converge toward strikingly similar high-level structures despite radically different microscopic details.
+**Why it matters:** Predictive artificial intelligence systems introduce a distinct regime in which stabilization may occur before exploratory diversification unfolds, supplying solutions and decision trajectories prior 
 
-**Why it matters:** Grokking circuits converge across random seeds, evolutionary lineages rediscover similar metabolic solutions, and renormalization flows approach common fixed points.
-
-**Link:** [https://arxiv.org/abs/2606.07563](https://arxiv.org/abs/2606.07563) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.10094](https://arxiv.org/abs/2606.10094) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. From Human Guidance to Autonomy: Agent Skill System for End-to-End LLM Deployment on Spatial NPUs
+### 3. Towards Autonomous Accelerator Design: FPGA Accelerator Generation with SECDA
 
-**Summary:** arXiv:2606.07586v1 Announce Type: new Abstract: Spatial neural processing units (NPUs) provide an energy-efficient platform for edge LLM inference, but efficiently deploying an LLM end-to-end on such hardware remains labor-intensive.
+**Summary:** Designing FPGA-based accelerators for modern artificial intelligence workloads requires exploring a large and complex hardware design space that involves architectural parameters, data flow strategies, and memory hierarchies, making the process very 
 
-**Why it matters:** Although AI coding agents have begun to lower this cost, existing studies have largely focused on single-kernel optimization rather than end-to-end LLM deployment on resource-constrained spatial NPUs.
+**Why it matters:** While existing methodologies such as SECDA enable rapid hardware-software co-design through SystemC simulation and FPGA execution, identifying efficient accelerator configurations remains a largely ma
 
-**Link:** [https://arxiv.org/abs/2606.07586](https://arxiv.org/abs/2606.07586) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.11117v1](http://arxiv.org/abs/2606.11117v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Designed by Journalists, but Is It for Readers? Rethinking AI Disclosures and Transparency in News
+
+**Summary:** As newsrooms integrate generative AI, journalists face a disclosure challenge: how to communicate AI involvement in ways that maintain reader trust.
+
+**Why it matters:** Current practice offers two approaches: brief one-line labels or detailed disclosures specifying human oversight, editorial accountability, and error reporting mechanisms.
+
+**Link:** [http://arxiv.org/abs/2606.11116v1](http://arxiv.org/abs/2606.11116v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. What Do Deepfake Speech Detectors Actually Hear?
+
+**Summary:** Deepfake speech detectors often output a single score without explaining why an audio sample is flagged, where in the signal the evidence lies, or what cues drive the decision.
+
+**Why it matters:** We propose an audio-native explainability pipeline using Integrated Gradients on time-aligned self-supervised representations to localize decision evidence over time.
+
+**Link:** [http://arxiv.org/abs/2606.10912v1](http://arxiv.org/abs/2606.10912v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. Multi-Faceted Interactivity Alignment in Full-Duplex Speech Models
+
+**Summary:** Full-duplex spoken dialogue models can listen and speak simultaneously, making them a promising architecture for natural conversation.
+
+**Why it matters:** However, current models are trained solely with supervised learning through token-level likelihood maximization, which does not directly optimize interaction-level behaviors, causing interactivity iss
+
+**Link:** [http://arxiv.org/abs/2606.11167v1](http://arxiv.org/abs/2606.11167v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. RealMath-Eval: Why SOTA Judges Struggle with Real Human Reasoning
+
+**Summary:** arXiv:2606.10254v1 Announce Type: new Abstract: While Large Language Models (LLMs) have achieved near-perfect performance in solving high-school mathematics, their ability to evaluate the diverse reasoning processes of real human students remains und
+
+**Why it matters:** To bridge this gap, we introduce RealMath-Eval, a rigorously annotated benchmark of 224 real-world exam responses from high schools.
+
+**Link:** [https://arxiv.org/abs/2606.10254](https://arxiv.org/abs/2606.10254) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. PreAct-Bench: Benchmarking Predictive Monitoring in LLMs
+
+**Summary:** arXiv:2606.09890v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous agents capable of executing multi-step action trajectories toward a given objective.
+
+**Why it matters:** While existing safety research has focused on detecting unethical behavior from complete trajectories, this paradigm is fundamentally retrospective: it identifies harm only after it has already occurr
+
+**Link:** [https://arxiv.org/abs/2606.09890](https://arxiv.org/abs/2606.09890) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Progress-SQL: Improving Reinforcement Learning for Text-to-SQL via Progressive Rewards
+### 4. The Confident Liar: Diagnosing Multi-Agent Debate with Log-Probabilities and LLM-as-Judge
 
-**Summary:** arXiv:2606.06825v1 Announce Type: new Abstract: Reinforcement learning has recently shown promise in improving large language models for Text-to-SQL generation, yet existing methods typically optimize one-shot rewards defined over a single SQL state.
+**Summary:** arXiv:2606.10296v1 Announce Type: new Abstract: Multi-agent debate systems are typically evaluated only on whether the final answer is correct, overlooking the quality of the intermediate reasoning that debate is designed to produce.
 
-**Why it matters:** Such rewards provide limited guidance for iterative SQL correction and are insufficient to capture the improvement of multi-turn SQL refinement.
+**Why it matters:** This paper studies the relationship between three signals in multi-agent debate: token-level log-probability distributions over reasoning tokens, LLM-as-judge rubric scores assigned to those tokens, a
 
-**Link:** [https://arxiv.org/abs/2606.06825](https://arxiv.org/abs/2606.06825) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.10296](https://arxiv.org/abs/2606.10296) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. Are Large Language Models Suitable for Graph Computation? Progress and Prospects
-
-**Summary:** arXiv:2606.06865v1 Announce Type: new Abstract: Large language models (LLMs) have been increasingly explored for graph computation, where tasks require reasoning over structured relationships and algorithmic operations.
-
-**Why it matters:** Yet, it remains unclear when LLMs can reliably support such computation and how they should be incorporated into graph-solving pipelines.
-
-**Link:** [https://arxiv.org/abs/2606.06865](https://arxiv.org/abs/2606.06865) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Rethinking the Divergence Regularization in LLM RL
+### 5. Early-Token Confidence Predicts Reasoning Quality in Multi-Agent LLM Debate
 
-**Summary:** Reinforcement learning (RL) has become a key component of post-training large language models (LLMs).
+**Summary:** arXiv:2606.10307v1 Announce Type: new Abstract: Evaluating reasoning quality in multi-agent LLM systems is challenging, especially for open-ended tasks without reference answers.
 
-**Why it matters:** In practice, LLM RL is often off-policy because of training-inference mismatch and policy staleness, making trust-region control essential for stable optimization.
+**Why it matters:** We investigate whether intrinsic confidence signals, token-level log-probabilities from decoding, can predict reasoning quality as assessed by LLM-as-judge evaluation.
 
-**Link:** [http://arxiv.org/abs/2606.09821v1](http://arxiv.org/abs/2606.09821v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.10307](https://arxiv.org/abs/2606.10307) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-09. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-10. Items are ranked by automated relevance scoring; verify before acting.*
