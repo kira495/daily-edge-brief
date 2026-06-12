@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-11
+# Daily Edge Brief — 2026-06-12
 
 ## TL;DR
 
-- arXiv:2606.12065v1 Announce Type: new Abstract: Automating compliance check for geometry-intensive regulations remains a significant technical bottleneck in Building Information Modeling (BIM), primarily due to the semantic disparity between high-lev [Reasoning] [Regulation]
-- Reinforcement Learning (RL) with verifiable environments has emerged as a powerful approach for enhancing the reasoning capabilities of Large Language Models (LLMs). [LLM] [Reasoning] [Scaling]
-- arXiv:2606.11675v1 Announce Type: new Abstract: Diagnosing pulmonary diseases requires integrating heterogeneous evidence amid phenotypic variability and cross-disease overlap. [LLM] [Reasoning] [DeFi]
-- arXiv:2606.11874v1 Announce Type: new Abstract: With the development of autonomous driving systems, mining high-value, safety-critical, and planning-relevant scenarios from large-scale driving logs has become essential for data-driven evaluation. [LLM]
-- arXiv:2606.11209v1 Announce Type: new Abstract: Visual question answering increasingly requires multi-step reasoning. [LLM] [Reasoning] [Multimodal]
-- CUDA collective operations often sit on security decision paths: votes accept batches, reductions aggregate evidence, shuffles select representatives, and barriers order checked state before use. [DeFi] [Regulation]
+- arXiv:2606.12730v1 Announce Type: new Abstract: Anticipating LLM behavioral tendencies from low-cost psychometric probes is critical for safe deployment, but only if self-reports (SR) reliably predict behavior. [LLM]
+- Current LLM-based research agents have advanced through agent orchestration, yet largely overlook scientific knowledge orchestration. [LLM] [Reasoning]
+- Model fingerprinting, embedding user-specific identifiers (fingerprints) into generated outputs, has recently emerged as a popular solution to protect the intellectual property rights (IPR) of generative text-to-image (T2I) models and prevent unautho [Security]
+- arXiv:2606.12882v1 Announce Type: new Abstract: Large language models are increasingly deployed as agents for long-horizon tasks, yet their performance is shaped not only by model capability and environment design, but also by the harness that mediat [LLM]
+- arXiv:2606.11463v1 Announce Type: new Abstract: Accurate loss reserving is foundational to insurer solvency, yet accelerating climate driven catastrophes systematically violate the stability assumptions on which traditional actuarial methods depend. 
+- Bitcoin's Lightning Network (LN) can be exploited as a covert, low-cost command-and-control (C&C) channel for botnets, as demonstrated by the LNBot and D-LNBot designs. [Security]
 
 ## AI Research
 
-### 1. Automating Geometry-Intensive Compliance Checking in BIM: Graph-Based Semantic Reasoning Framework
+### 1. Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior
 
-**Summary:** arXiv:2606.12065v1 Announce Type: new Abstract: Automating compliance check for geometry-intensive regulations remains a significant technical bottleneck in Building Information Modeling (BIM), primarily due to the semantic disparity between high-lev
+**Summary:** arXiv:2606.12730v1 Announce Type: new Abstract: Anticipating LLM behavioral tendencies from low-cost psychometric probes is critical for safe deployment, but only if self-reports (SR) reliably predict behavior.
 
-**Why it matters:** Existing methods, often reliant on static rule templates, struggle to traverse multi-hop reasoning chains or resolve latent spatial dependencies across multiple building entities.
+**Why it matters:** Recent work documented substantial SR-behavior dissociation in LLMs, but relied on broad personality traits (Big 5) that predict specific behaviors weakly, even in humans.
 
-**Link:** [https://arxiv.org/abs/2606.12065](https://arxiv.org/abs/2606.12065) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
-
-
-### 2. Verifiable Environments Are LEGO Bricks: Recursive Composition for Reasoning Generalization
-
-**Summary:** Reinforcement Learning (RL) with verifiable environments has emerged as a powerful approach for enhancing the reasoning capabilities of Large Language Models (LLMs).
-
-**Why it matters:** While prior research demonstrates that scaling environment quantity improves RL performance, existing manual or individual construction methods suffer from linear scaling limits, thereby hindering sca
-
-**Link:** [http://arxiv.org/abs/2606.12373v1](http://arxiv.org/abs/2606.12373v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 3. Lung-R1: A Knowledge Graph-Guided LLM for Pulmonary Diagnostic Reasoning
-
-**Summary:** arXiv:2606.11675v1 Announce Type: new Abstract: Diagnosing pulmonary diseases requires integrating heterogeneous evidence amid phenotypic variability and cross-disease overlap.
-
-**Why it matters:** Although large language models (LLMs) have shown progress on pulmonary knowledge question answering (QA) and information-processing tasks, reliable pulmonary diagnosis requires patient-specific, relat
-
-**Link:** [https://arxiv.org/abs/2606.11675](https://arxiv.org/abs/2606.11675) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 4. AutoMine Solution for AV2 2026 Scenario Mining Challenge
-
-**Summary:** arXiv:2606.11874v1 Announce Type: new Abstract: With the development of autonomous driving systems, mining high-value, safety-critical, and planning-relevant scenarios from large-scale driving logs has become essential for data-driven evaluation.
-
-**Why it matters:** In this paper, we propose AutoMine, a robust self-refining scenario mining method based on LLMs and VLMs.
-
-**Link:** [https://arxiv.org/abs/2606.11874](https://arxiv.org/abs/2606.11874) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.12730](https://arxiv.org/abs/2606.12730) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. ProcessThinker: Enhancing Multi-modal Large Language Models Reasoning via Rollout-based Process Reward
+### 2. Agents-K1: Towards Agent-native Knowledge Orchestration
 
-**Summary:** arXiv:2606.11209v1 Announce Type: new Abstract: Visual question answering increasingly requires multi-step reasoning.
+**Summary:** Current LLM-based research agents have advanced through agent orchestration, yet largely overlook scientific knowledge orchestration.
 
-**Why it matters:** Recent post-training with reinforcement learning under verifiable rewards (RLVR) and Group Relative Policy Optimization (GRPO) can improve multimodal reasoning, but most approaches rely on sparse outc
+**Why it matters:** Existing works often reduce papers to abstracts, surface mentions, and flat {cites} edges, omitting key entities, claims, evidence, mechanisms, and method lineages essential for scientific reasoning.
 
-**Link:** [https://arxiv.org/abs/2606.11209](https://arxiv.org/abs/2606.11209) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.13669v1](http://arxiv.org/abs/2606.13669v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-## Crypto / Web3
-
-### 1. Gerrymandering the Warp: Non-Control-Data Attacks on CUDA Collective Decision
-
-**Summary:** CUDA collective operations often sit on security decision paths: votes accept batches, reductions aggregate evidence, shuffles select representatives, and barriers order checked state before use.
-
-**Why it matters:** Such decisions depend not only on computed values, but also on which lanes are represented, what evidence they contribute, which lane speaks for the group, and which checked state reaches commit.
-
-**Link:** [http://arxiv.org/abs/2606.11878v1](http://arxiv.org/abs/2606.11878v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Measuring Semantic Progress in Multi-turn Dialogue via Information Gain
+### 3. Efficient, Robust, and Anti-Collusion Fingerprinting of Image Diffusion Models
 
-**Summary:** Evaluating multi-turn dialogue is challenging because quality emerges across turns rather than within individual responses.
+**Summary:** Model fingerprinting, embedding user-specific identifiers (fingerprints) into generated outputs, has recently emerged as a popular solution to protect the intellectual property rights (IPR) of generative text-to-image (T2I) models and prevent unautho
 
-**Why it matters:** We focus on a key dimension of information-seeking dialogue: semantic progress, defined as the accumulation of new, question-relevant, and non-redundant information over the course of a conversation.
+**Why it matters:** In this work, we reveal a previously unexplored systematic vulnerability in existing generative model fingerprinting methods: they lack robustness against collusion attacks, where multiple attackers c
 
-**Link:** [http://arxiv.org/abs/2606.12332v1](http://arxiv.org/abs/2606.12332v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Undefined Behavior in C and C++: An Experiment With Desktop Use Cases
-
-**Summary:** Undefined behavior is idiomatic to C and C++ programming; such behavior is a use of an erroneous program construct for which the languages impose no requirements, such as integer overflows.
-
-**Why it matters:** The paper presents an empirical experiment seeking to probe the extent of undefined behavior executing underneath typical desktop use of a Linux distribution.
-
-**Link:** [http://arxiv.org/abs/2606.12064v1](http://arxiv.org/abs/2606.12064v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Bernstein-Schur Kernels: Random Features by Sketched Modulation and Radial Randomization
-
-**Summary:** arXiv:2606.11255v1 Announce Type: new Abstract: Bernstein--Schur kernels are products of a finite-feature kernel (one with an explicit finite-dimensional feature map) and a completely monotone shift-invariant kernel: nonstationary kernels that fall b
-
-**Why it matters:** We give one random-feature construction for the whole class th
-
-**Link:** [https://arxiv.org/abs/2606.11255](https://arxiv.org/abs/2606.11255) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.12977v1](http://arxiv.org/abs/2606.12977v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 5. WarpGuard: Protected-Site Control-Flow Integrity for CUDA SASS Binaries
+### 4. HarnessBridge: Learnable Bidirectional Controller for LLM Agent Harness
 
-**Summary:** Recent CUDA exploitation work shows that GPU memory bugs can escalate into device-side control-flow corruption, as kernels later consume corrupted return continuations, function pointers, dispatch-table entries, or branch targets.
+**Summary:** arXiv:2606.12882v1 Announce Type: new Abstract: Large language models are increasingly deployed as agents for long-horizon tasks, yet their performance is shaped not only by model capability and environment design, but also by the harness that mediat
 
-**Why it matters:** For deployed CUDA binaries, the relevant security boundary is executed NVIDIA SASS, after PTX lowering, inlining, ABI decisions, register allocation, spills, predication, and SIMT execution; source- o
+**Why it matters:** Existing harnesses are largely manually engineered, making them difficult to scale as trajectories grow longer and interactions become more complex.
 
-**Link:** [http://arxiv.org/abs/2606.11871v1](http://arxiv.org/abs/2606.11871v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.12882](https://arxiv.org/abs/2606.12882) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. LSTM-Based Detection of Structural Breaks in Property Insurance Loss Reserving: A Climate-Informed Approach
+
+**Summary:** arXiv:2606.11463v1 Announce Type: new Abstract: Accurate loss reserving is foundational to insurer solvency, yet accelerating climate driven catastrophes systematically violate the stability assumptions on which traditional actuarial methods depend.
+
+**Why it matters:** This white paper presents a research program testing whether Long Short Term Memory (LSTM) neural networks can detect and adapt to these structural breaks faster and more accurately than Chain Ladder,
+
+**Link:** [https://arxiv.org/abs/2606.11463](https://arxiv.org/abs/2606.11463) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Crypto / Web3
+
+### 1. LNTest: A Testbed for Evaluating Bitcoin Lightning Network-Based Botnets
+
+**Summary:** Bitcoin's Lightning Network (LN) can be exploited as a covert, low-cost command-and-control (C&C) channel for botnets, as demonstrated by the LNBot and D-LNBot designs.
+
+**Why it matters:** However, both remain proof-of-concept prototypes evaluated only through simulation, leaving key questions about real-world topology formation, propagation complexity, and resilience to takedowns unans
+
+**Link:** [http://arxiv.org/abs/2606.12887v1](http://arxiv.org/abs/2606.12887v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 2. Japan’s SBI is using XRP to solve a banking problem
+
+**Summary:** SBI Shinsei Bank is reportedly offering crypto deposit rewards to customers, with vouchers worth 20% of their interest payments redeemable for BTC, ETH, or XRP through SBI VC Trade.
+
+**Why it matters:** A three-month campaign launched on June 10, with a broader rollout planned for fall, covering ordinary deposits and time deposits from three months to five years, [&#8230;] The post Japan’s SBI is usi
+
+**Link:** [https://cryptoslate.com/sbi-shinsei-crypto-vouchers/](https://cryptoslate.com/sbi-shinsei-crypto-vouchers/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 3. The Invisible Ink of the Android Malware World: A Longitudinal Study on the Usage of Covert Communication Channels
+
+**Summary:** Proxies, VPNs and Tor have long helped the privacy community and users in censored regions to fight censorship.
+
+**Why it matters:** However, the same tools can be maliciously exploited by malware and botnets to conceal their communication to external command and control servers.
+
+**Link:** [http://arxiv.org/abs/2606.13107v1](http://arxiv.org/abs/2606.13107v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Why is Solana falling despite ETF inflows and booming activity?
+
+**Summary:** Solana spot ETF AUM crossed $1 billion by month-end, following $115.3 million in net inflows in May, the best monthly figure of 2026.
+
+**Why it matters:** The market cap of tokenized real-world assets hit $2.8 billion, stablecoin supply crossed $16.4 billion, perps volume reached $64.6 billion, and Solana accounted for 97% of cumulative on-chain tokeniz
+
+**Link:** [https://cryptoslate.com/why-is-solana-falling/](https://cryptoslate.com/why-is-solana-falling/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. DeFi | CoinDesk
+
+**Summary:** DeFi, short for decentralized finance, represents a shift in the financial sector by leveraging blockchain technology, primarily Ethereum, to eliminate traditional financial intermediaries.
+
+**Why it matters:** It ...
+
+**Link:** [https://www.coindesk.com/tag/defi](https://www.coindesk.com/tag/defi) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Physics-informed generative AI for semiconductor manufacturing: Enforcing hard physical constraints in generative models by construction
+### 1. Rigel: Reverse-Engineering the Metal 4.1 Tensor Compute Path on the Apple M4 Max GPU
 
-**Summary:** arXiv:2606.11247v1 Announce Type: new Abstract: Generative models are increasingly used to propose designs, data, and control actions for physical systems, yet many such systems are governed by hard physical constraints rather than by perceptual plau
+**Summary:** arXiv:2606.12765v1 Announce Type: new Abstract: Apple's Metal 4.1 exposes a tensor compute path: the Metal Performance Primitives (MPP) matmul2d operation over cooperative_tensor fragments, whose interface is documented but whose hardware behavior is
 
-**Why it matters:** Semiconductor manufacturing provides a demanding test case: generated masks, layouts, synthetic defect data, and process recipes must obey lithography, transport, reaction, and device-physics constrai
+**Why it matters:** The specification states which data-type rows are supported, never whether they are hardware-accelerated, where the operation physically executes, what its accumulator width is, or how it partitions m
 
-**Link:** [https://arxiv.org/abs/2606.11247](https://arxiv.org/abs/2606.11247) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Few-Shot Resampling for Scalable Statistically-Sound Data Mining
-
-**Summary:** arXiv:2606.11235v1 Announce Type: new Abstract: A key step in knowledge discovery is the evaluation of data mining results.
-
-**Why it matters:** In several applications, including pattern mining, graph analysis, and others, this step includes the evaluation of the statistical significance of the results, to avoid spurious discoveries due only 
-
-**Link:** [https://arxiv.org/abs/2606.11235](https://arxiv.org/abs/2606.11235) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.12765](https://arxiv.org/abs/2606.12765) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Bridging the Smart City Cybersecurity Data Gap Through AI-Driven Synthetic Dataset Generation
+### 2. Arbor: Tree Search as a Cognition Layer for Autonomous Agents
 
-**Summary:** Smart cities rely on interconnected cyber-physical systems that integrate sensors, IoT devices, cloud platforms, and AI-driven services and decision-making.
+**Summary:** arXiv:2606.12563v1 Announce Type: new Abstract: Arbor is a multi-agent framework that introduces structured tree search as a cognition layer for autonomous agents operating in large, stateful action spaces.
 
-**Why it matters:** While these systems enhance city services, they also introduce complex cybersecurity challenges due to their large attack surfaces, heterogeneous data flows, and evolving threat vectors.
+**Why it matters:** Prior autonomous optimization systems operate on isolated targets with stateless evaluation.
 
-**Link:** [http://arxiv.org/abs/2606.12225v1](http://arxiv.org/abs/2606.12225v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.12563](https://arxiv.org/abs/2606.12563) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. GENIE: A Fine-Grained Measure for Novelty
+
+**Summary:** arXiv:2606.12790v1 Announce Type: new Abstract: Large Language Models have consistently demonstrated a lack of creativity and diversity across tasks.
+
+**Why it matters:** Prior work has focused on addressing whether models are capable of generating creative outputs.
+
+**Link:** [https://arxiv.org/abs/2606.12790](https://arxiv.org/abs/2606.12790) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. No Hidden Prompts Needed! You Can Game AI Peer Review with Presentation-Only Revisions
+
+**Summary:** arXiv:2606.13044v1 Announce Type: new Abstract: As AI-generated reviews move from experimental tools into peer-review infrastructure, most robustness concerns have focused on explicit attacks such as hidden instructions and prompt injection.
+
+**Why it matters:** We study a harder and more policy-relevant failure mode: no hidden text, no prompt injection, and no changes to methods, experiments, figures, equations, proofs, or numerical results.
+
+**Link:** [https://arxiv.org/abs/2606.13044](https://arxiv.org/abs/2606.13044) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. Semantic Identification of IoT Devices from Behavioral Primitives
+
+**Summary:** Accurate identification of IoT devices is important for security management and policy enforcement.
+
+**Why it matters:** Existing approaches typically learn device signatures from packets or flow records.
+
+**Link:** [http://arxiv.org/abs/2606.12793v1](http://arxiv.org/abs/2606.12793v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Online Shift Detection and Conformal Adaptation for Deployed Safety Classifiers
-
-**Summary:** We present an online monitoring system for distributional shift in deployed safety classifiers, using calibrated sequential statistics to detect when a classifier has moved out of distribution.
-
-**Why it matters:** Upon detection, a conformal abstention layer adapts decision thresholds to recover a target error rate epsilon=0.1.
-
-**Link:** [http://arxiv.org/abs/2606.11949v1](http://arxiv.org/abs/2606.11949v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Image Quality Assessment of Identity Cards Using Measures from Open Face Image Quality
-
-**Summary:** This paper addresses the challenge of assessing image quality in ID cards in remote verification systems by applying capture-related quality measures from the Open Face Image Quality (OFIQ) standard to ID card images.
-
-**Why it matters:** Our preprocessing pipeline includes corner detection, perspective normalization, and comprehensive foreground masking to ensure accurate and unbiased quality measure computation.
-
-**Link:** [http://arxiv.org/abs/2606.11884v1](http://arxiv.org/abs/2606.11884v1) | Source: arXiv
-
-**Confidence:** MED
-
-
 ## Deep Cuts
 
-### 1. When Probing Accuracy Saturates, Fragility Resolves: A Complementary Metric for LLM Pre-Training Analysis
+### 1. SENTINEL: Failure-Driven Reinforcement Learning for Training Tool-Using Language Model Agents
 
-**Summary:** arXiv:2606.11375v1 Announce Type: new Abstract: Standard linear probing declares a property "encoded" when a classifier on hidden states achieves high accuracy.
+**Summary:** arXiv:2606.12908v1 Announce Type: new Abstract: Language model agents are increasingly effective in solving realistic tasks through multi-turn tool use.
 
-**Why it matters:** The protocol works well on a snapshot but breaks across pre-training: probe accuracy saturates within the first few thousand steps, leaving most of training invisible to the instrument.
+**Why it matters:** However, training reliable tool-using agents remains challenging in practice.
 
-**Link:** [https://arxiv.org/abs/2606.11375](https://arxiv.org/abs/2606.11375) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Ambient Diffusion Policy: Imitation Learning from Suboptimal Data in Robotics
-
-**Summary:** We propose Ambient Diffusion Policy, a simple and principled method for imitation learning from suboptimal data in robotics.
-
-**Why it matters:** High-quality, task-specific robot data is expensive and time-consuming to collect, while suboptimal datasets with lower-quality or out-of-distribution demonstrations are abundant.
-
-**Link:** [http://arxiv.org/abs/2606.12365v1](http://arxiv.org/abs/2606.12365v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 3. Breaking Entropy Bounds: Accelerating RL Training via MTP with Rejection Sampling
-
-**Summary:** Reinforcement learning (RL) has become a key component in modern large language models, yet the rollout stage remains the key bottleneck in RL training pipelines.
-
-**Why it matters:** Although Multi-Token Prediction (MTP) offers a natural solution to accelerate rollouts through speculative decoding, many studies have observed that MTP acceptance rates degrade significantly during R
-
-**Link:** [http://arxiv.org/abs/2606.12370v1](http://arxiv.org/abs/2606.12370v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.12908](https://arxiv.org/abs/2606.12908) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Adaptive Multi-Resolution Procedural Knowledge Compression for Large Language Models
+### 2. SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning
 
-**Summary:** Large language models (LLMs) are widely used to tackle complex tasks with autonomous workflows.
+**Summary:** Spatial reasoning, the ability to determine where objects are, how they relate, and how they move in 3D, remains a fundamental challenge for vision-language models (VLMs).
 
-**Why it matters:** Recently, reusable natural language skills have emerged as a popular paradigm to inject procedural knowledge into LLM applications.
+**Why it matters:** Tool-augmented agents attempt to address this by augmenting VLMs with specialist perception modules, yet their effectiveness is bounded by the action interface through which those tools are invoked.
 
-**Link:** [http://arxiv.org/abs/2606.12203v1](http://arxiv.org/abs/2606.12203v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. SVoT: State-aware Visualization-of-Thought for Spatial Reasoning via Reinforcement Learning
-
-**Summary:** arXiv:2606.11770v1 Announce Type: new Abstract: Spatial reasoning remains a challenge for Multimodal Large Language Models (MLLMs), as it requires reliable multi-hop inference over both intermediate states and state transitions.
-
-**Why it matters:** Current studies often leave intermediate states unverified and treat state transitions as implicit processes, which limits reliability in multi-hop spatial reasoning.
-
-**Link:** [https://arxiv.org/abs/2606.11770](https://arxiv.org/abs/2606.11770) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.13673v1](http://arxiv.org/abs/2606.13673v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
+### 3. Automated reproducibility assessments in the social and behavioral sciences using large language models
+
+**Summary:** Reproducibility in the social and behavioral sciences is typically evaluated by independent researchers who reanalyze the original data to assess whether the published findings can be recovered.
+
+**Why it matters:** However, such approaches are resource-intensive and difficult to scale.
+
+**Link:** [http://arxiv.org/abs/2606.13670v1](http://arxiv.org/abs/2606.13670v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. EurekAgent: Agent Environment Engineering is All You Need For Autonomous Scientific Discovery
+
+**Summary:** LLM-based agents have shown increasing potential in automating scientific discovery.
+
+**Why it matters:** Given an optimizable metric and an execution environment, they can propose, validate, and iterate scientific solutions, and have produced results that outperform human-designed approaches.
+
+**Link:** [http://arxiv.org/abs/2606.13662v1](http://arxiv.org/abs/2606.13662v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. EpiBench: Verifiable Evaluation of AI Agents on Epigenomics Analysis
+
+**Summary:** We introduce EpiBench, a verifiable benchmark for short-horizon epigenomics analysis.
+
+**Why it matters:** EpiBench evaluates whether agents can make well-defined analysis decisions from realistic workflow states and return deterministically gradable answers.
+
+**Link:** [http://arxiv.org/abs/2606.13602v1](http://arxiv.org/abs/2606.13602v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-12. Items are ranked by automated relevance scoring; verify before acting.*
