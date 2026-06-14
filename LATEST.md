@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-13
+# Daily Edge Brief — 2026-06-14
 
 ## TL;DR
 
-- Large Language Models (LLMs) are rapidly evolving into agentic systems that interact with external tools and environments, introducing new security risks such as indirect prompt injection attacks through untrusted external sources. [LLM] [Regulation]
-- Retrieval-augmented generation (RAG) has become a standard mechanism for grounding language models in external knowledge, yet conventional retrieval based on lexical or semantic similarity is poorly suited for complex reasoning tasks: a semantically  [LLM] [Reasoning]
-- Articulated tool manipulation remains a major challenge in dexterous robotics due to the need to coordinate internal degrees of freedom and contact-rich interactions. [DeFi] [Robotics]
-- When large language models (LLMs) fail to generalize or make haphazard errors in reasoning, it is often taken as evidence that LLMs are not truly reasoning, but rather performing a kind of pattern matching. [LLM] [Reasoning]
-- Confidence is used for reliability, oversight, and a range of downstream decision tasks in Natural Language Processing (NLP), yet no existing method produces or evaluates a confidence for the output of a multiagent system. 
-- STAC is one of Securitize’s in-house offerings that provides onchain access to institutional-grade, floating-rate structured credit. [Regulation]
+- Large language models (LLMs) are increasingly used to generate code at scale. [LLM]
+- Agent systems are advancing quickly across domains, but their evaluation remains fragmented. [LLM]
+- Multi-Agent Systems (MAS) built on Large Language Models (LLMs) require effective orchestration to coordinate specialized agents, yet training such orchestrators is hindered by limited supervision and high computational cost. [LLM]
+- Event-based vision has drawn increasing attention owing to its distinctive properties, including ultra-high temporal resolution and extreme dynamic range. 
+- Detecting LLM reasoning failures at inference time without ground-truth labels has motivated a wide range of confidence baselines, including self-consistency, semantic entropy, and P(True), built on within-question sampling and self-evaluation. [LLM] [Reasoning]
+- The Pyodide 314.0 release announcement (via Hacker News) includes news I've been looking forward to for a long time: You can now publish Python packages built for Pyodide (or any Python runtime compatible with the PyEmscripten platform defined in PEP [Security] [DeFi]
 
 ## AI Research
 
-### 1. PI-Hunter: Automated Red-Teaming for Exposing and Localizing Prompt Injections
+### 1. Detecting Functional Memorization in Code Language Models
 
-**Summary:** Large Language Models (LLMs) are rapidly evolving into agentic systems that interact with external tools and environments, introducing new security risks such as indirect prompt injection attacks through untrusted external sources.
+**Summary:** Large language models (LLMs) are increasingly used to generate code at scale.
 
-**Why it matters:** Existing defenses mainly focus on blocking malicious content at inference time, and current red-teaming methods primarily optimize attack success.
+**Why it matters:** Meanwhile, prior work has investigated whether training data may be recoverable from model outputs, by auditing the textual overlap between training examples and model generations.
 
-**Link:** [http://arxiv.org/abs/2606.12737v1](http://arxiv.org/abs/2606.12737v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.12764v1](http://arxiv.org/abs/2606.12764v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning
-
-**Summary:** Retrieval-augmented generation (RAG) has become a standard mechanism for grounding language models in external knowledge, yet conventional retrieval based on lexical or semantic similarity is poorly suited for complex reasoning tasks: a semantically 
-
-**Why it matters:** We propose Retrieval-Augmented Reinforcement Fine-Tuning (RA-RFT), a post-training framework
-
-**Link:** [http://arxiv.org/abs/2606.13680v1](http://arxiv.org/abs/2606.13680v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Mana: Dexterous Manipulation of Articulated Tools
+### 2. AgentBeats: Agentifying Agent Assessment for Openness, Standardization, and Reproducibility
 
-**Summary:** Articulated tool manipulation remains a major challenge in dexterous robotics due to the need to coordinate internal degrees of freedom and contact-rich interactions.
+**Summary:** Agent systems are advancing quickly across domains, but their evaluation remains fragmented.
 
-**Why it matters:** While prior work has largely focused on rigid objects, articulated tool use remains underexplored because of its physical complexity and the difficulty of learning functional grasping and manipulation
+**Why it matters:** Most benchmarks rely on fixed, LLM-centric harnesses that require heavy integration, create test-production mismatch, and limit fair comparison across diverse agent designs.
 
-**Link:** [http://arxiv.org/abs/2606.13677v1](http://arxiv.org/abs/2606.13677v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.13608v1](http://arxiv.org/abs/2606.13608v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 4. Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning
-
-**Summary:** When large language models (LLMs) fail to generalize or make haphazard errors in reasoning, it is often taken as evidence that LLMs are not truly reasoning, but rather performing a kind of pattern matching.
-
-**Why it matters:** The implication is that people's behavior does not exhibit the same types of failures because human reasoning uses principled and abstract world models.
-
-**Link:** [http://arxiv.org/abs/2606.13607v1](http://arxiv.org/abs/2606.13607v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Multiagent Protocols with Aggregated Confidence Signals
+### 3. Reward Modeling for Multi-Agent Orchestration
 
-**Summary:** Confidence is used for reliability, oversight, and a range of downstream decision tasks in Natural Language Processing (NLP), yet no existing method produces or evaluates a confidence for the output of a multiagent system.
+**Summary:** Multi-Agent Systems (MAS) built on Large Language Models (LLMs) require effective orchestration to coordinate specialized agents, yet training such orchestrators is hindered by limited supervision and high computational cost.
 
-**Why it matters:** Prior work uses confidence within multiagent debate (MAD) to weight messages, trigger debate, or calibrate individual agents, but it never aggregates these into a single confidence for the system itse
+**Why it matters:** We propose Orchestration Reward Modeling (OrchRM), a self-supervised framework for evaluating orchestration quality without human annotations.
 
-**Link:** [http://arxiv.org/abs/2606.13591v1](http://arxiv.org/abs/2606.13591v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.13598v1](http://arxiv.org/abs/2606.13598v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. EvTexture++: Event-Driven Texture Enhancement for Video Super-Resolution
+
+**Summary:** Event-based vision has drawn increasing attention owing to its distinctive properties, including ultra-high temporal resolution and extreme dynamic range.
+
+**Why it matters:** Recent works have introduced it to video super-resolution (VSR) to enhance flow estimation and temporal alignment.
+
+**Link:** [http://arxiv.org/abs/2606.13580v1](http://arxiv.org/abs/2606.13580v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 5. Operadic consistency: a label-free signal for compositional reasoning failures in LLMs
+
+**Summary:** Detecting LLM reasoning failures at inference time without ground-truth labels has motivated a wide range of confidence baselines, including self-consistency, semantic entropy, and P(True), built on within-question sampling and self-evaluation.
+
+**Why it matters:** Operad theory, the formalism for systems built by iterated substitution, suggests a complementary diagnostic: a model's direct answer to a compositional query should agree with the answer it produces 
+
+**Link:** [http://arxiv.org/abs/2606.13649v1](http://arxiv.org/abs/2606.13649v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Ethena Labs to allocate $250 million to Securitize’s Tokenized AAA CLO Fund as it deploys on Solana
+### 1. Publishing WASM wheels to PyPI for use with Pyodide
 
-**Summary:** STAC is one of Securitize’s in-house offerings that provides onchain access to institutional-grade, floating-rate structured credit.
+**Summary:** The Pyodide 314.0 release announcement (via Hacker News) includes news I've been looking forward to for a long time: You can now publish Python packages built for Pyodide (or any Python runtime compatible with the PyEmscripten platform defined in PEP
 
-**Why it matters:** New development in ethena labs to allocate $250 million to securitize’s tokenized aaa clo fund as it deploys on solana.
+**Why it matters:** New development in publishing wasm wheels to pypi for use with pyodide.
 
-**Link:** [https://www.theblock.co/post/404602/ethena-labs-to-allocate-250-million-to-securitizes-tokenized-aaa-clo-fund-as-it-deploys-on-solana?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404602/ethena-labs-to-allocate-250-million-to-securitizes-tokenized-aaa-clo-fund-as-it-deploys-on-solana?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://simonwillison.net/2026/Jun/13/publishing-wasm-wheels/#atom-everything](https://simonwillison.net/2026/Jun/13/publishing-wasm-wheels/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 2. Spot bitcoin ETFs snap five-day outflow streak with $85.8 million Friday inflow as ether funds keep sliding
+
+**Summary:** BlackRock's IBIT led Friday's inflows at $57.7 million, with Fidelity's FBTC adding $18.0 million, while no fund reported a net outflow on the day.
+
+**Why it matters:** New development in spot bitcoin etfs snap five-day outflow streak with $85.8 million friday inflow as ether funds keep sliding.
+
+**Link:** [https://www.theblock.co/post/404682/spot-bitcoin-etfs-snap-five-day-outflow-streak-with-85-8-million-friday-inflow-as-ether-funds-keep-sliding?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404682/spot-bitcoin-etfs-snap-five-day-outflow-streak-with-85-8-million-friday-inflow-as-ether-funds-keep-sliding?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. SpaceX’s IPO exposes the first crack in tokenized stocks – fragmented ownership and allocation
+
+**Summary:** SpaceX priced its IPO at $135 per share on June 11, raised $75 billion in the largest public offering in history, and opened on Nasdaq at $150 Friday morning.
+
+**Why it matters:** By the time the stock reached $164, retail investors had gained &#8220;SpaceX exposure&#8221; through actual Nasdaq shares, Backpack Securities' redeemable token on Solana, xStocks tracker certificate
+
+**Link:** [https://cryptoslate.com/spacexs-ipo-exposes-the-first-crack-in-tokenized-stocks/](https://cryptoslate.com/spacexs-ipo-exposes-the-first-crack-in-tokenized-stocks/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 2. Exodus, Ondo launch tokenized markets with 200-plus stocks and ETFs on Solana
+### 4. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
 
-**Summary:** Exodus partnered with Ondo on to launch tokenized trading of 200+ stocks and ETFs directly on the Solana blockchain.
+**Summary:** 4 days ago · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores …
 
-**Why it matters:** New development in exodus, ondo launch tokenized markets with 200-plus stocks and etfs on solana.
+**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
 
-**Link:** [https://www.theblock.co/post/404622/exodus-launches-tokenized-markets-200-plus-stocks-etfs-on-solana?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404622/exodus-launches-tokenized-markets-200-plus-stocks-etfs-on-solana?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
 
-**Confidence:** MED
-
-
-### 3. There is a ‘fundamental clash’ between bitcoin and institutionalization, says BTC circular economy project founder
-
-**Summary:** Bitcoin Ekasi's Hermann Vivier emphasized that bitcoin's store-of-value narrative does not exist without usage as a medium of exchange.
-
-**Why it matters:** New development in there is a ‘fundamental clash’ between bitcoin and institutionalization, says btc circular economy project founder.
-
-**Link:** [https://www.theblock.co/post/404563/bitcoin-ekasi-btc-prague?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404563/bitcoin-ekasi-btc-prague?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Metaplanet to acquire Siiibo Securities for $13 million to develop bitcoin-linked yield products
+### 5. Coinbase quantum report flags exchange cold wallets among millions of bitcoin exposed by address reuse
 
-**Summary:** Metaplanet CEO Simon Gerovich said the deal is expected to close in July, and the company plans to rename the business Metaplanet Securities.
+**Summary:** The report lays out possible solutions to the abandoned coins problem, such as setting a deadline for migration and then freezing vulnerable coins.
 
-**Why it matters:** New development in metaplanet to acquire siiibo securities for $13 million to develop bitcoin-linked yield products.
+**Why it matters:** New development in coinbase quantum report flags exchange cold wallets among millions of bitcoin exposed by address reuse.
 
-**Link:** [https://www.theblock.co/post/404564/metaplanet-siiibo-securities-acquisition?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404564/metaplanet-siiibo-securities-acquisition?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 5. ‘Anarchistic neobanks’ are bitcoin’s next frontier, says Blockrise CEO
-
-**Summary:** Blockrise CEO Jos Lazet sees bitcoin-native institutions evolving into alternatives to banks, in an interview at BTC Prague.
-
-**Why it matters:** New development in ‘anarchistic neobanks’ are bitcoin’s next frontier, says blockrise ceo.
-
-**Link:** [https://www.theblock.co/post/404469/anarchistic-neobanks-bitcoins-next-frontier-says-blockrise-ceo?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404469/anarchistic-neobanks-bitcoins-next-frontier-says-blockrise-ceo?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/404685/coinbase-quantum-report-flags-exchange-cold-wallets-among-millions-of-bitcoin-exposed-by-address-reuse?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404685/coinbase-quantum-report-flags-exchange-cold-wallets-among-millions-of-bitcoin-exposed-by-address-reuse?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. From Tokens to Faces: Investigating Discrete Speech Representations for 3D Facial Animation
+### 1. Reading List 06/13/2026
 
-**Summary:** The choice of speech representation is critical in speech-driven 3D facial animation.
+**Summary:** Homes being built on top of libraries, Patriot missile manufacturing, an effort to construct new US coal plants, a tunnel between the US and Russia, and more.
 
-**Why it matters:** Representations differ in what they encode: SSL features emphasize segmental and semantic cues, neural codecs yield latents optimized for acoustic reconstruction, and ASR-style objectives produce labe
+**Why it matters:** New development in reading list 06/13/2026.
 
-**Link:** [http://arxiv.org/abs/2606.13630v1](http://arxiv.org/abs/2606.13630v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Intent-Based Cryptographic API Design for Cryptographic Agility
-
-**Summary:** As organizations move toward post-quantum cryptography, they face the major challenge of updating cryptographic algorithms across large, complex software portfolios.
-
-**Why it matters:** However, most cryptographic APIs in use today were designed around specific algorithms.
-
-**Link:** [http://arxiv.org/abs/2606.13445v1](http://arxiv.org/abs/2606.13445v1) | Source: arXiv
+**Link:** [https://www.construction-physics.com/p/reading-list-06132026](https://www.construction-physics.com/p/reading-list-06132026) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 3. 2026.24: Hey Siri, Tell Me a Fable
+### 2. Biological Evolution and Information Acquisition
 
-**Summary:** The best Stratechery content from the week of June 8, 2026, including Apple finally shipping Intelligence, Anthropic's fable, and the future of European industry.
+**Summary:** A few weeks ago we looked at a simulation of technological evolution by economist Brian Arthur, in which he was able to start with simple building blocks (such as a NAND gate) and evolve surprisingly complex circuits (such as a 12-way AND gate or a 4
 
-**Why it matters:** New development in 2026.24.
+**Why it matters:** New development in biological evolution and information acquisition.
 
-**Link:** [https://stratechery.com/2026/hey-siri-tell-me-a-fable/](https://stratechery.com/2026/hey-siri-tell-me-a-fable/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 4. An Interview with Ben Bajarin About Apple, AI, and Compute
-
-**Summary:** An interview with Ben Bajarin about WWDC and the status of the AI compute industry.
-
-**Why it matters:** New development in an interview with ben bajarin about apple, ai, and compute.
-
-**Link:** [https://stratechery.com/2026/an-interview-with-ben-bajarin-about-apple-ai-and-compute/](https://stratechery.com/2026/an-interview-with-ben-bajarin-about-apple-ai-and-compute/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/biological-evolution-and-information](https://www.construction-physics.com/p/biological-evolution-and-information) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 5. Quoting Andrew Singleton
+### 3. NVIDIA Corp (NVDA) Stock Price & News - Google Finance
 
-**Summary:** Jenny owns a crematorium.
+**Summary:** Founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia has been widely described as a Big Tech company.
 
-**Why it matters:** John’s propane company gives her a $20 billion investment in return for 5 percent of her operation.
+**Why it matters:** Originally focused on GPUs for video games, Nvidia broadened their...
 
-**Link:** [https://simonwillison.net/2026/Jun/12/andrew-singleton/#atom-everything](https://simonwillison.net/2026/Jun/12/andrew-singleton/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://www.google.com/finance/beta/quote/NVDA:NASDAQ](https://www.google.com/finance/beta/quote/NVDA:NASDAQ) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 4. Fed and BOE Stay Guarded After 100 Days of Iran War
+
+**Summary:** For several global central banks, the question of whether the Iran war poses more of an immediate danger to inflation or to growth is likely to remain open in the coming week.
+
+**Why it matters:** New development in fed and boe stay guarded after 100 days of iran war.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-06-13/fed-boe-to-hold-rates-as-trump-seeks-iran-peace-deal](https://www.bloomberg.com/news/articles/2026-06-13/fed-boe-to-hold-rates-as-trump-seeks-iran-peace-deal) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Can Tech Justify a Trillion-Dollar Valuation?
+
+**Summary:** The long-awaited SpaceX IPO tested the limits of modern capital markets, and is expected to be followed by OpenAI and Anthropic.
+
+**Why it matters:** Investor Steve Rattner says the scale of the valuations and fundraising involved is unprecedented, simultaneously reflecting optimism about artificial intelligence and a belief that the technology cou
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-06-13/can-tech-justify-a-trillion-dollar-valuation-video](https://www.bloomberg.com/news/videos/2026-06-13/can-tech-justify-a-trillion-dollar-valuation-video) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Influcoder: Distilling Decoders' Gradient Influence Rankings into an Encoder for Data Attribution
+### 1. EvoArena: Tracking Memory Evolution for Robust LLM Agents in Dynamic Environments
 
-**Summary:** With the growth of LLMs' (Large Language Models) capabilities, there has been an increasing push to curate high quality datasets by filtering samples in the training data.
+**Summary:** Large language model (LLM) agents have achieved strong performance on a wide range of benchmarks, yet most evaluations assume static environments.
 
-**Why it matters:** In general, Data Attribution (DA) methods aim to estimate how individual samples in a training dataset can precondition a model to generate certain outputs.
+**Why it matters:** In contrast, real-world deployment is inherently dynamic, requiring agents to continually align their knowledge, skills, and behavior with changing environments and updated task conditions.
 
-**Link:** [http://arxiv.org/abs/2606.13668v1](http://arxiv.org/abs/2606.13668v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.13681v1](http://arxiv.org/abs/2606.13681v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. HyperTool: Beyond Step-Wise Tool Calls for Tool-Augmented Agents
+### 2. Recursive Agent Harnesses
 
-**Summary:** Tool-augmented LLM agents commonly rely on step-wise atomic tool calls, where each invocation, observation, and value transfer is exposed in the main reasoning trace.
+**Summary:** Recursive language models (RLMs) showed that recursion over model calls is an effective strategy for long-context reasoning, and production coding agents have begun to write code that spawns subagents at scale, most recently in Anthropic's dynamic wo
 
-**Why it matters:** This creates an execution-granularity mismatch: locally deterministic tool workflows are unfolded into repeated model-visible decisions, consuming context and forcing the model to manage low-level dat
+**Why it matters:** We name and study the pattern between these two lines of work, where the recursive unit is a full agent harness with filesystem tools, code execution, and planning rather than a model call with no too
 
-**Link:** [http://arxiv.org/abs/2606.13663v1](http://arxiv.org/abs/2606.13663v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Operads for compositional reasoning in LLMs
-
-**Summary:** Question decomposition, i.e.
-
-**Why it matters:** breaking a complex query into simpler sub-queries whose answers are composed to produce a final answer, is a widely used strategy for improving LLM reasoning, yet it currently lacks a rigorous mathema
-
-**Link:** [http://arxiv.org/abs/2606.13634v1](http://arxiv.org/abs/2606.13634v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 4. ArogyaSutra: A Multi-Agent Framework for Multimodal Medical Reasoning in Indic Languages
-
-**Summary:** Multimodal Large Language Models (MLLMs) have shown promising reasoning capabilities in general domains, yet their performance remains limited in specialized settings such as healthcare, especially in multilingual and low-resource scenarios.
-
-**Why it matters:** This gap is critical in regions like rural India, where patients often express complex medical queries in native Indic languages and rely on multimodal inputs such as medical images.
-
-**Link:** [http://arxiv.org/abs/2606.13572v1](http://arxiv.org/abs/2606.13572v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 5. Adaptive Turn-Taking for Real-time Multi-Party Voice Agents
-
-**Summary:** Turn-taking in multi-party spoken conversations remains a fundamental challenge for voice-based agents, particularly under dynamic floor competition and varying user expectations.
-
-**Why it matters:** We propose ModeratorLM, a role-playing voice agent that conditions turn-taking behavior on an explicitly assigned role in multi-party settings.
-
-**Link:** [http://arxiv.org/abs/2606.13544v1](http://arxiv.org/abs/2606.13544v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.13643v1](http://arxiv.org/abs/2606.13643v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. An Assessment Framework for Application-Level Cryptographic Agility
+
+**Summary:** The impending post-quantum transition to new cryptography will require complete replacement of algorithms within all software.
+
+**Why it matters:** The cryptographic APIs used today make this transition challenging because they were not designed with agility as a concern.
+
+**Link:** [http://arxiv.org/abs/2606.13425v1](http://arxiv.org/abs/2606.13425v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Who Pays the Price? Stakeholder-Centric Prompt Injection Benchmarking for Real-world Web Agents
+
+**Summary:** Web agents driven by large language models (LLMs) are increasingly deployed in real-world environments, where they operate over untrusted web content and execute actions with direct consequences.
+
+**Why it matters:** This makes them vulnerable to prompt-injection attacks, in which seemingly benign content embeds adversarial instructions that manipulate agent behaviour.
+
+**Link:** [http://arxiv.org/abs/2606.13385v1](http://arxiv.org/abs/2606.13385v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Split Tallies: A Discrete Certificate Calculus for Auditing Dynamic Ordered Sets in Constant Memory
+
+**Summary:** We study retrospective auditing for dynamic ordered sets maintained by an untrusted party.
+
+**Why it matters:** A passive auditor watches insert, delete, membership, predecessor, successor, min, and max operations, stores five machine words and a flag, and receives a constant-size public tally record per operat
+
+**Link:** [http://arxiv.org/abs/2606.13272v1](http://arxiv.org/abs/2606.13272v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-13. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-14. Items are ranked by automated relevance scoring; verify before acting.*
