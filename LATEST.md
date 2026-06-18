@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-17
+# Daily Edge Brief — 2026-06-18
 
 ## TL;DR
 
-- Classifying Cyber Threat Intelligence (CTI) using MITRE Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK) is essential for proactive defense, but historically required extensive human effort. [LLM] [Reasoning] [Open Source]
-- arXiv:2606.17546v1 Announce Type: new Abstract: Self-evolving LLM-based agents improve mainly by changing their agent harness: the structured execution layer around a base model, including prompts, memory, tools, middleware, runtime state, and the mo [LLM]
-- Current world models face a fundamental tension: faithful long-horizon simulation demands deep computation, but deeper models are expensive to deploy and prone to compounding errors. [DeFi]
-- arXiv:2606.17459v1 Announce Type: new Abstract: Evaluating the decision-making capabilities of large language models (LLMs) is a growing research priority, yet existing benchmarks focus on isolated cognitive tasks such as reasoning, knowledge retriev [LLM] [Reasoning] [DeFi]
-- arXiv:2606.17113v1 Announce Type: new Abstract: Distinguishing causal adverse drug events (ADEs) from spurious correlations remains a central challenge in pharmacovigilance. [LLM] [Scaling]
-- arXiv:2606.17414v1 Announce Type: new Abstract: Autonomous spacecraft rendezvous and proximity operations (RPO) require controllers that guarantee safety under thrust constraints while minimizing fuel expenditure. [DeFi]
+- arXiv:2606.19327v1 Announce Type: new Abstract: Post-training of reasoning language models is commonly driven by supervised distillation and reinforcement learning with verifiable rewards. [LLM] [Reasoning]
+- arXiv:2606.18988v1 Announce Type: new Abstract: Multimodal deception detection is critical for identifying fraudulent intentions, yet existing approaches predominantly rely on end to end black--box paradigms. [Reasoning] [Multimodal]
+- arXiv:2606.18284v1 Announce Type: new Abstract: The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model. [Reasoning] [DeFi]
+- Large language model (LLM)-based multi-agent systems (MAS) have demonstrated great potential in solving tasks with execution complexity, by distributing subtasks across cooperative agents. [LLM] [Reasoning]
+- Block diffusion language models accelerate decoding through parallel block-wise denoising, yet whether they can be reliably scaled for long chain-of-thought (CoT) reasoning remains unresolved. [LLM] [Reasoning] [DeFi] [Open Source]
+- Crypto yield has always carried a credibility problem. [DeFi] [Scaling]
 
 ## AI Research
 
-### 1. Evaluating Open-Source LLMs for Multi-Label ATT&CK Technique Classification on CTI Reports
+### 1. Rethinking Reward Supervision: Rubric-Conditioned Self-Distillation
 
-**Summary:** Classifying Cyber Threat Intelligence (CTI) using MITRE Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK) is essential for proactive defense, but historically required extensive human effort.
+**Summary:** arXiv:2606.19327v1 Announce Type: new Abstract: Post-training of reasoning language models is commonly driven by supervised distillation and reinforcement learning with verifiable rewards.
 
-**Why it matters:** Pre-Large Language Model (LLM) automation sped up this process, but could not resolve the complex language and multi-step attack patterns found in unstructured CTI reports.
+**Why it matters:** Distillation often relies on chain-of-thought annotations that are expensive to obtain and may themselves be noisy, incomplete, or partially incorrect; even when the final solution is correct, an impe
 
-**Link:** [http://arxiv.org/abs/2606.18166v1](http://arxiv.org/abs/2606.18166v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.19327](https://arxiv.org/abs/2606.19327) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
-
-
-### 2. SEAGym: An Evaluation Environment for Self-Evolving LLM Agents
-
-**Summary:** arXiv:2606.17546v1 Announce Type: new Abstract: Self-evolving LLM-based agents improve mainly by changing their agent harness: the structured execution layer around a base model, including prompts, memory, tools, middleware, runtime state, and the mo
-
-**Why it matters:** Existing evaluations often reduce this process to isolated task scores or a single sequential curve, obscuring whether an update produces reusable improvement, overfits recent tasks, increases cost, o
-
-**Link:** [https://arxiv.org/abs/2606.17546](https://arxiv.org/abs/2606.17546) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Looped World Models
+### 2. ThinkDeception: A Progressive Reinforcement Learning Framework for Interpretable Multimodal Deception Detection
 
-**Summary:** Current world models face a fundamental tension: faithful long-horizon simulation demands deep computation, but deeper models are expensive to deploy and prone to compounding errors.
+**Summary:** arXiv:2606.18988v1 Announce Type: new Abstract: Multimodal deception detection is critical for identifying fraudulent intentions, yet existing approaches predominantly rely on end to end black--box paradigms.
 
-**Why it matters:** We resolve this by introducing Looped World Models (LoopWM), which are the first looped architectures for world modelling.
+**Why it matters:** These methods suffer from a severe lack of interpretability failing to provide transparent reasoning trajectories and struggling to explicitly capture the subtle, cross modal inconsistencies inherent 
 
-**Link:** [http://arxiv.org/abs/2606.18208v1](http://arxiv.org/abs/2606.18208v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.18988](https://arxiv.org/abs/2606.18988) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Can LLMs Be CEOs? Benchmarking Strategic Resource Reallocation with Multi-Role Agent Simulation
-
-**Summary:** arXiv:2606.17459v1 Announce Type: new Abstract: Evaluating the decision-making capabilities of large language models (LLMs) is a growing research priority, yet existing benchmarks focus on isolated cognitive tasks such as reasoning, knowledge retriev
-
-**Why it matters:** These evaluations overlook the defining challenge of real executive decision-making: integrating conflicting recommendations from specialized stakeholders under information asymmetry, organizational
-
-**Link:** [https://arxiv.org/abs/2606.17459](https://arxiv.org/abs/2606.17459) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
-### 5. The Critical Role of Model Selection in Causal Inference: A Comparative Analysis of Classification Models within the InferBERT Framework for Pharmacovigilance
+### 3. Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier
 
-**Summary:** arXiv:2606.17113v1 Announce Type: new Abstract: Distinguishing causal adverse drug events (ADEs) from spurious correlations remains a central challenge in pharmacovigilance.
+**Summary:** arXiv:2606.18284v1 Announce Type: new Abstract: The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model.
 
-**Why it matters:** The InferBERT framework integrates transformer models with Do-calculus, but its success hinges on the underlying classification model.
+**Why it matters:** As reasoning and agentic models improve, fixed task distributions saturate, while naive synthetic generation yields tasks that are trivial, impossible, or ill-posed.
 
-**Link:** [https://arxiv.org/abs/2606.17113](https://arxiv.org/abs/2606.17113) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.18284](https://arxiv.org/abs/2606.18284) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
+
+
+### 4. Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play
+
+**Summary:** Large language model (LLM)-based multi-agent systems (MAS) have demonstrated great potential in solving tasks with execution complexity, by distributing subtasks across cooperative agents.
+
+**Why it matters:** However, this divide-and-conquer paradigm falls short on decision-making tasks that are also prevalent in the real world.
+
+**Link:** [http://arxiv.org/abs/2606.19308v1](http://arxiv.org/abs/2606.19308v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. DreamReasoner-8B: Block-Size Curriculum Learning for Diffusion Reasoning Models
+
+**Summary:** Block diffusion language models accelerate decoding through parallel block-wise denoising, yet whether they can be reliably scaled for long chain-of-thought (CoT) reasoning remains unresolved.
+
+**Why it matters:** To this end, we develop DreamReasoner-8B, an open-source block diffusion reasoning model, and conduct a systematic study of how training and inference block sizes affect long-CoT reasoning.
+
+**Link:** [http://arxiv.org/abs/2606.19257v1](http://arxiv.org/abs/2606.19257v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Open Source`
 
 
 ## Crypto / Web3
 
-### 1. Memory-Efficient Meta-Reinforcement Learning for Adaptive Safety-Critical Control in Adversarial Spacecraft Proximity Operations
+### 1. Solstice’s Ryan Day on why sustainable DeFi yield depends on business fundamentals, not token incentives
 
-**Summary:** arXiv:2606.17414v1 Announce Type: new Abstract: Autonomous spacecraft rendezvous and proximity operations (RPO) require controllers that guarantee safety under thrust constraints while minimizing fuel expenditure.
+**Summary:** Crypto yield has always carried a credibility problem.
 
-**Why it matters:** Input-constrained control barrier functions (ICCBFs) provide a control method for nonlinear systems with actuation constraints that construct a forward-invariant safe set.
+**Why it matters:** The same market that learned to demand proof after incentive-heavy protocols unwound still tends to compress risk into a single APY.
 
-**Link:** [https://arxiv.org/abs/2606.17414](https://arxiv.org/abs/2606.17414) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/solstices-ryan-day-on-why-sustainable-defi-yield-depends-on-business-fundamentals-not-token-incentives/](https://cryptoslate.com/solstices-ryan-day-on-why-sustainable-defi-yield-depends-on-business-fundamentals-not-token-incentives/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
 
 
-### 2. Sum-of-Squares Degree Barriers for the Reweighted-Hinge Method in Robust Halfspace Learning: A Christoffel-Function Characterization
+### 2. Compute-Budgeted Exploitability Evidence Graphs for Prospective Vulnerability Triage
 
-**Summary:** arXiv:2606.17215v1 Announce Type: new Abstract: A certificate that removes outliers sees the data only through its low-degree moments, and an adversary exploits exactly this, hiding corruption where the clean data already looks typical, in the blind 
+**Summary:** Defenders cannot patch every newly disclosed vulnerability at once, so exploitability prediction must be evaluated prospectively rather than retrospectively.
 
-**Why it matters:** That blind spot turns out to have an exact size: the Christoffel function of the clean marginal, the very quantity modern data analysis thresholds to detect outliers, here read from the adversary's si
+**Why it matters:** We study compute-budgeted vulnerability triage in which each CVE is scored only from public evidence visible by a fixed decision time.
 
-**Link:** [https://arxiv.org/abs/2606.17215](https://arxiv.org/abs/2606.17215) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.19076v1](http://arxiv.org/abs/2606.19076v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 3. SNAS: A Multi-Layer Defense-in-Depth Architecture for Secure Egress in Sandboxed Workloads
+### 3. MIDS: Detecting Stealthy Masquerade and Tampering Attacks on CAN Bus via Bidirectional Mamba
 
-**Summary:** Snowpark enables data engineering and AI/ML workloads in Snowflake by executing user-defined functions in secure sandboxes.
+**Summary:** The Controller Area Network (CAN) protocol is the primary communication standard for Electronic Control Units (ECUs) in modern vehicles, but its lack of encryption and authentication exposes it to a range of security threats.
 
-**Why it matters:** Many of these workloads require external connectivity to access cloud APIs, external databases, or feature stores, creating a dependability challenge: how to provide transparent network access while p
+**Why it matters:** Existing intrusion detection systems are largely tuned to fabrication-style attacks (DoS, fuzzing, ID spoofing realised by frame injection), in which detection signals such as per-ID inter-arrival sta
 
-**Link:** [http://arxiv.org/abs/2606.17533v1](http://arxiv.org/abs/2606.17533v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.18599v1](http://arxiv.org/abs/2606.18599v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 4. Examining the Limits of Word2Vec with Toki Pona
-
-**Summary:** arXiv:2606.17299v1 Announce Type: new Abstract: Word2Vec's effectiveness at generating semantic embeddings has been widely validated, yet it has been tested almost exclusively on languages with large vocabulary inventories.
-
-**Why it matters:** This study examines whether Word2Vec can successfully capture semantic relationships within an extremely reduced vocabulary using data from Toki Pona, a constructed language with approximately 130 wor
-
-**Link:** [https://arxiv.org/abs/2606.17299](https://arxiv.org/abs/2606.17299) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Verifiable computations for dynamic encrypted control
+### 4. Zama, Morpho and Steakhouse launch first ‘confidential DeFi yield’ vault on Ethereum
 
-**Summary:** Encrypted control can preserve the privacy of data and parameters while the necessary computations can be outsourced to a cloud server.
+**Summary:** Zama, Morpho and Steakhouse launch the first confidential DeFi yield vault on Ethereum, letting firms earn yield without exposed balances.
 
-**Why it matters:** To ensure the integrity of the received values from the cloud, i.e., that they have not been changed, however, strong assumptions or verification algorithms are needed.
+**Why it matters:** New development in zama, morpho and steakhouse launch first ‘confidential defi yield’ vault on ethereum.
 
-**Link:** [http://arxiv.org/abs/2606.18109v1](http://arxiv.org/abs/2606.18109v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/404992/zama-morpho-steakhouse-launch-first-confidential-defi-yield-vault-ethereum?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404992/zama-morpho-steakhouse-launch-first-confidential-defi-yield-vault-ethereum?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Oil finally loses its grip on Bitcoin – but now liquidity takes over the sell pressure
+
+**Summary:** Brent below $80 removed one pressure point, but BTC still needs rates, ETF flows, and risk appetite to turn.
+
+**Why it matters:** The post Oil finally loses its grip on Bitcoin &#8211; but now liquidity takes over the sell pressure appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/oil-finally-loses-its-grip-on-bitcoin-but-now-liquidity-takes-over-the-sell-pressure/](https://cryptoslate.com/oil-finally-loses-its-grip-on-bitcoin-but-now-liquidity-takes-over-the-sell-pressure/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Adaptive Volumetric Mechanical Property Fields Invariant to Resolution
+### 1. A Cross-Model VLM-Judge Protocol for Single-Image 3D Mesh Quality (and Why Cheap Proxies Fall Short)
 
-**Summary:** Accurate mechanical properties (or materials) Young's modulus ($E$), Poisson's ratio ($ν$) and density ($ρ$) are essential for reliable physics simulation of digital worlds, but most 3D assets lack this information.
+**Summary:** arXiv:2606.18451v1 Announce Type: new Abstract: Single-image-to-3D generators are improving quickly, but there is no agreed, human-free way to tell whether one generated mesh is better than another.
 
-**Why it matters:** We propose AdaVoMP, a method for predicting accurate dense spatially-varying ($E$, $ν$, $ρ$) for input 3D objects across representations, improving the resolution, accuracy, and memory efficiency over
+**Why it matters:** Practitioners commonly rely on cheap automatic proxies (render-space CLIP similarity and mesh geometry-validity statistics), yet how well these track perceived quality is unestablished.
 
-**Link:** [http://arxiv.org/abs/2606.18231v1](http://arxiv.org/abs/2606.18231v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Analyzing and Encoding the Al-Mawrid Arabic-English Dictionary with the ISO Language Markup Framework and TEI Lex-0
-
-**Summary:** This paper presents a robust methodology for the systematic digitization and encoding of the Al-Mawrid Arabic-English dictionary, transforming it from a legacy print resource into a standardized computational lexicon.
-
-**Why it matters:** Addressing a significant gap in Arabic lexical infrastructure, the study adopts a dual-standard framing that aligns the ISO Lexical Markup Framework (LMF) with the Text Encoding Initiative TEI Lex-0 g
-
-**Link:** [http://arxiv.org/abs/2606.18205v1](http://arxiv.org/abs/2606.18205v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Treatment Response Optimized Clinical Decision Support AI System via Digital Twin Simulation
-
-**Summary:** arXiv:2606.17405v1 Announce Type: new Abstract: Clinical decision support AI systems (CDSASs) must adapt to evolving patient conditions in real-time while adhering to strict safety constraints.
-
-**Why it matters:** We present an online adaptive framework that integrates Treatment Effect (TE) estimation to quantify clinical benefits, a patient Digital Twin (DT) to simulate treatment trajectories, and Reinforcemen
-
-**Link:** [https://arxiv.org/abs/2606.17405](https://arxiv.org/abs/2606.17405) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.18451](https://arxiv.org/abs/2606.18451) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. DeepInsight: A Unified Evaluation Infrastructure Across the Physical AI Stack
+### 2. Correct Yourself, Keep My Trust: How Self-Correction and Social Connection Shape Credibility in Social Chatbots
 
-**Summary:** arXiv:2606.17574v1 Announce Type: new Abstract: Evaluating a Physical AI stack spans operators that differ by more than three orders of magnitude -- from a single foundation-model decoding step to thousands of physics ticks of whole-body control -- v
+**Summary:** When social chatbots make mistakes, and they do, how they recover determines whether users trust them again.
 
-**Why it matters:** No existing framework spans this range, so the stack is evaluated today by stitching together separate harnesses that share neither runtime nor scoring, preserving each segment
+**Why it matters:** Social chatbots are increasingly integrated into everyday life, yet they remain prone to generating convincing but inaccurate information.
 
-**Link:** [https://arxiv.org/abs/2606.17574](https://arxiv.org/abs/2606.17574) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.19286v1](http://arxiv.org/abs/2606.19286v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED
 
 
-### 5. Decision-Driven Geosteering Under Uncertainty: A Unified Framework for Sequential Decision Optimization
+### 3. A Taxonomy of Mental Health and Technology Needs for Alzheimer's and Dementia Caregivers
 
-**Summary:** arXiv:2606.17331v1 Announce Type: new Abstract: Geosteering requires navigating a well trajectory through an unknown geological configuration, while sequentially updating decisions based on indirect measurements acquired during drilling.
+**Summary:** Family members caring for individuals with Alzheimer's disease and related dementias (AD/ADRD) provide the foundation of long-term care worldwide.
 
-**Why it matters:** This work presents an uncertainty-aware geosteering framework that tightly integrates particle filtering for probabilistic subsurface interpretation with value-based reinforcement learning for sequent
+**Why it matters:** In 2023, more than 11 million U.S.
 
-**Link:** [https://arxiv.org/abs/2606.17331](https://arxiv.org/abs/2606.17331) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.19247v1](http://arxiv.org/abs/2606.19247v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States
+
+**Summary:** Progress in legal AI increasingly depends on access to authoritative legal text at scale.
+
+**Why it matters:** Yet one of the most consequential layers of American law remains largely absent from existing machine-readable corpora: local ordinances.
+
+**Link:** [http://arxiv.org/abs/2606.19334v1](http://arxiv.org/abs/2606.19334v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. A Composable CRDT Layer for Byzantine-Resilient Deterministic Reconstruction
+
+**Summary:** Conflict-free Replicated Data Types (CRDTs) ensure Strong Eventual Consistency without coordination, but typically assume benign participants and rely on validation or exclusion to handle Byzantine behavior.
+
+**Why it matters:** We address this problem through deterministic state reconstruction: rather than deciding which updates are admissible, all accepted updates are incorporated, while only a subset contributes to the rec
+
+**Link:** [http://arxiv.org/abs/2606.18966v1](http://arxiv.org/abs/2606.18966v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. From Trainee to Trainer: LLM-Designed Training Environment for RL with Multi-Agent Reasoning
+### 1. Generative-Model Predictive Planning for Navigation in Partially Observable Environments
 
-**Summary:** arXiv:2606.17682v1 Announce Type: new Abstract: Reinforcement learning pipelines for Large Language Model (LLM) training often rely on manually redesigned environments between stages, requiring practitioners to heuristically infer which configuration
+**Summary:** arXiv:2606.18888v1 Announce Type: new Abstract: Navigation in partially observable environments presents a significant challenge for autonomous agents, requiring effective decision-making with limited sensory information in unknown environments.
 
-**Why it matters:** To automate this process, we propose the LLM-as-Environment-Engineer framework in which the current policy model analyzes failure trajectories together with contextual information and proposes modific
+**Why it matters:** Belief-based methods, particularly those using neural networks to approximate the belief space, often fail to capture the inherent multimodality of belief spaces, especially in high-dimensional cases 
 
-**Link:** [https://arxiv.org/abs/2606.17682](https://arxiv.org/abs/2606.17682) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.18888](https://arxiv.org/abs/2606.18888) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. A Convex Quasilinearization Method for Solving Nonlinear PDEs with Physics-Informed Neural Networks
-
-**Summary:** We present a numerical method for the forward solution of nonlinear partial differential equations (PDEs) in which Bellman-Kalaba quasilinearization reduces the nonlinear problem to a sequence of linear subproblems, each discretized by collocation on
-
-**Why it matters:** The trial space, which we term Linear-in-Learnables (LiL), comprises representations whose trainable parameters enter linearly, inc
-
-**Link:** [http://arxiv.org/abs/2606.18175v1](http://arxiv.org/abs/2606.18175v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 3. Quantifying Consistency in LLM Logical Reasoning via Structural Uncertainty
+### 2. Human-AI Coevolution Dynamics: A Formal Theory of Social Intelligence Emergence Through Long-Term Interaction
 
-**Summary:** arXiv:2606.17312v1 Announce Type: new Abstract: Large language models can arrive at the same answer through reasoning paths that are unstable, contradictory, or difficult to rank consistently -- a failure mode especially prevalent in multi-step deduc
+**Summary:** arXiv:2606.19144v1 Announce Type: new Abstract: Current conversational AI systems have made significant progress in language generation, personalization, and long-context interaction.
 
-**Why it matters:** Existing methods assess reliability primarily through output dispersion -- measuring how much sampled answers differ -- but this discards a complementary signal: whether the model can consistently ran
+**Why it matters:** However, most existing methods model social behavior through isolated components such as emotion modeling, memory retrieval, or persona conditioning, lacking a unified framework to explain the emergen
 
-**Link:** [https://arxiv.org/abs/2606.17312](https://arxiv.org/abs/2606.17312) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. SpeechDx: A Multi-Task Benchmark for Clinical Speech AI
-
-**Summary:** arXiv:2606.17339v1 Announce Type: new Abstract: Speech offers a uniquely informative window into health by simultaneously engaging neurological, motor, respiratory, and vocal systems.
-
-**Why it matters:** Current clinical speech AI methods have largely progressed through isolated condition-specific studies, making results difficult to compare and generalization difficult to assess.
-
-**Link:** [https://arxiv.org/abs/2606.17339](https://arxiv.org/abs/2606.17339) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.19144](https://arxiv.org/abs/2606.19144) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. From Brewing to Resolution: Tracing the Internal Lifecycle of Code Reasoning in LLMs
+### 3. JetFlow: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting
 
-**Summary:** arXiv:2606.17648v1 Announce Type: new Abstract: Standard accuracy metrics cannot explain why LLMs handle variable tracking but fail on semantically equivalent loops.
+**Summary:** arXiv:2606.18394v1 Announce Type: new Abstract: Speculative decoding (SD) accelerates autoregressive Large Language Models (LLMs) by drafting multiple tokens and verifying them in parallel, but it faces a scaling limitation: increasing the draft budg
 
-**Why it matters:** We study an internal lifecycle of code reasoning in which models first brew the answer, making it linearly recoverable many layers before it becomes self-decodable, and then diverge into one of four r
+**Why it matters:** This ceiling has been difficult to break because prior head-based SD methods face a causality-efficiency dilemma.
 
-**Link:** [https://arxiv.org/abs/2606.17648](https://arxiv.org/abs/2606.17648) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.18394](https://arxiv.org/abs/2606.18394) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 4. LLM Parameters for Math Across Languages: Shared or Separate?
+
+**Summary:** arXiv:2606.18453v1 Announce Type: new Abstract: Large language models (LLMs) exhibit substantial cross-lingual variation in mathematical reasoning performance, but it remains unclear whether these differences reflect language-specific parameters or a
+
+**Why it matters:** We present a cross-lingual mechanistic analysis of mathematical reasoning in LLMs, enabling us to localize and compare model parameters that support mathematical reasoning across languages.
+
+**Link:** [https://arxiv.org/abs/2606.18453](https://arxiv.org/abs/2606.18453) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 5. Possible or Definite? A Benchmark for Evaluating Diagnostic Uncertainty Preservation in Clinical Text
+
+**Summary:** arXiv:2606.18471v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for clinical text tasks such as summarization and revision.
+
+**Why it matters:** While most studies evaluate the fluency and coherence of LLM-generated text, whether LLMs correctly preserve diagnostic uncertainty remains underexplored.
+
+**Link:** [https://arxiv.org/abs/2606.18471](https://arxiv.org/abs/2606.18471) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-18. Items are ranked by automated relevance scoring; verify before acting.*
