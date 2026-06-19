@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-18
+# Daily Edge Brief — 2026-06-19
 
 ## TL;DR
 
-- arXiv:2606.19327v1 Announce Type: new Abstract: Post-training of reasoning language models is commonly driven by supervised distillation and reinforcement learning with verifiable rewards. [LLM] [Reasoning]
-- arXiv:2606.18988v1 Announce Type: new Abstract: Multimodal deception detection is critical for identifying fraudulent intentions, yet existing approaches predominantly rely on end to end black--box paradigms. [Reasoning] [Multimodal]
-- arXiv:2606.18284v1 Announce Type: new Abstract: The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model. [Reasoning] [DeFi]
-- Large language model (LLM)-based multi-agent systems (MAS) have demonstrated great potential in solving tasks with execution complexity, by distributing subtasks across cooperative agents. [LLM] [Reasoning]
-- Block diffusion language models accelerate decoding through parallel block-wise denoising, yet whether they can be reliably scaled for long chain-of-thought (CoT) reasoning remains unresolved. [LLM] [Reasoning] [DeFi] [Open Source]
-- Crypto yield has always carried a credibility problem. [DeFi] [Scaling]
+- arXiv:2606.19771v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced Large Language Model (LLM) reasoning; however, it faces a fundamental optimization instability: uniform token updates pre [LLM] [Reasoning]
+- Whether LLMs scoring well on vulnerability benchmarks genuinely reason about security or merely pattern-match on contaminated data remains unresolved. [LLM] [Security] [Regulation]
+- arXiv:2606.19527v1 Announce Type: new Abstract: Can Large Language Models (LLMs) discern when their own outputs are misaligned with human ethics? [LLM] [Reasoning]
+- arXiv:2606.19588v1 Announce Type: new Abstract: Formal tools such as SAT and SMT solvers are increasingly embedded in language model reasoning pipelines when a safety or security critical question can be formulated in logic. [LLM] [Reasoning] [Regulation]
+- arXiv:2606.19787v1 Announce Type: new Abstract: Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear [LLM]
+- Mix networks are a highly effective way to achieve anonymity, defending against a wide range of traffic-analysis attacks. [Scaling]
 
 ## AI Research
 
-### 1. Rethinking Reward Supervision: Rubric-Conditioned Self-Distillation
+### 1. Beyond Entropy: Learning from Token-Level Distributional Deviations for LLM Reasoning
 
-**Summary:** arXiv:2606.19327v1 Announce Type: new Abstract: Post-training of reasoning language models is commonly driven by supervised distillation and reinforcement learning with verifiable rewards.
+**Summary:** arXiv:2606.19771v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced Large Language Model (LLM) reasoning; however, it faces a fundamental optimization instability: uniform token updates pre
 
-**Why it matters:** Distillation often relies on chain-of-thought annotations that are expensive to obtain and may themselves be noisy, incomplete, or partially incorrect; even when the final solution is correct, an impe
+**Why it matters:** To resolve this dichotomy
 
-**Link:** [https://arxiv.org/abs/2606.19327](https://arxiv.org/abs/2606.19327) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. ThinkDeception: A Progressive Reinforcement Learning Framework for Interpretable Multimodal Deception Detection
-
-**Summary:** arXiv:2606.18988v1 Announce Type: new Abstract: Multimodal deception detection is critical for identifying fraudulent intentions, yet existing approaches predominantly rely on end to end black--box paradigms.
-
-**Why it matters:** These methods suffer from a severe lack of interpretability failing to provide transparent reasoning trajectories and struggling to explicitly capture the subtle, cross modal inconsistencies inherent 
-
-**Link:** [https://arxiv.org/abs/2606.18988](https://arxiv.org/abs/2606.18988) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 3. Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier
-
-**Summary:** arXiv:2606.18284v1 Announce Type: new Abstract: The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model.
-
-**Why it matters:** As reasoning and agentic models improve, fixed task distributions saturate, while naive synthetic generation yields tasks that are trivial, impossible, or ill-posed.
-
-**Link:** [https://arxiv.org/abs/2606.18284](https://arxiv.org/abs/2606.18284) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
-
-
-### 4. Enhancing Decision-Making with Large Language Models through Multi-Agent Fictitious Play
-
-**Summary:** Large language model (LLM)-based multi-agent systems (MAS) have demonstrated great potential in solving tasks with execution complexity, by distributing subtasks across cooperative agents.
-
-**Why it matters:** However, this divide-and-conquer paradigm falls short on decision-making tasks that are also prevalent in the real world.
-
-**Link:** [http://arxiv.org/abs/2606.19308v1](http://arxiv.org/abs/2606.19308v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.19771](https://arxiv.org/abs/2606.19771) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. DreamReasoner-8B: Block-Size Curriculum Learning for Diffusion Reasoning Models
+### 2. Calibration Without Comprehension: Diagnosing the Limits of Fine-Tuning LLMs for Vulnerability Detection in Systems Software
 
-**Summary:** Block diffusion language models accelerate decoding through parallel block-wise denoising, yet whether they can be reliably scaled for long chain-of-thought (CoT) reasoning remains unresolved.
+**Summary:** Whether LLMs scoring well on vulnerability benchmarks genuinely reason about security or merely pattern-match on contaminated data remains unresolved.
 
-**Why it matters:** To this end, we develop DreamReasoner-8B, an open-source block diffusion reasoning model, and conduct a systematic study of how training and inference block sizes affect long-CoT reasoning.
+**Why it matters:** We present CWE-Trace, a framework for LLM vulnerability detection built from 834 manually curated Linux kernel samples spanning 74 CWEs.
 
-**Link:** [http://arxiv.org/abs/2606.19257v1](http://arxiv.org/abs/2606.19257v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.20502v1](http://arxiv.org/abs/2606.20502v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
+
+
+### 3. Emergent Alignment
+
+**Summary:** arXiv:2606.19527v1 Announce Type: new Abstract: Can Large Language Models (LLMs) discern when their own outputs are misaligned with human ethics?
+
+**Why it matters:** And can they self-correct?
+
+**Link:** [https://arxiv.org/abs/2606.19527](https://arxiv.org/abs/2606.19527) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Analyzing the Narration Gap in LLM-Solver Loops
+
+**Summary:** arXiv:2606.19588v1 Announce Type: new Abstract: Formal tools such as SAT and SMT solvers are increasingly embedded in language model reasoning pipelines when a safety or security critical question can be formulated in logic.
+
+**Why it matters:** Unlike chain of thought whose steps are sampled from the model distribution without formal guarantee, a solver produces a sound and independently verifiable answer.
+
+**Link:** [https://arxiv.org/abs/2606.19588](https://arxiv.org/abs/2606.19588) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+
+
+### 5. ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?
+
+**Summary:** arXiv:2606.19787v1 Announce Type: new Abstract: Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear
+
+**Why it matters:** Existing OR evaluations often decouple modeling from solving, rely on pre-formalized or text-only instances, and rarely test the full workflow from operational artifacts to validated decisions.
+
+**Link:** [https://arxiv.org/abs/2606.19787](https://arxiv.org/abs/2606.19787) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Solstice’s Ryan Day on why sustainable DeFi yield depends on business fundamentals, not token incentives
+### 1. TrustMix: How to Mix Messages in a Mobile Ad-hoc Network
 
-**Summary:** Crypto yield has always carried a credibility problem.
+**Summary:** Mix networks are a highly effective way to achieve anonymity, defending against a wide range of traffic-analysis attacks.
 
-**Why it matters:** The same market that learned to demand proof after incentive-heavy protocols unwound still tends to compress risk into a single APY.
+**Why it matters:** However, mix networks are usually designed for infrastructure networks and cannot be directly applied in the context of mobile ad hoc networks (MANETs).
 
-**Link:** [https://cryptoslate.com/solstices-ryan-day-on-why-sustainable-defi-yield-depends-on-business-fundamentals-not-token-incentives/](https://cryptoslate.com/solstices-ryan-day-on-why-sustainable-defi-yield-depends-on-business-fundamentals-not-token-incentives/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.20251v1](http://arxiv.org/abs/2606.20251v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 2. Compute-Budgeted Exploitability Evidence Graphs for Prospective Vulnerability Triage
-
-**Summary:** Defenders cannot patch every newly disclosed vulnerability at once, so exploitability prediction must be evaluated prospectively rather than retrospectively.
-
-**Why it matters:** We study compute-budgeted vulnerability triage in which each CVE is scored only from public evidence visible by a fixed decision time.
-
-**Link:** [http://arxiv.org/abs/2606.19076v1](http://arxiv.org/abs/2606.19076v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. MIDS: Detecting Stealthy Masquerade and Tampering Attacks on CAN Bus via Bidirectional Mamba
+### 2. Structuring and Tokenizing Distributed User Interest Context for Generative Recommendation
 
-**Summary:** The Controller Area Network (CAN) protocol is the primary communication standard for Electronic Control Units (ECUs) in modern vehicles, but its lack of encryption and authentication exposes it to a range of security threats.
+**Summary:** Generative recommendation is an emerging paradigm that has shown promise in industrial recommendation systems, aiming to predict users' next interactions from their historical behaviors.
 
-**Why it matters:** Existing intrusion detection systems are largely tuned to fabrication-style attacks (DoS, fuzzing, ID spoofing realised by frame injection), in which detection signals such as per-ID inter-arrival sta
+**Why it matters:** At the core of generative recommendation lies item tokenization, which bridges item semantics and recommendation models.
 
-**Link:** [http://arxiv.org/abs/2606.18599v1](http://arxiv.org/abs/2606.18599v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.20554v1](http://arxiv.org/abs/2606.20554v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Zama, Morpho and Steakhouse launch first ‘confidential DeFi yield’ vault on Ethereum
-
-**Summary:** Zama, Morpho and Steakhouse launch the first confidential DeFi yield vault on Ethereum, letting firms earn yield without exposed balances.
-
-**Why it matters:** New development in zama, morpho and steakhouse launch first ‘confidential defi yield’ vault on ethereum.
-
-**Link:** [https://www.theblock.co/post/404992/zama-morpho-steakhouse-launch-first-confidential-defi-yield-vault-ethereum?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/404992/zama-morpho-steakhouse-launch-first-confidential-defi-yield-vault-ethereum?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. Oil finally loses its grip on Bitcoin – but now liquidity takes over the sell pressure
+### 3. bioETH-Beacon: A Confidential On-Chain Genomic Beacon with Encrypted Counts, Filters, and Bounded Noise over a Fully Homomorphic EVM
 
-**Summary:** Brent below $80 removed one pressure point, but BTC still needs rates, ETF flows, and risk appetite to turn.
+**Summary:** The Global Alliance for Genomics and Health (GA4GH) Beacon protocol lets researchers ask whether a genomic variant has been observed in a participating cohort and receive aggregate variant-level counts.
 
-**Why it matters:** The post Oil finally loses its grip on Bitcoin &#8211; but now liquidity takes over the sell pressure appeared first on CryptoSlate.
+**Why it matters:** As Beacon networks grow, two privacy risks remain: host institutions can see plaintext queries, and repeated rare-variant queries can support membership-inference attacks.
 
-**Link:** [https://cryptoslate.com/oil-finally-loses-its-grip-on-bitcoin-but-now-liquidity-takes-over-the-sell-pressure/](https://cryptoslate.com/oil-finally-loses-its-grip-on-bitcoin-but-now-liquidity-takes-over-the-sell-pressure/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.20315v1](http://arxiv.org/abs/2606.20315v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. Toten: Knowledge-Based Ontological Tokenization Of Physical Quantities And Technical Notation In Brazilian Portuguese
+
+**Summary:** arXiv:2606.19626v1 Announce Type: new Abstract: Byte-Pair Encoding tokenization is statistically efficient for vocabulary compression, but semantically blind to structured technical entities, fragmenting physical quantities, numbers, units, and symbo
+
+**Why it matters:** We present TOTEN, a knowledge-based ontological tokenization framework that replaces statistical derivation with declarative classification grounded in a formal ontology of engineering entities (OEE
+
+**Link:** [https://arxiv.org/abs/2606.19626](https://arxiv.org/abs/2606.19626) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. A Measurement Study of Cryptographic Misuse in Embodied AI Mobile Applications
+
+**Summary:** Embodied AI (EAI) mobile applications are evolving from auxiliary user interfaces into active control-path components, directly linking mobile-side cryptographic security to cyber-physical trust.
+
+**Why it matters:** Despite this shift, existing security research predominantly focuses on embodied AI devices and cloud infrastructures, leaving the mobile control layer largely unexplored as a critical attack surface.
+
+**Link:** [http://arxiv.org/abs/2606.19983v1](http://arxiv.org/abs/2606.19983v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation` `Robotics`
 
 
 ## Markets / Tech / Finance
 
-### 1. A Cross-Model VLM-Judge Protocol for Single-Image 3D Mesh Quality (and Why Cheap Proxies Fall Short)
+### 1. A BART-based approach with hierarchical strategy for Vietnamese abstractive multi-document summarization
 
-**Summary:** arXiv:2606.18451v1 Announce Type: new Abstract: Single-image-to-3D generators are improving quickly, but there is no agreed, human-free way to tell whether one generated mesh is better than another.
+**Summary:** arXiv:2606.19591v1 Announce Type: new Abstract: In this technical report, we focus on solving the challenge of Vietnamese multi-document abstractive summarization, introduced in the International Workshop on Vietnamese Language and Speech Processing 
 
-**Why it matters:** Practitioners commonly rely on cheap automatic proxies (render-space CLIP similarity and mesh geometry-validity statistics), yet how well these track perceived quality is unestablished.
+**Why it matters:** We choose to follow the popular hierarchical approach, i.e.
 
-**Link:** [https://arxiv.org/abs/2606.18451](https://arxiv.org/abs/2606.18451) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Correct Yourself, Keep My Trust: How Self-Correction and Social Connection Shape Credibility in Social Chatbots
-
-**Summary:** When social chatbots make mistakes, and they do, how they recover determines whether users trust them again.
-
-**Why it matters:** Social chatbots are increasingly integrated into everyday life, yet they remain prone to generating convincing but inaccurate information.
-
-**Link:** [http://arxiv.org/abs/2606.19286v1](http://arxiv.org/abs/2606.19286v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.19591](https://arxiv.org/abs/2606.19591) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. A Taxonomy of Mental Health and Technology Needs for Alzheimer's and Dementia Caregivers
+### 2. Predictability as a Fine-Grained Measure for Privacy
 
-**Summary:** Family members caring for individuals with Alzheimer's disease and related dementias (AD/ADRD) provide the foundation of long-term care worldwide.
+**Summary:** Differential privacy (DP) ensures rigorous individual-level privacy guarantees against even the most knowledgeable attackers, but its worst-case nature can impose a costly privacy-accuracy tradeoff.
 
-**Why it matters:** In 2023, more than 11 million U.S.
+**Why it matters:** We introduce privacy via predictability, a fine-grained framework that explicitly incorporates the attacker's core knowledge, a compromised portion of the dataset generated by a stochastic process, an
 
-**Link:** [http://arxiv.org/abs/2606.19247v1](http://arxiv.org/abs/2606.19247v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Freeing the Law with LOCUS: A Local Ordinance Corpus for the United States
-
-**Summary:** Progress in legal AI increasingly depends on access to authoritative legal text at scale.
-
-**Why it matters:** Yet one of the most consequential layers of American law remains largely absent from existing machine-readable corpora: local ordinances.
-
-**Link:** [http://arxiv.org/abs/2606.19334v1](http://arxiv.org/abs/2606.19334v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. A Composable CRDT Layer for Byzantine-Resilient Deterministic Reconstruction
-
-**Summary:** Conflict-free Replicated Data Types (CRDTs) ensure Strong Eventual Consistency without coordination, but typically assume benign participants and rely on validation or exclusion to handle Byzantine behavior.
-
-**Why it matters:** We address this problem through deterministic state reconstruction: rather than deciding which updates are admissible, all accepted updates are incorporated, while only a subset contributes to the rec
-
-**Link:** [http://arxiv.org/abs/2606.18966v1](http://arxiv.org/abs/2606.18966v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.20546v1](http://arxiv.org/abs/2606.20546v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 3. The Register Gap: A Meaning Intelligence Framework for Nigerian Public Discourse
+
+**Summary:** We introduce the Meaning Intelligence Framework (MIF), a nine-dimension annotation and evaluation schema for Nigerian public discourse that separates surface sentiment from true communicative intent.
+
+**Why it matters:** Existing benchmarks for Nigerian languages, including NaijaSenti and AfriSenti, treat sentiment classification as a three-way polarity task (positive, negative, neutral).
+
+**Link:** [http://arxiv.org/abs/2606.20255v1](http://arxiv.org/abs/2606.20255v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. CzechDocs: A Multiway Parallel Dataset of Formatted Documents for Minority Languages in Czechia
+
+**Summary:** We present CzechDocs, a multiway parallel dataset of formatted documents (HTML, DOCX, and PDF) covering Czech and minority languages used in Czechia-primarily Ukrainian and English, with smaller portions of Vietnamese, Russian and other languages.
+
+**Why it matters:** The dataset is designed to support the evaluation of machine translation systems that aim to preserve document formatting during translation.
+
+**Link:** [http://arxiv.org/abs/2606.20212v1](http://arxiv.org/abs/2606.20212v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Bitcoin just holds $64K after Fed revives hike risk, but one level still decides whether repair is real
+
+**Summary:** The Fed left interest rates unchanged on June 17, and Bitcoin still felt the policy outlook tighten beneath it.
+
+**Why it matters:** The FOMC voted to hold its target range at 3.50% to 3.75%, but 9 of the 18 submitted dot-plot projections now point to at least one rate hike before year-end, against 8 holding at the current [&#8230;
+
+**Link:** [https://cryptoslate.com/bitcoin-holds-64k-after-fed-revives-hike-risk-but-one-level-still-decides-whether-repair-is-real/](https://cryptoslate.com/bitcoin-holds-64k-after-fed-revives-hike-risk-but-one-level-still-decides-whether-repair-is-real/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. Generative-Model Predictive Planning for Navigation in Partially Observable Environments
+### 1. Spectral Retrieval-Augmented Time-Series Forecasting
 
-**Summary:** arXiv:2606.18888v1 Announce Type: new Abstract: Navigation in partially observable environments presents a significant challenge for autonomous agents, requiring effective decision-making with limited sensory information in unknown environments.
+**Summary:** arXiv:2606.19412v1 Announce Type: new Abstract: Time series forecasting leverages historical patterns to predict future values, but traditional methods face challenges when dealing with complex, non-stationary patterns that are difficult to memorize 
 
-**Why it matters:** Belief-based methods, particularly those using neural networks to approximate the belief space, often fail to capture the inherent multimodality of belief spaces, especially in high-dimensional cases 
+**Why it matters:** Retrieval-augmented approaches have emerged as promising solutions by retrieving similar historical patterns to enhance predictions.
 
-**Link:** [https://arxiv.org/abs/2606.18888](https://arxiv.org/abs/2606.18888) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
-### 2. Human-AI Coevolution Dynamics: A Formal Theory of Social Intelligence Emergence Through Long-Term Interaction
-
-**Summary:** arXiv:2606.19144v1 Announce Type: new Abstract: Current conversational AI systems have made significant progress in language generation, personalization, and long-context interaction.
-
-**Why it matters:** However, most existing methods model social behavior through isolated components such as emotion modeling, memory retrieval, or persona conditioning, lacking a unified framework to explain the emergen
-
-**Link:** [https://arxiv.org/abs/2606.19144](https://arxiv.org/abs/2606.19144) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.19412](https://arxiv.org/abs/2606.19412) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. JetFlow: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting
+### 2. Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models
 
-**Summary:** arXiv:2606.18394v1 Announce Type: new Abstract: Speculative decoding (SD) accelerates autoregressive Large Language Models (LLMs) by drafting multiple tokens and verifying them in parallel, but it faces a scaling limitation: increasing the draft budg
+**Summary:** arXiv:2606.19350v1 Announce Type: new Abstract: Large language models (LLMs) excel at multi-step reasoning but incur substantial inference cost.
 
-**Why it matters:** This ceiling has been difficult to break because prior head-based SD methods face a causality-efficiency dilemma.
+**Why it matters:** We introduce Causal Attribution Pruning (CAP), a training-free method that identifies critical attention heads by measuring their causal impact on reasoning tasks and uses these head-level scores to g
 
-**Link:** [https://arxiv.org/abs/2606.18394](https://arxiv.org/abs/2606.18394) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 4. LLM Parameters for Math Across Languages: Shared or Separate?
-
-**Summary:** arXiv:2606.18453v1 Announce Type: new Abstract: Large language models (LLMs) exhibit substantial cross-lingual variation in mathematical reasoning performance, but it remains unclear whether these differences reflect language-specific parameters or a
-
-**Why it matters:** We present a cross-lingual mechanistic analysis of mathematical reasoning in LLMs, enabling us to localize and compare model parameters that support mathematical reasoning across languages.
-
-**Link:** [https://arxiv.org/abs/2606.18453](https://arxiv.org/abs/2606.18453) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.19350](https://arxiv.org/abs/2606.19350) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Possible or Definite? A Benchmark for Evaluating Diagnostic Uncertainty Preservation in Clinical Text
+### 3. Granularity-Regulated Adaptive Computational Efficiency for Optimal Verification in Test-Time Scaling
 
-**Summary:** arXiv:2606.18471v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used for clinical text tasks such as summarization and revision.
+**Summary:** arXiv:2606.19354v1 Announce Type: new Abstract: Test-time scaling (TTS) has emerged as a powerful paradigm for improving the reasoning performance of large language models (LLMs) by investing additional compute at inference time.
 
-**Why it matters:** While most studies evaluate the fluency and coherence of LLM-generated text, whether LLMs correctly preserve diagnostic uncertainty remains underexplored.
+**Why it matters:** A central component of TTS is the verifier, which selects or scores candidate solutions to guide the search process.
 
-**Link:** [https://arxiv.org/abs/2606.18471](https://arxiv.org/abs/2606.18471) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.19354](https://arxiv.org/abs/2606.19354) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+
+
+### 4. How Transparent is DiffusionGemma?
+
+**Summary:** LLM reasoning transparency is a critical affordance for understanding model decisions, mitigating misuse and misalignment, and debugging surprising model behaviors.
+
+**Why it matters:** However, DiffusionGemma performs a larger fraction of its computation in a continuous latent space; does this make its reasoning less transparent?
+
+**Link:** [http://arxiv.org/abs/2606.20560v1](http://arxiv.org/abs/2606.20560v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. UltraQuant: 4-bit KV Caching for Context-Heavy Agents
+
+**Summary:** Context-heavy agents place unusual pressure on the key-value (KV) cache: long prefixes are reused across many short turns, while concurrency determines whether the serving system can keep GPUs utilized.
+
+**Why it matters:** We study 4-bit KV-cache compression for this setting, using TurboQuant-style rotation and codebook quantization as a quality anchor and vLLM FP8 KV caching as the deployment anchor.
+
+**Link:** [http://arxiv.org/abs/2606.20474v1](http://arxiv.org/abs/2606.20474v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-19. Items are ranked by automated relevance scoring; verify before acting.*
