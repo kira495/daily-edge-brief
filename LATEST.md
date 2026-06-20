@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-19
+# Daily Edge Brief — 2026-06-20
 
 ## TL;DR
 
-- arXiv:2606.19771v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced Large Language Model (LLM) reasoning; however, it faces a fundamental optimization instability: uniform token updates pre [LLM] [Reasoning]
-- Whether LLMs scoring well on vulnerability benchmarks genuinely reason about security or merely pattern-match on contaminated data remains unresolved. [LLM] [Security] [Regulation]
-- arXiv:2606.19527v1 Announce Type: new Abstract: Can Large Language Models (LLMs) discern when their own outputs are misaligned with human ethics? [LLM] [Reasoning]
-- arXiv:2606.19588v1 Announce Type: new Abstract: Formal tools such as SAT and SMT solvers are increasingly embedded in language model reasoning pipelines when a safety or security critical question can be formulated in logic. [LLM] [Reasoning] [Regulation]
-- arXiv:2606.19787v1 Announce Type: new Abstract: Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear [LLM]
-- Mix networks are a highly effective way to achieve anonymity, defending against a wide range of traffic-analysis attacks. [Scaling]
+- LLM-based coding agents need higher-level operational knowledge about a repository (which files house which subsystems, how to run the test suite, which workflows have historically led to wrong fixes) that does not exist in the code itself. [LLM]
+- Real-world clinical decision support requires reasoning over heterogeneous and longitudinal patient information rather than answering isolated medical questions. [LLM] [Reasoning] [Scaling] [Multimodal]
+- Heterogeneous LLM debate is motivated by the promise that diverse peers correct one another, but the same exchange that carries correction also carries adversarial influence. [LLM]
+- arXiv:2606.19494v1 Announce Type: new Abstract: Multi-agent LLM deliberation, where agents exchange and revise answers over several rounds, is increasingly used to improve reasoning and accuracy, yet how and why it works is rarely modelled. [LLM] [Reasoning]
+- arXiv:2606.19501v1 Announce Type: new Abstract: Decentralized finance exposes supervisors to fast-moving, networked credit risks. [LLM] [DeFi]
+- The CFTC approved KalshiEX's BTCPERP contract on May 29, one day after Kalshi submitted it under Regulation 40.3. [Regulation]
 
 ## AI Research
 
-### 1. Beyond Entropy: Learning from Token-Level Distributional Deviations for LLM Reasoning
+### 1. Probe-and-Refine Tuning of Repository Guidance for Coding Agents
 
-**Summary:** arXiv:2606.19771v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has significantly advanced Large Language Model (LLM) reasoning; however, it faces a fundamental optimization instability: uniform token updates pre
+**Summary:** LLM-based coding agents need higher-level operational knowledge about a repository (which files house which subsystems, how to run the test suite, which workflows have historically led to wrong fixes) that does not exist in the code itself.
 
-**Why it matters:** To resolve this dichotomy
+**Why it matters:** Engineers typically maintain {AGENTS.md} files to supply this context as instructions for coding agents, but whether they help is contested: recent studies disagree on whether LLM-generated guidance i
 
-**Link:** [https://arxiv.org/abs/2606.19771](https://arxiv.org/abs/2606.19771) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Calibration Without Comprehension: Diagnosing the Limits of Fine-Tuning LLMs for Vulnerability Detection in Systems Software
-
-**Summary:** Whether LLMs scoring well on vulnerability benchmarks genuinely reason about security or merely pattern-match on contaminated data remains unresolved.
-
-**Why it matters:** We present CWE-Trace, a framework for LLM vulnerability detection built from 834 manually curated Linux kernel samples spanning 74 CWEs.
-
-**Link:** [http://arxiv.org/abs/2606.20502v1](http://arxiv.org/abs/2606.20502v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
-
-
-### 3. Emergent Alignment
-
-**Summary:** arXiv:2606.19527v1 Announce Type: new Abstract: Can Large Language Models (LLMs) discern when their own outputs are misaligned with human ethics?
-
-**Why it matters:** And can they self-correct?
-
-**Link:** [https://arxiv.org/abs/2606.19527](https://arxiv.org/abs/2606.19527) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Analyzing the Narration Gap in LLM-Solver Loops
-
-**Summary:** arXiv:2606.19588v1 Announce Type: new Abstract: Formal tools such as SAT and SMT solvers are increasingly embedded in language model reasoning pipelines when a safety or security critical question can be formulated in logic.
-
-**Why it matters:** Unlike chain of thought whose steps are sampled from the model distribution without formal guarantee, a solver produces a sound and independently verifiable answer.
-
-**Link:** [https://arxiv.org/abs/2606.19588](https://arxiv.org/abs/2606.19588) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 5. ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?
-
-**Summary:** arXiv:2606.19787v1 Announce Type: new Abstract: Large language models are increasingly deployed as autonomous agents for multi-step tasks in executable environments, yet their ability to perform realistic operations research (OR) work remains unclear
-
-**Why it matters:** Existing OR evaluations often decouple modeling from solving, rely on pre-formalized or text-only instances, and rarely test the full workflow from operational artifacts to validated decisions.
-
-**Link:** [https://arxiv.org/abs/2606.19787](https://arxiv.org/abs/2606.19787) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.20512v1](http://arxiv.org/abs/2606.20512v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. MedRLM: Recursive Multimodal Health Intelligence for Long-Context Clinical Reasoning, Sensor-Guided Screening, Evidence-Grounded Decision Support, and Community-to-Tertiary Referral Optimization
+
+**Summary:** Real-world clinical decision support requires reasoning over heterogeneous and longitudinal patient information rather than answering isolated medical questions.
+
+**Why it matters:** However, current medical large language models and retrieval-augmented generation systems often rely on single-step prompting or retrieval, which can be fragile when clinical evidence is distributed a
+
+**Link:** [http://arxiv.org/abs/2606.20164v1](http://arxiv.org/abs/2606.20164v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Multimodal`
+
+
+### 3. Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience
+
+**Summary:** Heterogeneous LLM debate is motivated by the promise that diverse peers correct one another, but the same exchange that carries correction also carries adversarial influence.
+
+**Why it matters:** We measure which dominates by tracking how a heterogeneous peer changes the honest agents' revision behavior: how often they change their answer, and whether the change is corrective or harmful.
+
+**Link:** [http://arxiv.org/abs/2606.19826v1](http://arxiv.org/abs/2606.19826v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Hidden Anchors in Multi-Agent LLM Deliberation
+
+**Summary:** arXiv:2606.19494v1 Announce Type: new Abstract: Multi-agent LLM deliberation, where agents exchange and revise answers over several rounds, is increasingly used to improve reasoning and accuracy, yet how and why it works is rarely modelled.
+
+**Why it matters:** Such deliberation mirrors how humans reach decisions.
+
+**Link:** [https://arxiv.org/abs/2606.19494](https://arxiv.org/abs/2606.19494) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. DeXposure-Claw: An Agentic System for DeFi Risk Supervision
+
+**Summary:** arXiv:2606.19501v1 Announce Type: new Abstract: Decentralized finance exposes supervisors to fast-moving, networked credit risks.
+
+**Why it matters:** General-purpose LLM agents fit this setting poorly: they over-read weak evidence and recommend high-stakes interventions, while existing evaluations offer no regulator-aligned way to measure the resul
+
+**Link:** [https://arxiv.org/abs/2606.19501](https://arxiv.org/abs/2606.19501) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
 ## Crypto / Web3
 
-### 1. TrustMix: How to Mix Messages in a Mobile Ad-hoc Network
+### 1. CME lawsuit challenges whether Kalshi’s Bitcoin leverage push can become an everything-exchange
 
-**Summary:** Mix networks are a highly effective way to achieve anonymity, defending against a wide range of traffic-analysis attacks.
+**Summary:** The CFTC approved KalshiEX's BTCPERP contract on May 29, one day after Kalshi submitted it under Regulation 40.3.
 
-**Why it matters:** However, mix networks are usually designed for infrastructure networks and cannot be directly applied in the context of mobile ad hoc networks (MANETs).
+**Why it matters:** The contract references spot Bitcoin, carries no expiry date, and perps generally allow leverage as high as 50-to-1, with automatic liquidation that can wipe out positions during sharp moves.
 
-**Link:** [http://arxiv.org/abs/2606.20251v1](http://arxiv.org/abs/2606.20251v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/cme-lawsuit-challenges-whether-kalshis-bitcoin-leverage-push-can-become-an-everything-exchange/](https://cryptoslate.com/cme-lawsuit-challenges-whether-kalshis-bitcoin-leverage-push-can-become-an-everything-exchange/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Structuring and Tokenizing Distributed User Interest Context for Generative Recommendation
-
-**Summary:** Generative recommendation is an emerging paradigm that has shown promise in industrial recommendation systems, aiming to predict users' next interactions from their historical behaviors.
-
-**Why it matters:** At the core of generative recommendation lies item tokenization, which bridges item semantics and recommendation models.
-
-**Link:** [http://arxiv.org/abs/2606.20554v1](http://arxiv.org/abs/2606.20554v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. bioETH-Beacon: A Confidential On-Chain Genomic Beacon with Encrypted Counts, Filters, and Bounded Noise over a Fully Homomorphic EVM
+### 2. Low-Cost Multi-Precision Systolic Arrays for Accelerating FHE NTTs on AI ASICs
 
-**Summary:** The Global Alliance for Genomics and Health (GA4GH) Beacon protocol lets researchers ask whether a genomic variant has been observed in a participating cohort and receive aggregate variant-level counts.
+**Summary:** Fully Homomorphic Encryption (FHE) ensures robust data privacy but suffers from prohibitive computational overhead.
 
-**Why it matters:** As Beacon networks grow, two privacy risks remain: host institutions can see plaintext queries, and repeated rare-variant queries can support membership-inference attacks.
+**Why it matters:** Accelerating FHE on AI hardware like Tensor Processing Units (TPUs) is promising, yet fundamentally limited by a precision mismatch: TPUs are optimized for 8-bit arithmetic, whereas FHE and its critic
 
-**Link:** [http://arxiv.org/abs/2606.20315v1](http://arxiv.org/abs/2606.20315v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.19866v1](http://arxiv.org/abs/2606.19866v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Toten: Knowledge-Based Ontological Tokenization Of Physical Quantities And Technical Notation In Brazilian Portuguese
+### 3. Morgan Stanley files amendments for ETH and SOL ETFs, revealing lowest fees in market
 
-**Summary:** arXiv:2606.19626v1 Announce Type: new Abstract: Byte-Pair Encoding tokenization is statistically efficient for vocabulary compression, but semantically blind to structured technical entities, fragmenting physical quantities, numbers, units, and symbo
+**Summary:** The disclosure of additional amendments typically reflects active communication with the SEC and progress in the launch process.
 
-**Why it matters:** We present TOTEN, a knowledge-based ontological tokenization framework that replaces statistical derivation with declarative classification grounded in a formal ontology of engineering entities (OEE
+**Why it matters:** New development in morgan stanley files amendments for eth and sol etfs, revealing lowest fees in market.
 
-**Link:** [https://arxiv.org/abs/2606.19626](https://arxiv.org/abs/2606.19626) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/post/405362/morgan-stanley-eth-sol-etf-amendments?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405362/morgan-stanley-eth-sol-etf-amendments?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Bitcoin ETF outflows expose split demand after Warsh’s Fed debut
+
+**Summary:** Farside data shows $82.2 million leaving the category, but FBTC and MSBT still drew inflows after the Fed reset.
+
+**Why it matters:** The post Bitcoin ETF outflows expose split demand after Warsh’s Fed debut appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoin-etf-outflows-expose-split-demand-after-warshs-fed-debut/](https://cryptoslate.com/bitcoin-etf-outflows-expose-split-demand-after-warshs-fed-debut/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Ethereum could face core development ‘funding crisis’ within nine months, says former EF contributor
+
+**Summary:** Former EF contributor VanEpps warned Ethereum could face a core development funding crisis within 3-9 months after CIP expired.
+
+**Why it matters:** New development in ethereum could face core development ‘funding crisis’ within nine months, says former ef contributor.
+
+**Link:** [https://www.theblock.co/post/405404/ethereum-could-face-core-development-funding-crisis-within-nine-months-says-former-ef-contributor?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405404/ethereum-could-face-core-development-funding-crisis-within-nine-months-says-former-ef-contributor?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
-
-
-### 5. A Measurement Study of Cryptographic Misuse in Embodied AI Mobile Applications
-
-**Summary:** Embodied AI (EAI) mobile applications are evolving from auxiliary user interfaces into active control-path components, directly linking mobile-side cryptographic security to cyber-physical trust.
-
-**Why it matters:** Despite this shift, existing security research predominantly focuses on embodied AI devices and cloud infrastructures, leaving the mobile control layer largely unexplored as a critical attack surface.
-
-**Link:** [http://arxiv.org/abs/2606.19983v1](http://arxiv.org/abs/2606.19983v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation` `Robotics`
 
 
 ## Markets / Tech / Finance
 
-### 1. A BART-based approach with hierarchical strategy for Vietnamese abstractive multi-document summarization
+### 1. 2026.25: The Stuff of Myth(os)
 
-**Summary:** arXiv:2606.19591v1 Announce Type: new Abstract: In this technical report, we focus on solving the challenge of Vietnamese multi-document abstractive summarization, introduced in the International Workshop on Vietnamese Language and Speech Processing 
+**Summary:** The best Stratechery content from the week of June 15, 2026, including Anthropic, e-commerce in the age of AI, and the NBA Finals being a perfect 10.
 
-**Why it matters:** We choose to follow the popular hierarchical approach, i.e.
+**Why it matters:** New development in 2026.25.
 
-**Link:** [https://arxiv.org/abs/2606.19591](https://arxiv.org/abs/2606.19591) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Predictability as a Fine-Grained Measure for Privacy
-
-**Summary:** Differential privacy (DP) ensures rigorous individual-level privacy guarantees against even the most knowledgeable attackers, but its worst-case nature can impose a costly privacy-accuracy tradeoff.
-
-**Why it matters:** We introduce privacy via predictability, a fine-grained framework that explicitly incorporates the attacker's core knowledge, a compromised portion of the dataset generated by a stochastic process, an
-
-**Link:** [http://arxiv.org/abs/2606.20546v1](http://arxiv.org/abs/2606.20546v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/the-stuff-of-mythos/](https://stratechery.com/2026/the-stuff-of-mythos/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 3. The Register Gap: A Meaning Intelligence Framework for Nigerian Public Discourse
+### 2. The State of Fable, The Jailbreak Problem, SpaceX Acquires Cursor
 
-**Summary:** We introduce the Meaning Intelligence Framework (MIF), a nine-dimension annotation and evaluation schema for Nigerian public discourse that separates surface sentiment from true communicative intent.
+**Summary:** The administration is very likely wrong about Fable, but that is ultimately Anthropic's responsibility.
 
-**Why it matters:** Existing benchmarks for Nigerian languages, including NaijaSenti and AfriSenti, treat sentiment classification as a three-way polarity task (positive, negative, neutral).
+**Why it matters:** New development in the state of fable, the jailbreak problem, spacex acquires cursor.
 
-**Link:** [http://arxiv.org/abs/2606.20255v1](http://arxiv.org/abs/2606.20255v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. CzechDocs: A Multiway Parallel Dataset of Formatted Documents for Minority Languages in Czechia
-
-**Summary:** We present CzechDocs, a multiway parallel dataset of formatted documents (HTML, DOCX, and PDF) covering Czech and minority languages used in Czechia-primarily Ukrainian and English, with smaller portions of Vietnamese, Russian and other languages.
-
-**Why it matters:** The dataset is designed to support the evaluation of machine translation systems that aim to preserve document formatting during translation.
-
-**Link:** [http://arxiv.org/abs/2606.20212v1](http://arxiv.org/abs/2606.20212v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/the-state-of-fable-the-jailbreak-problem-spacex-acquires-cursor/](https://stratechery.com/2026/the-state-of-fable-the-jailbreak-problem-spacex-acquires-cursor/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 5. Bitcoin just holds $64K after Fed revives hike risk, but one level still decides whether repair is real
+### 3. Quoting Charity Majors
 
-**Summary:** The Fed left interest rates unchanged on June 17, and Bitcoin still felt the policy outlook tighten beneath it.
+**Summary:** What happened in 2025 was this: the economics of code production were turned upside down.
 
-**Why it matters:** The FOMC voted to hold its target range at 3.50% to 3.75%, but 9 of the 18 submitted dot-plot projections now point to at least one rate hike before year-end, against 8 holding at the current [&#8230;
+**Why it matters:** Instead of being very hard, time-consuming, and expensive to generate code, it became effectively free and instant.
 
-**Link:** [https://cryptoslate.com/bitcoin-holds-64k-after-fed-revives-hike-risk-but-one-level-still-decides-whether-repair-is-real/](https://cryptoslate.com/bitcoin-holds-64k-after-fed-revives-hike-risk-but-one-level-still-decides-whether-repair-is-real/) | Source: CryptoSlate
+**Link:** [https://simonwillison.net/2026/Jun/17/charity-majors/#atom-everything](https://simonwillison.net/2026/Jun/17/charity-majors/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+### 4. Converting Coal Plants to Natural Gas
+
+**Summary:** For the better part of the last several hundred years, coal was the fuel of choice for generating power.
+
+**Why it matters:** New development in converting coal plants to natural gas.
+
+**Link:** [https://www.construction-physics.com/p/converting-coal-plants-to-natural](https://www.construction-physics.com/p/converting-coal-plants-to-natural) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 5. Germany’s Weirdest Debt Market May No Longer Be Safe Haven for Lenders
+
+**Summary:** After storied Austrian motorcycle manufacturer KTM AG presented an insolvency plan to creditors last year, several of them convened a video conference to discuss a counter-proposal.
+
+**Why it matters:** More than 100 parties joined, but none of the usual big corporate lenders were involved.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-06-20/germany-s-weirdest-debt-market-may-no-longer-be-safe-haven-for-lenders](https://www.bloomberg.com/news/articles/2026-06-20/germany-s-weirdest-debt-market-may-no-longer-be-safe-haven-for-lenders) | Source: Bloomberg Markets
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. Spectral Retrieval-Augmented Time-Series Forecasting
+### 1. LLM Doesn't Know What It Doesn't Know: Detecting Epistemic Blind Spots via Cross-Model Attribution Divergence on Clinical Tabular Data
 
-**Summary:** arXiv:2606.19412v1 Announce Type: new Abstract: Time series forecasting leverages historical patterns to predict future values, but traditional methods face challenges when dealing with complex, non-stationary patterns that are difficult to memorize 
+**Summary:** arXiv:2606.19509v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly applied to structured clinical data, yet whether they can recognize the limits of their own knowledge on such tasks remains unexplored.
 
-**Why it matters:** Retrieval-augmented approaches have emerged as promising solutions by retrieving similar historical patterns to enhance predictions.
+**Why it matters:** We study this question through the lens of cross-model attribution divergence with the goal of reducing epistemic uncertainty for structured tasks, comparing Qwen 2.5 7B and XGBoost on a prediction ta
 
-**Link:** [https://arxiv.org/abs/2606.19412](https://arxiv.org/abs/2606.19412) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Pruning via Causal Attribution Preserves Reasoning Performance in Large Language Models
-
-**Summary:** arXiv:2606.19350v1 Announce Type: new Abstract: Large language models (LLMs) excel at multi-step reasoning but incur substantial inference cost.
-
-**Why it matters:** We introduce Causal Attribution Pruning (CAP), a training-free method that identifies critical attention heads by measuring their causal impact on reasoning tasks and uses these head-level scores to g
-
-**Link:** [https://arxiv.org/abs/2606.19350](https://arxiv.org/abs/2606.19350) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Granularity-Regulated Adaptive Computational Efficiency for Optimal Verification in Test-Time Scaling
-
-**Summary:** arXiv:2606.19354v1 Announce Type: new Abstract: Test-time scaling (TTS) has emerged as a powerful paradigm for improving the reasoning performance of large language models (LLMs) by investing additional compute at inference time.
-
-**Why it matters:** A central component of TTS is the verifier, which selects or scores candidate solutions to guide the search process.
-
-**Link:** [https://arxiv.org/abs/2606.19354](https://arxiv.org/abs/2606.19354) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 4. How Transparent is DiffusionGemma?
-
-**Summary:** LLM reasoning transparency is a critical affordance for understanding model decisions, mitigating misuse and misalignment, and debugging surprising model behaviors.
-
-**Why it matters:** However, DiffusionGemma performs a larger fraction of its computation in a continuous latent space; does this make its reasoning less transparent?
-
-**Link:** [http://arxiv.org/abs/2606.20560v1](http://arxiv.org/abs/2606.20560v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. UltraQuant: 4-bit KV Caching for Context-Heavy Agents
-
-**Summary:** Context-heavy agents place unusual pressure on the key-value (KV) cache: long prefixes are reused across many short turns, while concurrency determines whether the serving system can keep GPUs utilized.
-
-**Why it matters:** We study 4-bit KV-cache compression for this setting, using TurboQuant-style rotation and codebook quantization as a quality anchor and vLLM FP8 KV caching as the deployment anchor.
-
-**Link:** [http://arxiv.org/abs/2606.20474v1](http://arxiv.org/abs/2606.20474v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.19509](https://arxiv.org/abs/2606.19509) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why
+
+**Summary:** arXiv:2606.19602v1 Announce Type: new Abstract: Patient contexts span hundreds of heterogeneous documents and thousands of structured data points, yet the document-level metadata that AI systems need for retrieval and triage is absent or incomplete.
+
+**Why it matters:** Standard retrieval-augmented generation fails on this data, mishandling temporal reasoning, cross-document dependencies, and missing metadata.
+
+**Link:** [https://arxiv.org/abs/2606.19602](https://arxiv.org/abs/2606.19602) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. Beyond Static Leaderboards: Predictive Validity for the Evaluation of LLM Agents
+
+**Summary:** arXiv:2606.19704v1 Announce Type: new Abstract: Agent benchmarks are growing fast, but no single benchmark touches more than four or five of the dimensions that deployment exposes.
+
+**Why it matters:** This paper aggregates the largest coordinated deep-dive of one MCP-based industrial-agent benchmark to date: fourteen parallel implementation studies covering new asset classes (including a multi-moda
+
+**Link:** [https://arxiv.org/abs/2606.19704](https://arxiv.org/abs/2606.19704) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+
+
+### 4. Benchmarking Agentic Review Systems
+
+**Summary:** arXiv:2606.19749v1 Announce Type: new Abstract: A new class of agentic review systems are emerging as a remedy to the pressure placed on peer review systems by AI-assisted research, but it is unclear how they should be evaluated.
+
+**Why it matters:** We evaluate two open-source systems (OpenAIReview and coarse), one proprietary system (Reviewer3), and a zero-shot baseline, across six LLMs spanning frontier and efficient models.
+
+**Link:** [https://arxiv.org/abs/2606.19749](https://arxiv.org/abs/2606.19749) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
+
+
+### 5. Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning
+
+**Summary:** arXiv:2606.19808v1 Announce Type: new Abstract: Test-time reasoning is increasingly used as a serving-time control knob, but extra reasoning is not uniformly valuable: it can repair failed attempts, waste compute on already-correct answers, or introd
+
+**Why it matters:** We study this as a deployment allocation problem rather than a new-verifier problem.
+
+**Link:** [https://arxiv.org/abs/2606.19808](https://arxiv.org/abs/2606.19808) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-20. Items are ranked by automated relevance scoring; verify before acting.*
