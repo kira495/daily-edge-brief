@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-20
+# Daily Edge Brief — 2026-06-21
 
 ## TL;DR
 
-- LLM-based coding agents need higher-level operational knowledge about a repository (which files house which subsystems, how to run the test suite, which workflows have historically led to wrong fixes) that does not exist in the code itself. [LLM]
-- Real-world clinical decision support requires reasoning over heterogeneous and longitudinal patient information rather than answering isolated medical questions. [LLM] [Reasoning] [Scaling] [Multimodal]
-- Heterogeneous LLM debate is motivated by the promise that diverse peers correct one another, but the same exchange that carries correction also carries adversarial influence. [LLM]
-- arXiv:2606.19494v1 Announce Type: new Abstract: Multi-agent LLM deliberation, where agents exchange and revise answers over several rounds, is increasingly used to improve reasoning and accuracy, yet how and why it works is rarely modelled. [LLM] [Reasoning]
-- arXiv:2606.19501v1 Announce Type: new Abstract: Decentralized finance exposes supervisors to fast-moving, networked credit risks. [LLM] [DeFi]
-- The CFTC approved KalshiEX's BTCPERP contract on May 29, one day after Kalshi submitted it under Regulation 40.3. [Regulation]
+- Style-captioned text-to-speech systems use natural language to control voice characteristics, but how individual words influence acoustic output remains unclear. 
+- Multimodal foundation models have advanced rapidly thanks to large optical benchmarks, but comparable resources for synthetic aperture radar (SAR) remain limited. [Multimodal]
+- LiveCodeBench (LCB) has recently become a widely adopted benchmark for evaluating large language models (LLMs) on code-generation tasks. [LLM] [DeFi]
+- Securing AI agents that operate in complex digital environments has become a critical need, and runtime monitoring approaches that formulate and enforce policies expressed in a formal language like Datalog offer a promising solution. [Regulation]
+- IVF pregnancy rates are routinely modeled using patient-level variables, while high-resolution laboratory environmental data remain underutilized. 
+- The WLD token surged 149.6% over the past month, XLM climbed 54%, JTO posted a 46.7% gain, and HYPE set a new all-time high of $77 on June 16. 
 
 ## AI Research
 
-### 1. Probe-and-Refine Tuning of Repository Guidance for Coding Agents
+### 1. How Do Instructions Shape Speech? Cross-Attention Attribution for Style-Captioned Text-to-Speech
 
-**Summary:** LLM-based coding agents need higher-level operational knowledge about a repository (which files house which subsystems, how to run the test suite, which workflows have historically led to wrong fixes) that does not exist in the code itself.
+**Summary:** Style-captioned text-to-speech systems use natural language to control voice characteristics, but how individual words influence acoustic output remains unclear.
 
-**Why it matters:** Engineers typically maintain {AGENTS.md} files to supply this context as instructions for coding agents, but whether they help is contested: recent studies disagree on whether LLM-generated guidance i
+**Why it matters:** Understanding this is critical for diagnosing failure modes and improving controllability in expressive TTS.
 
-**Link:** [http://arxiv.org/abs/2606.20512v1](http://arxiv.org/abs/2606.20512v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. MedRLM: Recursive Multimodal Health Intelligence for Long-Context Clinical Reasoning, Sensor-Guided Screening, Evidence-Grounded Decision Support, and Community-to-Tertiary Referral Optimization
-
-**Summary:** Real-world clinical decision support requires reasoning over heterogeneous and longitudinal patient information rather than answering isolated medical questions.
-
-**Why it matters:** However, current medical large language models and retrieval-augmented generation systems often rely on single-step prompting or retrieval, which can be fragile when clinical evidence is distributed a
-
-**Link:** [http://arxiv.org/abs/2606.20164v1](http://arxiv.org/abs/2606.20164v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Multimodal`
-
-
-### 3. Heterogeneous LLM Debate Under Adversarial Peers: Honest Gains, Replacement Costs, and Resilience
-
-**Summary:** Heterogeneous LLM debate is motivated by the promise that diverse peers correct one another, but the same exchange that carries correction also carries adversarial influence.
-
-**Why it matters:** We measure which dominates by tracking how a heterogeneous peer changes the honest agents' revision behavior: how often they change their answer, and whether the change is corrective or harmful.
-
-**Link:** [http://arxiv.org/abs/2606.19826v1](http://arxiv.org/abs/2606.19826v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Hidden Anchors in Multi-Agent LLM Deliberation
-
-**Summary:** arXiv:2606.19494v1 Announce Type: new Abstract: Multi-agent LLM deliberation, where agents exchange and revise answers over several rounds, is increasingly used to improve reasoning and accuracy, yet how and why it works is rarely modelled.
-
-**Why it matters:** Such deliberation mirrors how humans reach decisions.
-
-**Link:** [https://arxiv.org/abs/2606.19494](https://arxiv.org/abs/2606.19494) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. DeXposure-Claw: An Agentic System for DeFi Risk Supervision
-
-**Summary:** arXiv:2606.19501v1 Announce Type: new Abstract: Decentralized finance exposes supervisors to fast-moving, networked credit risks.
-
-**Why it matters:** General-purpose LLM agents fit this setting poorly: they over-read weak evidence and recommend high-stakes interventions, while existing evaluations offer no regulator-aligned way to measure the resul
-
-**Link:** [https://arxiv.org/abs/2606.19501](https://arxiv.org/abs/2606.19501) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-## Crypto / Web3
-
-### 1. CME lawsuit challenges whether Kalshi’s Bitcoin leverage push can become an everything-exchange
-
-**Summary:** The CFTC approved KalshiEX's BTCPERP contract on May 29, one day after Kalshi submitted it under Regulation 40.3.
-
-**Why it matters:** The contract references spot Bitcoin, carries no expiry date, and perps generally allow leverage as high as 50-to-1, with automatic liquidation that can wipe out positions during sharp moves.
-
-**Link:** [https://cryptoslate.com/cme-lawsuit-challenges-whether-kalshis-bitcoin-leverage-push-can-become-an-everything-exchange/](https://cryptoslate.com/cme-lawsuit-challenges-whether-kalshis-bitcoin-leverage-push-can-become-an-everything-exchange/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Low-Cost Multi-Precision Systolic Arrays for Accelerating FHE NTTs on AI ASICs
-
-**Summary:** Fully Homomorphic Encryption (FHE) ensures robust data privacy but suffers from prohibitive computational overhead.
-
-**Why it matters:** Accelerating FHE on AI hardware like Tensor Processing Units (TPUs) is promising, yet fundamentally limited by a precision mismatch: TPUs are optimized for 8-bit arithmetic, whereas FHE and its critic
-
-**Link:** [http://arxiv.org/abs/2606.19866v1](http://arxiv.org/abs/2606.19866v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.20532v1](http://arxiv.org/abs/2606.20532v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Morgan Stanley files amendments for ETH and SOL ETFs, revealing lowest fees in market
+### 2. SARLO-80: Worldwide Slant SAR Language Optic Dataset 80cm
 
-**Summary:** The disclosure of additional amendments typically reflects active communication with the SEC and progress in the launch process.
+**Summary:** Multimodal foundation models have advanced rapidly thanks to large optical benchmarks, but comparable resources for synthetic aperture radar (SAR) remain limited.
 
-**Why it matters:** New development in morgan stanley files amendments for eth and sol etfs, revealing lowest fees in market.
+**Why it matters:** Existing SAR--optical datasets largely rely on low-resolution, intensity-only Ground Range Detected~(GRD) products and do not preserve complex-valued SAR measurements or native acquisition geometry, w
 
-**Link:** [https://www.theblock.co/post/405362/morgan-stanley-eth-sol-etf-amendments?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405362/morgan-stanley-eth-sol-etf-amendments?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2606.20523v1](http://arxiv.org/abs/2606.20523v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 3. Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages
+
+**Summary:** LiveCodeBench (LCB) has recently become a widely adopted benchmark for evaluating large language models (LLMs) on code-generation tasks.
+
+**Why it matters:** By curating competitive programming problems, constantly adding fresh problems to the set, and filtering them by release dates, LCB provides contamination-aware evaluation and offers a holistic view o
+
+**Link:** [http://arxiv.org/abs/2606.20517v1](http://arxiv.org/abs/2606.20517v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. Efficient and Sound Probabilistic Verification for AI Agents
+
+**Summary:** Securing AI agents that operate in complex digital environments has become a critical need, and runtime monitoring approaches that formulate and enforce policies expressed in a formal language like Datalog offer a promising solution.
+
+**Why it matters:** However, existing approaches are restricted to deterministic policies.
+
+**Link:** [http://arxiv.org/abs/2606.20510v1](http://arxiv.org/abs/2606.20510v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Bitcoin ETF outflows expose split demand after Warsh’s Fed debut
+### 5. Context-Aware Hierarchical Bayesian Modeling of IVF Laboratory Environmental Conditions
 
-**Summary:** Farside data shows $82.2 million leaving the category, but FBTC and MSBT still drew inflows after the Fed reset.
+**Summary:** IVF pregnancy rates are routinely modeled using patient-level variables, while high-resolution laboratory environmental data remain underutilized.
 
-**Why it matters:** The post Bitcoin ETF outflows expose split demand after Warsh’s Fed debut appeared first on CryptoSlate.
+**Why it matters:** We show that this is a missed opportunity.
 
-**Link:** [https://cryptoslate.com/bitcoin-etf-outflows-expose-split-demand-after-warshs-fed-debut/](https://cryptoslate.com/bitcoin-etf-outflows-expose-split-demand-after-warshs-fed-debut/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.20459v1](http://arxiv.org/abs/2606.20459v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
 
 
-### 5. Ethereum could face core development ‘funding crisis’ within nine months, says former EF contributor
+## Crypto / Web3
 
-**Summary:** Former EF contributor VanEpps warned Ethereum could face a core development funding crisis within 3-9 months after CIP expired.
+### 1. HYPE, JTO and WLD wins are looking more like exceptions than an altcoin season signal
 
-**Why it matters:** New development in ethereum could face core development ‘funding crisis’ within nine months, says former ef contributor.
+**Summary:** The WLD token surged 149.6% over the past month, XLM climbed 54%, JTO posted a 46.7% gain, and HYPE set a new all-time high of $77 on June 16.
 
-**Link:** [https://www.theblock.co/post/405404/ethereum-could-face-core-development-funding-crisis-within-nine-months-says-former-ef-contributor?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405404/ethereum-could-face-core-development-funding-crisis-within-nine-months-says-former-ef-contributor?utm_source=rss&utm_medium=rss) | Source: The Block
+**Why it matters:** Yet the market dominance of the altcoin cohort excluding Bitcoin, Ethereum, and stablecoins slipped from 21.41% to 21.16% over the same period and is down from [&#8230;] The post HYPE, JTO and WLD win
+
+**Link:** [https://cryptoslate.com/hype-jto-and-wld-wins-are-looking-more-like-exceptions-than-a-market-turn/](https://cryptoslate.com/hype-jto-and-wld-wins-are-looking-more-like-exceptions-than-a-market-turn/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 2. Franklin Templeton files for ETFs that reinvest stock dividends into bitcoin
+
+**Summary:** Franklin has filed for two new ETFs that would reinvest stock dividends into BTC, with an expected effective date as early as Sept.
+
+**Why it matters:** 1, 2026.
+
+**Link:** [https://www.theblock.co/post/405402/franklin-templeton-files-for-etfs-that-reinvest-stock-dividends-into-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405402/franklin-templeton-files-for-etfs-that-reinvest-stock-dividends-into-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 3. CryptoQuant says bitcoin microtransactions now make up 80% of daily transactions
+
+**Summary:** Bitcoin transactions below 0.01 BTC now make up about 80% of all daily transactions, up from about 44% in 2023, CryptoQuant said.
+
+**Why it matters:** New development in cryptoquant says bitcoin microtransactions now make up 80% of daily transactions.
+
+**Link:** [https://www.theblock.co/post/405340/cryptoquant-bitcoin-micro-transactions-btc?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405340/cryptoquant-bitcoin-micro-transactions-btc?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Bitcoin miner Bitdeer mined 921 BTC, but its smaller stash raises a bigger question
+
+**Summary:** The miner's AI cloud growth may reduce sell pressure, but May data shows Bitcoin retention still lagging.
+
+**Why it matters:** The post Bitcoin miner Bitdeer mined 921 BTC, but its smaller stash raises a bigger question appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoin-miner-bitdeer-mined-921-btc-but-its-smaller-stash-raises-the-bigger-question/](https://cryptoslate.com/bitcoin-miner-bitdeer-mined-921-btc-but-its-smaller-stash-raises-the-bigger-question/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Texas questions whether AI data centers should pay for the grid they strain
+
+**Summary:** Texas spent years courting AI companies, cloud providers, and Bitcoin miners with cheap electricity, abundant land, and a sales tax exemption that's grown into one of the state's costliest incentive programs.
+
+**Why it matters:** But now, Governor Greg Abbott has told state regulators to flip the arrangement, directing them to require data centers to fund the grid they [&#8230;] The post Texas questio
+
+**Link:** [https://cryptoslate.com/texas-tests-whether-ai-data-centers-should-pay-for-the-grid-they-strain/](https://cryptoslate.com/texas-tests-whether-ai-data-centers-should-pay-for-the-grid-they-strain/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. 2026.25: The Stuff of Myth(os)
+### 1. Reading List 06/20/26
 
-**Summary:** The best Stratechery content from the week of June 15, 2026, including Anthropic, e-commerce in the age of AI, and the NBA Finals being a perfect 10.
+**Summary:** A new housing bill, General Motors joining the grid-scale battery game, skepticism about data center delays, solid-state air conditioning, and more.
 
-**Why it matters:** New development in 2026.25.
+**Why it matters:** New development in reading list 06/20/26.
 
-**Link:** [https://stratechery.com/2026/the-stuff-of-mythos/](https://stratechery.com/2026/the-stuff-of-mythos/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 2. The State of Fable, The Jailbreak Problem, SpaceX Acquires Cursor
-
-**Summary:** The administration is very likely wrong about Fable, but that is ultimately Anthropic's responsibility.
-
-**Why it matters:** New development in the state of fable, the jailbreak problem, spacex acquires cursor.
-
-**Link:** [https://stratechery.com/2026/the-state-of-fable-the-jailbreak-problem-spacex-acquires-cursor/](https://stratechery.com/2026/the-state-of-fable-the-jailbreak-problem-spacex-acquires-cursor/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/reading-list-062026](https://www.construction-physics.com/p/reading-list-062026) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 3. Quoting Charity Majors
+### 2. Bitcoin’s ‘digital credit’ yield trade breaks below par as margin calls hit $10 billion market
 
-**Summary:** What happened in 2025 was this: the economics of code production were turned upside down.
+**Summary:** Bitcoin’s emerging digital-credit trade broke below its promise of calm this week.
 
-**Why it matters:** Instead of being very hard, time-consuming, and expensive to generate code, it became effectively free and instant.
+**Why it matters:** This week, Strategy’s STRC preferred shares fell as low as $82.50 before rebounding, while Strive’s SATA slid from around par into the low $90s and also recovered.
 
-**Link:** [https://simonwillison.net/2026/Jun/17/charity-majors/#atom-everything](https://simonwillison.net/2026/Jun/17/charity-majors/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://cryptoslate.com/bitcoins-digital-credit-yield-trade-breaks-below-par-as-margin-calls-hit-10-billion-market/](https://cryptoslate.com/bitcoins-digital-credit-yield-trade-breaks-below-par-as-margin-calls-hit-10-billion-market/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 3. Value Investing Legend Seth Klarman: Masters in Business
+
+**Summary:** Barry sits down with Munger disciple Seth Klarman, CEO of Baupost Group, a Boston-based investment manager with a multi-strategy approach.
+
+**Why it matters:** They discuss Seth's start as a 25 year-old and journey to CEO.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-06-19/value-investing-legend-seth-klarman-masters-in-business-video](https://www.bloomberg.com/news/videos/2026-06-19/value-investing-legend-seth-klarman-masters-in-business-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. What Is the CLARITY Act? The Crypto Market Structure Bill Explained
+
+**Summary:** The CLARITY Act, formally the Digital Asset Market Clarity Act, is a proposed U.S.
+
+**Why it matters:** cryptocurrency market structure bill that would establish a federal framework for how digital assets are issued, traded and regulated in the United States.
+
+**Link:** [https://www.theblock.co/learn/404536/what-is-the-clarity-act?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/404536/what-is-the-clarity-act?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation` `Microstructure`
+
+
+### 5. Odd Lots: How Substack Creators Are Thinking About AI (Podcast)
+
+**Summary:** We closed out our New York live show on May 28 with a panel that featured three of our favorite Substackers: James van Geelen of Citrini Research, Sam Ro, founder of The TKer, and journalist Jasmine Sun.
+
+**Why it matters:** They’ve all been Odd Lots guests before, and we wanted to get them together to discuss how journalists and analysts are supposed to cover this incredibly strange and highly pressurized moment in marke
+
+**Link:** [https://www.bloomberg.com/news/audio/2026-06-20/odd-lots-how-substack-creators-are-thinking-about-ai-podcast](https://www.bloomberg.com/news/audio/2026-06-20/odd-lots-how-substack-creators-are-thinking-about-ai-podcast) | Source: Bloomberg Markets
 
 **Confidence:** MED
-
-
-### 4. Converting Coal Plants to Natural Gas
-
-**Summary:** For the better part of the last several hundred years, coal was the fuel of choice for generating power.
-
-**Why it matters:** New development in converting coal plants to natural gas.
-
-**Link:** [https://www.construction-physics.com/p/converting-coal-plants-to-natural](https://www.construction-physics.com/p/converting-coal-plants-to-natural) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 5. Germany’s Weirdest Debt Market May No Longer Be Safe Haven for Lenders
-
-**Summary:** After storied Austrian motorcycle manufacturer KTM AG presented an insolvency plan to creditors last year, several of them convened a video conference to discuss a counter-proposal.
-
-**Why it matters:** More than 100 parties joined, but none of the usual big corporate lenders were involved.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-06-20/germany-s-weirdest-debt-market-may-no-longer-be-safe-haven-for-lenders](https://www.bloomberg.com/news/articles/2026-06-20/germany-s-weirdest-debt-market-may-no-longer-be-safe-haven-for-lenders) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. LLM Doesn't Know What It Doesn't Know: Detecting Epistemic Blind Spots via Cross-Model Attribution Divergence on Clinical Tabular Data
+### 1. Your Mouse and Eyes Secretly Leak Your Preference: LLM Alignment using Implicit Feedback from Users
 
-**Summary:** arXiv:2606.19509v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly applied to structured clinical data, yet whether they can recognize the limits of their own knowledge on such tasks remains unexplored.
+**Summary:** To align a Large Language Model (LLM), most existing methods collect explicit human feedback and train a reward model to predict the human preference based on the response text.
 
-**Why it matters:** We study this question through the lens of cross-model attribution divergence with the goal of reducing epistemic uncertainty for structured tasks, comparing Qwen 2.5 7B and XGBoost on a prediction ta
+**Why it matters:** These existing methods have two key limitations.
 
-**Link:** [https://arxiv.org/abs/2606.19509](https://arxiv.org/abs/2606.19509) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.20482v1](http://arxiv.org/abs/2606.20482v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 2. CATCH-ME if you RAG: a dataset of Contextually Annotated multi-Turn Counterspeech against Hate and Misinformation Exchanges
+
+**Summary:** Online hate speech and misinformation frequently overlap, yet NLP research has mainly treated them in isolation.
+
+**Why it matters:** While LLMs represent a scalable solution for assisting humans in the generation of counterspeech for both threats, zero-shot models frequently generate repetitive and vague responses, underscoring the
+
+**Link:** [http://arxiv.org/abs/2606.20369v1](http://arxiv.org/abs/2606.20369v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Configurable Clinical Information Extraction with Agentic RAG: What Works, What Breaks, and Why
+### 3. Accelerating Trust Convergence in IIoT: A ML Approach for Dynamic Network Conditions
 
-**Summary:** arXiv:2606.19602v1 Announce Type: new Abstract: Patient contexts span hundreds of heterogeneous documents and thousands of structured data points, yet the document-level metadata that AI systems need for retrieval and triage is absent or incomplete.
+**Summary:** In Industrial Internet of Things (IIoT) environments, trust management plays a vital role in securing systems, especially when dealing with resource-constrained devices.
 
-**Why it matters:** Standard retrieval-augmented generation fails on this data, mishandling temporal reasoning, cross-document dependencies, and missing metadata.
+**Why it matters:** Traditional trust models often overlook the impact of fluctuating network quality, leading to slower trust convergence and inaccurate assessments.
 
-**Link:** [https://arxiv.org/abs/2606.19602](https://arxiv.org/abs/2606.19602) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.20214v1](http://arxiv.org/abs/2606.20214v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. Beyond Static Leaderboards: Predictive Validity for the Evaluation of LLM Agents
-
-**Summary:** arXiv:2606.19704v1 Announce Type: new Abstract: Agent benchmarks are growing fast, but no single benchmark touches more than four or five of the dimensions that deployment exposes.
-
-**Why it matters:** This paper aggregates the largest coordinated deep-dive of one MCP-based industrial-agent benchmark to date: fourteen parallel implementation studies covering new asset classes (including a multi-moda
-
-**Link:** [https://arxiv.org/abs/2606.19704](https://arxiv.org/abs/2606.19704) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Benchmarking Agentic Review Systems
+### 4. Sovereign Execution Brokers: Enforcing Certificate-Bound Authority in Agentic Control Planes
 
-**Summary:** arXiv:2606.19749v1 Announce Type: new Abstract: A new class of agentic review systems are emerging as a remedy to the pressure placed on peer review systems by AI-assisted research, but it is unclear how they should be evaluated.
+**Summary:** Autonomous agents are increasingly connected to cloud, deployment, and data-control workflows, but production mutation authority should not reside inside non-deterministic reasoning processes.
 
-**Why it matters:** We evaluate two open-source systems (OpenAIReview and coarse), one proprietary system (Reviewer3), and a zero-shot baseline, across six LLMs spanning frontier and efficient models.
+**Why it matters:** Existing access-control mechanisms authorize identities, while assurance layers certify proposed actions; neither alone provides a mandatory enforcement point for certified authority at the moment of 
 
-**Link:** [https://arxiv.org/abs/2606.19749](https://arxiv.org/abs/2606.19749) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
-
-
-### 5. Think Again or Think Longer? Selective Verification for Budget-Aware Reasoning
-
-**Summary:** arXiv:2606.19808v1 Announce Type: new Abstract: Test-time reasoning is increasingly used as a serving-time control knob, but extra reasoning is not uniformly valuable: it can repair failed attempts, waste compute on already-correct answers, or introd
-
-**Why it matters:** We study this as a deployment allocation problem rather than a new-verifier problem.
-
-**Link:** [https://arxiv.org/abs/2606.19808](https://arxiv.org/abs/2606.19808) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.20520v1](http://arxiv.org/abs/2606.20520v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Contagion Networks: Evaluator Bias Propagation in Multi-Agent LLM Systems
+
+**Summary:** When large language models serve as evaluators in multi-agent systems, their systematic evaluation biases propagate through the agent network.
+
+**Why it matters:** We introduce Contagion Networks, a formal framework for measuring how evaluator biases spread across interacting LLM agents.
+
+**Link:** [http://arxiv.org/abs/2606.20493v1](http://arxiv.org/abs/2606.20493v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-20. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-21. Items are ranked by automated relevance scoring; verify before acting.*
