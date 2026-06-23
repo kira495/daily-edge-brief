@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-22
+# Daily Edge Brief — 2026-06-23
 
 ## TL;DR
 
-- This paper develops a general framework for analyzing multi-agent systems with feedback loops between agents actions and collective observations. 
-- We place the attention token on the group: a token is an element $g_i$ of a matrix Lie group $G$ -- a bare transformation, with no feature payload and no external action $ρ(g)$ carrying it. 
-- Mainstream LLM serving systems reuse prefix work mainly through paged or radix key-value (KV) caches. [LLM] [Robotics]
-- In batch-style trace distillation, the same memory operation may receive contradictory feedback across different batches. 
-- A widely held intuition in deep learning is that stochastic gradient descent (SGD) implicitly favors flat minima and that flat minima generalize better, but standard Euclidean measures of flatness such as the trace or maximum eigenvalue of the loss H 
-- Toss Bank and Solana will work on a proof-of-concept for overseas remittances and payments involving stablecoins. [Scaling]
+- Scaling reinforcement learning for visual mathematical reasoning requires more than generating harder questions: as data volume grows, the reward labels themselves must remain reliable. [Reasoning] [Scaling] [Multimodal]
+- Following the paradigm shift initiated by OpenAI o3, interleaved reasoning with code to enhance multimodal large language models (MLLMs) has become a pivotal research frontier. [LLM] [Reasoning] [DeFi] [Robotics]
+- This paper presents our algorithmic innovations for the NVIDIA Nemotron Model Reasoning Challenge, focusing on Bit Manipulation Puzzles. [LLM] [Reasoning] [Robotics]
+- Recent attempts to combine large language models (LLMs) with causal discovery ask models to infer pairwise directions, propose graph structures, or inject language-model outputs as priors and constraints. [LLM]
+- The tracking-by-detection paradigm in multi-object tracking (MOT) typically relies on static appearance descriptors to complement motion estimation. 
+- As a prevalent analytical technique for stateful protocol implementations, state machine learning suffers from a core bottleneck stemming from handcrafted input alphabets. [DeFi]
 
 ## AI Research
 
-### 1. Optimal Order of Multi-Agent and General Many-Body Systems
+### 1. VeriEvol: Scaling Multimodal Mathematical Reasoning via Verifiable Evol-Instruct
 
-**Summary:** This paper develops a general framework for analyzing multi-agent systems with feedback loops between agents actions and collective observations.
+**Summary:** Scaling reinforcement learning for visual mathematical reasoning requires more than generating harder questions: as data volume grows, the reward labels themselves must remain reliable.
 
-**Why it matters:** The framework is built on two fundamental agent-level variables: power, which measures agent influence on collective outcomes, and response functions, which determine how agents react to observations.
+**Why it matters:** Yet existing data pipelines scale supervision while trusting the labeller, and policy-side methods assume the underlying answers are already correct.
 
-**Link:** [http://arxiv.org/abs/2606.20485v1](http://arxiv.org/abs/2606.20485v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23543v1](http://arxiv.org/abs/2606.23543v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. The Token Is a Group Element: On Lie-Algebra Attention over Matrix Lie Groups
-
-**Summary:** We place the attention token on the group: a token is an element $g_i$ of a matrix Lie group $G$ -- a bare transformation, with no feature payload and no external action $ρ(g)$ carrying it.
-
-**Why it matters:** To our knowledge this is the first attention construction whose tokens are bare matrix Lie group elements: their score is the closed-form algebra norm of the relative pose rather than a learned kernel
-
-**Link:** [http://arxiv.org/abs/2606.20547v1](http://arxiv.org/abs/2606.20547v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning` `Scaling` `Multimodal`
 
 
-### 3. Execution-State Capsules: Graph-Bound Execution-State Checkpoint and Restore for Low-Latency, Small-Batch, On-Device Physical-AI Serving
+### 2. AIR: Adaptive Interleaved Reasoning with Code in MLLMs
 
-**Summary:** Mainstream LLM serving systems reuse prefix work mainly through paged or radix key-value (KV) caches.
+**Summary:** Following the paradigm shift initiated by OpenAI o3, interleaved reasoning with code to enhance multimodal large language models (MLLMs) has become a pivotal research frontier.
 
-**Why it matters:** This is highly effective for high-throughput, high-concurrency serving, but it manages only one positional fragment of execution state: the KV cache.
+**Why it matters:** The existing literature focuses primarily on tool-use within vision-perception tasks.
 
-**Link:** [http://arxiv.org/abs/2606.20537v1](http://arxiv.org/abs/2606.20537v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23678v1](http://arxiv.org/abs/2606.23678v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 4. Marginal Advantage Accumulation for Memory-Driven Agent Self-Evolution
-
-**Summary:** In batch-style trace distillation, the same memory operation may receive contradictory feedback across different batches.
-
-**Why it matters:** Existing methods lack a cross-batch, operation-level evidence accumulation mechanism, making it impossible to distinguish stably effective operations from accidental hits.
-
-**Link:** [http://arxiv.org/abs/2606.20475v1](http://arxiv.org/abs/2606.20475v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Robotics`
 
 
-### 5. Fisher-Geometric Sharpness and the Implicit Bias of SGD toward Flat Minima
+### 3. Teaching LLMs String Matching, Backtracking, and Error Recovery to Deduce Bases and Truth Tables for the Combinatorially Exploding Bit Manipulation Puzzles
 
-**Summary:** A widely held intuition in deep learning is that stochastic gradient descent (SGD) implicitly favors flat minima and that flat minima generalize better, but standard Euclidean measures of flatness such as the trace or maximum eigenvalue of the loss H
+**Summary:** This paper presents our algorithmic innovations for the NVIDIA Nemotron Model Reasoning Challenge, focusing on Bit Manipulation Puzzles.
 
-**Why it matters:** In this study we resolve this issue by grounding flatness in the Riemannian geometry of the statisti
+**Why it matters:** In this task, the objective is to discover a hidden logical rule transforming input binary strings to outputs, then apply it to unseen inputs.
 
-**Link:** [http://arxiv.org/abs/2606.20469v1](http://arxiv.org/abs/2606.20469v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23672v1](http://arxiv.org/abs/2606.23672v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+
+
+### 4. Causal Discovery in the Era of Agents
+
+**Summary:** Recent attempts to combine large language models (LLMs) with causal discovery ask models to infer pairwise directions, propose graph structures, or inject language-model outputs as priors and constraints.
+
+**Why it matters:** These approaches promise faster analysis, but they also obscure whether a causal evidence is supported by data and assumptions or by textual associations, prompt artifacts and hallucinated mechanisms.
+
+**Link:** [http://arxiv.org/abs/2606.23608v1](http://arxiv.org/abs/2606.23608v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Polycepta: Object-Centric Appearance Estimation for Multi-Object Tracking
+
+**Summary:** The tracking-by-detection paradigm in multi-object tracking (MOT) typically relies on static appearance descriptors to complement motion estimation.
+
+**Why it matters:** However, these descriptors are frame-independent, limiting their robustness as visual cues.
+
+**Link:** [http://arxiv.org/abs/2606.23604v1](http://arxiv.org/abs/2606.23604v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. South Korea’s Toss Bank to test blockchain-based financial infrastructure on Solana
+### 1. An Automated Framework for Input Alphabet Construction in Stateful Protocol Implementation Learning
 
-**Summary:** Toss Bank and Solana will work on a proof-of-concept for overseas remittances and payments involving stablecoins.
+**Summary:** As a prevalent analytical technique for stateful protocol implementations, state machine learning suffers from a core bottleneck stemming from handcrafted input alphabets.
 
-**Why it matters:** New development in south korea’s toss bank to test blockchain-based financial infrastructure on solana.
+**Why it matters:** Manual alphabet definition inherently limits the completeness of input exploration, making it difficult to capture anomalous non-conformant messages and consequently missing latent semantic defects.
 
-**Link:** [https://www.theblock.co/post/405505/toss-solana-partnership?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405505/toss-solana-partnership?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Ethereum Layer 2 Taiko halts block production following exploit; urges users to withdraw funds
-
-**Summary:** Onchain security firm Blockaid said the root cause of the exploit could be a flaw in Taiko bridge's source-signal proof validation.
-
-**Why it matters:** New development in ethereum layer 2 taiko halts block production following exploit; urges users to withdraw funds.
-
-**Link:** [https://www.theblock.co/post/405486/taiko-confirms-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/405486/taiko-confirms-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 3. Kraken adds 2,500 unapproved Solana tokens to its app – says risk stays on-chain
-
-**Summary:** The exchange wraps DEX access in a familiar interface and warns users the tokens sit outside Kraken review.
-
-**Why it matters:** The post Kraken adds 2,500 unapproved Solana tokens to its app &#8211; says risk stays on-chain appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/kraken-solana-tokens-dex-risk/](https://cryptoslate.com/kraken-solana-tokens-dex-risk/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.23464v1](http://arxiv.org/abs/2606.23464v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Europe’s Swedish krona stablecoin arrives with a warning: dollar liquidity may already be too far ahead
+### 2. A quantum algorithm for one-shot signatures
 
-**Summary:** The Swedish krona token is compliant and live, but institutional usage will decide whether the rail matters.
+**Summary:** We provide a pre-obfuscation circuit-level implementation of an efficient one shot signature scheme, which has known applications to delegated signatures, secured token transfer, and publicly verifiable randomness.
 
-**Why it matters:** The post Europe’s Swedish krona stablecoin arrives with a warning: dollar liquidity may already be too far ahead appeared first on CryptoSlate.
+**Why it matters:** The algorithm consists of two stages: a key generation stage where a classical public key/quantum secret key pair is produced, and a signing stage where the quantum secret key is processed with a mess
 
-**Link:** [https://cryptoslate.com/swedish-krona-stablecoin-sekau/](https://cryptoslate.com/swedish-krona-stablecoin-sekau/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.23612v1](http://arxiv.org/abs/2606.23612v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. OptChain: Achieving Optimal Throughput of Permissionless Blockchains
+
+**Summary:** We introduce OptChain, a permissionless blockchain state machine replication (SMR) protocol that achieves optimal throughput.
+
+**Why it matters:** We first establish a theoretical upper bound on the throughput of any SMR protocol under a fixed error probability, and OptChain is the first protocol to approach this limit.
+
+**Link:** [http://arxiv.org/abs/2606.23405v1](http://arxiv.org/abs/2606.23405v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Instant Bitcoin checkout arrives, but risk now shifts to settlement control
+### 4. Understanding the Stealthy BGP Hijacking Risk in the ROV Era
 
-**Summary:** GoMining's live SDK and API give merchants instant BTC acceptance, while its own pool becomes the trust layer to watch.
+**Summary:** The partial deployment of Route Origin Validation (ROV) poses an unexpected security threat known as stealthy BGP hijacking, i.e., a particularly elusive form of BGP hijacking where malicious routes divert traffic without reaching (and thus alerting)
 
-**Why it matters:** The post Instant Bitcoin checkout arrives, but risk now shifts to settlement control appeared first on CryptoSlate.
+**Why it matters:** This risk remains largely unexplored, with neither documented real-world incidents nor systematic characterization available.
 
-**Link:** [https://cryptoslate.com/gobtc-pay-bitcoin-checkout-miner-settlement/](https://cryptoslate.com/gobtc-pay-bitcoin-checkout-miner-settlement/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2606.23071v1](http://arxiv.org/abs/2606.23071v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. ETH stakers could see rewards cut as Ethereum fights to fund its future
+
+**Summary:** Ethereum core contributors are debating a structural overhaul that could redirect Ethereum staking rewards toward ecosystem development.
+
+**Why it matters:** The protocol-level proposal seeks to solve a persistent coordination failure of funding public goods within the broader Ethereum ecosystem.
+
+**Link:** [https://cryptoslate.com/ethereum-staking-rewards-funding-proposal/](https://cryptoslate.com/ethereum-staking-rewards-funding-proposal/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Open Source` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. How Does Tether Make Money? Understanding the Business Model Behind USDT
+### 1. AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection
 
-**Summary:** Tether primarily makes money by earning interest on the reserve assets that back USDT, the world’s largest stablecoin.
+**Summary:** Learning robust dexterous grasping requires real-world data that records the physical outcomes of grasp attempts.
 
-**Why it matters:** When USDT is minted, Tether receives dollars or equivalent assets and invests most of those reserves in short-term U.S.
+**Why it matters:** Such data is hard to obtain at scale: teleoperation yields valid physical outcomes but is slow and operator-biased, while simulation-based generation is cheap and scalable but cannot certify contact v
 
-**Link:** [https://www.theblock.co/learn/405498/how-does-tether-make-money?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/405498/how-does-tether-make-money?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2606.23689v1](http://arxiv.org/abs/2606.23689v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 2. What is Nuclear Energy? The Science of Nuclear Power
-
-**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and neutrons.
-
-**Why it matters:** This source of energy can be produced in two ways: fission – when nuclei of …
-
-**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Gold Advances After Negotiators Flag Headway in US-Iran Talks
+### 2. A Hybrid Intrusion Detection System for Electric Vehicle Charging Infrastructure
 
-**Summary:** Gold rose after negotiators heralded progress in talks between the US and Iran to find a permanent resolution to the war that’s roiled global markets.
+**Summary:** The integration of Electric Vehicle Charging Stations (EVCSs) into the smart grid necessitates sophisticated digital infrastructure for their management and coordination, which expands the attack surface and makes both the power grid and EVCSs vulner
 
-**Why it matters:** New development in gold advances after negotiators flag headway in us-iran talks.
+**Why it matters:** This research addresses critical gaps in existing EVCS Intrusion Detection Systems (IDS) by proposing a hybrid IDS that integrates attack detection on both the cyber and physical layer of the EVCS eco
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-06-21/gold-holds-decline-after-trump-warns-iran-during-peace-talks](https://www.bloomberg.com/news/articles/2026-06-21/gold-holds-decline-after-trump-warns-iran-during-peace-talks) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2606.23236v1](http://arxiv.org/abs/2606.23236v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. Pound Lower, Gilts Steady as UK Prime Minister Starmer Resigns
+### 3. Action-BED: Task-Driven Bayesian Experimental Design with Singly Intractable Objectives
 
-**Summary:** The pound held losses and gilts traded steady after UK Prime Minister Keir Starmer announced he will step down, with traders weighing whether a new Labour administration could revive concerns over the UK’s fiscal outlook.
+**Summary:** Bayesian experimental design (BED) has traditionally been based on maximising expected uncertainty reductions from prior to posterior.
 
-**Why it matters:** New development in pound lower, gilts steady as uk prime minister starmer resigns.
+**Why it matters:** A major shortfall of this approach is that it leads to doubly intractable objectives that are difficult to optimise, while customising them to particular downstream tasks of interest can also be diffi
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-06-22/gilts-steady-pound-lower-as-uk-prime-minister-starmer-resigns](https://www.bloomberg.com/news/articles/2026-06-22/gilts-steady-pound-lower-as-uk-prime-minister-starmer-resigns) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2606.23662v1](http://arxiv.org/abs/2606.23662v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Lithium Plunges in China on Speculation Over Status of CATL Mine
+### 4. Optimal Small Set Expanders and Their Codes
 
-**Summary:** Chinese lithium futures have shed about 9% in two days on unconfirmed speculation one of the world’s biggest mines for the battery metal may restart soon.
+**Summary:** A left-regular bipartite graph $G$ of degree $d$ is called a $(t,α)$-small-set-expander if every subset $X$ of left vertices of size at most $t$ has at least $α|X|$ neighbors.
 
-**Why it matters:** New development in lithium plunges in china on speculation over status of catl mine.
+**Why it matters:** Such a graph is an optimal small-set expander if small subsets have as many neighbors as possible.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-06-22/lithium-plunges-in-china-on-speculation-over-status-of-catl-mine](https://www.bloomberg.com/news/articles/2026-06-22/lithium-plunges-in-china-on-speculation-over-status-of-catl-mine) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2606.23579v1](http://arxiv.org/abs/2606.23579v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Apple Price Increases, Apple Intelligence and the E.U.
+
+**Summary:** Apple is (finally) raising prices, but they're not shipping Siri AI to the E.U.
+
+**Why it matters:** New development in apple price increases, apple intelligence and the e.u..
+
+**Link:** [https://stratechery.com/2026/apple-price-increases-apple-intelligence-and-the-e-u/](https://stratechery.com/2026/apple-price-increases-apple-intelligence-and-the-e-u/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Agentic Symbolic Search: Characterizing PDEs Beyond Hand-crafted Expressions, Meshes, and Neural Networks
+### 1. Randomized YaRN Improves Length Generalization for Long-Context Reasoning
 
-**Summary:** Mathematicians understand a PDE solution through mathematical structures rather than tables of computed values.
+**Summary:** Large language models (LLMs) are typically pretrained on short sequences and then extended to work on longer sequences with additional training.
 
-**Why it matters:** Historically, this has been the product of mathematical analysis, carried out by hand for each problem individually.
+**Why it matters:** However, such LLMs still struggle to further generalize to very long sequences.
 
-**Link:** [http://arxiv.org/abs/2606.20467v1](http://arxiv.org/abs/2606.20467v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23687v1](http://arxiv.org/abs/2606.23687v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. TooBad: Backdoor Diffusion Models with Ultra-Low Poison Rate and Imperceptible Trigger
+
+**Summary:** Diffusion models (DMs), despite their impressive capabilities across a wide range of generative tasks, have been shown to be vulnerable to backdoor attacks.
+
+**Why it matters:** However, existing backdoor methods face critical trade-offs among key factors: attack performance, stealthiness, time complexity, and required poison rates.
+
+**Link:** [http://arxiv.org/abs/2606.23362v1](http://arxiv.org/abs/2606.23362v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. StylisticBias: A Few Human Visual Cues Drive Most Social Biases in MLLMs
+### 3. Tapered Language Models
 
-**Summary:** Multimodal large language models (MLLMs) are increasingly deployed in personally and societally consequential settings, yet the visual cues that shape how these models judge people remain poorly understood.
+**Summary:** Modern language models, including transformer, recurrent, and memory-based variants, share a common chassis: a stack of identical layers in which parameters are allocated uniformly across depth.
 
-**Why it matters:** Prior work often compares different (groups of) individuals, making it difficult to separate appearance effects from identity differences.
+**Why it matters:** This is a default inherited from the original transformer and largely unchanged since, yet a growing body of evidence suggests that layers contribute non-uniformly to the final output, with later laye
 
-**Link:** [http://arxiv.org/abs/2606.20527v1](http://arxiv.org/abs/2606.20527v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. PsyScore: A Psychometrically-Aware Framework for Trait-Adaptive Essay Scoring and ZPD-Scaffolded Feedback
-
-**Summary:** Effective Automated Essay Scoring (AES) are expected to support both reliable assessment and actionable instructional feedback.
-
-**Why it matters:** However, existing approaches often treat scoring and feedback as separate components: neural scoring models provide limited interpretability, while Large Language Model (LLM)-based feedback is typical
-
-**Link:** [http://arxiv.org/abs/2606.20287v1](http://arxiv.org/abs/2606.20287v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23670v1](http://arxiv.org/abs/2606.23670v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families
+### 4. Learning Process Rewards via Success Visitation Matching for Efficient RL
 
-**Summary:** Fine-tuning language models on insecure code induces emergent misalignment with poorly understood internal structure.
+**Summary:** In many modern applications of reinforcement learning (RL), the natural reward for a task of interest is inherently sparse: a reward of 0 is given everywhere except when the task is completed, when a reward of +1 is given.
 
-**Why it matters:** We investigate whether this misalignment corresponds to a causally actionable activation-space direction shared across architectures.
+**Why it matters:** Training a policy to maximize such a sparse reward requires solving a challenging credit assignment problem, leading to slow or ineffective RL improvement.
 
-**Link:** [http://arxiv.org/abs/2606.20225v1](http://arxiv.org/abs/2606.20225v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. Pitch Spelling Jazz Lead Sheets, Solo Transcriptions, Classical Piano and Monophonic Scores
-
-**Summary:** We present an algorithm for pitch spelling and key estimation.
-
-**Why it matters:** Given an input in MIDI-like format, containing information on note pitches (expressed in semitones relative to the lowest reference note) and bar boundaries, it estimates the appropriate note names, a
-
-**Link:** [http://arxiv.org/abs/2606.20198v1](http://arxiv.org/abs/2606.20198v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.23640v1](http://arxiv.org/abs/2606.23640v1) | Source: arXiv
 
 **Confidence:** MED
 
 
+### 5. AI Exposure Scores: what they measure, what they miss, and what comes next
+
+**Summary:** A set of exposure scores calculated in 2023 has become a central empirical input to the future of work debate.
+
+**Why it matters:** Produced by Eloundou et al.
+
+**Link:** [http://arxiv.org/abs/2606.23633v1](http://arxiv.org/abs/2606.23633v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-23. Items are ranked by automated relevance scoring; verify before acting.*
