@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-23
+# Daily Edge Brief — 2026-06-24
 
 ## TL;DR
 
-- Scaling reinforcement learning for visual mathematical reasoning requires more than generating harder questions: as data volume grows, the reward labels themselves must remain reliable. [Reasoning] [Scaling] [Multimodal]
-- Following the paradigm shift initiated by OpenAI o3, interleaved reasoning with code to enhance multimodal large language models (MLLMs) has become a pivotal research frontier. [LLM] [Reasoning] [DeFi] [Robotics]
-- This paper presents our algorithmic innovations for the NVIDIA Nemotron Model Reasoning Challenge, focusing on Bit Manipulation Puzzles. [LLM] [Reasoning] [Robotics]
-- Recent attempts to combine large language models (LLMs) with causal discovery ask models to infer pairwise directions, propose graph structures, or inject language-model outputs as priors and constraints. [LLM]
-- The tracking-by-detection paradigm in multi-object tracking (MOT) typically relies on static appearance descriptors to complement motion estimation. 
-- As a prevalent analytical technique for stateful protocol implementations, state machine learning suffers from a core bottleneck stemming from handcrafted input alphabets. [DeFi]
+- Recent multimodal large language models (MLLMs) have shown strong potential for autonomous driving scene understanding, yet existing methods still face a fundamental trade-off between temporal reasoning and spatial precision. [LLM] [Reasoning] [Multimodal]
+- arXiv:2606.24026v1 Announce Type: new Abstract: Mechanistic interpretability has made substantial progress in automatically localizing circuits, but explaining what localized components do remains labor-intensive and difficult to standardize. [LLM]
+- arXiv:2606.24112v1 Announce Type: new Abstract: Multimodal misinformation detection is increasingly important because viral posts now combine long multilingual narratives, several images, mixed provenance, and subtle text--image framing errors. [Robotics] [Multimodal]
+- arXiv:2606.24231v1 Announce Type: new Abstract: Multimodal driving planning faces a long-standing tension between two paradigms: scoring-based methods benefit from dense reward supervision but are confined to a fixed action vocabulary, while anchor-b [Multimodal]
+- LLM agents solve repository-level coding tasks through multi-turn tool use, but utilize half their budget on locating faults before editing. [LLM] [Reasoning]
+- Over a series of seven papers, Andreas & Günther have introduced seven definitions of actual causation and have classified them as belonging to three different, competing, types of accounts: factual difference-making, counterfactual difference-making [DeFi]
 
 ## AI Research
 
-### 1. VeriEvol: Scaling Multimodal Mathematical Reasoning via Verifiable Evol-Instruct
+### 1. UniDrive: A Unified Vision-Language and Grounding Framework for Interpretable Risk Understanding in Autonomous Driving
 
-**Summary:** Scaling reinforcement learning for visual mathematical reasoning requires more than generating harder questions: as data volume grows, the reward labels themselves must remain reliable.
+**Summary:** Recent multimodal large language models (MLLMs) have shown strong potential for autonomous driving scene understanding, yet existing methods still face a fundamental trade-off between temporal reasoning and spatial precision.
 
-**Why it matters:** Yet existing data pipelines scale supervision while trusting the labeller, and policy-side methods assume the underlying answers are already correct.
+**Why it matters:** Models that rely on single-frame or low-resolution inputs often miss small, distant, or partially occluded hazards, while language-centric driving models frequently provide limited grounded evidence f
 
-**Link:** [http://arxiv.org/abs/2606.23543v1](http://arxiv.org/abs/2606.23543v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.24759v1](http://arxiv.org/abs/2606.24759v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Scaling` `Multimodal`
-
-
-### 2. AIR: Adaptive Interleaved Reasoning with Code in MLLMs
-
-**Summary:** Following the paradigm shift initiated by OpenAI o3, interleaved reasoning with code to enhance multimodal large language models (MLLMs) has become a pivotal research frontier.
-
-**Why it matters:** The existing literature focuses primarily on tool-use within vision-perception tasks.
-
-**Link:** [http://arxiv.org/abs/2606.23678v1](http://arxiv.org/abs/2606.23678v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 3. Teaching LLMs String Matching, Backtracking, and Error Recovery to Deduce Bases and Truth Tables for the Combinatorially Exploding Bit Manipulation Puzzles
+### 2. Can Language Model Agents be Helpful Circuit Explainers in Mechanistic Interpretability?
 
-**Summary:** This paper presents our algorithmic innovations for the NVIDIA Nemotron Model Reasoning Challenge, focusing on Bit Manipulation Puzzles.
+**Summary:** arXiv:2606.24026v1 Announce Type: new Abstract: Mechanistic interpretability has made substantial progress in automatically localizing circuits, but explaining what localized components do remains labor-intensive and difficult to standardize.
 
-**Why it matters:** In this task, the objective is to discover a hidden logical rule transforming input binary strings to outputs, then apply it to unseen inputs.
+**Why it matters:** In this work, we study whether language model (LM) agents can assist with this explanation problem once a circuit has already been identified.
 
-**Link:** [http://arxiv.org/abs/2606.23672v1](http://arxiv.org/abs/2606.23672v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
-
-
-### 4. Causal Discovery in the Era of Agents
-
-**Summary:** Recent attempts to combine large language models (LLMs) with causal discovery ask models to infer pairwise directions, propose graph structures, or inject language-model outputs as priors and constraints.
-
-**Why it matters:** These approaches promise faster analysis, but they also obscure whether a causal evidence is supported by data and assumptions or by textual associations, prompt artifacts and hallucinated mechanisms.
-
-**Link:** [http://arxiv.org/abs/2606.23608v1](http://arxiv.org/abs/2606.23608v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.24026](https://arxiv.org/abs/2606.24026) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Polycepta: Object-Centric Appearance Estimation for Multi-Object Tracking
+### 3. ReMMD: Realistic Multilingual Multi-Image Agentic Verification for Multimodal Misinformation Detection
 
-**Summary:** The tracking-by-detection paradigm in multi-object tracking (MOT) typically relies on static appearance descriptors to complement motion estimation.
+**Summary:** arXiv:2606.24112v1 Announce Type: new Abstract: Multimodal misinformation detection is increasingly important because viral posts now combine long multilingual narratives, several images, mixed provenance, and subtle text--image framing errors.
 
-**Why it matters:** However, these descriptors are frame-independent, limiting their robustness as visual cues.
+**Why it matters:** Existing benchmarks and methods remain poorly matched to this setting: they usually isolate short captions, single images, binary labels, or one manipulation source, while agentic verification remains
 
-**Link:** [http://arxiv.org/abs/2606.23604v1](http://arxiv.org/abs/2606.23604v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.24112](https://arxiv.org/abs/2606.24112) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics` `Multimodal`
+
+
+### 4. FlowR2A: Learning Reward-to-Action Distribution for Multimodal Driving Planning
+
+**Summary:** arXiv:2606.24231v1 Announce Type: new Abstract: Multimodal driving planning faces a long-standing tension between two paradigms: scoring-based methods benefit from dense reward supervision but are confined to a fixed action vocabulary, while anchor-b
+
+**Why it matters:** In this work, we propose FlowR2A, which resolves this tension by reframing simulation-based rewards from discriminative t
+
+**Link:** [https://arxiv.org/abs/2606.24231](https://arxiv.org/abs/2606.24231) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 5. SHERLOC: Structured Diagnostic Localization for Code Repair Agents
+
+**Summary:** LLM agents solve repository-level coding tasks through multi-turn tool use, but utilize half their budget on locating faults before editing.
+
+**Why it matters:** Dedicated localization frameworks have emerged, yet are still evaluated as file retrieval rather than actionable diagnosis, producing locations without the diagnostic context a repair agent needs.
+
+**Link:** [http://arxiv.org/abs/2606.24820v1](http://arxiv.org/abs/2606.24820v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. An Automated Framework for Input Alphabet Construction in Stateful Protocol Implementation Learning
+### 1. Difference-Making without Making a Difference
 
-**Summary:** As a prevalent analytical technique for stateful protocol implementations, state machine learning suffers from a core bottleneck stemming from handcrafted input alphabets.
+**Summary:** Over a series of seven papers, Andreas & Günther have introduced seven definitions of actual causation and have classified them as belonging to three different, competing, types of accounts: factual difference-making, counterfactual difference-making
 
-**Why it matters:** Manual alphabet definition inherently limits the completeness of input exploration, making it difficult to capture anomalous non-conformant messages and consequently missing latent semantic defects.
+**Why it matters:** I show that their most recent - factual difference-making - definition instantiates all three types, thereby proving that these are distinctions without a difference.
 
-**Link:** [http://arxiv.org/abs/2606.23464v1](http://arxiv.org/abs/2606.23464v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.24832v1](http://arxiv.org/abs/2606.24832v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. A quantum algorithm for one-shot signatures
+### 2. DoHFuse: A Dual-Branch Architecture with DMAGLSTM for Website Fingerprinting over DNS over HTTPS/3
 
-**Summary:** We provide a pre-obfuscation circuit-level implementation of an efficient one shot signature scheme, which has known applications to delegated signatures, secured token transfer, and publicly verifiable randomness.
+**Summary:** As personal data privacy becomes increasingly critical in Internet of Things (IoT) environments, secure DNS protocols such as DNS over HTTPS (DoH) and DNS over TLS (DoT) have been widely adopted to protect device communications.
 
-**Why it matters:** The algorithm consists of two stages: a key generation stage where a classical public key/quantum secret key pair is produced, and a signing stage where the quantum secret key is processed with a mess
+**Why it matters:** However, without effective obfuscation, these protocols remain vulnerable to Website Fingerprinting (WF) attacks that can reveal user activity.
 
-**Link:** [http://arxiv.org/abs/2606.23612v1](http://arxiv.org/abs/2606.23612v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.24105v1](http://arxiv.org/abs/2606.24105v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. OptChain: Achieving Optimal Throughput of Permissionless Blockchains
+### 3. datasette 1.0a35
 
-**Summary:** We introduce OptChain, a permissionless blockchain state machine replication (SMR) protocol that achieves optimal throughput.
+**Summary:** Release: datasette 1.0a35 I'll write more about this one tomorrow, but it's a big release.
 
-**Why it matters:** We first establish a theoretical upper bound on the throughput of any SMR protocol under a fixed error probability, and OptChain is the first protocol to approach this limit.
+**Why it matters:** Three highlights from the release notes: New "Create table" interface in the database actions menu, backed by the /&lt;database&gt;/-/create JSON API.
 
-**Link:** [http://arxiv.org/abs/2606.23405v1](http://arxiv.org/abs/2606.23405v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Jun/23/datasette/#atom-everything](https://simonwillison.net/2026/Jun/23/datasette/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Crypto users told to pull funds after Ethereum L2 bridge failure exposes rollup exit risk
+
+**Summary:** The incident turned bridge security from an abstract trust model into an immediate withdrawal test for users.
+
+**Why it matters:** The post Crypto users told to pull funds after Ethereum L2 bridge failure exposes rollup exit risk appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/crypto-users-told-to-pull-funds-after-bridge-failure-exposes-rollup-exit-risk/](https://cryptoslate.com/crypto-users-told-to-pull-funds-after-bridge-failure-exposes-rollup-exit-risk/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. South Korean digital bank with 15M users turns to Solana stablecoins for overseas transfers
+
+**Summary:** The PoC keeps the customer relationship inside a regulated app, but launch details remain unresolved.
+
+**Why it matters:** The post South Korean digital bank with 15M users turns to Solana stablecoins for overseas transfers appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/south-korean-digital-bank-15m-users-solana-stablecoins-overseas-transfers/](https://cryptoslate.com/south-korean-digital-bank-15m-users-solana-stablecoins-overseas-transfers/) | Source: CryptoSlate
 
 **Confidence:** MED
-
-
-### 4. Understanding the Stealthy BGP Hijacking Risk in the ROV Era
-
-**Summary:** The partial deployment of Route Origin Validation (ROV) poses an unexpected security threat known as stealthy BGP hijacking, i.e., a particularly elusive form of BGP hijacking where malicious routes divert traffic without reaching (and thus alerting)
-
-**Why it matters:** This risk remains largely unexplored, with neither documented real-world incidents nor systematic characterization available.
-
-**Link:** [http://arxiv.org/abs/2606.23071v1](http://arxiv.org/abs/2606.23071v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. ETH stakers could see rewards cut as Ethereum fights to fund its future
-
-**Summary:** Ethereum core contributors are debating a structural overhaul that could redirect Ethereum staking rewards toward ecosystem development.
-
-**Why it matters:** The protocol-level proposal seeks to solve a persistent coordination failure of funding public goods within the broader Ethereum ecosystem.
-
-**Link:** [https://cryptoslate.com/ethereum-staking-rewards-funding-proposal/](https://cryptoslate.com/ethereum-staking-rewards-funding-proposal/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Open Source` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. AutoDex: An Automated Real-World System for Dexterous Grasping Data Collection
+### 1. QC-SMOTE: Quality-Controlled SMOTE for Imbalanced Classification
 
-**Summary:** Learning robust dexterous grasping requires real-world data that records the physical outcomes of grasp attempts.
+**Summary:** Class imbalance poses a significant challenge in classification, where existing methods such as SMOTE often generate low-quality synthetic samples in regions with noise or class overlap.
 
-**Why it matters:** Such data is hard to obtain at scale: teleoperation yields valid physical outcomes but is slow and operator-biased, while simulation-based generation is cheap and scalable but cannot certify contact v
+**Why it matters:** We propose QC-SMOTE, a quality-controlled oversampling framework that estimates minority sample reliability using a composite neighbourhood trustworthiness score combining local density, safe-level, a
 
-**Link:** [http://arxiv.org/abs/2606.23689v1](http://arxiv.org/abs/2606.23689v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. A Hybrid Intrusion Detection System for Electric Vehicle Charging Infrastructure
-
-**Summary:** The integration of Electric Vehicle Charging Stations (EVCSs) into the smart grid necessitates sophisticated digital infrastructure for their management and coordination, which expands the attack surface and makes both the power grid and EVCSs vulner
-
-**Why it matters:** This research addresses critical gaps in existing EVCS Intrusion Detection Systems (IDS) by proposing a hybrid IDS that integrates attack detection on both the cyber and physical layer of the EVCS eco
-
-**Link:** [http://arxiv.org/abs/2606.23236v1](http://arxiv.org/abs/2606.23236v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Action-BED: Task-Driven Bayesian Experimental Design with Singly Intractable Objectives
-
-**Summary:** Bayesian experimental design (BED) has traditionally been based on maximising expected uncertainty reductions from prior to posterior.
-
-**Why it matters:** A major shortfall of this approach is that it leads to doubly intractable objectives that are difficult to optimise, while customising them to particular downstream tasks of interest can also be diffi
-
-**Link:** [http://arxiv.org/abs/2606.23662v1](http://arxiv.org/abs/2606.23662v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.24625v1](http://arxiv.org/abs/2606.24625v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Optimal Small Set Expanders and Their Codes
+### 2. Towards Federated Long-Tailed Graph Learning: An Energy-Guided Dual Decoupling Approach
 
-**Summary:** A left-regular bipartite graph $G$ of degree $d$ is called a $(t,α)$-small-set-expander if every subset $X$ of left vertices of size at most $t$ has at least $α|X|$ neighbors.
+**Summary:** arXiv:2606.24237v1 Announce Type: new Abstract: Federated Graph Learning facilitates collaborative graph modeling across distributed clients while preserving data privacy.
 
-**Why it matters:** Such a graph is an optimal small-set expander if small subsets have as many neighbors as possible.
+**Why it matters:** However, real-world data categories frequently exhibit long-tailed distributions.
 
-**Link:** [http://arxiv.org/abs/2606.23579v1](http://arxiv.org/abs/2606.23579v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.24237](https://arxiv.org/abs/2606.24237) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
-### 5. Apple Price Increases, Apple Intelligence and the E.U.
+### 3. A Survey on Federated Causal Discovery and Inference
 
-**Summary:** Apple is (finally) raising prices, but they're not shipping Siri AI to the E.U.
+**Summary:** arXiv:2606.23741v1 Announce Type: new Abstract: Causal reasoning, which encompasses the discovery of causal structures and the inference of causal effects, is fundamental to data-driven decision making.
 
-**Why it matters:** New development in apple price increases, apple intelligence and the e.u..
+**Why it matters:** In practice, data for reliable causal analysis are often distributed across institutions and cannot be centralized due to privacy regulations or communication constraints.
 
-**Link:** [https://stratechery.com/2026/apple-price-increases-apple-intelligence-and-the-e-u/](https://stratechery.com/2026/apple-price-increases-apple-intelligence-and-the-e-u/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2606.23741](https://arxiv.org/abs/2606.23741) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `Rates` `Scaling` `Regulation`
+
+
+### 4. One Ruler: A Same-Hands Re-Evaluation of Bivariate Causal Direction on Tuebingen, with a Parameter-Free Compression Baseline
+
+**Summary:** arXiv:2606.23767v1 Announce Type: new Abstract: Headline accuracies on the Tuebingen cause-effect pairs are routinely compared across papers even though each is measured under its authors' own protocol -- different pair subsets, weightings, model-sel
+
+**Why it matters:** We argue this is the wrong comparison and run the right one: a same-hands re-evaluation in which every method is run by us on the identical 102 pairs, with one strict rule -- no tuning and a decision 
+
+**Link:** [https://arxiv.org/abs/2606.23767](https://arxiv.org/abs/2606.23767) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Deciphering Fingerprints of 3D Molecular Surfaces for Accurate Epitope Prediction
+
+**Summary:** arXiv:2606.23830v1 Announce Type: new Abstract: Molecular surfaces encode the geometric and physicochemical patterns that determine antibody-antigen recognition, central to epitope prediction.
+
+**Why it matters:** However, existing methods rely on sequences or backbone structures and struggle to capture discontinuous, surface-driven epitopes.
+
+**Link:** [https://arxiv.org/abs/2606.23830](https://arxiv.org/abs/2606.23830) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Randomized YaRN Improves Length Generalization for Long-Context Reasoning
+### 1. Beyond Trajectory Imitation: Strategy-Guided Policy Optimization for LLM Reasoning
 
-**Summary:** Large language models (LLMs) are typically pretrained on short sequences and then extended to work on longer sequences with additional training.
+**Summary:** arXiv:2606.24064v1 Announce Type: new Abstract: Distilling reasoning capabilities from strong to weak language models typically involves imitating specific solution trajectories, effectively transferring what to answer rather than how to reason.
 
-**Why it matters:** However, such LLMs still struggle to further generalize to very long sequences.
+**Why it matters:** This trajectory-level imitation encourages memorization of instance-specific steps rather than acquisition of transferable problem-solving skills, limiting generalization to novel problems.
 
-**Link:** [http://arxiv.org/abs/2606.23687v1](http://arxiv.org/abs/2606.23687v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.24064](https://arxiv.org/abs/2606.24064) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. TooBad: Backdoor Diffusion Models with Ultra-Low Poison Rate and Imperceptible Trigger
+### 2. EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games
 
-**Summary:** Diffusion models (DMs), despite their impressive capabilities across a wide range of generative tasks, have been shown to be vulnerable to backdoor attacks.
+**Summary:** arXiv:2606.23995v1 Announce Type: new Abstract: Recent work has established that regularized policy gradient methods such as PPO, when used in self-play, can match or exceed specialized game-theoretic algorithms for solving two-player zero-sum imperf
 
-**Why it matters:** However, existing backdoor methods face critical trade-offs among key factors: attack performance, stealthiness, time complexity, and required poison rates.
+**Why it matters:** The uniform distribution has emerged as a strong policy regularization target for this purpose, but it regularizes equally toward all actions regardless of their viability.
 
-**Link:** [http://arxiv.org/abs/2606.23362v1](http://arxiv.org/abs/2606.23362v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Tapered Language Models
-
-**Summary:** Modern language models, including transformer, recurrent, and memory-based variants, share a common chassis: a stack of identical layers in which parameters are allocated uniformly across depth.
-
-**Why it matters:** This is a default inherited from the original transformer and largely unchanged since, yet a growing body of evidence suggests that layers contribute non-uniformly to the final output, with later laye
-
-**Link:** [http://arxiv.org/abs/2606.23670v1](http://arxiv.org/abs/2606.23670v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Learning Process Rewards via Success Visitation Matching for Efficient RL
-
-**Summary:** In many modern applications of reinforcement learning (RL), the natural reward for a task of interest is inherently sparse: a reward of 0 is given everywhere except when the task is completed, when a reward of +1 is given.
-
-**Why it matters:** Training a policy to maximize such a sparse reward requires solving a challenging credit assignment problem, leading to slow or ineffective RL improvement.
-
-**Link:** [http://arxiv.org/abs/2606.23640v1](http://arxiv.org/abs/2606.23640v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.23995](https://arxiv.org/abs/2606.23995) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. AI Exposure Scores: what they measure, what they miss, and what comes next
+### 3. When Retrieval Metrics Mislead: Measuring Policy Signal in Long-Horizon Tool-Use Agents
 
-**Summary:** A set of exposure scores calculated in 2023 has become a central empirical input to the future of work debate.
+**Summary:** arXiv:2606.23937v1 Announce Type: new Abstract: Exact-match retrieval recall is often used as a proxy for whether a retriever supplies useful policy context to a downstream decision model.
 
-**Why it matters:** Produced by Eloundou et al.
+**Why it matters:** We test this proxy for pre-action policy classification in tau-bench using Qwen2.5-3B/7B classifiers.
 
-**Link:** [http://arxiv.org/abs/2606.23633v1](http://arxiv.org/abs/2606.23633v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.23937](https://arxiv.org/abs/2606.23937) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED
+
+
+### 4. Accuracy and Satisfaction in Multi-Turn LLM Dialogues for NFR Assessment
+
+**Summary:** LLM-based dialogue assistants have become mainstream tools for software developers, yet current evaluation benchmarks focus exclusively on functional correctness.
+
+**Why it matters:** This leaves a critical gap in assessing the quality and accuracy of these conversations when handling Non-Functional Requirements (NFRs), which are inherently vague, context-dependent, and involve man
+
+**Link:** [http://arxiv.org/abs/2606.24834v1](http://arxiv.org/abs/2606.24834v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. ASALT: Adaptive State Alignment for Lateral Transfer in Multi-agent Reinforcement Learning
+
+**Summary:** Multi-agent reinforcement learning (MARL) addresses the problem of training multiple agents that pursue collaborative, competitive, or mixed objectives.
+
+**Why it matters:** Prior work has investigated transfer learning between source and target domains in MARL; however, the majority of existing approaches impose the constraint that the dimensionalities of the observation
+
+**Link:** [http://arxiv.org/abs/2606.24601v1](http://arxiv.org/abs/2606.24601v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-23. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-24. Items are ranked by automated relevance scoring; verify before acting.*
