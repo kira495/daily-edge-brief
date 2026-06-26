@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-25
+# Daily Edge Brief — 2026-06-26
 
 ## TL;DR
 
-- Multi-agent goal recognition asks an observer to jointly infer which agents act together and what each team is trying to achieve, so the hypothesis space grows combinatorially with the number of team partitions and goals per team. [Robotics]
-- We introduce Autodata, a general method that enables AI agents to act as data scientists who build high quality training and evaluation data. [Reasoning]
-- Standard benchmarks for multimodal large language models (MLLMs) score each item on one canonical ordering and miss whether order-irrelevant shuffling changes the answer, a baseline reliability property called for by emerging AI evaluation guidelines [LLM] [Multimodal]
-- Computer-use agents turn vision-language model (VLM) predictions into executable GUI clicks, so reliable uncertainty estimates are essential for rejection, calibration, miss-severity ranking, and spatial safety regions. [LLM] [Multimodal]
-- arXiv:2606.24962v1 Announce Type: new Abstract: Recent progress in large-scale sequence modeling has shown that a single model can learn useful representations across highly diverse data distributions. 
-- arXiv:2606.24899v1 Announce Type: new Abstract: AI-assisted mathematics is often evaluated on solving predefined problems. [DeFi]
+- arXiv:2606.26348v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) can process diverse inputs, e.g., text, images, audio, and video, and generate textual responses. [LLM] [Multimodal]
+- arXiv:2606.26523v1 Announce Type: new Abstract: We develop a framework for interpreting AI systems as agents, drawing on the philosophical tradition of radical interpretation and the tools of mechanistic interpretability. 
+- arXiv:2606.26179v1 Announce Type: new Abstract: While WGS-based AMR prediction has reached high accuracy, existing models lack a mechanism to ground neural attributions in established biological pathways. 
+- arXiv:2606.26382v1 Announce Type: new Abstract: Social-physical human-robot interaction (spHRI) has grown rapidly across robotics, human-computer interaction, human-robot interaction, and haptics. [LLM] [Robotics]
+- arXiv:2606.26489v1 Announce Type: new Abstract: News media play a central role in shaping public perceptions of climate change, and whether coverage emphasizes threats or solutions has measurable effects on audience engagement and policy support. [LLM]
+- Sparse rewards are inherently challenging for reinforcement learning agents as they lack intermediate feedback to guide exploration and to correctly attribute the sparse success rewards to relevant parts of the trajectory. [LLM] [Security] [DeFi]
 
 ## AI Research
 
-### 1. Multi-Agent Goal Recognition with Team- and Goal-Conditioned Reinforcement Learning and Factorized Branch-and-Bound
+### 1. What We are Missing in Multimodal LLM Evaluation?
 
-**Summary:** Multi-agent goal recognition asks an observer to jointly infer which agents act together and what each team is trying to achieve, so the hypothesis space grows combinatorially with the number of team partitions and goals per team.
+**Summary:** arXiv:2606.26348v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) can process diverse inputs, e.g., text, images, audio, and video, and generate textual responses.
 
-**Why it matters:** Real applications such as drone surveillance and collaborative robotics expose only the agents' trajectory, which forces the observer to rank team-goal hypotheses from behavior alone.
+**Why it matters:** While their capabilities have advanced rapidly, evaluation of such models has not kept pace.
 
-**Link:** [http://arxiv.org/abs/2606.25978v1](http://arxiv.org/abs/2606.25978v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Autodata: An agentic data scientist to create high quality synthetic data
-
-**Summary:** We introduce Autodata, a general method that enables AI agents to act as data scientists who build high quality training and evaluation data.
-
-**Why it matters:** We show how to train (meta-optimize) such a data scientist agent, so that it learns to create even stronger data.
-
-**Link:** [http://arxiv.org/abs/2606.25996v1](http://arxiv.org/abs/2606.25996v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. Same Evidence, Different Answer: Auditing Order Sensitivity in Multimodal Large Language Models
-
-**Summary:** Standard benchmarks for multimodal large language models (MLLMs) score each item on one canonical ordering and miss whether order-irrelevant shuffling changes the answer, a baseline reliability property called for by emerging AI evaluation guidelines
-
-**Why it matters:** We introduce Facet-Probe, a five-facet audit (option, evidence-chunk, document-rank, image-set, and mixed-modality ordering) of 18 frontier and open-weight MLLMs.
-
-**Link:** [http://arxiv.org/abs/2606.26079v1](http://arxiv.org/abs/2606.26079v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.26348](https://arxiv.org/abs/2606.26348) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 4. Uncertainty Quantification for Computer-Use Agents: A Benchmark across Vision-Language Models and GUI Grounding Datasets
+### 2. Radical AI Interpretability
 
-**Summary:** Computer-use agents turn vision-language model (VLM) predictions into executable GUI clicks, so reliable uncertainty estimates are essential for rejection, calibration, miss-severity ranking, and spatial safety regions.
+**Summary:** arXiv:2606.26523v1 Announce Type: new Abstract: We develop a framework for interpreting AI systems as agents, drawing on the philosophical tradition of radical interpretation and the tools of mechanistic interpretability.
 
-**Why it matters:** Yet evidence on post-hoc uncertainty quantification (UQ) for these agents is fragmented across isolated model and dataset pairs, leaving it unclear whether UQ rankings stay stable when the agent, benc
+**Why it matters:** The core question is: given the computational facts about a system, how do we solve for its beliefs, desires, and meanings?
 
-**Link:** [http://arxiv.org/abs/2606.25760v1](http://arxiv.org/abs/2606.25760v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 5. Towards Scalable Multi-Task Reinforcement Learning with Large Decision Models
-
-**Summary:** arXiv:2606.24962v1 Announce Type: new Abstract: Recent progress in large-scale sequence modeling has shown that a single model can learn useful representations across highly diverse data distributions.
-
-**Why it matters:** Inspired by these advances, we investigate whether a unified transformer policy can be trained across large collections of heterogeneous reinforcement learning environments.
-
-**Link:** [https://arxiv.org/abs/2606.24962](https://arxiv.org/abs/2606.24962) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.26523](https://arxiv.org/abs/2606.26523) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 3. KG-TRACE: A Neuro-Symbolic Framework for Mechanistic Grounding in Antimicrobial Resistance Prediction
+
+**Summary:** arXiv:2606.26179v1 Announce Type: new Abstract: While WGS-based AMR prediction has reached high accuracy, existing models lack a mechanism to ground neural attributions in established biological pathways.
+
+**Why it matters:** We present KG-TRACE, a novel neuro-symbolic framework that integrates the WHO mutation knowledge graph (KG) as a structured biological constraint on a neural genomic model.
+
+**Link:** [https://arxiv.org/abs/2606.26179](https://arxiv.org/abs/2606.26179) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Charting the Growth of Social-Physical HRI (spHRI): A Systematic Review Pipeline Augmented by Small Language Models
+
+**Summary:** arXiv:2606.26382v1 Announce Type: new Abstract: Social-physical human-robot interaction (spHRI) has grown rapidly across robotics, human-computer interaction, human-robot interaction, and haptics.
+
+**Why it matters:** Yet, fragmented terminology and inconsistent methodologies make systematic synthesis difficult.
+
+**Link:** [https://arxiv.org/abs/2606.26382](https://arxiv.org/abs/2606.26382) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
+
+
+### 5. Comparing BERT Sentence-Pair Classification and Few-Shot LLM Prompting for Detecting Threat and Solution Framing in German Climate News
+
+**Summary:** arXiv:2606.26489v1 Announce Type: new Abstract: News media play a central role in shaping public perceptions of climate change, and whether coverage emphasizes threats or solutions has measurable effects on audience engagement and policy support.
+
+**Why it matters:** Automated detection of these framing patterns at the sentence level would allow researchers to analyze large corpora that are infeasible to code manually.
+
+**Link:** [https://arxiv.org/abs/2606.26489](https://arxiv.org/abs/2606.26489) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. From Meta Idea to Advanced Mathematical Discovery -- Human-AI Co-Discovery of Sign-Embedding Quantum Algorithms
+### 1. Automating Potential-based Reward Shaping with Vision Language Model Guidance
 
-**Summary:** arXiv:2606.24899v1 Announce Type: new Abstract: AI-assisted mathematics is often evaluated on solving predefined problems.
+**Summary:** Sparse rewards are inherently challenging for reinforcement learning agents as they lack intermediate feedback to guide exploration and to correctly attribute the sparse success rewards to relevant parts of the trajectory.
 
-**Why it matters:** In practice, however, many important advances begin earlier, when a vague research intuition is transformed into a concrete problem, a promising route, and a theorem family worth proving.
+**Why it matters:** Naive reward shaping can induce reward hacking, yielding policies that exploit auxiliary signals instead of solving the intended task.
 
-**Link:** [https://arxiv.org/abs/2606.24899](https://arxiv.org/abs/2606.24899) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.27180v1](http://arxiv.org/abs/2606.27180v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
+
+
+### 2. Tilikum: Transaction Fair Ordering on a DAG without Weak Edges
+
+**Summary:** Decentralized Finance (DeFi) applications rely heavily on the order in which transactions are executed, making them susceptible to reordering attacks that enable adversaries to extract Blockchain Extractable Value (BEV).
+
+**Why it matters:** While linear blockchain systems such as Ethereum have inspired extensive research into fair ordering mechanisms, DAG-based consensus protocols have remained largely unprotected despite their growing a
+
+**Link:** [http://arxiv.org/abs/2606.27250v1](http://arxiv.org/abs/2606.27250v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. A Tattered Cloak of Invisibility: Measuring Anonymity Loss in Railgun on Ethereum
+### 3. Vulnerability of Natural Language Classifiers to Evolutionary Generated Adversarial Text
 
-**Summary:** From a user's perspective, perhaps the most significant difference between traditional banking services and widely used blockchain-based financial systems is that, in the latter, transactions and, either directly or indirectly, account balances and t
+**Summary:** Deep learning models have achieved impressive performance across various fields but remain vulnerable to adversarial inputs, particularly in NLP, where such attacks can have significant real-world consequences.
 
-**Why it matters:** Therefore, a growing number of cryptographic solutions have been proposed to add a privacy layer to such systems.
+**Why it matters:** Adversarial attacks often involve small, semantically similar token replacements to fool NLP models, and recent methods have become more precise by targeting specific vulnerable words, often by exploi
 
-**Link:** [http://arxiv.org/abs/2606.25926v1](http://arxiv.org/abs/2606.25926v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.27215v1](http://arxiv.org/abs/2606.27215v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Can Trustless Agents Be Trusted? An Empirical Study of the ERC-8004 Decentralized AI Agent Ecosystem
-
-**Summary:** As autonomous AI agents increasingly transact across organizational boundaries, a fundamental trust challenge emerges: how can an agent assess whether an unknown counterpart is trustworthy?
-
-**Why it matters:** The ERC-8004 protocol addresses this challenge with the first permissionless trust layer for AI agent economies, built around three on-chain registries for Identity, Reputation, and Validation.
-
-**Link:** [http://arxiv.org/abs/2606.26028v1](http://arxiv.org/abs/2606.26028v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 4. Graph-Based Phonetic Error Correction of Noisy ASR
+### 4. Protocol Prying: Systematic Vulnerability Research in the Apple AirDrop and Android Quick Share Proximity Transfer Protocols
 
-**Summary:** arXiv:2606.24889v1 Announce Type: new Abstract: Automatic speech recognition (ASR) systems, despite low overall word error rates, produce residual lexical errors that disproportionately affect semantically critical tokens such as named entities, nega
+**Summary:** Apple AirDrop and Google/Samsung Quick Share are proximity file-transfer protocols used by over five billion devices, yet their application-layer security properties remain largely unstudied because both stacks are proprietary and undocumented.
 
-**Why it matters:** These errors are often structured, arising from phonetic similarity rather than random noise, making naive token-level correction insufficient.
+**Why it matters:** Both protocols are reachable from wireless proximity without any prior pairing and process complex serialized content (binary plists, CPIO archives, Protocol Buffers, UKEY2 handshakes) inside privileg
 
-**Link:** [https://arxiv.org/abs/2606.24889](https://arxiv.org/abs/2606.24889) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.26967v1](http://arxiv.org/abs/2606.26967v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 5. Can Machine Learning Break Wi-Fi Privacy? A Study on MAC Address Randomization
+### 5. The Fungible Reserve Standard: A Deterministic Framework for Encoding Carrying Costs in Asset-Backed Tokens
 
-**Summary:** Medium Access Control (MAC) address randomization has been widely adopted during the IEEE 802.11 network discovery phase as a countermeasure against passive tracking.
+**Summary:** The tokenization of real-world assets (RWAs) has emerged as a transformative application of blockchain technology, with market projections estimating trillions of dollars in tokenized assets within the coming decade.
 
-**Why it matters:** This paper exposes vulnerabilities in these privacy protocols by demonstrating that devices remain identifiable using Machine Learning (ML)-based fingerprinting.
+**Why it matters:** However, a fundamental challenge remains unaddressed: physical assets such as precious metals, stored commodities, and warehoused goods incur structural negative carry -- custody, insurance, and audit
 
-**Link:** [http://arxiv.org/abs/2606.25788v1](http://arxiv.org/abs/2606.25788v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.26704v1](http://arxiv.org/abs/2606.26704v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Exploring the relationship between human-centric AI and firm idiosyncratic risks
+### 1. Federated Hash Projected Latent Factor Learning
 
-**Summary:** arXiv:2606.24224v1 Announce Type: new Abstract: Despite the extensive discussions of human-centric AI (HCAI) in Industry 5.0, its effects on firms' idiosyncratic risks (IR) remains underexplored.
+**Summary:** arXiv:2606.26192v1 Announce Type: new Abstract: Hash Learning (HL) is an efficient representation learning approach that maps real-valued data into compact binary representations.
 
-**Why it matters:** This is an imperative issue for firms navigate financial risks during the current technological revolution, as IR reflects investor reactions to corporate heterogeneous AI strategies and implementatio
+**Why it matters:** Traditional HL methods typically require users to upload personal data to a central server, which is incompatible with increasingly stringent data security regulations.
 
-**Link:** [https://arxiv.org/abs/2606.24224](https://arxiv.org/abs/2606.24224) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.26192](https://arxiv.org/abs/2606.26192) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. AgentOdyssey: Open-Ended Long-Horizon Text Game Generation for Test-Time Continual Learning Agents
-
-**Summary:** arXiv:2606.24893v1 Announce Type: new Abstract: For agents to learn continuously from interaction with the world at test time, they must be able to explore effectively, acquire new world knowledge and skills, retain relevant episodic experiences, and
-
-**Why it matters:** To evaluate these key abilities of test-time continual learning agents, we introduce AgentOdyssey, a novel evaluation framework that procedurally generates open-ended text games with rich entities, wo
-
-**Link:** [https://arxiv.org/abs/2606.24893](https://arxiv.org/abs/2606.24893) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 3. A Single Stepsize Suffices for Unprojected Linear TD(0): Simultaneous Robust and Fast Rates via Polyak--Ruppert Averaging
+### 2. Neural Architecture Search for Generative Adversarial Networks: A Comprehensive Review and Critical Analysis
 
-**Summary:** arXiv:2606.24981v1 Announce Type: new Abstract: We study linear TD(0) under Markovian sampling, where data are generated along a single trajectory.
+**Summary:** arXiv:2606.26169v1 Announce Type: new Abstract: Neural Architecture Search (NAS) has emerged as a pivotal technique in optimizing the design of Generative Adversarial Networks (GANs), automating the search for effective architectures while addressing
 
-**Why it matters:** We provide high-probability guarantees for a plain unprojected TD(0) algorithm with Polyak-Ruppert (PR) averaging, using a single stepsize schedule $_t {1}{_{{mix}}(t){t}}$ that depends on the mixing 
+**Why it matters:** This paper provides a comprehensive review of NAS methods applied to GANs, categorizing and comparing various approaches based on criteria such as search strategies, evaluation metrics, and performanc
 
-**Link:** [https://arxiv.org/abs/2606.24981](https://arxiv.org/abs/2606.24981) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.26169](https://arxiv.org/abs/2606.26169) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Do (Not) Tell Me About My Insecurities: Assessing the Status Quo of Coordinated Vulnerability Disclosure in Germany Amid New EU Cybersecurity Regulations
+### 3. High-Probability PL-SGD with Markovian Noise: Optimal Mixing and Tail Dependence
 
-**Summary:** In our increasingly interconnected world, good IT security practices are necessary to prevent vulnerabilities and data breaches.
+**Summary:** arXiv:2606.26316v1 Announce Type: new Abstract: We study first-order methods for smooth objectives satisfying the Polyak-{}ojasiewicz (PL) condition when gradient samples are generated by an exogenous Markov chain.
 
-**Why it matters:** Providing security contacts, e.g., via Coordinated Vulnerability Disclosure (CVD) programs or security.txt files, is an important practice for businesses to facilitate vulnerability reporting by exter
+**Why it matters:** In the light-tailed setting, prior uniform-in-time high-probability bounds for ordinary Stochastic Gradient Descent (SGD) under a standard growth envelope scale as ${O}(t_{mix}^2/k)$, leaving a gap wi
 
-**Link:** [http://arxiv.org/abs/2606.25950v1](http://arxiv.org/abs/2606.25950v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.26316](https://arxiv.org/abs/2606.26316) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED
 
 
-### 5. Color Matters: Trigger Color Affects Success in Federated Backdoor Attacks
+### 4. Assessing Post-Reform Changes in Risk Disclosure Quality with a Multidimensional Text Analysis Approach
 
-**Summary:** Federated learning is vulnerable to backdoor attacks in which malicious clients inject poisoned updates while preserving benign-task performance.
+**Summary:** arXiv:2606.26522v1 Announce Type: new Abstract: While corporate narrative disclosures provide crucial information to capital markets, comprehensively evaluating their qualitative changes over time remains challenging.
 
-**Why it matters:** In this paper, we study a semantics-driven backdoor mechanism in which attackers use natural visual accessories as triggers and manipulate only the trigger color while keeping the attack pipeline fixe
+**Why it matters:** Narrative text is inherently multidimensional, meaning that an improvement in one textual dimension often occurs alongside changes in others.
 
-**Link:** [http://arxiv.org/abs/2606.25858v1](http://arxiv.org/abs/2606.25858v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.26522](https://arxiv.org/abs/2606.26522) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
+
+
+### 5. MergeLLL: A Hierarchical Divide-and-Conquer Framework for LLL-Based Lattice Reduction
+
+**Summary:** Lattice basis reduction algorithms have various applications in computational number theory and lattice-based cryptography, but their complexity increases rapidly with the dimension.
+
+**Why it matters:** Motivated by the divide-and-conquer strategy of merge sort and incorporating PotLLL-style deep insertions during recombination, MergeLLL is proposed.
+
+**Link:** [http://arxiv.org/abs/2606.26784v1](http://arxiv.org/abs/2606.26784v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. What Do Language Priors Contribute to Darcy-Flow Inversion? A Mechanistic Audit
+### 1. Empowering GUI Agents via Autonomous Experience Exploration and Hindsight Experience Utilization for Task Planning
 
-**Summary:** arXiv:2606.24967v1 Announce Type: new Abstract: In ill-posed inverse problems, the recovered solution depends as much on the prior as on the data, yet much of the engineering knowledge that could serve as that prior is recorded qualitatively rather t
+**Summary:** Multimodal web agents can assist humans in operating repetitive GUI tasks, where effective task planning is essential for decomposing complex tasks into executable actions.
 
-**Why it matters:** Here we test whether sentence embeddings can act as an inference-time interface for injecting geological descriptions into a learned Darcy-flow inverse solver.
+**Why it matters:** While small open source MLLMs are cost efficient and privacy preserving compared with commercial large models, they suffer from weak planning and limited cross website generalization.
 
-**Link:** [https://arxiv.org/abs/2606.24967](https://arxiv.org/abs/2606.24967) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.27330v1](http://arxiv.org/abs/2606.27330v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. SpeechEQ: Benchmarking Emotional Intelligence Quotient in Socially Aware Voice Conversational Models
-
-**Summary:** As multimodal conversational systems increasingly engage in spoken interaction, their ability to navigate paralinguistic social cues has become a critical bottleneck for natural human-AI communication.
-
-**Why it matters:** However, existing evaluations of machine emotional intelligence assess reasoning exclusively through isolated text or passive acoustic perception, overlooking the complex cross-modal reasoning require
-
-**Link:** [http://arxiv.org/abs/2606.25990v1](http://arxiv.org/abs/2606.25990v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Open Source` `Multimodal`
 
 
-### 3. Why Multi-Step Tool-Use Reinforcement Learning Collapses and How Supervisory Signals Fix It
+### 2. SpikeTimer: Exploring Active Copyright Protection in Spiking Neural Networks via Temporal Backdoor Regularization
 
-**Summary:** Tool use enables large language models (LLMs) to perform complex tasks, and recent agentic reinforcement learning (RL) methods show promise for enhancing model capabilities.
+**Summary:** Spiking Neural Networks (SNN) have emerged as a revolutionary paradigm compared to traditional Deep Neural Networks (DNN) in energy-efficient computing, showcasing exceptional capabilities in processing event-driven sensory data for real-time applica
 
-**Why it matters:** However, RL alone often leads to instability or limited gains in tool-use tasks.
+**Why it matters:** However, unlike extensive studies on DNN copyright solutions, SNN copyright protection remains largely underexplored due to their inherent temporal coding complexities and spike-driven computation.
 
-**Link:** [http://arxiv.org/abs/2606.26027v1](http://arxiv.org/abs/2606.26027v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.26841v1](http://arxiv.org/abs/2606.26841v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 3. AlgoEvolve: LLM-driven Meta-evolution of Algorithmic Trading Programs
+
+**Summary:** arXiv:2606.26173v1 Announce Type: new Abstract: Recent work shows that Large Language Models (LLMs) can act as semantic mutation operators for the evolutionary discovery of programs and proofs.
+
+**Why it matters:** Most current applications focus on static coding benchmarks.
+
+**Link:** [https://arxiv.org/abs/2606.26173](https://arxiv.org/abs/2606.26173) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. RIFT-Bench: Dynamic Red-teaming For Agentic AI Systems
+### 4. The Verification Horizon: No Silver Bullet for Coding Agent Rewards
 
-**Summary:** arXiv:2606.23927v1 Announce Type: new Abstract: Agentic AI systems powered by large language models (LLMs) are rapidly evolving into autonomous decision-making systems, exposing attack vectors beyond those of traditional LLM vulnerabilities.
+**Summary:** arXiv:2606.26300v1 Announce Type: new Abstract: A classical intuition holds that verifying a solution is easier than producing one.
 
-**Why it matters:** Existing security evaluations are often tied to specific implementations or domains, limiting unified comparison across heterogeneous systems.
+**Why it matters:** For today's coding agents, this intuition is being inverted: as foundation models develop stronger reasoning capabilities and engineering harnesses grow more sophisticated, generating complex candidat
 
-**Link:** [https://arxiv.org/abs/2606.23927](https://arxiv.org/abs/2606.23927) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.26300](https://arxiv.org/abs/2606.26300) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Reinforcement Learning Towards Broadly and Persistently Beneficial Models
+### 5. Geometry-Aware MCTS for Extremal Problems in Combinatorial Geometry
 
-**Summary:** arXiv:2606.24014v1 Announce Type: new Abstract: As AI systems are deployed across increasingly diverse and high-stakes settings, model alignment must generalize beyond the tasks and domains seen during training.
+**Summary:** arXiv:2606.26399v1 Announce Type: new Abstract: We study certain extremal problems in combinatorial geometry that ask about configurations of points in an $n n$ grid that satisfy strict, global geometric constraints.
 
-**Why it matters:** This is especially important for reinforcement learning (RL), which can introduce unexpected misalignment through reward hacking, deception, or other unintended strategies.
+**Why it matters:** Classical exact solvers suffer from combinatorial explosion for these types of problems, and standard reinforcement learning and transformer-based models struggle with the sparse reward "validity clif
 
-**Link:** [https://arxiv.org/abs/2606.24014](https://arxiv.org/abs/2606.24014) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.26399](https://arxiv.org/abs/2606.26399) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-26. Items are ranked by automated relevance scoring; verify before acting.*
