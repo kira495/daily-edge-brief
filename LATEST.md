@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-27
+# Daily Edge Brief — 2026-06-28
 
 ## TL;DR
 
-- Neural surrogate models offer fast approximate mappings from PDE parameters to solutions, but they typically treat solving as a purely statistical task: once trained, they struggle to correct their own constraint violations and extrapolate beyond the 
-- We present a conceptual framework for analyzing dialogue in collaborative problem-solving contexts, with an emphasis on the emerging dynamics of human-AI and multi-agent collaboration. [Reasoning]
-- Evaluating LLM outputs remains a major bottleneck in NLP: human evaluation is expensive and slow, lexical metrics correlate poorly with human judgments on open-ended generation, and holistic LLM judges often produce opaque scores that are hard to deb [LLM]
-- Reinforcement learning with verifiable rewards (RLVR) for training LLMs typically rely on ground-truth answers to assign rewards, limiting their applicability to tasks where the ground-truth solution is unknown. [LLM]
-- Successful forecasting involves identifying patterns between historical and future states of the world which generalize to future observations. [LLM] [Reasoning]
-- Impagliazzo's five worlds classify computational assumptions along a single axis, the existence of cryptographic primitives. [DeFi] [Regulation]
+- Earth Observation (EO) forecasting aims to predict future Earth surface dynamics from satellite observations under changing meteorological conditions. 
+- Recently, a few works have made early attempts to study test-time scaling for embodied tasks. [Reasoning] [Scaling] [Robotics]
+- Building persistent embodied agents in unstructured environments demands unified orchestration of heterogeneous tools spanning both cyber (APIs, IoT) and physical (manipulation, navigation) domains, coupled with autonomous recovery from physical fail [Robotics]
+- Many decoding methods for large language models can be understood as shifting probability mass toward outputs that are more likely under the model, either locally at the token level or globally at the sequence level. [LLM]
+- Analog hardware platforms such as coupled oscillators and Analog Ising Machines naturally solve differential equations at a fraction of the energy cost of digital computation, making them attractive for low-power generative modeling, yet a fundamenta [DeFi]
+- Four Ethereum OG wallets that held 37,602 ETH since 2018 finally sold after watching $150M in unrealized profit evaporate at peak prices. 
 
 ## AI Research
 
-### 1. Error-Conditioned Neural Solvers
+### 1. EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting
 
-**Summary:** Neural surrogate models offer fast approximate mappings from PDE parameters to solutions, but they typically treat solving as a purely statistical task: once trained, they struggle to correct their own constraint violations and extrapolate beyond the
+**Summary:** Earth Observation (EO) forecasting aims to predict future Earth surface dynamics from satellite observations under changing meteorological conditions.
 
-**Why it matters:** Recent hybrid methods promote physical correctness by targeting the PDE residual via gradient descent or Gauss--Newton steps, but inherit the compute cost and instability of the underlying classical o
+**Why it matters:** In this paper, we view this task as a partially observed, weather-driven world modeling problem, in which weather acts as a conditioning signal, while forecasting remains uncertain due to sparse obser
 
-**Link:** [http://arxiv.org/abs/2606.27354v1](http://arxiv.org/abs/2606.27354v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.27277v1](http://arxiv.org/abs/2606.27277v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. Bridging Talk and Thought: Understanding Dialogue Dynamics Across Collaborative Problem-Solving Contexts
+### 2. E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation
 
-**Summary:** We present a conceptual framework for analyzing dialogue in collaborative problem-solving contexts, with an emphasis on the emerging dynamics of human-AI and multi-agent collaboration.
+**Summary:** Recently, a few works have made early attempts to study test-time scaling for embodied tasks.
 
-**Why it matters:** As intelligent systems become active agents capable of autonomous reasoning and strategic cooperation, understanding the dialogic interaction during collaborative problem solving is increasingly impor
+**Why it matters:** However, two major challenges remain unsolved: (1) reasoning can effectively improve the performance of the policy, but its scaling mechanism has seldom been studied; (2) historical information is ess
 
-**Link:** [http://arxiv.org/abs/2606.27233v1](http://arxiv.org/abs/2606.27233v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.27268v1](http://arxiv.org/abs/2606.27268v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning` `Scaling` `Robotics`
 
 
-### 3. Ask, Don't Judge: Binary Questions for Interpretable LLM Evaluation and Self-Improvement
+### 3. Advancing Omnimodal Embodied Agents from Isolated Skills to Everyday Physical Autonomy
 
-**Summary:** Evaluating LLM outputs remains a major bottleneck in NLP: human evaluation is expensive and slow, lexical metrics correlate poorly with human judgments on open-ended generation, and holistic LLM judges often produce opaque scores that are hard to deb
+**Summary:** Building persistent embodied agents in unstructured environments demands unified orchestration of heterogeneous tools spanning both cyber (APIs, IoT) and physical (manipulation, navigation) domains, coupled with autonomous recovery from physical fail
 
-**Why it matters:** We propose BINEVAL, a framework that decomposes evaluation criteria into atomic binary questions and aggregates the resulting verdicts into interpretable, multi-dimensional scores.
+**Why it matters:** Existing systems treat these as separate problems: VLM-based planners lack a unified cyber-physical action space, agent frameworks accumulate unbounded context that degrades temporal coherence, and
 
-**Link:** [http://arxiv.org/abs/2606.27226v1](http://arxiv.org/abs/2606.27226v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.27251v1](http://arxiv.org/abs/2606.27251v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. When are likely answers right? On Sequence Probability and Correctness in LLMs
+
+**Summary:** Many decoding methods for large language models can be understood as shifting probability mass toward outputs that are more likely under the model, either locally at the token level or globally at the sequence level.
+
+**Why it matters:** Therefore, their success depends on a fundamental question: when does sequence probability, that is, the conditional probability of a continuation given a prompt, actually align with correctness?
+
+**Link:** [http://arxiv.org/abs/2606.27359v1](http://arxiv.org/abs/2606.27359v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Reinforcement Learning without Ground-Truth Solutions can Improve LLMs
+### 5. Generative Models on Analog Hardware with Dynamics
 
-**Summary:** Reinforcement learning with verifiable rewards (RLVR) for training LLMs typically rely on ground-truth answers to assign rewards, limiting their applicability to tasks where the ground-truth solution is unknown.
+**Summary:** Analog hardware platforms such as coupled oscillators and Analog Ising Machines naturally solve differential equations at a fraction of the energy cost of digital computation, making them attractive for low-power generative modeling, yet a fundamenta
 
-**Why it matters:** We introduce a Ranking-induced VERifiable framework (RiVER) that trains LLMs on score-based optimization tasks without ground-truth solutions, using deterministic execution feedback as continuous-valu
+**Why it matters:** This paper introduces Analog Interaction Sys
 
-**Link:** [http://arxiv.org/abs/2606.27369v1](http://arxiv.org/abs/2606.27369v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.27294v1](http://arxiv.org/abs/2606.27294v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Forecasting With LLMs: Improved Generalization Through Feature Steering
-
-**Summary:** Successful forecasting involves identifying patterns between historical and future states of the world which generalize to future observations.
-
-**Why it matters:** We apply LLMs to a variety of forecasting tasks and inspect their internal states using sparse autoencoders to understand whether they appear to rely on time-specific pieces of knowledge versus genera
-
-**Link:** [http://arxiv.org/abs/2606.27199v1](http://arxiv.org/abs/2606.27199v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Crypto / Web3
 
-### 1. The Observer World: A Cryptographic Extension of Impagliazzo's Five Worlds
+### 1. Ethereum OG wallets finally sell after 8 years, locking in estimated $27M profit after $150M unrealized peak: onchain analysts
 
-**Summary:** Impagliazzo's five worlds classify computational assumptions along a single axis, the existence of cryptographic primitives.
+**Summary:** Four Ethereum OG wallets that held 37,602 ETH since 2018 finally sold after watching $150M in unrealized profit evaporate at peak prices.
 
-**Why it matters:** All five worlds implicitly assume that every party, including the adversary, observes the full input, that the observer is always $O_{top}$.
+**Why it matters:** New development in ethereum og wallets finally sell after 8 years, locking in estimated $27m profit after $150m unrealized peak.
 
-**Link:** [http://arxiv.org/abs/2606.27139v1](http://arxiv.org/abs/2606.27139v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. What happened after 2,000 people tried to hack my AI assistant
-
-**Summary:** What happened after 2,000 people tried to hack my AI assistant Fernando Irarrázaval ran a challenge on hackmyclaw.com to see if anyone could leak secrets held by his OpenClaw test instance by sending it email.
-
-**Why it matters:** Surprisingly, after 6,000 attempts (and $500 in token spend and a Google account suspension triggered by too many inbound emails) nobody managed to leak the secret.
-
-**Link:** [https://simonwillison.net/2026/Jun/26/hack-my-ai-assistant/#atom-everything](https://simonwillison.net/2026/Jun/26/hack-my-ai-assistant/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 3. Metaplanet bets Bitcoin treasury firms can survive by packaging Bitcoin income
-
-**Summary:** Regulated securities rails could give BTC treasury firms a new engine, if product demand and mNAV math hold up.
-
-**Why it matters:** The post Metaplanet bets Bitcoin treasury firms can survive by packaging Bitcoin income appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/metaplanet-bets-bitcoin-treasury-firms-can-survive-by-packaging-bitcoin-income/](https://cryptoslate.com/metaplanet-bets-bitcoin-treasury-firms-can-survive-by-packaging-bitcoin-income/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 4. zQR: A Verifiable QR-Driven zkSNARK Proof Verification Framework for Mobile Platforms
-
-**Summary:** Privacy is one of the fundamental rights of individuals in modern societies.
-
-**Why it matters:** Yet, the practical adoption of privacy-preserving technologies in daily interactions remains limited.
-
-**Link:** [http://arxiv.org/abs/2606.27092v1](http://arxiv.org/abs/2606.27092v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/406342/ethereum-og-wallets-finally-sell-after-8-years-locking-in-estimated-27m-profit-after-150m-unrealized-peak-onchain-analysts?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406342/ethereum-og-wallets-finally-sell-after-8-years-locking-in-estimated-27m-profit-after-150m-unrealized-peak-onchain-analysts?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Design and Performance Evaluation of Secure RF and WiFi-Based Communication in Drone Swarms via Testbed Implementation
+### 2. Ethereum’s oldest wallets are selling into the $1,500 demand line buyers cannot dodge
 
-**Summary:** Unmanned aerial vehicle (UAV) swarms rely on distributed coordination and cooperative communication to support scalable operations, extended coverage, and applications such as surveillance and real-time data exchange.
+**Summary:** Four long-dormant ETH wallets sold most of a 37,602 ETH stash near $1,560, turning Ethereum's drawdown into a test of whether fresh demand can absorb old-holder supply.
 
-**Why it matters:** Wireless technologies such as radio frequency (RF) and WiFi are widely used for UAV-to-UAV and UAV-to-ground control station (GCS) communication but introduce significant security challenges.
+**Why it matters:** The post Ethereum&#8217;s oldest wallets are selling into the $1,500 demand line buyers cannot dodge appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2606.27028v1](http://arxiv.org/abs/2606.27028v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. 2026.26: Summer Vibes
-
-**Summary:** The best Stratechery content from the week of June 22, 2026, including a vibe coding adventure, Apple in Europe, and a midsummer mailbag.
-
-**Why it matters:** New development in 2026.26.
-
-**Link:** [https://stratechery.com/2026/summer-vibes/](https://stratechery.com/2026/summer-vibes/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/ethereums-oldest-wallets-are-selling-into-the-one-price-test-buyers-cannot-dodge/](https://cryptoslate.com/ethereums-oldest-wallets-are-selling-into-the-one-price-test-buyers-cannot-dodge/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. An Interview with Figma CEO Dylan Field About Design and AI
+### 3. Outdated bank rules may keep crypto outside the banks now allowed to hold it
 
-**Summary:** An interview with Figma CEO Dylan Field about building Figma, and why he believes AI gives the company a tailwind.
+**Summary:** Banks across the US, the UK, and Europe finally have a legal path to issue stablecoins, custody Bitcoin, and settle tokenized funds, yet the capital rulebook that governs it all still treats a Bitcoin position as something close to a guaranteed loss.
 
-**Why it matters:** New development in an interview with figma ceo dylan field about design and ai.
+**Why it matters:** Under the Basel Committee's cryptoasset standard, which has been live in member jurisdictions since January 1, [&#8230;] The post <a href="https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-o
 
-**Link:** [https://stratechery.com/2026/an-interview-with-figma-ceo-dylan-field-about-design-and-ai/](https://stratechery.com/2026/an-interview-with-figma-ceo-dylan-field-about-design-and-ai/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 3. My Vibe Coding Adventure, The App and the Experience, Ten Takeaways
-
-**Summary:** My experience and reflections on vibe coding an app that I plan on actually using regularly.
-
-**Why it matters:** New development in my vibe coding adventure, the app and the experience, ten takeaways.
-
-**Link:** [https://stratechery.com/2026/my-vibe-coding-adventure-the-app-and-the-experience-ten-takeaways/](https://stratechery.com/2026/my-vibe-coding-adventure-the-app-and-the-experience-ten-takeaways/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-outside-the-banks-now-allowed-to-hold-it/](https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-outside-the-banks-now-allowed-to-hold-it/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. Solana DAT stocks climb double digits as SOL jumps 9%
+### 4. Sharplink buys Ethereum for first time in 8 months, adding 5,000 ETH: onchain analyst
 
-**Summary:** Sol Strategies (STKE) climbed as much as 22% to a high of $1.20 on Friday, outpacing other crypto treasury stocks.
+**Summary:** The buy came days after a group of former Ethereum Foundation researchers launched Ethlabs, a nonprofit Sharplink helped fund.
 
-**Why it matters:** New development in solana dat stocks climb double digits as sol jumps 9%.
+**Why it matters:** New development in sharplink buys ethereum for first time in 8 months, adding 5,000 eth.
 
-**Link:** [https://www.theblock.co/post/406414/solana-dat-stocks-climb-double-digits-sol-jumps-9?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406414/solana-dat-stocks-climb-double-digits-sol-jumps-9?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/406268/sharplink-buys-ethereum-8-months?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406268/sharplink-buys-ethereum-8-months?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. What Is the GENIUS Act? A Guide to U.S. Stablecoin Law
+
+**Summary:** The GENIUS Act is the U.S.
+
+**Why it matters:** federal law that creates a regulatory framework for dollar-backed stablecoins.
+
+**Link:** [https://www.theblock.co/learn/406286/what-is-the-genius-act?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/406286/what-is-the-genius-act?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Corporate Bitcoin Treasuries Explained: Why Public Companies Hold Bitcoin
+## Markets / Tech / Finance
 
-**Summary:** Public companies hold bitcoin because they view it as a scarce, dollar-denominated reserve asset that can diversify treasury holdings, preserve purchasing power against inflation, attract investors, and provide exposure to the digital asset economy.
+### 1. Bitcoin’s weekend test is whether the $58,000 drop was exhaustion or acceptance
 
-**Why it matters:** The model was pioneered by Strategy (formerly MicroStrategy) and has since been adopted by Tesla, Block, Metaplanet, and a range of [&hellip;]
+**Summary:** Bitcoin enters the weekend near $60,000 after sticky inflation, heavy ETF outflows, and a failed defense of the $59,000-$62,000 zone.
 
-**Link:** [https://www.theblock.co/learn/406283/why-public-companies-hold-bitcoin?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/406283/why-public-companies-hold-bitcoin?utm_source=rss&utm_medium=rss) | Source: The Block
+**Why it matters:** The May PCE print gave the market a reason to sell, but the real damage came from positioning.
+
+**Link:** [https://cryptoslate.com/bitcoins-weekend-test-is-whether-the-58000-drop-was-exhaustion-or-acceptance/](https://cryptoslate.com/bitcoins-weekend-test-is-whether-the-58000-drop-was-exhaustion-or-acceptance/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. Reading List 06/27/26
+
+**Summary:** Trump refuses to sign a housing bill, the high cost of US-made doors, slow trucking, why we stopped making new land, and more.
+
+**Why it matters:** New development in reading list 06/27/26.
+
+**Link:** [https://www.construction-physics.com/p/reading-list-062726](https://www.construction-physics.com/p/reading-list-062726) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 3. US Subways Build Too Many Cross Passages
+
+**Summary:** I wrote the following piece for IFP&#8217;s Transit Abundance Playbook, a collection of 15 ideas to improve transit delivery in the US.
+
+**Why it matters:** New development in us subways build too many cross passages.
+
+**Link:** [https://www.construction-physics.com/p/us-subways-build-too-many-cross-passages](https://www.construction-physics.com/p/us-subways-build-too-many-cross-passages) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 4. Framework Ventures raises $400 million for fourth fund to invest across crypto, AI and robotics
+
+**Summary:** The firm also promoted Rajiv Patel-O'Connor to general partner as it expands beyond its traditional crypto focus.
+
+**Why it matters:** New development in framework ventures raises $400 million for fourth fund to invest across crypto, ai and robotics.
+
+**Link:** [https://www.theblock.co/post/406344/framework-ventures-400-million-fourth-fund-crypto-ai-robotics?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406344/framework-ventures-400-million-fourth-fund-crypto-ai-robotics?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 5. Fed stress tests reveal whether banks can survive a 10% unemployment shock
+
+**Summary:** All 32 of America's largest banks made it through the Federal Reserve's annual stress test on June 24.
+
+**Why it matters:** This year's scenario was unusually brutal: the Fed asked them to imagine unemployment climbing to 10%, commercial real estate prices falling 39%, home prices dropping 30%, and roughly $708 billion in 
+
+**Link:** [https://cryptoslate.com/fed-stress-tests-reveal-whether-banks-can-survive-a-10-unemployment-shock/](https://cryptoslate.com/fed-stress-tests-reveal-whether-banks-can-survive-a-10-unemployment-shock/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. The Riddle Riddle: Testing Flexible Reasoning in Large Language Models and Humans
+### 1. Recovering Governing Equations from Solution Data: Identifiability Bounds for Linear and Nonlinear ODEs
 
-**Summary:** Humans flexibly adapt their reasoning strategies to the requirements of a given problem.
+**Summary:** Learning governing equations from observed solution data is a fundamental challenge in scientific machine learning bruntonDiscoveringGoverningEquations2016,kovachkiNeuralOperatorLearning2023,longPDENetLearningPDEs2018,rudyDatadrivenDiscoveryPartial20
 
-**Why it matters:** Large language models (LLMs) have performed well on many cognitive tasks, however, it is unclear whether this accuracy is a result of pattern matching from training data or flexible reasoning.
+**Why it matters:** New development in recovering governing equations from solution data.
 
-**Link:** [http://arxiv.org/abs/2606.27103v1](http://arxiv.org/abs/2606.27103v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. NuclearQAv2: A Structured Benchmark for Evaluating Domain-Science Competence in Large Language Models
-
-**Summary:** Large language models (LLMs) have demonstrated strong performance across a wide range of tasks, but ensuring their reliability in highly technical domains remains a significant challenge.
-
-**Why it matters:** In nuclear engineering, problem solving often requires not only factual knowledge but also quantitative reasoning and conceptual understanding.
-
-**Link:** [http://arxiv.org/abs/2606.27047v1](http://arxiv.org/abs/2606.27047v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. How Do Tool-Augmented LLM Agents Perform on Real-World Energy Analytics Tasks?
-
-**Summary:** arXiv:2606.26346v1 Announce Type: new Abstract: Agentic benchmarks have emerged across general-purpose and domain-specific settings, including finance, coding, law, and drug discovery, yet energy-domain evaluations remain largely limited to static kn
-
-**Why it matters:** This is a critical gap for a sector that requires live data retrieval, specialized regulatory and market knowledge, and multi-step quantitative reasoning under real-world constraints.
-
-**Link:** [https://arxiv.org/abs/2606.26346](https://arxiv.org/abs/2606.26346) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 4. OpenFinGym: A Verifiable Multi-Task Gym Environment for Evaluating Quant Agents
-
-**Summary:** arXiv:2606.26350v1 Announce Type: new Abstract: Although large language model agents are increasingly applied to quantitative-finance workflows, their evaluation remains fragmented across isolated tasks, while the financial relevance of benchmark tas
-
-**Why it matters:** Yet financial workflows are inherently multi-stage, spanning interdependent tasks such as forecasting, strategy construction, risk management, and trading.
-
-**Link:** [https://arxiv.org/abs/2606.26350](https://arxiv.org/abs/2606.26350) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Instruction Bleed: Cross-Module Interference in Prompt-Composed Agentic Systems
-
-**Summary:** arXiv:2606.26356v1 Announce Type: new Abstract: Practitioners of prompt-composed agentic systems report a recurring failure mode: editing one prompt module silently shifts the behavior of others despite no shared variable or executable dependency.
-
-**Why it matters:** We formalize this as compositional behavioral leakage (CBL): interference between modules sharing a context window.
-
-**Link:** [https://arxiv.org/abs/2606.26356](https://arxiv.org/abs/2606.26356) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.27285v1](http://arxiv.org/abs/2606.27285v1) | Source: arXiv
 
 **Confidence:** MED
 
 
+### 2. How Good Can Linear Models Be for Time-Series Forecasting?
+
+**Summary:** Time-series forecasting research has been moving steadily toward larger architectures, from specialized transformers to general-purpose foundation models, on the assumption that capacity is what unlocks accuracy.
+
+**Why it matters:** We take the opposite position: most of the gap can be closed at far lower cost by tuning preprocessing rather than scaling models.
+
+**Link:** [http://arxiv.org/abs/2606.27282v1](http://arxiv.org/abs/2606.27282v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline
+
+**Summary:** Whether political elites organise into rent-seeking coalitions that capture public resources or civic networks that sustain governance is a central question in comparative politics.
+
+**Why it matters:** Yet observing these complex, informal, and adversarial ties at scale has historically required intensive manual coding, while automated text-as-data methods have largely been limited to simple co-occu
+
+**Link:** [http://arxiv.org/abs/2606.27347v1](http://arxiv.org/abs/2606.27347v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. LLM-Based Examination of Eligibility Criteria from Securities Prospectuses at the German Central Bank
+
+**Summary:** Verifying the eligibility of securities as collateral is a key responsibility of the German Central Bank.
+
+**Why it matters:** However, manually verifying these assets against legal and financial criteria within lengthy, semi-structured, and often bilingual prospectuses is a resource-intensive task.
+
+**Link:** [http://arxiv.org/abs/2606.27316v1](http://arxiv.org/abs/2606.27316v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Paved with True Intents: Intent-Aware Training Improves LLM Safety Classification Across Training Regimes
+
+**Summary:** We argue that safety classifiers should model user intent as an explicit signal between the prompt and the final label.
+
+**Why it matters:** To study this, we introduce AIMS, a human-annotated dataset of 1,724 difficult safety prompts, each paired with an intent description and harm label.
+
+**Link:** [http://arxiv.org/abs/2606.27210v1](http://arxiv.org/abs/2606.27210v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-28. Items are ranked by automated relevance scoring; verify before acting.*
