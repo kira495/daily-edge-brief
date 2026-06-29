@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-28
+# Daily Edge Brief — 2026-06-29
 
 ## TL;DR
 
-- Earth Observation (EO) forecasting aims to predict future Earth surface dynamics from satellite observations under changing meteorological conditions. 
-- Recently, a few works have made early attempts to study test-time scaling for embodied tasks. [Reasoning] [Scaling] [Robotics]
-- Building persistent embodied agents in unstructured environments demands unified orchestration of heterogeneous tools spanning both cyber (APIs, IoT) and physical (manipulation, navigation) domains, coupled with autonomous recovery from physical fail [Robotics]
-- Many decoding methods for large language models can be understood as shifting probability mass toward outputs that are more likely under the model, either locally at the token level or globally at the sequence level. [LLM]
-- Analog hardware platforms such as coupled oscillators and Analog Ising Machines naturally solve differential equations at a fraction of the energy cost of digital computation, making them attractive for low-power generative modeling, yet a fundamenta [DeFi]
-- Four Ethereum OG wallets that held 37,602 ETH since 2018 finally sold after watching $150M in unrealized profit evaporate at peak prices. 
+- arXiv:2606.27406v1 Announce Type: cross Abstract: Software engineering, whether performed by humans or by AI agents, requires reasoning about how software behaves. [LLM] [Reasoning]
+- Predicting human item difficulty is central to educational assessment, where reliable estimates support fairness and effective test construction. [LLM] [Reasoning]
+- arXiv:2606.28166v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has significantly improved the reasoning capability of large language models, reaching expert or even superhuman performance in domains such as comp [LLM] [Reasoning]
+- arXiv:2606.27472v1 Announce Type: new Abstract: Large language model (LLM) agents operate over long, multi-session interactions in which facts change: a user moves, a price updates, a plan is revised. [LLM]
+- arXiv:2606.27669v1 Announce Type: new Abstract: Search agents powered by large language models (LLMs) are increasingly used to solve complex information-seeking tasks, requiring multi-step retrieval and reasoning to fulfill user goals. [LLM] [Reasoning]
+- Algorithmic developments in Strategic Classification have been mostly limited to linear classifiers in settings where the best response has a closed-form solution or can be easily approximated. [Security]
 
 ## AI Research
 
-### 1. EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting
+### 1. Towards Evaluation of Implicit Software World Models in Coding LLMs
 
-**Summary:** Earth Observation (EO) forecasting aims to predict future Earth surface dynamics from satellite observations under changing meteorological conditions.
+**Summary:** arXiv:2606.27406v1 Announce Type: cross Abstract: Software engineering, whether performed by humans or by AI agents, requires reasoning about how software behaves.
 
-**Why it matters:** In this paper, we view this task as a partially observed, weather-driven world modeling problem, in which weather acts as a conditioning signal, while forecasting remains uncertain due to sparse obser
+**Why it matters:** We call the internal model that supports such reasoning the software world model, and view current code-execution benchmarks as covering one well-studied slice of it -- control flow.
 
-**Link:** [http://arxiv.org/abs/2606.27277v1](http://arxiv.org/abs/2606.27277v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. E-TTS: A New Embodied Test-Time Scaling Framework for Robotic Manipulation
-
-**Summary:** Recently, a few works have made early attempts to study test-time scaling for embodied tasks.
-
-**Why it matters:** However, two major challenges remain unsolved: (1) reasoning can effectively improve the performance of the policy, but its scaling mechanism has seldom been studied; (2) historical information is ess
-
-**Link:** [http://arxiv.org/abs/2606.27268v1](http://arxiv.org/abs/2606.27268v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Scaling` `Robotics`
-
-
-### 3. Advancing Omnimodal Embodied Agents from Isolated Skills to Everyday Physical Autonomy
-
-**Summary:** Building persistent embodied agents in unstructured environments demands unified orchestration of heterogeneous tools spanning both cyber (APIs, IoT) and physical (manipulation, navigation) domains, coupled with autonomous recovery from physical fail
-
-**Why it matters:** Existing systems treat these as separate problems: VLM-based planners lack a unified cyber-physical action space, agent frameworks accumulate unbounded context that degrades temporal coherence, and
-
-**Link:** [http://arxiv.org/abs/2606.27251v1](http://arxiv.org/abs/2606.27251v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 4. When are likely answers right? On Sequence Probability and Correctness in LLMs
-
-**Summary:** Many decoding methods for large language models can be understood as shifting probability mass toward outputs that are more likely under the model, either locally at the token level or globally at the sequence level.
-
-**Why it matters:** Therefore, their success depends on a fundamental question: when does sequence probability, that is, the conditional probability of a continuation given a prompt, actually align with correctness?
-
-**Link:** [http://arxiv.org/abs/2606.27359v1](http://arxiv.org/abs/2606.27359v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Generative Models on Analog Hardware with Dynamics
-
-**Summary:** Analog hardware platforms such as coupled oscillators and Analog Ising Machines naturally solve differential equations at a fraction of the energy cost of digital computation, making them attractive for low-power generative modeling, yet a fundamenta
-
-**Why it matters:** This paper introduces Analog Interaction Sys
-
-**Link:** [http://arxiv.org/abs/2606.27294v1](http://arxiv.org/abs/2606.27294v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Crypto / Web3
-
-### 1. Ethereum OG wallets finally sell after 8 years, locking in estimated $27M profit after $150M unrealized peak: onchain analysts
-
-**Summary:** Four Ethereum OG wallets that held 37,602 ETH since 2018 finally sold after watching $150M in unrealized profit evaporate at peak prices.
-
-**Why it matters:** New development in ethereum og wallets finally sell after 8 years, locking in estimated $27m profit after $150m unrealized peak.
-
-**Link:** [https://www.theblock.co/post/406342/ethereum-og-wallets-finally-sell-after-8-years-locking-in-estimated-27m-profit-after-150m-unrealized-peak-onchain-analysts?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406342/ethereum-og-wallets-finally-sell-after-8-years-locking-in-estimated-27m-profit-after-150m-unrealized-peak-onchain-analysts?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Ethereum’s oldest wallets are selling into the $1,500 demand line buyers cannot dodge
-
-**Summary:** Four long-dormant ETH wallets sold most of a 37,602 ETH stash near $1,560, turning Ethereum's drawdown into a test of whether fresh demand can absorb old-holder supply.
-
-**Why it matters:** The post Ethereum&#8217;s oldest wallets are selling into the $1,500 demand line buyers cannot dodge appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/ethereums-oldest-wallets-are-selling-into-the-one-price-test-buyers-cannot-dodge/](https://cryptoslate.com/ethereums-oldest-wallets-are-selling-into-the-one-price-test-buyers-cannot-dodge/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. Outdated bank rules may keep crypto outside the banks now allowed to hold it
-
-**Summary:** Banks across the US, the UK, and Europe finally have a legal path to issue stablecoins, custody Bitcoin, and settle tokenized funds, yet the capital rulebook that governs it all still treats a Bitcoin position as something close to a guaranteed loss.
-
-**Why it matters:** Under the Basel Committee's cryptoasset standard, which has been live in member jurisdictions since January 1, [&#8230;] The post <a href="https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-o
-
-**Link:** [https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-outside-the-banks-now-allowed-to-hold-it/](https://cryptoslate.com/outdated-bank-rules-may-keep-crypto-outside-the-banks-now-allowed-to-hold-it/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 4. Sharplink buys Ethereum for first time in 8 months, adding 5,000 ETH: onchain analyst
-
-**Summary:** The buy came days after a group of former Ethereum Foundation researchers launched Ethlabs, a nonprofit Sharplink helped fund.
-
-**Why it matters:** New development in sharplink buys ethereum for first time in 8 months, adding 5,000 eth.
-
-**Link:** [https://www.theblock.co/post/406268/sharplink-buys-ethereum-8-months?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406268/sharplink-buys-ethereum-8-months?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. What Is the GENIUS Act? A Guide to U.S. Stablecoin Law
-
-**Summary:** The GENIUS Act is the U.S.
-
-**Why it matters:** federal law that creates a regulatory framework for dollar-backed stablecoins.
-
-**Link:** [https://www.theblock.co/learn/406286/what-is-the-genius-act?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/406286/what-is-the-genius-act?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Markets / Tech / Finance
-
-### 1. Bitcoin’s weekend test is whether the $58,000 drop was exhaustion or acceptance
-
-**Summary:** Bitcoin enters the weekend near $60,000 after sticky inflation, heavy ETF outflows, and a failed defense of the $59,000-$62,000 zone.
-
-**Why it matters:** The May PCE print gave the market a reason to sell, but the real damage came from positioning.
-
-**Link:** [https://cryptoslate.com/bitcoins-weekend-test-is-whether-the-58000-drop-was-exhaustion-or-acceptance/](https://cryptoslate.com/bitcoins-weekend-test-is-whether-the-58000-drop-was-exhaustion-or-acceptance/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Reading List 06/27/26
-
-**Summary:** Trump refuses to sign a housing bill, the high cost of US-made doors, slow trucking, why we stopped making new land, and more.
-
-**Why it matters:** New development in reading list 06/27/26.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-062726](https://www.construction-physics.com/p/reading-list-062726) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 3. US Subways Build Too Many Cross Passages
-
-**Summary:** I wrote the following piece for IFP&#8217;s Transit Abundance Playbook, a collection of 15 ideas to improve transit delivery in the US.
-
-**Why it matters:** New development in us subways build too many cross passages.
-
-**Link:** [https://www.construction-physics.com/p/us-subways-build-too-many-cross-passages](https://www.construction-physics.com/p/us-subways-build-too-many-cross-passages) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 4. Framework Ventures raises $400 million for fourth fund to invest across crypto, AI and robotics
-
-**Summary:** The firm also promoted Rajiv Patel-O'Connor to general partner as it expands beyond its traditional crypto focus.
-
-**Why it matters:** New development in framework ventures raises $400 million for fourth fund to invest across crypto, ai and robotics.
-
-**Link:** [https://www.theblock.co/post/406344/framework-ventures-400-million-fourth-fund-crypto-ai-robotics?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406344/framework-ventures-400-million-fourth-fund-crypto-ai-robotics?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 5. Fed stress tests reveal whether banks can survive a 10% unemployment shock
-
-**Summary:** All 32 of America's largest banks made it through the Federal Reserve's annual stress test on June 24.
-
-**Why it matters:** This year's scenario was unusually brutal: the Fed asked them to imagine unemployment climbing to 10%, commercial real estate prices falling 39%, home prices dropping 30%, and roughly $708 billion in 
-
-**Link:** [https://cryptoslate.com/fed-stress-tests-reveal-whether-banks-can-survive-a-10-unemployment-shock/](https://cryptoslate.com/fed-stress-tests-reveal-whether-banks-can-survive-a-10-unemployment-shock/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Deep Cuts
-
-### 1. Recovering Governing Equations from Solution Data: Identifiability Bounds for Linear and Nonlinear ODEs
-
-**Summary:** Learning governing equations from observed solution data is a fundamental challenge in scientific machine learning bruntonDiscoveringGoverningEquations2016,kovachkiNeuralOperatorLearning2023,longPDENetLearningPDEs2018,rudyDatadrivenDiscoveryPartial20
-
-**Why it matters:** New development in recovering governing equations from solution data.
-
-**Link:** [http://arxiv.org/abs/2606.27285v1](http://arxiv.org/abs/2606.27285v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. How Good Can Linear Models Be for Time-Series Forecasting?
-
-**Summary:** Time-series forecasting research has been moving steadily toward larger architectures, from specialized transformers to general-purpose foundation models, on the assumption that capacity is what unlocks accuracy.
-
-**Why it matters:** We take the opposite position: most of the gap can be closed at far lower cost by tuning preprocessing rather than scaling models.
-
-**Link:** [http://arxiv.org/abs/2606.27282v1](http://arxiv.org/abs/2606.27282v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Mapping Political-Elite Networks in Europe with a Multilingual Joint Entity-Relation Extraction Pipeline
-
-**Summary:** Whether political elites organise into rent-seeking coalitions that capture public resources or civic networks that sustain governance is a central question in comparative politics.
-
-**Why it matters:** Yet observing these complex, informal, and adversarial ties at scale has historically required intensive manual coding, while automated text-as-data methods have largely been limited to simple co-occu
-
-**Link:** [http://arxiv.org/abs/2606.27347v1](http://arxiv.org/abs/2606.27347v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. LLM-Based Examination of Eligibility Criteria from Securities Prospectuses at the German Central Bank
-
-**Summary:** Verifying the eligibility of securities as collateral is a key responsibility of the German Central Bank.
-
-**Why it matters:** However, manually verifying these assets against legal and financial criteria within lengthy, semi-structured, and often bilingual prospectuses is a resource-intensive task.
-
-**Link:** [http://arxiv.org/abs/2606.27316v1](http://arxiv.org/abs/2606.27316v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. Paved with True Intents: Intent-Aware Training Improves LLM Safety Classification Across Training Regimes
-
-**Summary:** We argue that safety classifiers should model user intent as an explicit signal between the prompt and the final label.
-
-**Why it matters:** To study this, we introduce AIMS, a human-annotated dataset of 1,724 difficult safety prompts, each paired with an intent description and harm label.
-
-**Link:** [http://arxiv.org/abs/2606.27210v1](http://arxiv.org/abs/2606.27210v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.27406](https://arxiv.org/abs/2606.27406) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 2. Cognitive Episodes in LLM Reasoning Traces Enable Interpretable Human Item Difficulty Prediction
+
+**Summary:** Predicting human item difficulty is central to educational assessment, where reliable estimates support fairness and effective test construction.
+
+**Why it matters:** Existing methods often depend on costly human calibration or item-level textual representations, providing limited evidence about the cognitive processes that make items difficult.
+
+**Link:** [http://arxiv.org/abs/2606.28186v1](http://arxiv.org/abs/2606.28186v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Tandem Reinforcement Learning with Verifiable Rewards
+
+**Summary:** arXiv:2606.28166v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) has significantly improved the reasoning capability of large language models, reaching expert or even superhuman performance in domains such as comp
+
+**Why it matters:** However, whether weaker agents and humans can actually harness this capability is far less certain, with RLVR documented to drift reasoning toward idiosyncratic patterns such as poor readability and l
+
+**Link:** [https://arxiv.org/abs/2606.28166](https://arxiv.org/abs/2606.28166) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Supersede: Diagnosing and Training the Memory-Update Gap in LLM Agents
+
+**Summary:** arXiv:2606.27472v1 Announce Type: new Abstract: Large language model (LLM) agents operate over long, multi-session interactions in which facts change: a user moves, a price updates, a plan is revised.
+
+**Why it matters:** Acting correctly requires using the current value of a fact and discarding values that have been superseded.
+
+**Link:** [https://arxiv.org/abs/2606.27472](https://arxiv.org/abs/2606.27472) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. When Search Agents Should Ask: DiscoBench for Clarification-Aware Deep Search
+
+**Summary:** arXiv:2606.27669v1 Announce Type: new Abstract: Search agents powered by large language models (LLMs) are increasingly used to solve complex information-seeking tasks, requiring multi-step retrieval and reasoning to fulfill user goals.
+
+**Why it matters:** However, existing benchmarks often assume that user queries are complete and explicit, overlooking the fact that real-world search requests are frequently vague, underspecified, or even factually inco
+
+**Link:** [https://arxiv.org/abs/2606.27669](https://arxiv.org/abs/2606.27669) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+## Crypto / Web3
+
+### 1. Non-Linear Strategic Classification Made Practical
+
+**Summary:** Algorithmic developments in Strategic Classification have been mostly limited to linear classifiers in settings where the best response has a closed-form solution or can be easily approximated.
+
+**Why it matters:** While some work has explored the role of non-linear classifiers in strategic settings, progress in this direction is impeded by the computational intractability of the strategic behaviour.
+
+**Link:** [http://arxiv.org/abs/2606.28204v1](http://arxiv.org/abs/2606.28204v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 2. Exploring and Exploiting Synchrony Limitations of Time-Triggered Network-Agnostic Guardians
+
+**Summary:** Time-triggered communication protocols rely on trusted components known as guardians to enforce adherence to predetermined network schedules.
+
+**Why it matters:** Network-agnostic guardians offer an efficient and scalable distributed solution with reduced implementation cost and complexity compared to network-aware alternatives.
+
+**Link:** [http://arxiv.org/abs/2606.27819v1](http://arxiv.org/abs/2606.27819v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Scaling`
+
+
+### 3. Hack Your Summer
+
+**Summary:** Hack Your Summer I learned about this initiative from DJ Patil this morning: It’s a 4-week, high-velocity production sprint for undergraduate students, graduate students, and recent graduates who want to build something real this summer.
+
+**Why it matters:** You’ll learn how to identify a project, make steady progress, get support from mentors and peers, and create tangible, public-facing work you can actually show futur
+
+**Link:** [https://simonwillison.net/2026/Jun/28/hack-your-summer/#atom-everything](https://simonwillison.net/2026/Jun/28/hack-your-summer/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Quantum Multi-Party Threshold Private Set Intersection with Explicit Cardinality Testing
+
+**Summary:** Threshold private set intersection (TPSI) allows parties to reveal their intersection only when its cardinality reaches a prescribed threshold.
+
+**Why it matters:** Existing quantum TPSI protocols typically rely on a third party (TP) to interpret the final results, which deviates from the cardinality-testing paradigm of TPSI.
+
+**Link:** [http://arxiv.org/abs/2606.27996v1](http://arxiv.org/abs/2606.27996v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Verifiable and Collusion-Resistant Multi-Party Quantum Private Set Operations
+
+**Summary:** Threshold private set intersection (TPSI) allows parties to reveal their intersection only when its cardinality reaches a prescribed threshold.
+
+**Why it matters:** Existing quantum TPSI protocols typically rely on a third party (TP) to interpret the final results, which deviates from the cardinality-testing paradigm of TPSI.
+
+**Link:** [http://arxiv.org/abs/2606.27994v1](http://arxiv.org/abs/2606.27994v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. Towards Automating Scientific Review with Google's Paper Assistant Tool
+
+**Summary:** Artificial intelligence is driving a revolution in scientific discovery, accelerating everything from hypothesis generation to mathematical theorem proving.
+
+**Why it matters:** However, this rapid acceleration is creating a systemic challenge: traditional human peer review cannot scale to match the influx of AI-assisted science.
+
+**Link:** [http://arxiv.org/abs/2606.28277v1](http://arxiv.org/abs/2606.28277v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Productionized Fairness Measurement Under Privacy Constraints
+
+**Summary:** arXiv:2606.27558v1 Announce Type: new Abstract: Fairness measurements in the form of disaggregated evaluations often rely on demographic signals that are legally constrained or culturally sensitive.
+
+**Why it matters:** Race and ethnicity signals are among the more difficult signals to curate and use for this task.
+
+**Link:** [https://arxiv.org/abs/2606.27558](https://arxiv.org/abs/2606.27558) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Decoys Cannot Go Everywhere: Mapping the Deception Surface in MITRE ATT&CK
+
+**Summary:** Cyber deception research often assumes that a decoy can be placed wherever there is attacker behavior.
+
+**Why it matters:** This work tests that assumption across MITRE ATT&CK v18.1.
+
+**Link:** [http://arxiv.org/abs/2606.27966v1](http://arxiv.org/abs/2606.27966v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+
+
+### 4. The Remittance Blueprint: Data-driven Intelligence for Sri Lanka
+
+**Summary:** This study analyzes Sri Lankan migration and remittances over 32 years (1994-2025).
+
+**Why it matters:** Using a 384-month harmonized dataset, we apply exploratory data analysis, stationarity corrected time-series modeling (ADF, Johansen, VAR/VECM), and supervised learning.
+
+**Link:** [http://arxiv.org/abs/2606.28190v1](http://arxiv.org/abs/2606.28190v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. What Was That Again? Certified Robustness for Automatic Speech Recognition
+
+**Summary:** arXiv:2606.27698v1 Announce Type: new Abstract: Automatic Speech Recognition systems are notoriously both sensitive to adversarial and benign perturbations.
+
+**Why it matters:** While this has been repeatedly demonstrated using reference datasets, detecting such behaviors in deployed systems is incredibly challenging, due to the absence of oracle knowledge of the true transcr
+
+**Link:** [https://arxiv.org/abs/2606.27698](https://arxiv.org/abs/2606.27698) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. Govern the Repository, Not the Agent: Measuring Ecosystem-Level Risk in AI-Native Software
+
+**Summary:** Autonomous coding agents now open and merge pull requests in shared repositories at scale, and the field evaluates them the way it has always evaluated components, one agent at a time, on isolated benchmark tasks.
+
+**Why it matters:** Yet agents that each pass their own tests still leave repositories that accumulate problems no single contribution accounts for.
+
+**Link:** [http://arxiv.org/abs/2606.28235v1](http://arxiv.org/abs/2606.28235v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. The Signal-Coverage Matrix: Stratifying Type and Semantic Errors in Statement Autoformalization
+
+**Summary:** Headline type-correctness (TC\%) of LLM autoformalization has climbed from $$53\% to $$76\% in two years, yet this scalar conceals which errors each method resolves.
+
+**Why it matters:** We propose a signal-coverage matrix that crosses the Lean elaborator (pass/fail) with a semantic-equivalence judgment (equivalent/not), sorting every output into one of four cells: true success (TS), 
+
+**Link:** [http://arxiv.org/abs/2606.28013v1](http://arxiv.org/abs/2606.28013v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. When Does Personality Composition Matter for Multi-Agent LLM Teams?
+
+**Summary:** arXiv:2606.27443v1 Announce Type: new Abstract: Personality prompting shapes how large language models communicate, yet whether these behavioral shifts affect objective task outcomes remains under-explored.
+
+**Why it matters:** Prior work shows that agents prompted with low agreeableness produce adversarial language, while those prompted with high agreeableness become cooperative, but the relationship between communication s
+
+**Link:** [https://arxiv.org/abs/2606.27443](https://arxiv.org/abs/2606.27443) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Internalizing the Future: A Unified Agentic Training Paradigm for World Model Planning
+
+**Summary:** arXiv:2606.27483v1 Announce Type: new Abstract: Large language model (LLM) agents have demonstrated strong capability in sequential decision-making, yet they remains fundamentally reactive in long-horizon tasks.
+
+**Why it matters:** Unlike humans who employ "what-if" reasoning to evaluate potential plans before commitment, standard agents lack an internal world model to simulate future outcomes.
+
+**Link:** [https://arxiv.org/abs/2606.27483](https://arxiv.org/abs/2606.27483) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Textual Belief States for World Models: Identifiable Representation Learning Under Strict Mediation
+
+**Summary:** arXiv:2606.27681v1 Announce Type: new Abstract: World models in partially observed environments rely on latent representations that summarize interaction history, but in many modern LLM-based architectures predictive performance fails to reflect repr
+
+**Why it matters:** Strict latent state mediation, requiring predictions to depend only on the latent state and action, is a classical principle that resolves this, but enforcing it in
+
+**Link:** [https://arxiv.org/abs/2606.27681](https://arxiv.org/abs/2606.27681) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-28. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-29. Items are ranked by automated relevance scoring; verify before acting.*
