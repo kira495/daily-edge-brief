@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-06-30
+# Daily Edge Brief — 2026-07-01
 
 ## TL;DR
 
-- arXiv:2606.28943v1 Announce Type: new Abstract: Learning to bid in repeated multi-unit auctions with bandit feedback poses a fundamental challenge. [Reasoning] [Security]
-- In contemporary societies, the threat of disinformation has reached alarming levels, exacerbated by the proliferation of electronic communication, social media, and advancements in artificial intelligence. [LLM] [Open Source]
-- arXiv:2606.28708v1 Announce Type: new Abstract: Accurately explaining hidden patterns in multi-aspect data has typically been done by leveraging labels and/or accompanying auxiliary metadata. [LLM]
-- arXiv:2606.28978v1 Announce Type: new Abstract: We audit fourteen mainstream large language models (LLMs) for hiring discrimination using the paired-resume methodology of Kline, Rose, and Walters (2022). [LLM]
-- Hybrid attention models improve long-context efficiency by retaining only a subset of full-attention layers and replacing the remaining layers with linear attention. 
-- arXiv:2606.28916v1 Announce Type: new Abstract: We introduce GRAB, a constructor-encoder-bridge pipeline for table question answering. [LLM]
+- arXiv:2606.31174v1 Announce Type: new Abstract: Production large language-model (LLM) agents are increasingly deployed not as lone problem-solvers but as managers: a main model creates specialized subagents, delegates work, and orchestrates their par [LLM]
+- LLM agents increasingly act over long horizons, where a single trajectory can contain hundreds or thousands of actions. [LLM]
+- Uncertainty estimation has been a long-standing challenge in AI models; it amounts to "knowing what you don't know," and metacognition is notoriously difficult even for humans (cf. [LLM] [Multimodal]
+- arXiv:2606.30906v1 Announce Type: new Abstract: Artificial Intelligence is increasingly applied to the field of law, and has the potential to increase access to justice. [LLM] [Reasoning]
+- arXiv:2606.31145v1 Announce Type: new Abstract: Large language models increasingly operate over long contexts, where the KV cache becomes a dominant memory bottleneck: its size grows linearly with sequence length and must be retained throughout decod [LLM]
+- Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality  [DeFi] [Robotics]
 
 ## AI Research
 
-### 1. A3M: Adaptive, Adversarial and Multi-Objective Learning for Strategic Bidding in Repeated Auctions
+### 1. ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents
 
-**Summary:** arXiv:2606.28943v1 Announce Type: new Abstract: Learning to bid in repeated multi-unit auctions with bandit feedback poses a fundamental challenge.
+**Summary:** arXiv:2606.31174v1 Announce Type: new Abstract: Production large language-model (LLM) agents are increasingly deployed not as lone problem-solvers but as managers: a main model creates specialized subagents, delegates work, and orchestrates their par
 
-**Why it matters:** Existing methods often rely on rigid explore-then-exploit schedules, assume stationary adversaries, and optimize solely for bidder utility, thereby limiting adaptability and strategic robustness.
+**Why it matters:** Whether one model can actually run such a team is largely unmeasured: existing benchmarks score a policy's own task-solving or a fixed multi-agent system's emergent behavior, but none isolate th
 
-**Link:** [https://arxiv.org/abs/2606.28943](https://arxiv.org/abs/2606.28943) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Security`
-
-
-### 2. Multi-Agentic System Leveraging Open-Source LLMs to Mitigate Disinformation Threats
-
-**Summary:** In contemporary societies, the threat of disinformation has reached alarming levels, exacerbated by the proliferation of electronic communication, social media, and advancements in artificial intelligence.
-
-**Why it matters:** As a result, there is an urgent need to develop effective countermeasures to mitigate this menace.
-
-**Link:** [http://arxiv.org/abs/2606.30259v1](http://arxiv.org/abs/2606.30259v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Open Source`
-
-
-### 3. AnTenA: Actionable and Explainable Tensor Analysis System with Large Language Models
-
-**Summary:** arXiv:2606.28708v1 Announce Type: new Abstract: Accurately explaining hidden patterns in multi-aspect data has typically been done by leveraging labels and/or accompanying auxiliary metadata.
-
-**Why it matters:** However, labels and auxiliary data may be inaccurate (e.g.
-
-**Link:** [https://arxiv.org/abs/2606.28708](https://arxiv.org/abs/2606.28708) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.31174](https://arxiv.org/abs/2606.31174) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Can LLMs Hire Fairly? Racial Bias in Resume Screening
+### 2. QVal: Cheaply Evaluating Dense Supervision Signals for Long-Horizon LLM Agents
 
-**Summary:** arXiv:2606.28978v1 Announce Type: new Abstract: We audit fourteen mainstream large language models (LLMs) for hiring discrimination using the paired-resume methodology of Kline, Rose, and Walters (2022).
+**Summary:** LLM agents increasingly act over long horizons, where a single trajectory can contain hundreds or thousands of actions.
 
-**Why it matters:** The sole 2023-vintage model reproduces the pro-White callback gap documented in field experiments on labor market discrimination ($+2.12$ pp, significant at the 1\% level).
+**Why it matters:** In these settings, outcome-only rewards provide too sparse guidance, failing to inform the model about the goodness of intermediate actions.
 
-**Link:** [https://arxiv.org/abs/2606.28978](https://arxiv.org/abs/2606.28978) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.32034v1](http://arxiv.org/abs/2606.32034v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Morphing into Hybrid Attention Models
+### 3. CoMet: Context and Multiplicity Decomposition for Multimodal Uncertainty Estimation
 
-**Summary:** Hybrid attention models improve long-context efficiency by retaining only a subset of full-attention layers and replacing the remaining layers with linear attention.
+**Summary:** Uncertainty estimation has been a long-standing challenge in AI models; it amounts to "knowing what you don't know," and metacognition is notoriously difficult even for humans (cf.
 
-**Why it matters:** However, the effectiveness of Transformer-to-hybrid conversion critically depends on which layers preserve full attention.
+**Why it matters:** the Dunning-Kruger effect).
 
-**Link:** [http://arxiv.org/abs/2606.30562v1](http://arxiv.org/abs/2606.30562v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.32012v1](http://arxiv.org/abs/2606.32012v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Investigating Multi-Agent Deliberation in Law
+
+**Summary:** arXiv:2606.30906v1 Announce Type: new Abstract: Artificial Intelligence is increasingly applied to the field of law, and has the potential to increase access to justice.
+
+**Why it matters:** One particular movement that is gaining traction is that of agentic AI, wherein AI agents, based on Large Language Models (LLMs) can take autonomous actions.
+
+**Link:** [https://arxiv.org/abs/2606.30906](https://arxiv.org/abs/2606.30906) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. SeKV: Resolution-Adaptive KV Cache with Hierarchical Semantic Memory for Long-Context LLM Inference
+
+**Summary:** arXiv:2606.31145v1 Announce Type: new Abstract: Large language models increasingly operate over long contexts, where the KV cache becomes a dominant memory bottleneck: its size grows linearly with sequence length and must be retained throughout decod
+
+**Why it matters:** Existing KV cache compression methods struggle to balance efficiency with faithful context preservation.
+
+**Link:** [https://arxiv.org/abs/2606.31145](https://arxiv.org/abs/2606.31145) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Latent Bridges for Multi-Table Question Answering
+### 1. Freeform Preference Learning for Robotic Manipulation
 
-**Summary:** arXiv:2606.28916v1 Announce Type: new Abstract: We introduce GRAB, a constructor-encoder-bridge pipeline for table question answering.
+**Summary:** Reward design remains a central bottleneck for autonomous robot policy improvement, especially in long-horizon manipulation tasks where sparse success labels provide too little signal and binary preferences collapse many competing notions of quality 
 
-**Why it matters:** Our method lifts relational data into an heterogeneous graph, encodes it via message passing, and transfers the signals to an LLM through a small set of query-conditioned latent tokens.
+**Why it matters:** We introduce Freeform Preference Learning (FPL), a method for learning robot policies from freeform human preferences.
 
-**Link:** [https://arxiv.org/abs/2606.28916](https://arxiv.org/abs/2606.28916) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.32027v1](http://arxiv.org/abs/2606.32027v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. A Lightweight Post-Quantum Authentication Framework for 5G Base Station Bootstrapping
-
-**Summary:** The absence of authenticated bootstrapping between User Equipments (UEs) and Base Stations (BSs) in 5G leaves System Information Block (SIB) broadcasts unprotected, enabling fake BS attacks, man-in-the-middle interception, and spoofed emergency alert
-
-**Why it matters:** Prior efforts such as Public Key Infrastructure (PKI)-based certificate chains, token-based schemes, and identity-based signatures either impose overhead exceeding 5G's strict packet-size constraints 
-
-**Link:** [http://arxiv.org/abs/2606.30542v1](http://arxiv.org/abs/2606.30542v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
 
 
-### 3. Open but Incompatible: A License Compatibility Analysis of Corpora for Low-Resource African Languages
+### 2. CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations
 
-**Summary:** arXiv:2606.28867v1 Announce Type: new Abstract: Creative Commons licenses dominate African NLP corpus releases, but their compatibility rules are rarely applied.
+**Summary:** arXiv:2606.31033v1 Announce Type: new Abstract: In this paper, we propose CORTEX, a token-level hallucination detection method for Retrieval-Augmented Generation (RAG).
 
-**Why it matters:** CC-BY-SA and CC-BY-NC cannot be combined in a single published dataset; a NoDerivs clause silently prohibits tokenisation and annotation.
+**Why it matters:** In long-form RAG outputs, hallucinations often arise in localized spans rather than throughout an entire response.
 
-**Link:** [https://arxiv.org/abs/2606.28867](https://arxiv.org/abs/2606.28867) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.31033](https://arxiv.org/abs/2606.31033) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. DOPD: Dual On-policy Distillation
+### 3. Cross-Domain Feature Expansion for Tabular Medical Data via Knowledge Graphs Injection
 
-**Summary:** On-policy distillation (OPD) offers superior capacity transfer by supervising student-sampled trajectories with dense token-level signals.
+**Summary:** arXiv:2606.31171v1 Announce Type: new Abstract: Acquiring comprehensive cross-domain biomedical profiles is often costly and time-consuming, resulting in severe data scarcity in medical research.
 
-**Why it matters:** To furnish high-quality supervision sources and thereby elevate the performance frontier of distillation, an intuitive direction is to infuse privileged information to either teacher or student itself
+**Why it matters:** To address this challenge, we propose MedKGTab, a knowledge-injected framework specifically engineered for cross-domain feature expansion in tabular medical data.
 
-**Link:** [http://arxiv.org/abs/2606.30626v1](http://arxiv.org/abs/2606.30626v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.31171](https://arxiv.org/abs/2606.31171) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 5. Authentication in Quantum Networks
+### 4. CVE-TTP KG: Knowledge Graph Linking Software Vulnerabilities to Attack Behaviors
 
-**Summary:** In this review, we survey the cryptographic task of authentication from the perspective of quantum communication.
+**Summary:** In the evolving threat landscape, adversaries exploit software vulnerabilities to launch sophisticated attacks, challenging traditional defenses.
 
-**Why it matters:** We review three main flavours of authentication that are often conflated in the literature: authentication of classical messages, authentication of quantum messages, and entity authentication, also co
+**Why it matters:** Although databases like CVE and NVD provide detailed technical information, they often lack links to attacker behaviors such as tactics and techniques, limiting effective threat interpretation and res
 
-**Link:** [http://arxiv.org/abs/2606.30636v1](http://arxiv.org/abs/2606.30636v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2606.31557v1](http://arxiv.org/abs/2606.31557v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. A forgery attack on the Block.co blockchain-based digital credential certification system
+
+**Summary:** Certification of digital documents, such as academic credentials, seems a particularly suitable application for the use of blockchain and distributed ledger technologies.
+
+**Why it matters:** Indeed, these technologies enable decentralized certification systems that rely on the immutability and persistence of their distributed ledgers.
+
+**Link:** [http://arxiv.org/abs/2606.31462v1](http://arxiv.org/abs/2606.31462v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Markets / Tech / Finance
 
-### 1. Improving Coherence in Hierarchical Time Series Forecasting using Structured Temporal Fusion
+### 1. Evaluation of Population Initialization Methods for Genetic Programming-based Symbolic Regression
 
-**Summary:** arXiv:2606.28553v1 Announce Type: new Abstract: In many real-world applications, such as retail sales, energy usage, and supply chain planning, forecasting is performed across hierarchical structures.
+**Summary:** We analyze the effect of optimizing the initial population of genetic programming (GP) for symbolic regression (SR) on the accuracy and complexity of solutions.
 
-**Why it matters:** These structures often represent aggregations (e.g., products to categories to regions), where forecasts must not only be accurate but also coherent, meaning that lower-level predictions sum correctly
+**Why it matters:** We compare three well-established random initialization methods as well as initialization with small optimized solutions from exhaustive symbolic regression (ESR) using a GP/SR implementation which is
 
-**Link:** [https://arxiv.org/abs/2606.28553](https://arxiv.org/abs/2606.28553) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.31990v1](http://arxiv.org/abs/2606.31990v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Expert Evaluation of Clinical AI Tools on Real Point-of-Care Clinical Queries
-
-**Summary:** arXiv:2606.28960v1 Announce Type: new Abstract: Physicians now pose millions of clinical questions to AI tools each week, yet these tools are evaluated largely on hypothetical or exam-style questions, not those actually asked in practice.
-
-**Why it matters:** We report a blinded evaluation built on 620 Real-world Point-Of-Care Queries (Real-POCQi) submitted to the OpenEvidence (OE) platform by physicians spanning 30 specialties, as well as 187 questions fr
-
-**Link:** [https://arxiv.org/abs/2606.28960](https://arxiv.org/abs/2606.28960) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. A Hybrid Framework For Crypto-Ransomware Detection In Enterprise Shared Storage
+### 2. How Can AI Find My Model? A Model-Finding Experimental Study Considering Data Formats, Embeddings, and Retrieval Strategies
 
-**Summary:** Most corporate workplace environments enforce policies and technical controls that limit the storage of sensitive data on client endpoints.
+**Summary:** arXiv:2606.30846v1 Announce Type: new Abstract: Discovering simulation models for reuse remains a fundamental challenge in Modeling and Simulation (M&amp;S).
 
-**Why it matters:** Consequently, ransomware operators have evolved variants that expand their attack surface from local systems to network drives and shared storage resources.
+**Why it matters:** When many models coexist, identifying those that align with a given modeling intent remains difficult.
 
-**Link:** [http://arxiv.org/abs/2606.30586v1](http://arxiv.org/abs/2606.30586v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.30846](https://arxiv.org/abs/2606.30846) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Bridging the NISQ and Fault-Tolerant Regimes: Generative-ML-Assisted Quantum Selected CI for Molecular Simulations
+### 3. Warp RL: Reshaping Base Policy Distributions for Dynamics Adaptation
 
-**Summary:** Calculation of binding energies for protein-ligand molecular systems requires accurate treatment of the electronic structure, a quantum chemistry problem that scales exponentially on classical hardware, while current quantum hardware remains too nois
+**Summary:** arXiv:2606.31043v1 Announce Type: new Abstract: Residual reinforcement learning adapts a pretrained robot policy by learning an additive correction to its actions.
 
-**Why it matters:** This report presents a hybrid quantum-classical workflow performed on the Fujitsu FX700 ideal state-vector simulator using QARP that addresses two structural inefficiencies in quantum-sampling-based d
+**Why it matters:** While effective when adaptation amounts to shifting the base policy's action distribution, additive corrections cannot change the distribution's shape, scale, or state-dependent geometry -- limitation
 
-**Link:** [http://arxiv.org/abs/2606.30551v1](http://arxiv.org/abs/2606.30551v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.31043](https://arxiv.org/abs/2606.31043) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 5. DialogPII: A multilingual dataset of synthetic dialog transcripts to detect personal information
+### 4. Linguistic Distancing on Social Media: Indicators of Emotion Regulation Across Age Groups
 
-**Summary:** Conversational data collected in domains such as healthcare or social sciences is a valuable resource for research and automated analysis.
+**Summary:** arXiv:2606.30957v1 Announce Type: new Abstract: Managing our emotional responses to events is key to emotional well-being, a process referred to as emotion regulation in psychology.
 
-**Why it matters:** However, responsible data sharing requires the detection and removal of personally identifiable and sensitive information to protect individual privacy.
+**Why it matters:** Previous work has established that the degree to which we distance events is a type of emotion regulation.
 
-**Link:** [http://arxiv.org/abs/2606.30312v1](http://arxiv.org/abs/2606.30312v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2606.30957](https://arxiv.org/abs/2606.30957) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Semantic Leakage and Privacy Preservation in Relay-Assisted Semantic Communications
+
+**Summary:** Semantic communication (SemCom) has emerged as a promising paradigm in which the transmission of task-relevant information is prioritized over raw data, enabling efficient and robust communication under resource and channel constraints.
+
+**Why it matters:** In this paper, the privacy implications of relay-assisted SemCom systems are studied, where the intermediate relay node operates directly on learned latent representations.
+
+**Link:** [http://arxiv.org/abs/2606.31973v1](http://arxiv.org/abs/2606.31973v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Recursive Self-Evolving Agents via Held-Out Selection
+### 1. Reinforcement Learning with Metacognitive Feedback Elicits Faithful Uncertainty Expression in LLMs
 
-**Summary:** arXiv:2606.28374v1 Announce Type: new Abstract: LLM agents are increasingly improved without weight updates by evolving a natural-language artifact, such as reflections, workflows, playbooks, cheatsheets, or optimized prompts, that conditions a froze
+**Summary:** Metacognition is a critical component of intelligence that describes the ability to monitor and regulate one's own cognitive processes.
 
-**Why it matters:** Such methods are typically reported as wins on the single benchmark where they help.
+**Why it matters:** Yet LLMs exhibit systemic deficiencies in key metacognitive faculties: they hallucinate with high confidence, fail to recognize knowledge boundaries, and misrepresent their internal uncertainty--under
 
-**Link:** [https://arxiv.org/abs/2606.28374](https://arxiv.org/abs/2606.28374) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2606.32032v1](http://arxiv.org/abs/2606.32032v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. GPTNT: Benchmarking Real-Time Collaboration Between Multimodal Agents on Keep Talking And Nobody Explodes
-
-**Summary:** arXiv:2606.28514v1 Announce Type: new Abstract: Multimodal models are increasingly deployed to solve tasks collaboratively with humans or other artificial agents.
-
-**Why it matters:** Existing benchmarks show that these models possess many of the required component capabilities, but the conditions that coincide in collaboration, including time pressure, information asymmetry, and i
-
-**Link:** [https://arxiv.org/abs/2606.28514](https://arxiv.org/abs/2606.28514) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. Self-Supervised Theorem Discovery in a Formal Axiomatic System
+### 2. Contrastive Reflection for Iterative Prompt Optimization
 
-**Summary:** arXiv:2606.28747v1 Announce Type: new Abstract: Recent artificial intelligence (AI) systems have shown remarkable progress in mathematical reasoning.
+**Summary:** arXiv:2606.30840v1 Announce Type: new Abstract: LLM agents are becoming central to information retrieval: they issue retrieval queries, synthesize answers, and increasingly serve as judges for IR evaluation.
 
-**Why it matters:** Many existing approaches, including large language models (LLMs), draw on human prior knowledge in the form of mathematical text, code, or theorem libraries.
+**Why it matters:** Improving the prompts that control these agents is an optimization problem, but in applied IR settings it often looks less like blind search and more like debugging.
 
-**Link:** [https://arxiv.org/abs/2606.28747](https://arxiv.org/abs/2606.28747) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Mechanistic Personality Analysis of LLMs Steering Personality via Latent Feature Interventions
-
-**Summary:** arXiv:2606.28770v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated the ability to simulate human-like OCEAN personality traits in generated text.
-
-**Why it matters:** Previous efforts have focused on prompt engineering or fine-tuning to shape LLM personality.
-
-**Link:** [https://arxiv.org/abs/2606.28770](https://arxiv.org/abs/2606.28770) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.30840](https://arxiv.org/abs/2606.30840) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Primary ICD Category Prediction using LLM-based Probing
+### 3. Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering
 
-**Summary:** arXiv:2606.28798v1 Announce Type: new Abstract: Objective: ICD codes are central to reimbursement, research, and population health surveillance, yet automated coding systems often struggle to integrate diagnostic signals from both clinical narratives
+**Summary:** arXiv:2606.30911v1 Announce Type: new Abstract: ML engineering agents waste compute rediscovering known techniques because every competition is a cold start.
 
-**Why it matters:** We evaluated whether frozen medical large language model (LLM) representations can serve as a shared embedding space for multimodal primary diagnosis category prediction.
+**Why it matters:** We present HASTE, a hierarchical multi-agent system that organizes cross-competition knowledge into three scope tiers (global, domain, and competition-specific), each coupled to a matching agent level
 
-**Link:** [https://arxiv.org/abs/2606.28798](https://arxiv.org/abs/2606.28798) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2606.30911](https://arxiv.org/abs/2606.30911) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. AgentBound: Verifiable Behavioral Governance for Autonomous AI Agents
+
+**Summary:** arXiv:2606.30970v1 Announce Type: new Abstract: Autonomous AI agents increasingly perform consequential actions on behalf of human principals, including financial transactions, external communications, and enterprise workflows.
+
+**Why it matters:** Existing agent infrastructure relies on identity federation and delegated authorization to authenticate workloads and control resource access, but it cannot determine whether an authorized action shou
+
+**Link:** [https://arxiv.org/abs/2606.30970](https://arxiv.org/abs/2606.30970) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
+
+
+### 5. When Regulation Has Memory: Hysteresis and Control Burden in Artificial Agency
+
+**Summary:** arXiv:2606.30975v1 Announce Type: new Abstract: Adaptive agents are usually judged by what they do, but an agent can appear stable while the internal effort required to keep it stable is increasing.
+
+**Why it matters:** This hidden regulatory burden matters for artificial agents operating under noise, delay, or changing demands: two systems may reach similar internal states while one requires much more corrective con
+
+**Link:** [https://arxiv.org/abs/2606.30975](https://arxiv.org/abs/2606.30975) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-06-30. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-01. Items are ranked by automated relevance scoring; verify before acting.*
