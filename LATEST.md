@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-02
+# Daily Edge Brief — 2026-07-03
 
 ## TL;DR
 
-- arXiv:2607.00642v1 Announce Type: new Abstract: Reinforcement learning has proven to be a valuable tool in the creation of advanced AI and robotic systems, contributing to everything from game playing to robotics to foundation models. [Robotics]
-- arXiv:2607.00457v1 Announce Type: new Abstract: Embodied agents operating in the real world require multi-scale reasoning and knowledge adaptation as conditions change. [Reasoning] [Robotics]
-- arXiv:2607.00159v1 Announce Type: new Abstract: Knowledge-Based Visual Question Answering (KB-VQA) aims to evaluate whether Visual Language Models (VLMs) can retrieve, ground, and reason over external structured knowledge beyond visual evidence. [LLM] [Reasoning]
-- RL with verifiable rewards (RLVR) has emerged as a powerful paradigm for training LMs on tasks with well-defined success metrics, such as code generation and mathematical reasoning. [Reasoning] [Security] [DeFi]
-- arXiv:2607.00002v1 Announce Type: new Abstract: Moral cognition has traditionally been modeled as adherence to fixed ethical theories--deontology, consequentialism, virtue ethics--implemented as static rules or value functions. [DeFi]
-- arXiv:2607.00527v1 Announce Type: new Abstract: Generative AI now enables games to produce dialogue, quests, characters, images, and worlds at runtime. [DeFi]
+- In this work, we focus on SE-RRMs, a symbol-equivariant instantiation of RRMs that exhibits improved extrapolation to larger problem sizes. [Reasoning]
+- Software tests and code evolve together: a code change should be followed by new or updated tests that record the new software behavior. 
+- arXiv:2607.01490v1 Announce Type: new Abstract: Reinforcement learning post-training dramatically improves LLM reasoning, but suffers from training instability and diversity collapse. [LLM] [Reasoning]
+- arXiv:2607.01571v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning enables large language models (LLMs) to solve complex problems by generating intermediate reasoning steps. [LLM] [Reasoning]
+- LLMs memorize sensitive training data, including personally identifiable information (PII), creating a pressing need for reliable post hoc removal methods. [LLM] [Regulation]
+- arXiv:2607.01528v1 Announce Type: new Abstract: Small multirotor aircraft are increasingly tasked with operations in the atmospheric boundary layer, where turbulent winds comparable to the vehicle's airspeed degrade trajectory tracking and can defeat [Security]
 
 ## AI Research
 
-### 1. Coachable agents for interactive gameplay
+### 1. G-RRM: Guiding Symbolic Solvers with Recurrent Reasoning Models
 
-**Summary:** arXiv:2607.00642v1 Announce Type: new Abstract: Reinforcement learning has proven to be a valuable tool in the creation of advanced AI and robotic systems, contributing to everything from game playing to robotics to foundation models.
+**Summary:** In this work, we focus on SE-RRMs, a symbol-equivariant instantiation of RRMs that exhibits improved extrapolation to larger problem sizes.
 
-**Why it matters:** Through trial-and-error, these AI systems typically learn one, near-optimal behavior to solve their tasks.
+**Why it matters:** We propose a neuro-symbolic approach, ``Guiding with Recurrent Reasoning Models'' (G-RRM), which integrates SE-RRMs with symbolic solvers for constraint satisfaction problems.
 
-**Link:** [https://arxiv.org/abs/2607.00642](https://arxiv.org/abs/2607.00642) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02491v1](http://arxiv.org/abs/2607.02491v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments
-
-**Summary:** arXiv:2607.00457v1 Announce Type: new Abstract: Embodied agents operating in the real world require multi-scale reasoning and knowledge adaptation as conditions change.
-
-**Why it matters:** We identify two challenges in applying Mixture of Experts (MoE) to this setting: routing lacks an explicit notion of scale, preventing targeted updates at specific scales, and a uniform update policy 
-
-**Link:** [https://arxiv.org/abs/2607.00457](https://arxiv.org/abs/2607.00457) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Robotics`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. Identifying and Resolving Pitfalls of Knowledge-Based VQA Benchmarks: Auditing, Repairing, and Augmenting
+### 2. TestEvo-Bench: An Executable and Live Benchmark for Test and Code Co-Evolution
 
-**Summary:** arXiv:2607.00159v1 Announce Type: new Abstract: Knowledge-Based Visual Question Answering (KB-VQA) aims to evaluate whether Visual Language Models (VLMs) can retrieve, ground, and reason over external structured knowledge beyond visual evidence.
+**Summary:** Software tests and code evolve together: a code change should be followed by new or updated tests that record the new software behavior.
 
-**Why it matters:** In practice, answer accuracy is widely adopted as the primary evaluation metric, implicitly treating correctness as a proxy for knowledge-grounded reasoning.
+**Why it matters:** Yet existing test generation and update benchmarks often isolate the test from the code change, and rely on static metadata that does not verify whether a test is executable or semantically tied to th
 
-**Link:** [https://arxiv.org/abs/2607.00159](https://arxiv.org/abs/2607.00159) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02469v1](http://arxiv.org/abs/2607.02469v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Don't Let Gains FADE: Breaking Down Policy Gradient Weights in RL
+
+**Summary:** arXiv:2607.01490v1 Announce Type: new Abstract: Reinforcement learning post-training dramatically improves LLM reasoning, but suffers from training instability and diversity collapse.
+
+**Why it matters:** Advantage functions offer an appealing fix: they reshape the training objective, reweight which rollouts drive learning, and are trivial to implement.
+
+**Link:** [https://arxiv.org/abs/2607.01490](https://arxiv.org/abs/2607.01490) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Right in the Right Way: LM Training with Verifiable Rewards and Human Demonstrations
+### 4. Geometric Signatures of Reasoning: A Spectral Perspective on Task Hardness
 
-**Summary:** RL with verifiable rewards (RLVR) has emerged as a powerful paradigm for training LMs on tasks with well-defined success metrics, such as code generation and mathematical reasoning.
+**Summary:** arXiv:2607.01571v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning enables large language models (LLMs) to solve complex problems by generating intermediate reasoning steps.
 
-**Why it matters:** However, current RLVR methods optimize only what can be objectively scored, often neglecting subjective, non-verifiable aspects of human-like outputs, such as style and structure.
+**Why it matters:** While much attention has been paid to the length and content of these reasoning chains, far less is known about their internal geometry.
 
-**Link:** [http://arxiv.org/abs/2607.01181v1](http://arxiv.org/abs/2607.01181v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.01571](https://arxiv.org/abs/2607.01571) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Security` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Bounded Morality: Defining the Space of Moral Computation
+### 5. LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning
 
-**Summary:** arXiv:2607.00002v1 Announce Type: new Abstract: Moral cognition has traditionally been modeled as adherence to fixed ethical theories--deontology, consequentialism, virtue ethics--implemented as static rules or value functions.
+**Summary:** LLMs memorize sensitive training data, including personally identifiable information (PII), creating a pressing need for reliable post hoc removal methods.
 
-**Why it matters:** We propose Bounded Morality, a formal framework for analyzing the computational demands of moral problems faced by finite agents.
+**Why it matters:** Unlearning has emerged as a promising solution, with state-of-the-art(SOTA) methods often following a localize-first, unlearn-second paradigm that targets specific model parameters.
 
-**Link:** [https://arxiv.org/abs/2607.00002](https://arxiv.org/abs/2607.00002) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02513v1](http://arxiv.org/abs/2607.02513v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. AI Native Games: A Survey and Roadmap
+### 1. Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence
 
-**Summary:** arXiv:2607.00527v1 Announce Type: new Abstract: Generative AI now enables games to produce dialogue, quests, characters, images, and worlds at runtime.
+**Summary:** arXiv:2607.01528v1 Announce Type: new Abstract: Small multirotor aircraft are increasingly tasked with operations in the atmospheric boundary layer, where turbulent winds comparable to the vehicle's airspeed degrade trajectory tracking and can defeat
 
-**Why it matters:** Yet generation alone does not make a game AI-native, nor does it guarantee playability.
+**Why it matters:** This work illustrates a two-stage learning pipeline that first estimates the local wind from onboard kinematics and dynamics and then exploits that estimate inside a reinforcement learning (RL) flight
 
-**Link:** [https://arxiv.org/abs/2607.00527](https://arxiv.org/abs/2607.00527) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01528](https://arxiv.org/abs/2607.01528) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Faithful by Definition: Emotion Analysis via Natural Semantic Metalanguage Explications
-
-**Summary:** arXiv:2607.00661v1 Announce Type: new Abstract: Explanations for emotion classifiers are usually produced post hoc, with no guarantee that they reflect the computation behind the label.
-
-**Why it matters:** We present an explication interface for event-based emotion analysis.
-
-**Link:** [https://arxiv.org/abs/2607.00661](https://arxiv.org/abs/2607.00661) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 3. Autonomous Scientific Discovery via Iterative Meta-Reflection
+### 2. Mapping Text to Multiplex Graph: Prompt Compression as L\'evy Walk-Guided Graph Pruning
 
-**Summary:** Autonomous scientific discovery systems offer the potential to accelerate research by automating the process of hypothesis generation and validation.
+**Summary:** arXiv:2607.01241v1 Announce Type: new Abstract: Existing prompt compression methods treat text as flat token sequences, failing to capture the distributed nature of important information, which is often spread across multiple locations and connected 
 
-**Why it matters:** However, current systems operate within constrained search spaces or require predefined research questions, limiting their capacity for true open-ended inquiry.
+**Why it matters:** Such relational structure is naturally represented as a graph, where tokens or sentences become nodes and their dependencies become edges.
 
-**Link:** [http://arxiv.org/abs/2607.01131v1](http://arxiv.org/abs/2607.01131v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.01241](https://arxiv.org/abs/2607.01241) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. No Country for Old Privacy: The Evolving Challenges of Anonymity in Bitcoin
-
-**Summary:** We present a longitudinal measurement study on the adoption of detectable, second-generation anonymisation protocols in the Bitcoin network, including CoinJoin, CoinSwap, CoinShuffle and Stealth Addresses.
-
-**Why it matters:** By implementing and refining a suite of heuristic filters, we identify over 5.94 million CoinJoin and 23.3 million CoinSwap transactions.
-
-**Link:** [http://arxiv.org/abs/2607.00772v1](http://arxiv.org/abs/2607.00772v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. Panther Hollow launches multi-strategy merchant bank focused on compliant RWA and yield strategies
+### 3. Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning
 
-**Summary:** Panther is a hybrid merchant bank, fund complex, and incubator focused on Ethereum, Canton, Solana, and StarkNet.
+**Summary:** Visual token pruning is a crucial strategy for accelerating VLMs by compressing redundant image patches, yet existing methods often fail to preserve critical cues under dense instructions and fine-grained queries.
 
-**Why it matters:** New development in panther hollow launches multi-strategy merchant bank focused on compliant rwa and yield strategies.
+**Why it matters:** In this paper, we investigate this failure and identify two underlying bottlenecks: the widespread dispersion of textual noise that corrupts dense cross-modal scoring, and the feature fragmentation in
 
-**Link:** [https://www.theblock.co/post/406875/panther-hollow-launches-multi-strategy-merchant-bank-focused-on-compliant-rwa-and-yield-strategies?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/406875/panther-hollow-launches-multi-strategy-merchant-bank-focused-on-compliant-rwa-and-yield-strategies?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2607.02484v1](http://arxiv.org/abs/2607.02484v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
+
+
+### 4. A US Bitcoin treasury company sold every BTC because debt and Nasdaq pressure just closed in
+
+**Summary:** The filing ties a full BTC liquidation to debt repayment, collateral language, Nasdaq pressure and an AI pivot.
+
+**Why it matters:** The post A US Bitcoin treasury company sold every BTC because debt and Nasdaq pressure just closed in appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/us-bitcoin-treasury-company-just-sold-every-btc-as-debt-and-nasdaq-pressure-closed-in/](https://cryptoslate.com/us-bitcoin-treasury-company-just-sold-every-btc-as-debt-and-nasdaq-pressure-closed-in/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. HNSW with Accuracy Guarantees Using Graph Spanners -- A Technical Report
+
+**Summary:** Hierarchical Navigable Small World (HNSW) graphs serve as the industry standard due to their logarithmic complexity and strong empirical performance.
+
+**Why it matters:** However, HNSW relies on greedy graph traversal, a heuristic that provides no theoretical guarantees of correctness.
+
+**Link:** [http://arxiv.org/abs/2607.02338v1](http://arxiv.org/abs/2607.02338v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. TallyTrain: Communication-Efficient Federated Distillation
+### 1. A Novel Machine Learning Approach for Central Nervous System Tumor Classification from DNA Methylation
 
-**Summary:** arXiv:2607.00173v1 Announce Type: new Abstract: Federated learning is bandwidth-bound on two orthogonal axes: model size, which limits how often parameter-averaging methods can afford to merge, and class count, which makes per-probe soft-label distil
+**Summary:** arXiv:2607.01307v1 Announce Type: new Abstract: NA methylation profiling has become a powerful approach for central nervous system (CNS) tumor classification, yet important challenges remain regarding cross-cohort transferability, methodological corr
 
-**Why it matters:** Both ceilings tighten as modern systems scale.
+**Why it matters:** In this work, we propose a novel and methodologically rigorous machine-learning approach for methylation-based CNS tumor classification that combines Sparse Random Projection for dimensionality reduct
 
-**Link:** [https://arxiv.org/abs/2607.00173](https://arxiv.org/abs/2607.00173) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01307](https://arxiv.org/abs/2607.01307) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 2. SEFORA: Student Essays with Feedback Corpus and LLM Feedback Evaluation Framework
-
-**Summary:** arXiv:2607.00274v1 Announce Type: new Abstract: Effective writing feedback is among the strongest drivers of student learning, yet producing it at scale is labor-intensive.
-
-**Why it matters:** LLMs offer a natural path to scaling writing support, but two gaps stand in the way: few public corpora capture how instructors actually deliver feedback in real classrooms, and no reliable method mea
-
-**Link:** [https://arxiv.org/abs/2607.00274](https://arxiv.org/abs/2607.00274) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED
 
 
-### 3. Constructing Epistemic AI Literacy: Detecting Epistemic Aims and Processes in Student-AI Co-Programming
+### 2. Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning
 
-**Summary:** arXiv:2607.00211v1 Announce Type: new Abstract: Epistemic thinking plays a central role in students' learning processes when applying generative artificial intelligence (GenAI), particularly in programming contexts where learners must construct queri
+**Summary:** arXiv:2607.01474v1 Announce Type: new Abstract: Class imbalance poses a critical challenge in federated learning (FL), where underrepresented classes suffer from poor predictive performance yet cannot be addressed by standard centralized techniques d
 
-**Why it matters:** This study introduces the conceptual framework of Epistemic AI Literacy (EAIL), reframing AI literacy as a process-oriented epistemic phenomenon that emerges th
+**Why it matters:** We propose FedCGNM (Federated Class-Grouped Normalized Momentum), a client-side optimizer in FL that partitions classes into a small number of groups based on minimum within-group variance, maintains 
 
-**Link:** [https://arxiv.org/abs/2607.00211](https://arxiv.org/abs/2607.00211) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01474](https://arxiv.org/abs/2607.01474) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Prompt Framing Distorts Count-Based Evaluation of LLM Error Detection: Evidence from Numeric Anchoring
+
+**Summary:** arXiv:2607.01240v1 Announce Type: new Abstract: Count-based F1 is widely used as a proxy for LLM error-detection quality, but this paper shows that it can rise dramatically without a corresponding improvement in span localization, a gap termed F1 Inf
+
+**Why it matters:** The paper introduces ErrorBench, a controlled stress-test protocol for prompt-induced count distortion.
+
+**Link:** [https://arxiv.org/abs/2607.01240](https://arxiv.org/abs/2607.01240) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. The Grammar Does the Work: Functional vs. Lexical Dependency Length Minimization Across Universal Dependencies
+
+**Summary:** arXiv:2607.01899v1 Announce Type: new Abstract: Dependency length minimization (DLM) is a well-documented processing universal, but previous studies report a single mean dependency distance (MDD) per language, obscuring variation across syntactic rel
+
+**Why it matters:** We analyze 122 languages in UD and SUD (version 2.17), showing that DLM operates on two distinct levels.
+
+**Link:** [https://arxiv.org/abs/2607.01899](https://arxiv.org/abs/2607.01899) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Selective Test-Time Debiasing for CLIP via Reward Gating
+### 5. TurnNat: Automatic Evaluation of Turn-Taking Naturalness in Dyadic Spoken Dialogue
 
-**Summary:** arXiv:2607.00423v1 Announce Type: new Abstract: Vision language models (VLMs) demonstrate strong zero-shot performance, but often perpetuate social stereotypes in person-centric queries, yielding skewed demographic distributions.
+**Summary:** arXiv:2607.01345v1 Announce Type: new Abstract: Turn-taking naturalness is central to full-duplex spoken dialogue systems, yet its automatic evaluation remains limited.
 
-**Why it matters:** Current debiasing methods apply uniform bias corrections across all input queries regardless of their bias sensitivity, creating a fundamental fairness--utility trade-off.
+**Why it matters:** Existing evaluations often rely on human judgments or behavior-specific timing metrics, making it difficult to compare heterogeneous timing failures within a unified framework.
 
-**Link:** [https://arxiv.org/abs/2607.00423](https://arxiv.org/abs/2607.00423) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01345](https://arxiv.org/abs/2607.01345) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. Toward a Unified Security and Privacy Framework for AI-Native 6G Networks
-
-**Summary:** Sixth Generation (6G) communication networks are expected to evolve into AI-native, highly autonomous ecosystems that integrate communication, computing, sensing, and artificial intelligence.
-
-**Why it matters:** While these capabilities enable unprecedented connectivity and intelligent services, they also create a highly heterogeneous security and privacy landscape that cannot be addressed through isolated, t
-
-**Link:** [http://arxiv.org/abs/2607.01019v1](http://arxiv.org/abs/2607.01019v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Managed Autonomy at Runtime: Gear-Based Safety and Governance for Single- and Multi-Agent Cyber-Physical Systems
+### 1. DecompRL: Solving Harder Problems by Learning Modular Code Generation
 
-**Summary:** arXiv:2607.00334v1 Announce Type: new Abstract: Autonomous agents, whether LLM-driven software agents or robotic physical agents, face a common class of failure modes when operating without continuous human oversight: safety violations from unverifie
+**Summary:** How can Large Language Models (LLMs) solve problems they currently cannot?
 
-**Why it matters:** We develop {}, a discrete-time control system that combines five execution gears ({}, {}, {}, {}, {}) with
+**Why it matters:** Repeated sampling scales test-time compute but GPU cost grows linearly with attempts, while reinforcement learning (RL) with verifiable rewards improves single-attempt accuracy at the expense of sampl
 
-**Link:** [https://arxiv.org/abs/2607.00334](https://arxiv.org/abs/2607.00334) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02390v1](http://arxiv.org/abs/2607.02390v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 2. Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising
-
-**Summary:** arXiv:2607.00407v1 Announce Type: new Abstract: Slide design requires personalizing both deck themes and page layouts.
-
-**Why it matters:** Yet, current AI agent-based methods struggle with fine-grained, page-level design.
-
-**Link:** [https://arxiv.org/abs/2607.00407](https://arxiv.org/abs/2607.00407) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Graph-Native Reinforcement Learning Enables Traceable Scientific Hypothesis Generation through Conceptual Recombination
+### 2. Beyond Next-Token Prediction: An RLVR Proof of Concept for Tool-Use Agents on Atlassian Workflows
 
-**Summary:** arXiv:2607.00924v1 Announce Type: new Abstract: Accelerating materials discovery requires AI systems that can generate scientifically valid hypotheses through multi-step, domain-grounded reasoning.
+**Summary:** arXiv:2607.01465v1 Announce Type: new Abstract: Large language models are trained to predict the next token, not to act inside a specific API.
 
-**Why it matters:** Standard large language models often produce fluent but weakly traceable responses to open-ended materials design problems, making it difficult to determine whether final answers are supported by cohe
+**Why it matters:** In niche enterprise SaaS workflows -- where success means hitting the right endpoint with the right nested arguments in the right order -- this objective mismatch shows up as silent failures: dropped 
 
-**Link:** [https://arxiv.org/abs/2607.00924](https://arxiv.org/abs/2607.00924) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01465](https://arxiv.org/abs/2607.01465) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Theoria: Rewrite-Acceptability Verification over Informal Reasoning States
-
-**Summary:** arXiv:2607.01223v1 Announce Type: new Abstract: When should an AI system's answer be trusted?
-
-**Why it matters:** Formal proof assistants offer certainty but cannot reach most of the problem distribution; scalar LLM judges offer coverage but produce opaque scores that cannot be audited after the fact and are subj
-
-**Link:** [https://arxiv.org/abs/2607.01223](https://arxiv.org/abs/2607.01223) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. FRAME: Learning the Adaptation Domain with a Mixture of Fractional-Fourier Experts
+### 3. Revisiting Chain-of-Thought Reasoning under Limited Supervision: Semi-supervised Chain-of-Thought Learning
 
-**Summary:** arXiv:2607.00162v1 Announce Type: new Abstract: Parameter-efficient fine-tuning (PEFT) reparameterizes weight updates in a fixed basis: low-rank adapters operate in the spatial domain, while a recent line of spectral methods operates in a fixed Fouri
+**Summary:** arXiv:2607.01511v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has emerged as an effective approach for activating latent reasoning capabilities in large language models.
 
-**Why it matters:** We argue that the choice of domain is itself a design degree of freedom that should be learned, and that no single basis is optimal across tasks, layers, or tokens.
+**Why it matters:** However, most existing CoT methods use reasoning chains mainly as inference-time prompts, while the generated reasoning traces are rarely reused as semi-supervised learning signals.
 
-**Link:** [https://arxiv.org/abs/2607.00162](https://arxiv.org/abs/2607.00162) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.01511](https://arxiv.org/abs/2607.01511) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 4. Separating Expert Retention from Autonomous Source Inference in Raw-ECG-Replay-Free Continual ECG Deployment
+
+**Summary:** arXiv:2607.01674v1 Announce Type: new Abstract: In multi-source ECG deployment, models may need to incorporate new data sources when earlier raw ECGs cannot be retained or replayed.
+
+**Why it matters:** Freezing a pretrained backbone and assigning each source an isolated classifier prevents parameter interference, but deployment still requires selecting an expert when source metadata are unavailable.
+
+**Link:** [https://arxiv.org/abs/2607.01674](https://arxiv.org/abs/2607.01674) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 5. IonSense-QKG: A Quantum-Readiness Metadata Framework for Lithium-Ion Battery Dataset Discovery
+
+**Summary:** arXiv:2607.01286v1 Announce Type: new Abstract: Public lithium-ion battery datasets are increasingly used for state-of-health estimation, remaining-useful-life prediction, anomaly detection, electrochemical diagnostics, second-life analytics, and bat
+
+**Why it matters:** However, these datasets vary substantially in chemistry, modality, scale, label quality, sequence structure, access status, and preprocessing complexity.
+
+**Link:** [https://arxiv.org/abs/2607.01286](https://arxiv.org/abs/2607.01286) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-02. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-03. Items are ranked by automated relevance scoring; verify before acting.*
