@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-03
+# Daily Edge Brief — 2026-07-04
 
 ## TL;DR
 
-- In this work, we focus on SE-RRMs, a symbol-equivariant instantiation of RRMs that exhibits improved extrapolation to larger problem sizes. [Reasoning]
-- Software tests and code evolve together: a code change should be followed by new or updated tests that record the new software behavior. 
-- arXiv:2607.01490v1 Announce Type: new Abstract: Reinforcement learning post-training dramatically improves LLM reasoning, but suffers from training instability and diversity collapse. [LLM] [Reasoning]
-- arXiv:2607.01571v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning enables large language models (LLMs) to solve complex problems by generating intermediate reasoning steps. [LLM] [Reasoning]
-- LLMs memorize sensitive training data, including personally identifiable information (PII), creating a pressing need for reliable post hoc removal methods. [LLM] [Regulation]
-- arXiv:2607.01528v1 Announce Type: new Abstract: Small multirotor aircraft are increasingly tasked with operations in the atmospheric boundary layer, where turbulent winds comparable to the vehicle's airspeed degrade trajectory tracking and can defeat [Security]
+- Understanding and reasoning over long contexts has become a key requirement for deploying large language models (LLMs) in realistic applications. [LLM] [Reasoning]
+- LLM agents will increasingly act in socially structured settings where role, audience, and relational context can shape what is advantageous or costly to say. [LLM]
+- Whether pairing people with AI helps or hurts is usually reported as a single average effect. 
+- Scalable and reliable grading of command-line examinations remains a challenge in computing education, where rising enrolments make manual marking difficult and rule-based autograders cannot handle partial credit, equivalent solutions, or syntactic v [LLM]
+- Steering and monitoring activations in Large Language Models (LLMs) are increasingly used for both safety and interpretability. [LLM] [Reasoning]
+- Ondo Finance launches tokenized BlackRock IVV ETF and Micron shares under SEC-defined custodial model with Ethereum-based settlement. [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. G-RRM: Guiding Symbolic Solvers with Recurrent Reasoning Models
+### 1. ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning
 
-**Summary:** In this work, we focus on SE-RRMs, a symbol-equivariant instantiation of RRMs that exhibits improved extrapolation to larger problem sizes.
+**Summary:** Understanding and reasoning over long contexts has become a key requirement for deploying large language models (LLMs) in realistic applications.
 
-**Why it matters:** We propose a neuro-symbolic approach, ``Guiding with Recurrent Reasoning Models'' (G-RRM), which integrates SE-RRMs with symbolic solvers for constraint satisfaction problems.
+**Why it matters:** Although recent LLMs support increasingly long context windows, they often fail to use relevant evidence that is already present in the input, revealing a gap between context access and effective cont
 
-**Link:** [http://arxiv.org/abs/2607.02491v1](http://arxiv.org/abs/2607.02491v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.02509v1](http://arxiv.org/abs/2607.02509v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. TestEvo-Bench: An Executable and Live Benchmark for Test and Code Co-Evolution
+### 2. What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates
 
-**Summary:** Software tests and code evolve together: a code change should be followed by new or updated tests that record the new software behavior.
+**Summary:** LLM agents will increasingly act in socially structured settings where role, audience, and relational context can shape what is advantageous or costly to say.
 
-**Why it matters:** Yet existing test generation and update benchmarks often isolate the test from the code change, and rely on static metadata that does not verify whether a test is executable or semantically tied to th
+**Why it matters:** We study whether such social structure, without any explicit objective in the prompt, changes what an agent expresses publicly relative to an off-the-record (OTR) channel elicited under the same condi
 
-**Link:** [http://arxiv.org/abs/2607.02469v1](http://arxiv.org/abs/2607.02469v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.02507v1](http://arxiv.org/abs/2607.02507v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Human Capital, Not Model Benchmarks, Predicts Hybrid Intelligence in Forecasting
+
+**Summary:** Whether pairing people with AI helps or hurts is usually reported as a single average effect.
+
+**Why it matters:** Using a real-money prediction market (Polymarket) as an objective, externally resolved benchmark, this pilot shows that the value of human-AI collaboration depends on a specific, measurable form of hu
+
+**Link:** [http://arxiv.org/abs/2607.02467v1](http://arxiv.org/abs/2607.02467v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Don't Let Gains FADE: Breaking Down Policy Gradient Weights in RL
+### 4. Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach
 
-**Summary:** arXiv:2607.01490v1 Announce Type: new Abstract: Reinforcement learning post-training dramatically improves LLM reasoning, but suffers from training instability and diversity collapse.
+**Summary:** Scalable and reliable grading of command-line examinations remains a challenge in computing education, where rising enrolments make manual marking difficult and rule-based autograders cannot handle partial credit, equivalent solutions, or syntactic v
 
-**Why it matters:** Advantage functions offer an appealing fix: they reshape the training objective, reweight which rollouts drive learning, and are trivial to implement.
+**Why it matters:** This paper evaluates whether four frontier Large Language Models (GPT, Claude Opus, Gemini, and GLM) can approximate expert judgment when grading short Linux/bash command responses.
 
-**Link:** [https://arxiv.org/abs/2607.01490](https://arxiv.org/abs/2607.01490) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02432v1](http://arxiv.org/abs/2607.02432v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Fast Multi-dimensional Refusal Subspaces via RFM-AGOP
+
+**Summary:** Steering and monitoring activations in Large Language Models (LLMs) are increasingly used for both safety and interpretability.
+
+**Why it matters:** Early work assumed behaviours are encoded along single linear directions, but recent findings suggest complex behaviours, such as the refusal to answer harmful queries, live in multi-dimensional subsp
+
+**Link:** [http://arxiv.org/abs/2607.02396v1](http://arxiv.org/abs/2607.02396v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Geometric Signatures of Reasoning: A Spectral Perspective on Task Hardness
-
-**Summary:** arXiv:2607.01571v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning enables large language models (LLMs) to solve complex problems by generating intermediate reasoning steps.
-
-**Why it matters:** While much attention has been paid to the length and content of these reasoning chains, far less is known about their internal geometry.
-
-**Link:** [https://arxiv.org/abs/2607.01571](https://arxiv.org/abs/2607.01571) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning
-
-**Summary:** LLMs memorize sensitive training data, including personally identifiable information (PII), creating a pressing need for reliable post hoc removal methods.
-
-**Why it matters:** Unlearning has emerged as a promising solution, with state-of-the-art(SOTA) methods often following a localize-first, unlearn-second paradigm that targets specific model parameters.
-
-**Link:** [http://arxiv.org/abs/2607.02513v1](http://arxiv.org/abs/2607.02513v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. Wind-Aware Reinforcement Learning Control of a Small Quadrotor Using Learned Onboard Wind Estimation in Simulated Atmospheric Turbulence
+### 1. Ondo tokenizes BlackRock’s IVV ETF and Micron stock under US custodial model
 
-**Summary:** arXiv:2607.01528v1 Announce Type: new Abstract: Small multirotor aircraft are increasingly tasked with operations in the atmospheric boundary layer, where turbulent winds comparable to the vehicle's airspeed degrade trajectory tracking and can defeat
+**Summary:** Ondo Finance launches tokenized BlackRock IVV ETF and Micron shares under SEC-defined custodial model with Ethereum-based settlement.
 
-**Why it matters:** This work illustrates a two-stage learning pipeline that first estimates the local wind from onboard kinematics and dynamics and then exploits that estimate inside a reinforcement learning (RL) flight
+**Why it matters:** New development in ondo tokenizes blackrock’s ivv etf and micron stock under us custodial model.
 
-**Link:** [https://arxiv.org/abs/2607.01528](https://arxiv.org/abs/2607.01528) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.theblock.co/post/407031/ondo-tokenizes-blackrocks-ivv-etf-and-micron-stock-under-us-custodial-model?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407031/ondo-tokenizes-blackrocks-ivv-etf-and-micron-stock-under-us-custodial-model?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Mapping Text to Multiplex Graph: Prompt Compression as L\'evy Walk-Guided Graph Pruning
-
-**Summary:** arXiv:2607.01241v1 Announce Type: new Abstract: Existing prompt compression methods treat text as flat token sequences, failing to capture the distributed nature of important information, which is often spread across multiple locations and connected 
-
-**Why it matters:** Such relational structure is naturally represented as a graph, where tokens or sentences become nodes and their dependencies become edges.
-
-**Link:** [https://arxiv.org/abs/2607.01241](https://arxiv.org/abs/2607.01241) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 3. Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning
+### 2. CryptoQuant says bitcoin and altcoin exchange deposits have spiked, indicating higher volatility ahead
 
-**Summary:** Visual token pruning is a crucial strategy for accelerating VLMs by compressing redundant image patches, yet existing methods often fail to preserve critical cues under dense instructions and fine-grained queries.
+**Summary:** Bitcoin deposits to exchanges recently climbed to nearly 49,000 BTC, "a rare extreme" seen only four other times this year, CryptoQuant said.
 
-**Why it matters:** In this paper, we investigate this failure and identify two underlying bottlenecks: the widespread dispersion of textual noise that corrupts dense cross-modal scoring, and the feature fragmentation in
+**Why it matters:** New development in cryptoquant says bitcoin and altcoin exchange deposits have spiked, indicating higher volatility ahead.
 
-**Link:** [http://arxiv.org/abs/2607.02484v1](http://arxiv.org/abs/2607.02484v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/407160/cryptoquant-bitcoin-ether-altcoin-exchange-deposits-volatility?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407160/cryptoquant-bitcoin-ether-altcoin-exchange-deposits-volatility?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. A US Bitcoin treasury company sold every BTC because debt and Nasdaq pressure just closed in
+### 3. Institutional Bitcoin Adoption Explained: How Blackrock, Fidelity and Others Embraced BTC
 
-**Summary:** The filing ties a full BTC liquidation to debt repayment, collateral language, Nasdaq pressure and an AI pivot.
+**Summary:** Institutional adoption is when organizations such as asset managers, corporations, hedge funds, banks, pension funds, and insurers get involved in crypto.
 
-**Why it matters:** The post A US Bitcoin treasury company sold every BTC because debt and Nasdaq pressure just closed in appeared first on CryptoSlate.
+**Why it matters:** This can mean investing in bitcoin directly or building products and services around it.
 
-**Link:** [https://cryptoslate.com/us-bitcoin-treasury-company-just-sold-every-btc-as-debt-and-nasdaq-pressure-closed-in/](https://cryptoslate.com/us-bitcoin-treasury-company-just-sold-every-btc-as-debt-and-nasdaq-pressure-closed-in/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/learn/407111/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/407111/institutional-bitcoin-adoption-explained-how-blackrock-fidelity-and-others-embraced-btc?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
 
 
-### 5. HNSW with Accuracy Guarantees Using Graph Spanners -- A Technical Report
+### 4. Irish authorities recover another 500 bitcoins from lost Clifton Collins drug stash
 
-**Summary:** Hierarchical Navigable Small World (HNSW) graphs serve as the industry standard due to their logarithmic complexity and strong empirical performance.
+**Summary:** Onchain data from Arkham Intelligence now shows wallets tagged "Clifton Collins" holding roughly 4,500 BTC.
 
-**Why it matters:** However, HNSW relies on greedy graph traversal, a heuristic that provides no theoretical guarantees of correctness.
+**Why it matters:** New development in irish authorities recover another 500 bitcoins from lost clifton collins drug stash.
 
-**Link:** [http://arxiv.org/abs/2607.02338v1](http://arxiv.org/abs/2607.02338v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/407062/irish-authorities-recover-another-500-bitcoins-lost-clifton-collins-drug-stash?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407062/irish-authorities-recover-another-500-bitcoins-lost-clifton-collins-drug-stash?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Bitcoin ETFs see biggest inflow since May after weak US jobs report sparks BTC price rebound
+
+**Summary:** US spot Bitcoin exchange-traded funds (ETFs) drew their largest daily inflow since May after a weaker-than-expected jobs report eased rate-hike concerns and helped the digital asset recover from a fresh bear-market low earlier in the week.
+
+**Why it matters:** The funds recorded $223 million in net inflows on Thursday, ending a 10-day stretch of withdrawals that had drained [&#8230;] The post <a href="https://cryptoslate.com/bitcoin-etfs-see-biggest-inflow-
+
+**Link:** [https://cryptoslate.com/bitcoin-etfs-see-biggest-inflow-since-may-after-weak-us-jobs-report-sparks-btc-price-rebound/](https://cryptoslate.com/bitcoin-etfs-see-biggest-inflow-since-may-after-weak-us-jobs-report-sparks-btc-price-rebound/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. A Novel Machine Learning Approach for Central Nervous System Tumor Classification from DNA Methylation
+### 1. ‘Markets find their footing’: Bitcoin holds $61,000 rebound ahead of US Independence Day as soft jobs data eases rate fears
 
-**Summary:** arXiv:2607.01307v1 Announce Type: new Abstract: NA methylation profiling has become a powerful approach for central nervous system (CNS) tumor classification, yet important challenges remain regarding cross-cohort transferability, methodological corr
+**Summary:** Bitcoin holds above $61,000 and ether above $1,700 as soft U.S.
 
-**Why it matters:** In this work, we propose a novel and methodologically rigorous machine-learning approach for methylation-based CNS tumor classification that combines Sparse Random Projection for dimensionality reduct
+**Why it matters:** jobs data eases Fed hike bets and spot ETFs snap a 10-day outflow streak.
 
-**Link:** [https://arxiv.org/abs/2607.01307](https://arxiv.org/abs/2607.01307) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Class-Grouped Normalized Momentum and Faster Hyperparameter Exploration to Tackle Class Imbalance in Federated Learning
-
-**Summary:** arXiv:2607.01474v1 Announce Type: new Abstract: Class imbalance poses a critical challenge in federated learning (FL), where underrepresented classes suffer from poor predictive performance yet cannot be addressed by standard centralized techniques d
-
-**Why it matters:** We propose FedCGNM (Federated Class-Grouped Normalized Momentum), a client-side optimizer in FL that partitions classes into a small number of groups based on minimum within-group variance, maintains 
-
-**Link:** [https://arxiv.org/abs/2607.01474](https://arxiv.org/abs/2607.01474) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.theblock.co/post/407131/markets-find-their-footing-bitcoin-holds-61000-rebound-ahead-of-us-independence-day-as-soft-jobs-data-eases-rate-fears?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407131/markets-find-their-footing-bitcoin-holds-61000-rebound-ahead-of-us-independence-day-as-soft-jobs-data-eases-rate-fears?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Prompt Framing Distorts Count-Based Evaluation of LLM Error Detection: Evidence from Numeric Anchoring
+### 2. Bitcoin rally hinges on whether the Fed buys into the weak jobs report after bad miss
 
-**Summary:** arXiv:2607.01240v1 Announce Type: new Abstract: Count-based F1 is widely used as a proxy for LLM error-detection quality, but this paper shows that it can rise dramatically without a corresponding improvement in span localization, a gap termed F1 Inf
+**Summary:** June payrolls missed badly, and traders read it as the rate-cut catalyst Bitcoin needed.
 
-**Why it matters:** The paper introduces ErrorBench, a controlled stress-test protocol for prompt-induced count distortion.
+**Why it matters:** Payrolls rose by just 57,000, against an estimate of 110,000.
 
-**Link:** [https://arxiv.org/abs/2607.01240](https://arxiv.org/abs/2607.01240) | Source: cs.CL updates on arXiv.org
+**Link:** [https://cryptoslate.com/bitcoin-rally-hinges-on-whether-the-fed-buys-into-the-weak-jobs-report-after-bad-miss/](https://cryptoslate.com/bitcoin-rally-hinges-on-whether-the-fed-buys-into-the-weak-jobs-report-after-bad-miss/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. The Grammar Does the Work: Functional vs. Lexical Dependency Length Minimization Across Universal Dependencies
-
-**Summary:** arXiv:2607.01899v1 Announce Type: new Abstract: Dependency length minimization (DLM) is a well-documented processing universal, but previous studies report a single mean dependency distance (MDD) per language, obscuring variation across syntactic rel
-
-**Why it matters:** We analyze 122 languages in UD and SUD (version 2.17), showing that DLM operates on two distinct levels.
-
-**Link:** [https://arxiv.org/abs/2607.01899](https://arxiv.org/abs/2607.01899) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. TurnNat: Automatic Evaluation of Turn-Taking Naturalness in Dyadic Spoken Dialogue
+### 3. The Fall and Rise of Screwworm
 
-**Summary:** arXiv:2607.01345v1 Announce Type: new Abstract: Turn-taking naturalness is central to full-duplex spoken dialogue systems, yet its automatic evaluation remains limited.
+**Summary:** Every spring, as sure as the seasons, and for generations unknown, screwworms began their annual march northward from their overwintering sanctuaries in Mexico and South Texas.
 
-**Why it matters:** Existing evaluations often rely on human judgments or behavior-specific timing metrics, making it difficult to compare heterogeneous timing failures within a unified framework.
+**Why it matters:** New development in the fall and rise of screwworm.
 
-**Link:** [https://arxiv.org/abs/2607.01345](https://arxiv.org/abs/2607.01345) | Source: cs.CL updates on arXiv.org
+**Link:** [https://www.construction-physics.com/p/the-fall-and-rise-of-screwworm](https://www.construction-physics.com/p/the-fall-and-rise-of-screwworm) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 4. Defense Sector to Remain Dynamic: Euronext CEO Boujnah
+
+**Summary:** Euronext CEO Stephane Boujnah says the defense sector will remain dynamic as Europe ramps up military spending and investors continue to back the industry.
+
+**Why it matters:** He also discusses European IPOs, capital markets reform, exchange consolidation and the region's technology ecosystem.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-07-03/defense-sector-to-remain-dynamic-euronext-ceo-boujnah-video](https://www.bloomberg.com/news/videos/2026-07-03/defense-sector-to-remain-dynamic-euronext-ceo-boujnah-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. What is a semiconductor? An electrical engineer explains how these ...
+
+**Summary:** Aug 10, 2022 · Generally speaking, the term semiconductor refers to a material – like silicon – that can conduct electricity much better than an insulator such as glass, but not as well as metals like copper ...
+
+**Why it matters:** New development in what is a semiconductor? an electrical engineer explains how these ....
+
+**Link:** [https://theconversation.com/what-is-a-semiconductor-an-electrical-engineer-explains-how-these-critical-electronic-components-work-and-how-they-are-made-188337](https://theconversation.com/what-is-a-semiconductor-an-electrical-engineer-explains-how-these-critical-electronic-components-work-and-how-they-are-made-188337) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. DecompRL: Solving Harder Problems by Learning Modular Code Generation
+### 1. SkillFuzz: Fuzzing Skill Composition for Implicit Intents Discovery in Open Skill Marketplaces
 
-**Summary:** How can Large Language Models (LLMs) solve problems they currently cannot?
+**Summary:** Large Language Model (LLM)-based agents increasingly automate software engineering tasks through reusable skills, natural-language instruction documents that guide planning and execution.
 
-**Why it matters:** Repeated sampling scales test-time compute but GPU cost grows linearly with attempts, while reinforcement learning (RL) with verifiable rewards improves single-attempt accuracy at the expense of sampl
+**Why it matters:** Open skill marketplaces enable users to assemble agents by co-activating community-contributed skills, but marketplace operators typically audit skills in isolation.
 
-**Link:** [http://arxiv.org/abs/2607.02390v1](http://arxiv.org/abs/2607.02390v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Beyond Next-Token Prediction: An RLVR Proof of Concept for Tool-Use Agents on Atlassian Workflows
-
-**Summary:** arXiv:2607.01465v1 Announce Type: new Abstract: Large language models are trained to predict the next token, not to act inside a specific API.
-
-**Why it matters:** In niche enterprise SaaS workflows -- where success means hitting the right endpoint with the right nested arguments in the right order -- this objective mismatch shows up as silent failures: dropped 
-
-**Link:** [https://arxiv.org/abs/2607.01465](https://arxiv.org/abs/2607.01465) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02345v1](http://arxiv.org/abs/2607.02345v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Revisiting Chain-of-Thought Reasoning under Limited Supervision: Semi-supervised Chain-of-Thought Learning
+### 2. DemoPSD: Disagreement-Modulated Policy Self-Distillation
 
-**Summary:** arXiv:2607.01511v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has emerged as an effective approach for activating latent reasoning capabilities in large language models.
+**Summary:** On-policy self-distillation (OPSD) has emerged as a practical method for training large language models (LLMs) to reason, where a single model acts as both the teacher and the student with different levels of information access.
 
-**Why it matters:** However, most existing CoT methods use reasoning chains mainly as inference-time prompts, while the generated reasoning traces are rarely reused as semi-supervised learning signals.
+**Why it matters:** However, recent studies have found that the teacher's dense token-level supervision, conditioned on privileged information, can lead to overfitting to in-domain patterns, suppress exploration, and hur
 
-**Link:** [https://arxiv.org/abs/2607.01511](https://arxiv.org/abs/2607.01511) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02502v1](http://arxiv.org/abs/2607.02502v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Separating Expert Retention from Autonomous Source Inference in Raw-ECG-Replay-Free Continual ECG Deployment
+### 3. OrbitQuant: Data-Agnostic Quantization for Image and Video Diffusion Transformers
 
-**Summary:** arXiv:2607.01674v1 Announce Type: new Abstract: In multi-source ECG deployment, models may need to incorporate new data sources when earlier raw ECGs cannot be retained or replayed.
+**Summary:** Diffusion transformers (DiTs) achieve state-of-the-art image and video generation, but their multi-step sampling and growing parameter count make inference expensive.
 
-**Why it matters:** Freezing a pretrained backbone and assigning each source an isolated classifier prevents parameter interference, but deployment still requires selecting an expert when source metadata are unavailable.
+**Why it matters:** Post-training quantization (PTQ) is the natural remedy, yet DiT activations shift across timesteps, prompts, and guidance branches, forcing prior methods to re-fit calibration data for every new check
 
-**Link:** [https://arxiv.org/abs/2607.01674](https://arxiv.org/abs/2607.01674) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02461v1](http://arxiv.org/abs/2607.02461v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. IonSense-QKG: A Quantum-Readiness Metadata Framework for Lithium-Ion Battery Dataset Discovery
+### 4. Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation
 
-**Summary:** arXiv:2607.01286v1 Announce Type: new Abstract: Public lithium-ion battery datasets are increasingly used for state-of-health estimation, remaining-useful-life prediction, anomaly detection, electrochemical diagnostics, second-life analytics, and bat
+**Summary:** Post-training large language models (LLMs) without real-world interaction feedback or human-labeled supervision remains challenging, particularly in specialized domains where expert annotations are costly to obtain.
 
-**Why it matters:** However, these datasets vary substantially in chemistry, modality, scale, label quality, sequence structure, access status, and preprocessing complexity.
+**Why it matters:** Recent annotation-free self-evolution methods address this by using the model's own outputs as supervision signals, constructing a teacher via additional context and aggregating predictions across mul
 
-**Link:** [https://arxiv.org/abs/2607.01286](https://arxiv.org/abs/2607.01286) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.02460v1](http://arxiv.org/abs/2607.02460v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Controllable Sim Agents with Behavior Latents
+
+**Summary:** Realistic traffic simulation requires agents that imitate logged behavior and can also be steered along interpretable axes.
+
+**Why it matters:** Such controllability enables engineers to isolate variables, reproduce specific edge cases, and test autonomous systems without real-world risk.
+
+**Link:** [http://arxiv.org/abs/2607.02496v1](http://arxiv.org/abs/2607.02496v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-03. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-04. Items are ranked by automated relevance scoring; verify before acting.*
