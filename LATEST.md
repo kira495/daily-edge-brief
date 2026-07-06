@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-05
+# Daily Edge Brief — 2026-07-06
 
 ## TL;DR
 
-- LLM coding agents increasingly rely on third-party agent skills from public marketplaces, which execute with the agent's privileges and create a software supply-chain attack surface: a malicious skill can steal credentials, exfiltrate source code, or [LLM]
-- Recently, speech classification methods have gained widespread adoption in intelligent gadgets. [Security] [Regulation]
-- Active Few-Shot Learning (AFSL) adapts LLMs to specialized domains by identifying the most valuable unlabeled samples for annotation and use as few-shot demonstrations, effectively reducing human annotation costs while promoting high performance. [LLM]
-- Large vision-language models can reason over multimodal inputs by generating textual chains of thought (CoT). [LLM] [Reasoning] [Multimodal]
-- Large Language Model (LLM) social simulations are a promising research method, but they are not yet faithful enough to be adopted widely. [LLM] [Scaling]
-- Modern systems use format-, protocol-, and signature-based mechanisms before accepting artifacts across trust boundaries. [Regulation]
+- Smart contract vulnerabilities are predominantly logic bugs whose detection requires structured, step-by-step procedural knowledge of attack patterns and contract semantics. [LLM] [Security]
+- LLM agents are increasingly developed as source-code applications built on agent frameworks. [LLM] [DeFi]
+- Despite alignment training, LLMs remain prone to generating unsafe outputs at deployment time. [LLM] [Reasoning]
+- Long-form TV dramas present a formidable challenge for comprehensive video understanding, where deciphering complex storyline often relies on speaker recognition, the task of accurately attributing each spoken utterance to its respective character. [LLM] [Reasoning]
+- Agentic coding assistants are increasingly given extra capabilities, such as browser based testing tools and design oriented system prompts, on the assumption that more capability yields better software. [Reasoning] [DeFi]
+- He said quantum safety has "shifted up a LOT in priority" and that Hegota, slated for later this year, will likely be Ethereum's last "pre-Lean" hard fork. 
 
 ## AI Research
 
-### 1. Cloak and Detonate: Scanner Evasion and Dynamic Detection of Agent Skill Malware
+### 1. Knowledge Over Parameters: Evolving Smart Contract Vulnerability Detection
 
-**Summary:** LLM coding agents increasingly rely on third-party agent skills from public marketplaces, which execute with the agent's privileges and create a software supply-chain attack surface: a malicious skill can steal credentials, exfiltrate source code, or
+**Summary:** Smart contract vulnerabilities are predominantly logic bugs whose detection requires structured, step-by-step procedural knowledge of attack patterns and contract semantics.
 
-**Why it matters:** Existing defenses use static skill scanners based on pattern matching or LLM-as-judge analysis, but it remains unclear whether they withstand adaptive evasions that preserve malicious behavior while c
+**Why it matters:** Existing LLM-based methods struggle to generate this knowledge automatically: prompt-based methods rely on manually crafted detection rules, while fine-tuning requires massive labeled datasets that ar
 
-**Link:** [http://arxiv.org/abs/2607.02357v1](http://arxiv.org/abs/2607.02357v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.01742v1](http://arxiv.org/abs/2607.01742v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Pmeta-TLA: Backdoor Attacks for Speech Classification Models via Meta-Learning with Timbre Leakage Attack
-
-**Summary:** Recently, speech classification methods have gained widespread adoption in intelligent gadgets.
-
-**Why it matters:** Current study indicates that backdoor attacks provide a substantial security concern to these models, underscoring the pressing necessity to investigate additional potential attack techniques to expos
-
-**Link:** [http://arxiv.org/abs/2607.01702v1](http://arxiv.org/abs/2607.01702v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 3. Neuron-Aware Active Few-Shot Learning for LLMs
+### 2. AgentFlow: Building Agent Dependency Graphs for Static Analysis of Agent Programs
 
-**Summary:** Active Few-Shot Learning (AFSL) adapts LLMs to specialized domains by identifying the most valuable unlabeled samples for annotation and use as few-shot demonstrations, effectively reducing human annotation costs while promoting high performance.
+**Summary:** LLM agents are increasingly developed as source-code applications built on agent frameworks.
 
-**Why it matters:** However, existing methods typically rely on output-level signals for sample identification, such as predictive entropy or semantic similarities with test-time data based on external embeddings, which 
+**Why it matters:** These agent programs combine conventional host-language code with framework-defined semantics for models, prompts, tools, memory, and multi-agent orchestration logic.
 
-**Link:** [http://arxiv.org/abs/2607.02423v1](http://arxiv.org/abs/2607.02423v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.01640v1](http://arxiv.org/abs/2607.01640v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Visually Grounded Self-Reflection for Vision-Language Models via Reinforcement Learning
-
-**Summary:** Large vision-language models can reason over multimodal inputs by generating textual chains of thought (CoT).
-
-**Why it matters:** A key capability exhibited in CoT reasoning is self-reflection: revisiting earlier decisions and correcting previous errors.
-
-**Link:** [http://arxiv.org/abs/2607.02490v1](http://arxiv.org/abs/2607.02490v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 5. Will Scaling Improve Social Simulation with LLMs?
+### 3. Online Safety Monitoring for LLMs
 
-**Summary:** Large Language Model (LLM) social simulations are a promising research method, but they are not yet faithful enough to be adopted widely.
+**Summary:** Despite alignment training, LLMs remain prone to generating unsafe outputs at deployment time.
 
-**Why it matters:** In this work, we investigate whether the current scaling paradigm in language modeling is likely to close these gaps, or whether simulation fidelity is orthogonal to general capabilities and therefore
+**Why it matters:** Monitoring outputs online and raising an alarm when safety can no longer be assumed is therefore critical.
 
-**Link:** [http://arxiv.org/abs/2607.02464v1](http://arxiv.org/abs/2607.02464v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.02510v1](http://arxiv.org/abs/2607.02510v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Reasoning LLM Improves Speaker Recognition in Long-form TV Dramas
+
+**Summary:** Long-form TV dramas present a formidable challenge for comprehensive video understanding, where deciphering complex storyline often relies on speaker recognition, the task of accurately attributing each spoken utterance to its respective character.
+
+**Why it matters:** In this paper, we advance this field through two primary contributions.
+
+**Link:** [http://arxiv.org/abs/2607.02504v1](http://arxiv.org/abs/2607.02504v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Reasoning effort, not tool access, buys first-try reliability in agentic code generation: an observational study
+
+**Summary:** Agentic coding assistants are increasingly given extra capabilities, such as browser based testing tools and design oriented system prompts, on the assumption that more capability yields better software.
+
+**Why it matters:** This study tested that assumption directly.
+
+**Link:** [http://arxiv.org/abs/2607.02436v1](http://arxiv.org/abs/2607.02436v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
 
 
 ## Crypto / Web3
 
-### 1. Trust Boundary Semantic Gaps: A Multi-dimensional Analysis and Mitigation for Security-by-Design
+### 1. Vitalik Buterin says Ethereum’s next rebuild will rival the Merge, and take three to four years
 
-**Summary:** Modern systems use format-, protocol-, and signature-based mechanisms before accepting artifacts across trust boundaries.
+**Summary:** He said quantum safety has "shifted up a LOT in priority" and that Hegota, slated for later this year, will likely be Ethereum's last "pre-Lean" hard fork.
 
-**Why it matters:** These mechanisms are necessary: they show that an artifact is well formed, protocol-compliant, or properly authenticated.
+**Why it matters:** New development in vitalik buterin says ethereum’s next rebuild will rival the merge, and take three to four years.
 
-**Link:** [http://arxiv.org/abs/2607.01711v1](http://arxiv.org/abs/2607.01711v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Reported Riot 500 BTC custody transfer exposes Bitcoin miners’ AI funding pressure
-
-**Summary:** The transfer is not confirmed as a sale, but it points to a harder funding question for public miners.
-
-**Why it matters:** The post Reported Riot 500 BTC custody transfer exposes Bitcoin miners&#8217; AI funding pressure appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/reported-riot-500-btc-custody-transfer-exposes-bitcoin-miners-ai-funding-pressure/](https://cryptoslate.com/reported-riot-500-btc-custody-transfer-exposes-bitcoin-miners-ai-funding-pressure/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/407176/vitalik-buterin-says-ethereums-next-rebuild-will-rival-the-merge-and-take-three-to-four-years?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407176/vitalik-buterin-says-ethereums-next-rebuild-will-rival-the-merge-and-take-three-to-four-years?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 3. IMF says policy choices will determine whether tokenization strengthens or fragments the financial system
+### 2. Vitalik’s new Lean Ethereum plan puts ETH’s Wall Street pitch on a 4 year clock
 
-**Summary:** The IMF's Tobias Adrian said risks could shift from banks toward market infrastructure providers and smart contracts as tokenization expands.
+**Summary:** The roadmap gives institutions a stronger settlement story, but also a clearer checklist for doubt.
 
-**Why it matters:** New development in imf says policy choices will determine whether tokenization strengthens or fragments the financial system.
+**Why it matters:** The post Vitalik&#8217;s new Lean Ethereum plan puts ETH&#8217;s Wall Street pitch on a 4 year clock appeared first on CryptoSlate.
 
-**Link:** [https://www.theblock.co/post/407140/imf-says-policy-choices-will-determine-whether-tokenization-strengthens-or-fragments-the-financial-system?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407140/imf-says-policy-choices-will-determine-whether-tokenization-strengthens-or-fragments-the-financial-system?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/vitaliks-lean-ethereum-plan-turns-eths-wall-street-pitch-into-a-delivery-reckoning/](https://cryptoslate.com/vitaliks-lean-ethereum-plan-turns-eths-wall-street-pitch-into-a-delivery-reckoning/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 3. How Sovereign Wealth Funds Invest in Digital Assets
+
+**Summary:** Sovereign wealth funds invest in digital assets mainly through regulated vehicles: spot bitcoin exchange-traded funds (ETFs), publicly traded companies with crypto exposure, blockchain infrastructure firms, and venture capital funds.
+
+**Why it matters:** Direct ownership of bitcoin or other tokens remains uncommon, held back by governance rules, custody requirements, and political accountability.
+
+**Link:** [https://www.theblock.co/learn/407186/how-sovereign-wealth-funds-invest-in-digital-assets?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/407186/how-sovereign-wealth-funds-invest-in-digital-assets?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. Securitize becomes first to debut shares on NYSE and onchain, but it won’t be the last
+### 4. Nigel Farage failed to declare funding from crypto gambling figure convicted of fraud: Sunday Times
 
-**Summary:** President Brett Redfearn said the firm is in discussions to tokenize other IPOs "definitely ...
+**Summary:** Farage already faces a parliamentary standards investigation over an undisclosed £5 million gift from Tether stakeholder Christopher Harborne.
 
-**Why it matters:** within the next year.”
+**Why it matters:** New development in nigel farage failed to declare funding from crypto gambling figure convicted of fraud.
 
-**Link:** [https://www.theblock.co/post/407104/securitize-first-debut-shares-nyse-onchain-but-wont-be-last?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407104/securitize-first-debut-shares-nyse-onchain-but-wont-be-last?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/407178/nigel-farage-failed-to-declare-funding-from-crypto-gambling-figure-convicted-of-fraud-sunday-times?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407178/nigel-farage-failed-to-declare-funding-from-crypto-gambling-figure-convicted-of-fraud-sunday-times?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED
 
 
-### 5. Donald Trump defies storms and heatwave to deliver July 4 address
+### 5. Bitcoin ETFs log record eighth straight negative week despite large Thursday inflow
 
-**Summary:** President eulogises forebears and eviscerates enemies at Lincoln Memorial on 250th anniversary of independence
+**Summary:** Hyperliquid ETFs took in $4.3 million, their smallest week since launching in May, down from a record $111 million the week before.
 
-**Why it matters:** New development in donald trump defies storms and heatwave to deliver july 4 address.
+**Why it matters:** New development in bitcoin etfs log record eighth straight negative week despite large thursday inflow.
 
-**Link:** [https://www.ft.com/content/e197cb3f-0329-4c3f-8f04-3f0b768cdb30](https://www.ft.com/content/e197cb3f-0329-4c3f-8f04-3f0b768cdb30) | Source: UK homepage
+**Link:** [https://www.theblock.co/post/407173/bitcoin-etfs-log-record-eighth-straight-negative-week-despite-large-thursday-inflow?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407173/bitcoin-etfs-log-record-eighth-straight-negative-week-despite-large-thursday-inflow?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Has This Checkpoint Been Abliterated? A Two-Signal Audit and Its Failure Map
+### 1. Andy Burnham needs to start by understanding how little he knows
 
-**Summary:** Can a platform tell, before deployment, whether an open-weight checkpoint has had its refusal mechanism stripped?
+**Summary:** Even if he could do all he wants, it would be unlikely to solve the UK’s growth problem
 
-**Why it matters:** Runtime guards cannot: they score generations, not the artifact.
+**Why it matters:** New development in andy burnham needs to start by understanding how little he knows.
 
-**Link:** [http://arxiv.org/abs/2607.01854v1](http://arxiv.org/abs/2607.01854v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. LIB-TRAP: Standard Cell Library Hardware Trojan Risk Assessment and Prevention
-
-**Summary:** Vulnerabilities inherent to the fabless semiconductor manufacturing model have significantly increased the risk of malicious Hardware Trojan (HT) insertion, posing severe threats to hardware security.
-
-**Why it matters:** Several HT mitigation and detection strategies have been developed, and existing works explore the insertion of HTs in the space between standard cells in an integrated circuit.
-
-**Link:** [http://arxiv.org/abs/2607.01526v1](http://arxiv.org/abs/2607.01526v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Reading List 07/04/26
-
-**Summary:** Households without homeowners insurance, crackdowns on AI chip smuggling, Japan&#8217;s two electrical frequencies, Meta&#8217;s AI compute business, and more.
-
-**Why it matters:** New development in reading list 07/04/26.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-070426](https://www.construction-physics.com/p/reading-list-070426) | Source: Construction Physics
+**Link:** [https://www.ft.com/content/e21fde74-724f-4898-a382-88cbac975a12](https://www.ft.com/content/e21fde74-724f-4898-a382-88cbac975a12) | Source: UK homepage
 
 **Confidence:** MED
 
 
-### 4. Building a World Map with only 500 bytes
+### 2. Tech News Today - USATODAY.com
 
-**Summary:** Building a World Map with only 500 bytes Iwo Kadziela (assisted by Codex) figured out a way to generate a credible ASCII world map using 445 bytes of data: The key trick is to use deflate compression, whi
+**Summary:** Tech news from top companies, including Google and Apple, to keep you informed on the latest tech, gadget and smartphone trends.
 
-**Why it matters:** New development in building a world map with only 500 bytes.
+**Why it matters:** New development in tech news today - usatoday.com.
 
-**Link:** [https://simonwillison.net/2026/Jul/4/building-a-world-map-with-only-500-bytes/#atom-everything](https://simonwillison.net/2026/Jul/4/building-a-world-map-with-only-500-bytes/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://www.usatoday.com/tech/](https://www.usatoday.com/tech/) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
-### 5. Bitcoin’s weekend rally faces a $66k trap as traders still hedge for another drop
+### 3. Samsung Earnings Pivotal for Korea Bulls: 3-Minutes MLIV
 
-**Summary:** Bitcoin climbed back above $62,000 once a weak US jobs report cooled bets on a near-term Federal Reserve rate hike, and the spot chart reads as a relief rally.
+**Summary:** Anna Edwards, Guy Johnson, Tom Mackenzie and Paul Dobson break down today's key themes for analysts and investors on "Bloomberg: The Opening Trade." (Source: Bloomberg)
 
-**Why it matters:** The options desks trading Bitcoin's futures are pricing something more guarded.
+**Why it matters:** New development in samsung earnings pivotal for korea bulls.
 
-**Link:** [https://cryptoslate.com/bitcoins-weekend-rally-faces-a-66000-trap-as-traders-still-hedge-for-another-drop/](https://cryptoslate.com/bitcoins-weekend-rally-faces-a-66000-trap-as-traders-still-hedge-for-another-drop/) | Source: CryptoSlate
+**Link:** [https://www.bloomberg.com/news/videos/2026-07-06/samsung-earnings-pivotal-for-korea-bulls-mliv-video](https://www.bloomberg.com/news/videos/2026-07-06/samsung-earnings-pivotal-for-korea-bulls-mliv-video) | Source: Bloomberg Markets
+
+**Confidence:** MED
+
+
+### 4. Goldman Sachs Sees Yen at 165 per Dollar in 12 Months
+
+**Summary:** Kamakshya Trivedi, head of global FX and interest rates at Goldman Sachs, discusses the firm's forecast for the yen which it has revised to 165 per dollar in a year’s time from 155.
+
+**Why it matters:** "I think the undervaluation that you're seeing on the yen is really historic," Trivedi tells Bloomberg Television.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-07-06/goldman-sachs-sees-yen-at-165-per-dollar-in-12-months-video](https://www.bloomberg.com/news/videos/2026-07-06/goldman-sachs-sees-yen-at-165-per-dollar-in-12-months-video) | Source: Bloomberg Markets
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
+### 5. NSE Said to Start Marketing $3 Billion India IPO Next Week
+
+**Summary:** National Stock Exchange of India Ltd., the operator of the world’s largest derivatives exchange by trading volume, is set to begin formal marketing as early as next week, according to people familiar with the matter, moving ahead with what could be o
+
+**Why it matters:** New development in nse said to start marketing $3 billion india ipo next week.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-07-06/nse-said-to-start-marketing-3-billion-india-ipo-next-week](https://www.bloomberg.com/news/articles/2026-07-06/nse-said-to-start-marketing-3-billion-india-ipo-next-week) | Source: Bloomberg Markets
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. The Future of NLP may not be at NLP Conferences: Scholarly Migration Patterns in Natural Language Processing
+### 1. WorldSample: Closed-loop Real-robot RL with World Modelling
 
-**Summary:** Natural Language Processing (NLP) has traditionally been published in its core disciplinary venues like ACL.
+**Summary:** Reinforcement learning (RL) can overcome the demonstration-coverage limitation of imitation learning (IL) by allowing robots to improve through trial-and-error interaction beyond the states observed in demonstrations.
 
-**Why it matters:** However, advances in Large Language Models (LLMs) has led to a blurring of the disciplinary lines between NLP and general Machine Learning (ML), with authors regularly publishing in venues from both f
+**Why it matters:** However, deploying RL on real robots remains constrained by high interaction costs, since each physical rollout is costly and reflects only one realized action-outcome path.
 
-**Link:** [http://arxiv.org/abs/2607.02416v1](http://arxiv.org/abs/2607.02416v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.02431v1](http://arxiv.org/abs/2607.02431v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 2. Steerability via constraints: a substrate for scalable oversight of coding agents
+### 2. QFedAgent: Quantum-Enhanced Personalized Federated Learning for Multi-Agent Activity Recognition
 
-**Summary:** Coding agents are capable; human oversight is the bottleneck.
+**Summary:** Federated learning (FL) enables collaborative model training across distributed devices without sharing raw data, making it suitable for privacy-sensitive robotic sensing applications.
 
-**Why it matters:** Unconstrained agents introduce security risks, erode codebase scalability, and make human review increasingly costly.
+**Why it matters:** However, multi-agent systems generate heterogeneous and non-independent and identically distributed (non-IID) multimodal sensor streams that degrade conventional FL algorithms, while classical fusion 
 
-**Link:** [http://arxiv.org/abs/2607.02389v1](http://arxiv.org/abs/2607.02389v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.02426v1](http://arxiv.org/abs/2607.02426v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Robotics` `Multimodal`
+
+
+### 3. Object-centric LeJEPA
+
+**Summary:** Image encoders trained with LeJEPA can deliver strong features for downstream tasks, but, like other image-level self-supervised methods, typically require large training datasets.
+
+**Why it matters:** Aligning representations at the level of objects rather than whole scenes promises greater data efficiency, but doing this in a completely self-supervised way, effectively jointly partitioning a scene
+
+**Link:** [http://arxiv.org/abs/2607.02404v1](http://arxiv.org/abs/2607.02404v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Overview of Risk Assessment and Management for Intelligent Systems under the AI Act and Beyond
+
+**Summary:** The society and emerging risk-based regulatory frameworks for AI underscore the need for rigorous risk assessment to ensure safe and reliable AI systems.
+
+**Why it matters:** In response to this imperative, this paper presents an overview of AI risk assessment (identification and analysis) and management methodologies.
+
+**Link:** [http://arxiv.org/abs/2607.02197v1](http://arxiv.org/abs/2607.02197v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Beyond Gradient-Based Attacks: Adversarial Robustness and Explainability Stability in Cybersecurity Classifiers
+
+**Summary:** Adversarial attacks on cybersecurity classifiers pose a dual threat: degrading predictions and destabilising the SHAP-based explanations that security analysts rely on to understand and triage alerts.
+
+**Why it matters:** We extend our prior MLP conference study to Random Forest and XGBoost across four tabular security datasets (phishing URLs, UNSW-NB15, NF-ToN-IoT, HIKARI-2021), evaluating five attacks including three
+
+**Link:** [http://arxiv.org/abs/2607.01679v1](http://arxiv.org/abs/2607.01679v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Securing People and their Machines Against Major Faults
-
-**Summary:** We consider grassroots platforms -- distributed systems of agents consisting of people identified by self-chosen public keys and their machines (smartphones) -- and wish to make them secure against major faults: the loss of their private keys and/or 
-
-**Why it matters:** As grassroots platforms have no global resource to rely on for recovery, our peer-based solution is based on: () a grassroots social graph in which agents establish and maintain friendships; () {ident
-
-**Link:** [http://arxiv.org/abs/2607.02304v1](http://arxiv.org/abs/2607.02304v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 4. Privacy-Preserving and Verifiable Approximate Distributed Coded Computing
-
-**Summary:** Distributed machine learning enables collaborative model training without centralizing data, but it also exposes learning processes to privacy leakage and malicious manipulation.
-
-**Why it matters:** Existing defenses typically address these threats in isolation and are often tailored to specific learning paradigms or model architectures, limiting their applicability in realistic deployments.
-
-**Link:** [http://arxiv.org/abs/2607.02187v1](http://arxiv.org/abs/2607.02187v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling` `Robotics`
-
-
-### 5. Behind the Refusal: Determining Guardrail Activation via Behavioral Monitoring
-
-**Summary:** As Large Language Models (LLMs) and agentic systems become integrated into real-world applications, ensuring their safety and security is critical.
-
-**Why it matters:** Guardrail systems that detect and block malicious instructions sent to and from an LLM are an essential component of AI security.
-
-**Link:** [http://arxiv.org/abs/2607.02121v1](http://arxiv.org/abs/2607.02121v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-05. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-06. Items are ranked by automated relevance scoring; verify before acting.*
