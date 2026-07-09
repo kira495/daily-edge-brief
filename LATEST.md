@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-08
+# Daily Edge Brief — 2026-07-09
 
 ## TL;DR
 
-- arXiv:2607.05943v1 Announce Type: new Abstract: Training multimodal search agents to perform multi-hop reasoning remains challenging due to a fundamental structural disconnect: existing pipelines construct training data, search environments, and rewa [Reasoning] [Multimodal]
-- arXiv:2607.06223v1 Announce Type: new Abstract: Reinforcement learning has become a promising paradigm for improving large language model (LLM) agents on long-horizon search tasks, where the agent must make a sequence of intermediate decisions before [LLM]
-- Recent LLM-based mathematical reasoning agents have begun to tackle research-level problems and, in several cases, have contributed to the resolution of open problems. [LLM] [Reasoning] [Scaling]
-- arXiv:2607.05773v1 Announce Type: new Abstract: As Large Language Models (LLMs) evolve into autonomous agents, traditional static evaluation fails to capture multi-step decision-making. [LLM]
-- arXiv:2607.05999v1 Announce Type: new Abstract: LLM-agent simulations make natural-language social scenarios easy to instantiate, but their outputs can be overread as predictions and are often difficult to compare with explicit social dynamics. [LLM] [Multimodal]
-- arXiv:2607.05416v1 Announce Type: new Abstract: We present a new method for structural sequence analysis grounded in Algorithmic Information Theory (AIT). [DeFi]
+- arXiv:2607.06820v1 Announce Type: new Abstract: Recent advances in AI for Mathematics have focused largely on autoformalization and theorem proving, leaving the role of Computer Algebra Systems (CAS) in agentic LLM workflows underexplored. [LLM] [Reasoning]
+- arXiv:2607.07321v1 Announce Type: new Abstract: Tool utilization enables Large Language Model (LLM) agents to interact with the real world and resolve complex tasks. [LLM] [Reasoning]
+- arXiv:2607.06818v1 Announce Type: new Abstract: For any E-commerce website it is a nontrivial problem to build enduring advertisements that attract shoppers. [LLM] [DeFi]
+- arXiv:2607.06974v1 Announce Type: new Abstract: Large language models (LLMs) increasingly improve their reasoning at test time via additional computation, yet most existing works treat each problem in isolation. [LLM] [Reasoning]
+- arXiv:2607.06720v1 Announce Type: new Abstract: Training large language models (LLMs) with extended reasoning has enabled in-context search, in which models iteratively generate, critique, and revise solution attempts. [LLM] [Reasoning] [DeFi]
+- Smart contract compilers are critical to ensuring the correctness of public blockchains whose defining characteristics are open-source and immutable code. [DeFi] [Open Source]
 
 ## AI Research
 
-### 1. SearchEyes: Towards Frontier Multimodal Deep Search Intelligence via Search World Simulation
+### 1. Evaluating SageMath-Augmented LLM Agents for Computational and Experimental Mathematics
 
-**Summary:** arXiv:2607.05943v1 Announce Type: new Abstract: Training multimodal search agents to perform multi-hop reasoning remains challenging due to a fundamental structural disconnect: existing pipelines construct training data, search environments, and rewa
+**Summary:** arXiv:2607.06820v1 Announce Type: new Abstract: Recent advances in AI for Mathematics have focused largely on autoformalization and theorem proving, leaving the role of Computer Algebra Systems (CAS) in agentic LLM workflows underexplored.
 
-**Why it matters:** We present SearchEyes, which uses a typed k
+**Why it matters:** We propose a ReAct-style agentic setup that combines LLM reasoning with verifiable feedback from SageMath, together with Context7 for the up-to-date documentation.
 
-**Link:** [https://arxiv.org/abs/2607.05943](https://arxiv.org/abs/2607.05943) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.06820](https://arxiv.org/abs/2607.06820) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 2. Information Gain-based Rollout Policy Optimization: An Adaptive Tree-Structured Rollout Approach for Multi-Turn LLM Agents
-
-**Summary:** arXiv:2607.06223v1 Announce Type: new Abstract: Reinforcement learning has become a promising paradigm for improving large language model (LLM) agents on long-horizon search tasks, where the agent must make a sequence of intermediate decisions before
-
-**Why it matters:** However, existing methods still face a key limitation: the rollout budget is often allocated without explicitly assessing the utility of intermediate states.
-
-**Link:** [https://arxiv.org/abs/2607.06223](https://arxiv.org/abs/2607.06223) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Danus: Orchestrating Mathematical Reasoning Agents with Fact-Graph Memory
+### 2. From Atomic Actions to Standard Operating Procedures: Iterative Tool Optimization for Self-Evolving LLM Agents
 
-**Summary:** Recent LLM-based mathematical reasoning agents have begun to tackle research-level problems and, in several cases, have contributed to the resolution of open problems.
+**Summary:** arXiv:2607.07321v1 Announce Type: new Abstract: Tool utilization enables Large Language Model (LLM) agents to interact with the real world and resolve complex tasks.
 
-**Why it matters:** However, scaling and orchestrating such agents effectively remains challenging, due to the difficulty of coordinating parallel proof search while keeping intermediate claims organized and reliable.
+**Why it matters:** However, existing agent frameworks predominantly rely on static toolsets composed of granular atomic actions (e.g., basic file I/O or single-turn search), which forces agents to reinvent low-level log
 
-**Link:** [http://arxiv.org/abs/2607.06447v1](http://arxiv.org/abs/2607.06447v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.07321](https://arxiv.org/abs/2607.07321) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 4. Beyond Static Evaluation: Building Simulation Environments for Scalable Agentic Reinforcement Learning
-
-**Summary:** arXiv:2607.05773v1 Announce Type: new Abstract: As Large Language Models (LLMs) evolve into autonomous agents, traditional static evaluation fails to capture multi-step decision-making.
-
-**Why it matters:** We introduce AgenticAI-Supervisor, an API and UI-driven RL Gym environment that decouples environment creation from scalable execution.
-
-**Link:** [https://arxiv.org/abs/2607.05773](https://arxiv.org/abs/2607.05773) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. AgoraSim: A Hybrid Agent-Based Modeling Framework
+### 3. Ad Headline Generation using Self-Critical Masked Language Model
 
-**Summary:** arXiv:2607.05999v1 Announce Type: new Abstract: LLM-agent simulations make natural-language social scenarios easy to instantiate, but their outputs can be overread as predictions and are often difficult to compare with explicit social dynamics.
+**Summary:** arXiv:2607.06818v1 Announce Type: new Abstract: For any E-commerce website it is a nontrivial problem to build enduring advertisements that attract shoppers.
 
-**Why it matters:** We present AgoraSim, a hybrid agent-based modeling framework for scenario-oriented social reaction analysis.
+**Why it matters:** It is hard to pass the creative quality bar of the website, especially at a large scale.
 
-**Link:** [https://arxiv.org/abs/2607.05999](https://arxiv.org/abs/2607.05999) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.06818](https://arxiv.org/abs/2607.06818) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. MILES: Modular Instruction Memory with Learnable Selection for Self-Improving LLM Reasoning
+
+**Summary:** arXiv:2607.06974v1 Announce Type: new Abstract: Large language models (LLMs) increasingly improve their reasoning at test time via additional computation, yet most existing works treat each problem in isolation.
+
+**Why it matters:** When problems arrive sequentially, accumulating reusable experience across them can further improve performance.
+
+**Link:** [https://arxiv.org/abs/2607.06974](https://arxiv.org/abs/2607.06974) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. When Does In-Context Search Help? A Sampling-Complexity Theory of Reflection-Driven Reasoning
+
+**Summary:** arXiv:2607.06720v1 Announce Type: new Abstract: Training large language models (LLMs) with extended reasoning has enabled in-context search, in which models iteratively generate, critique, and revise solution attempts.
+
+**Why it matters:** We provide a theoretical analysis of in-context search by modeling it as approximate inference over reasoning traces, where the base model defines a prior and self-reflection provides feedback for pos
+
+**Link:** [https://arxiv.org/abs/2607.06720](https://arxiv.org/abs/2607.06720) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
 ## Crypto / Web3
 
-### 1. Text Distance from Nested and Hierarchical Repetitions: A Compression-Based Perspective
+### 1. Finding and Understanding Miscompilation Bugs in the Solidity Compiler
 
-**Summary:** arXiv:2607.05416v1 Announce Type: new Abstract: We present a new method for structural sequence analysis grounded in Algorithmic Information Theory (AIT).
+**Summary:** Smart contract compilers are critical to ensuring the correctness of public blockchains whose defining characteristics are open-source and immutable code.
 
-**Why it matters:** At its core is the Ladderpath approach, which extracts nested and hierarchical relationships among repeated substructures in linguistic sequences -- an instantiation of AIT's principle of describing d
+**Why it matters:** We created SolSmith, a semantics-aware differential fuzz testing tool, to improve the quality of the Solidity compiler -- the most popular compiler for the Ethereum blockchain -- and spent over three 
 
-**Link:** [https://arxiv.org/abs/2607.05416](https://arxiv.org/abs/2607.05416) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.07217v1](http://arxiv.org/abs/2607.07217v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation
-
-**Summary:** Multi-hop retrieval-augmented generation (RAG) acquires evidence sequentially, with each new document potentially revealing missing facts, bridge entities, query defects, or sufficient support for answering.
-
-**Why it matters:** Existing methods provide useful operations such as iterative retrieval, query reformulation, evidence critique, and sufficiency judging, but typically organize them within method-specific pipelines or
-
-**Link:** [http://arxiv.org/abs/2607.06507v1](http://arxiv.org/abs/2607.06507v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Open Source`
 
 
-### 3. Safe Bayesian Optimization with Counterfactual Policies
+### 2. How Reliable Is the Multi-Input Heuristic for Bitcoin Address Clustering in Law Enforcement Contexts?
 
-**Summary:** arXiv:2607.05620v1 Announce Type: new Abstract: In many decision-making settings, new interventions are acceptable only if they do not reduce outcomes below some established threshold.
+**Summary:** Address clustering is an important technique in blockchain forensics, widely employed by law enforcement to trace illicit crypto asset flows.
 
-**Why it matters:** For example, in clinical medicine, new treatments are often acceptable only if they do not worsen outcomes relative to an established standard of care.
+**Why it matters:** The multi-input heuristic (MIH), which clusters addresses potentially associated with the same entity, is the most widely used.
 
-**Link:** [https://arxiv.org/abs/2607.05620](https://arxiv.org/abs/2607.05620) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Bitcoin dominance hits one-month low as altcoin winners start breaking away
-
-**Summary:** Bitcoin's dominance dropped to a one-month low of 54%, down from 58.12%, according to CoinGecko's dominance table.
-
-**Why it matters:** Over the same stretch, the &#8220;Others&#8221; bucket, representing everything outside Bitcoin, Ethereum, and stablecoins, climbed from 19.39% to 24.68% of total crypto market cap.
-
-**Link:** [https://cryptoslate.com/bitcoin-dominance-hits-one-month-low-as-altcoin-winners-start-breaking-away/](https://cryptoslate.com/bitcoin-dominance-hits-one-month-low-as-altcoin-winners-start-breaking-away/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2607.07414v1](http://arxiv.org/abs/2607.07414v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Ethereum is losing ownership of crypto payments as Base moves $565B in stablecoins
+### 3. zk-ScalHard: Scalable and Hardware-Rooted Privacy-Preserving Authentication for Secure OTA Updates in Zonal SDVs
 
-**Summary:** Visa's adjusted June data shows L2s competing for the dollar flows that could define crypto payments.
+**Summary:** The automotive industry is transitioning to Zonal-oriented Architectures (ZoA) for Software-Defined Vehicles (SDVs), enabling frequent over-the-air (OTA) updates for 100+ Electronic Control Units (ECUs).
 
-**Why it matters:** The post Ethereum is losing ownership of crypto payments as Base moves $565B in stablecoins appeared first on CryptoSlate.
+**Why it matters:** While OTA updates improve efficiency, they introduce safety-critical security risks.
 
-**Link:** [https://cryptoslate.com/base-moved-565b-in-stablecoins-revealing-that-ethereum-could-lose-ownership-of-the-crypto-payment-layer/](https://cryptoslate.com/base-moved-565b-in-stablecoins-revealing-that-ethereum-could-lose-ownership-of-the-crypto-payment-layer/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2607.07371v1](http://arxiv.org/abs/2607.07371v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+
+
+### 4. Monitoring Vulnerabilities in Next-Generation Automotive Operating Systems
+
+**Summary:** Software-defined vehicles (SDVs) are revolutionizing transportation by integrating complex, interconnected hardware, and software systems.
+
+**Why it matters:** This evolution introduces significant security challenges.
+
+**Link:** [http://arxiv.org/abs/2607.07226v1](http://arxiv.org/abs/2607.07226v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
+
+
+### 5. Tom Lee’s Bitmine adds $70 million worth of ETH to treasury: onchain analyst
+
+**Summary:** Bitmine's most recent disclosure shows that it holds 5.74 million ETH, roughly 4.8% of Ethereum's circulating supply.
+
+**Why it matters:** New development in tom lee’s bitmine adds $70 million worth of eth to treasury.
+
+**Link:** [https://www.theblock.co/post/407536/tom-lee-bitmine-reportedly-adds-70-million?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407536/tom-lee-bitmine-reportedly-adds-70-million?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. Poster: Mind the Gap -- Characterizing the Temporal Blind Spot Between GSB and DNS Resolution
+### 1. When Do Geometric Algebra Layers Beat Scalarization? A Controlled Study on SO(3)-Equivariant Vector Laws
 
-**Summary:** Google Safe Browsing (GSB) and DNS resolution operate concurrently during browser navigation, yet their packet-level synchronization remains understudied.
+**Summary:** arXiv:2607.06634v1 Announce Type: new Abstract: Compact networks built from Clifford algebra Cl(3,0) primitives are exactly SO(3)-equivariant and learn synthetic 3D vector laws from few samples.
 
-**Why it matters:** This work characterizes the timing gap (\(Δ_{time}\)) between GSB-related query close events and parallel DNS resolution responses, identifying a consistent temporal offset with potential security rel
+**Why it matters:** We ask whether the geometric algebra structure itself contributes anything beyond exact equivariance.
 
-**Link:** [http://arxiv.org/abs/2607.06134v1](http://arxiv.org/abs/2607.06134v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.06634](https://arxiv.org/abs/2607.06634) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Federated Physics-Grounded Reinforcement Learning for Distributed Stability Control in Smart Grids
-
-**Summary:** arXiv:2607.05553v1 Announce Type: new Abstract: Transient stability control in smart grids requires rapid post-fault damping of generator frequency and rotor angle deviations to prevent cascading failures.
-
-**Why it matters:** This paper proposes FedPPO-PG, a Federated Multi-Agent Proximal Policy Optimization framework with Physics-Grounded neighborhoods, which reformulates transient stability control as a cooperative multi
-
-**Link:** [https://arxiv.org/abs/2607.05553](https://arxiv.org/abs/2607.05553) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. SafeImpute: Reliable Clinical Data Imputation via Conformal Selection
+### 2. Measuring Intelligence Beyond Human Scale
 
-**Summary:** arXiv:2607.05613v1 Announce Type: new Abstract: Clinical care often relies on key laboratory indicators, yet real-world patient visits are sparse and tests are ordered irregularly, leading to pervasive missingness.
+**Summary:** arXiv:2607.07040v1 Announce Type: new Abstract: How can we measure intelligence beyond human capability?
 
-**Why it matters:** While many imputation methods improve average accuracy, they provide limited guidance on which imputed values are reliable enough for high-stakes downstream use.
+**Why it matters:** Human-authored benchmarks saturate, and above human capability, examiners may not know which tasks are both hard and verifiable.
 
-**Link:** [https://arxiv.org/abs/2607.05613](https://arxiv.org/abs/2607.05613) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.07040](https://arxiv.org/abs/2607.07040) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. WHERE to Generate Matters: Budget-Aware Synthetic Augmentation for Label Skewed Federated Learning
+
+**Summary:** arXiv:2607.06616v1 Announce Type: new Abstract: Label skew in federated learning (FL) causes client drift and degrades global accuracy.
+
+**Why it matters:** Synthetic data augmentation can reduce this imbalance; however, full class balancing requires substantial computation cost.
+
+**Link:** [https://arxiv.org/abs/2607.06616](https://arxiv.org/abs/2607.06616) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Safe2Hail: A Forensic-Driven Post-Trip Tracking Framework for Ride-Hailing Safety in Africa
+
+**Summary:** Ride-hailing mobile apps have become an essential feature in the mobility ecosystem in Africa, offering much safer and much more affordable rides.
+
+**Why it matters:** Although user bases have increased and the number of daily trips has proliferated, reports of imminent safety threats, particularly after the cancellation of the ride or the ride is prematurely termin
+
+**Link:** [http://arxiv.org/abs/2607.07271v1](http://arxiv.org/abs/2607.07271v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. RPAM: A Principled Metric for Evaluating Associations in Language Models with High Predictive Validity in Downstream Outputs
+### 5. XBOX Cuts; Bundling and the Internet Solvent; Transaction, Coordination, and Sunk Costs
 
-**Summary:** arXiv:2607.05679v1 Announce Type: new Abstract: Language models (LMs) exhibit problematic biases, such as stereotypes.
+**Summary:** Microsoft's Xbox division is conducting big layoffs, as the company deals with abject failure of its Game Pass strategy.
 
-**Why it matters:** Effectively analyzing and mitigating such biases requires accurate and generalizable evaluation methods of the underlying associations.
+**Why it matters:** New development in xbox cuts; bundling and the internet solvent; transaction, coordination, and sunk costs.
 
-**Link:** [https://arxiv.org/abs/2607.05679](https://arxiv.org/abs/2607.05679) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. A Script for Mark Zuckerberg
-
-**Summary:** A script for what Mark Zuckerberg should say on Meta's next earnings call.
-
-**Why it matters:** New development in a script for mark zuckerberg.
-
-**Link:** [https://stratechery.com/2026/a-script-for-mark-zuckerberg/](https://stratechery.com/2026/a-script-for-mark-zuckerberg/) | Source: Stratechery by Ben Thompson
+**Link:** [https://stratechery.com/2026/xbox-cuts-bundling-and-the-internet-solvent-transaction-coordination-and-sunk-costs/](https://stratechery.com/2026/xbox-cuts-bundling-and-the-internet-solvent-transaction-coordination-and-sunk-costs/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Breaking Structural Isolation: Scalable Graph Clustering via Community-Aware Sampling and Structural Entropy
+### 1. Audio Sentiment Analysis via Distillation and Cross-Modal Integration of Generated Multilingual Transcripts
 
-**Summary:** arXiv:2607.05469v1 Announce Type: new Abstract: Unsupervised graph clustering is a fundamental technique for uncovering underlying semantic patterns in large-scale networks.
+**Summary:** arXiv:2607.06611v1 Announce Type: new Abstract: Automatically recognizing the sentiment, positive or negative, from speech is a challenging task, requiring both the analysis of vocal inflections and the interpretation of uttered words.
 
-**Why it matters:** Although Graph Contrastive Learning has demonstrated promising performance, existing methods often suffer from the "structural isolation" issue during mini-batch training, making it challenging to cap
+**Why it matters:** Recent solutions rely on audio foundation models to solve the task, but it remains unclear if such models can take all aspects into account.
 
-**Link:** [https://arxiv.org/abs/2607.05469](https://arxiv.org/abs/2607.05469) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.06611](https://arxiv.org/abs/2607.06611) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Multimodal Molecular Representation Learning with Graph Neural Networks, Deep & Cross Networks, and SMILES Embeddings
-
-**Summary:** arXiv:2607.05736v1 Announce Type: new Abstract: Molecular property prediction often relies on isolated data modalities, where continuous 3D graph neural networks (GNNs) struggle to efficiently capture long-range topological dependencies and exact mac
-
-**Why it matters:** In this work, we introduce a parameter-efficient Tri-Branch Modular Fusion Neural Network that synthesizes three orthogonal modalities: 3D spatial geometry (SchNet), discrete topological grammar (SMIL
-
-**Link:** [https://arxiv.org/abs/2607.05736](https://arxiv.org/abs/2607.05736) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 3. CurateEvo: Data-Curation Evolving for Agentic Post-Training
+### 2. CARLA-GS: Decoupling Representation, Reasoning, and Physics Simulation for Autonomous Driving Corner-Case Synthesis
 
-**Summary:** arXiv:2607.06140v1 Announce Type: new Abstract: Large language model (LLM) agents require post-training methods that can improve long-horizon decision making from environment feedback.
+**Summary:** Safety evaluation for autonomous driving is dominated by rare, safety-critical interactions, motivating simulators that can deliberately synthesize corner cases with photorealistic observations.
 
-**Why it matters:** However, existing agentic post-training pipelines often treat data curation as a fixed preprocessing step, focusing mainly on data augmentation while neglecting filtering, refinement, and adaptation t
+**Why it matters:** Corner-case generation is inherently a multi-source problem spanning visual representation, scene reasoning, and vehicle trajectory generation and control.
 
-**Link:** [https://arxiv.org/abs/2607.06140](https://arxiv.org/abs/2607.06140) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.07601v1](http://arxiv.org/abs/2607.07601v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. Max Out GRPO Signal: Adaptive Trace Prefix Control for Hard Reasoning Problems
+
+**Summary:** Group Relative Policy Optimization (GRPO) stalls on a model's hardest problems: when no rollout in a group succeeds, the group-relative advantages vanish and the problem contributes no gradient, wasting the frontier examples we most want to learn fro
+
+**Why it matters:** Prepending a correct prefix of a reference solution raises the success rate, making prefix length a continuous knob on difficulty.
+
+**Link:** [http://arxiv.org/abs/2607.07674v1](http://arxiv.org/abs/2607.07674v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. Reasoning Consistency Scanning: A Framework for Auditing Chain-of-Thought Validity in AI Safety Evaluations
+
+**Summary:** arXiv:2607.07229v1 Announce Type: new Abstract: Prior work has shown that chain-of-thought (CoT) reasoning is often unfaithful: a model's stated reasoning does not reliably reflect the process that produced its output.
+
+**Why it matters:** Detecting unfaithfulness, though, requires controlled experimental interventions, which cannot be applied to evaluation transcripts after the fact.
+
+**Link:** [https://arxiv.org/abs/2607.07229](https://arxiv.org/abs/2607.07229) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Do LLM-Generated Skills Make Better AI Data Scientists? A Component Ablation Across Data-Science Workflows
+
+**Summary:** arXiv:2607.07504v1 Announce Type: new Abstract: Product data scientists often ask LLM-based agents to help with recurring execution tasks such as cleaning data, writing SQL, choosing statistical tests, and formatting results.
+
+**Why it matters:** Reusable skill files are meant to avoid prompting from scratch by packaging guidance for a task family.
+
+**Link:** [https://arxiv.org/abs/2607.07504](https://arxiv.org/abs/2607.07504) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Graph Convolutional Attention: A Spectral Perspective on Graph Denoising and Diffusion
-
-**Summary:** Denoising graphs is a fundamental problem in graph learning and the core operation of graph diffusion models.
-
-**Why it matters:** Attention-based architectures like graph transformers have recently shown promise in denoising graphs.
-
-**Link:** [http://arxiv.org/abs/2607.06546v1](http://arxiv.org/abs/2607.06546v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. FreqDepthKV: Frequency-Guided Depth Sharing for Robust KV Cache Compression in Long-Context LLM Inference
-
-**Summary:** Long-context LLM inference is increasingly limited by the memory and bandwidth cost of KV caches, yet aggressive compression can remove the layer-specific evidence needed for retrieval and multi-step reasoning.
-
-**Why it matters:** We introduce FreqDepthKV, an inference-time cache compression method that factorizes adjacent-layer KV states into shared low-frequency depth components and sparse high-frequency residuals.
-
-**Link:** [http://arxiv.org/abs/2607.06519v1](http://arxiv.org/abs/2607.06519v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-09. Items are ranked by automated relevance scoring; verify before acting.*
