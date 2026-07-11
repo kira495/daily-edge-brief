@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-10
+# Daily Edge Brief — 2026-07-11
 
 ## TL;DR
 
-- arXiv:2607.08018v1 Announce Type: new Abstract: LLMs often struggle to balance compositionality with knowledgeability, a challenge we define as Composition-Knowledge Dichotomy. [LLM] [Reasoning] [DeFi]
-- arXiv:2607.08066v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring is a promising safety mechanism for AI agents, based on the premise that visible reasoning traces can surface misaligned or deceptive behavior. [LLM] [Reasoning] [Security]
-- arXiv:2607.07719v1 Announce Type: new Abstract: Parameter-efficient fine-tuning adapts a large language model to one task cheaply, but across a task sequence LoRA-style methods keep stacking low-rank updates on the same frozen weight, so each new tas [LLM]
-- arXiv:2607.07976v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in enhancing the reasoning capabilities of large language models (LLMs). [LLM] [Reasoning]
-- arXiv:2607.08332v1 Announce Type: new Abstract: Financial markets are noisy, non-stationary, and high-dimensional, making it difficult to discover predictive and robust trading signals. [LLM]
-- The battle for verifiable data is increasingly defining the AI race, from Meta to Grok to the frontier labs. [DeFi]
+- arXiv:2607.08046v1 Announce Type: new Abstract: Large language models fine-tuned for forecasting can be accurate yet poorly calibrated, and their chain-of-thought (CoT) reasoning may not faithfully reflect the evidence behind a forecast. [LLM] [Reasoning]
+- arXiv:2607.08186v1 Announce Type: new Abstract: Scaling Large Language Models (LLMs) has been driven mainly by enlarging the Transformer backbone, but for an already-strong model this requires another round of costly pretraining. [LLM] [Scaling]
+- Accurate 3D terrain maps are essential for emergency response when assessing wildfire hazards. 
+- We address liquidity placement in the Bitcoin Lightning Network (LN): given a fixed budget, which channels should a node open to maximize its routing capacity? 
+- Speculative decoding accelerates LLM inference by drafting several tokens and verifying them in parallel. [LLM]
+- JPMorgan sees Wall Street’s shift toward private blockchains as a deeper threat to Bitcoin than Strategy selling its BTC. [DeFi]
 
 ## AI Research
 
-### 1. Concretized Proposition Prompting Resolves Composition-Knowledge Dichotomy in Large Language Models
+### 1. What LLM Forecasters Know but Don't Say: Probing Internal Representations for Calibration and Faithfulness
 
-**Summary:** arXiv:2607.08018v1 Announce Type: new Abstract: LLMs often struggle to balance compositionality with knowledgeability, a challenge we define as Composition-Knowledge Dichotomy.
+**Summary:** arXiv:2607.08046v1 Announce Type: new Abstract: Large language models fine-tuned for forecasting can be accurate yet poorly calibrated, and their chain-of-thought (CoT) reasoning may not faithfully reflect the evidence behind a forecast.
 
-**Why it matters:** To address this, we propose Concretized Proposition Prompting (CPP), a framework that explicitly concretizes propositions relevant to questions.
+**Why it matters:** We ask whether internal representations offer a more direct window into both.
 
-**Link:** [https://arxiv.org/abs/2607.08018](https://arxiv.org/abs/2607.08018) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. Persuasion Attacks Can Decrease Effectiveness of CoT Monitoring
-
-**Summary:** arXiv:2607.08066v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring is a promising safety mechanism for AI agents, based on the premise that visible reasoning traces can surface misaligned or deceptive behavior.
-
-**Why it matters:** While effective in standard scenarios, recent work highlights that LLMs remain vulnerable to persuasion-based jailbreaks, where natural-language arguments override model constraints.
-
-**Link:** [https://arxiv.org/abs/2607.08066](https://arxiv.org/abs/2607.08066) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
-
-
-### 3. ReCoLoRA: Spectrum-Aware Recursive Consolidation for Continual LLM Fine-Tuning
-
-**Summary:** arXiv:2607.07719v1 Announce Type: new Abstract: Parameter-efficient fine-tuning adapts a large language model to one task cheaply, but across a task sequence LoRA-style methods keep stacking low-rank updates on the same frozen weight, so each new tas
-
-**Why it matters:** We present ReCoLoRA (Recursive Consolidation of Low-Rank Adapters), a spectrum-aware framework for continual fine-tuning: adapters are initialized from a randomized SVD of the pretrained weight, per-l
-
-**Link:** [https://arxiv.org/abs/2607.07719](https://arxiv.org/abs/2607.07719) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. When Implausible Tokens Get Reinforced: Tail-Aware Credit Calibration for LLM Reinforcement Learning
-
-**Summary:** arXiv:2607.07976v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved remarkable success in enhancing the reasoning capabilities of large language models (LLMs).
-
-**Why it matters:** However, widely used critic-free RL methods rely on uniform credit assignment, broadcasting the same advantage to all tokens regardless of their differences.
-
-**Link:** [https://arxiv.org/abs/2607.07976](https://arxiv.org/abs/2607.07976) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.08046](https://arxiv.org/abs/2607.08046) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. XALPHA: A Memory-Driven AI Quant Researcher for Hypothesis-to-Code Alpha Discovery
+### 2. Hidden Decoding at Scale: Latent Computation Scaling for Large Language Models
 
-**Summary:** arXiv:2607.08332v1 Announce Type: new Abstract: Financial markets are noisy, non-stationary, and high-dimensional, making it difficult to discover predictive and robust trading signals.
+**Summary:** arXiv:2607.08186v1 Announce Type: new Abstract: Scaling Large Language Models (LLMs) has been driven mainly by enlarging the Transformer backbone, but for an already-strong model this requires another round of costly pretraining.
 
-**Why it matters:** Alpha discovery has evolved from manual factor design to machine learning, evolutionary search, and recent LLM-based frameworks, improving the efficiency of factor generation, search, and evaluation.
+**Why it matters:** We study whether an existing backbone can keep improving by allocating more computation to each token while leaving the Transformer backbone fixed.
 
-**Link:** [https://arxiv.org/abs/2607.08332](https://arxiv.org/abs/2607.08332) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.08186](https://arxiv.org/abs/2607.08186) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 3. LTM: Large-scale Terrain Model for Wildfire-prone Landscapes
+
+**Summary:** Accurate 3D terrain maps are essential for emergency response when assessing wildfire hazards.
+
+**Why it matters:** However, wildfire-prone regions often span vast areas where conventional reconstruction methods underperform.
+
+**Link:** [http://arxiv.org/abs/2607.08711v1](http://arxiv.org/abs/2607.08711v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. MPFlow: Learning Budgeted Max-Flow Optimization on the Lightning Network with Deep Graph Reinforcement Learning
+
+**Summary:** We address liquidity placement in the Bitcoin Lightning Network (LN): given a fixed budget, which channels should a node open to maximize its routing capacity?
+
+**Why it matters:** We cast this as a budget-constrained combinatorial optimization problem on graphs, selecting $k$ edge additions that maximize $s$--$t$ max-flow, a theory-grounded measure of routing capacity, and solv
+
+**Link:** [http://arxiv.org/abs/2607.08703v1](http://arxiv.org/abs/2607.08703v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. DominoTree: Conditional Tree-Structured Drafting with Domino for Speculative Decoding
+
+**Summary:** Speculative decoding accelerates LLM inference by drafting several tokens and verifying them in parallel.
+
+**Why it matters:** Block-diffusion drafters such as DFlash produce a draft block in one pass but model only per-position marginals; best-first tree methods such as DDTree expand candidate trees from those marginals.
+
+**Link:** [http://arxiv.org/abs/2607.08642v1](http://arxiv.org/abs/2607.08642v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Muse Image, Grok 4.5, Alex Karp on CNBC
+### 1. JPMorgan’s $4.7T private blockchain warning just gave Bitcoin bulls fresh ammunition
 
-**Summary:** The battle for verifiable data is increasingly defining the AI race, from Meta to Grok to the frontier labs.
+**Summary:** JPMorgan sees Wall Street’s shift toward private blockchains as a deeper threat to Bitcoin than Strategy selling its BTC.
 
-**Why it matters:** New development in muse image, grok 4.5, alex karp on cnbc.
+**Why it matters:** JPMorgan warned that shifting tokenization, payments, and settlement onto closed networks could drain activity, liquidity, and capital from crypto while pushing valuations lower.
 
-**Link:** [https://stratechery.com/2026/muse-image-grok-4-5-alex-karp-on-cnbc/](https://stratechery.com/2026/muse-image-grok-4-5-alex-karp-on-cnbc/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/jpmorgans-4-7t-private-blockchain-warning-just-gave-bitcoin-a-new-bull-case/](https://cryptoslate.com/jpmorgans-4-7t-private-blockchain-warning-just-gave-bitcoin-a-new-bull-case/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Stablecoins under Stress in a National Economy: Transaction-Level Evidence from Austrian Crypto-Asset Service Providers
+### 2. SK Hynix’s $26.5 billion US listing brought to Telegram users via xStocks
 
-**Summary:** Cryptoassets are increasingly entangled with the traditional financial system, and how this activity integrates into national economies and behaves under stress bears on financial stability and the design of public digital money.
+**Summary:** Solana said that tokenized SK Hynix shares on SOL can be acquired through Backpack, xStocks and Ondo Finance.
 
-**Why it matters:** However, blockchain pseudonymity and the lack of geographic identifiers force existing work to rely on indirect proxies to infer and locate market participants.
+**Why it matters:** New development in sk hynix’s $26.5 billion us listing brought to telegram users via xstocks.
 
-**Link:** [http://arxiv.org/abs/2607.08524v1](http://arxiv.org/abs/2607.08524v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. TRM-Raft: A Byzantine-Resistant Raft Consensus via Integrated Trust and Reputation Model
-
-**Summary:** Internetware envisions autonomous software entities collaborating over the open Internet.
-
-**Why it matters:** Raft consensus is widely adopted for its simplicity and performance in distributed coordination, e.g., service registries and blockchains.
-
-**Link:** [http://arxiv.org/abs/2607.08666v1](http://arxiv.org/abs/2607.08666v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. New Hampshire rejects $100M Bitcoin-backed bond after public finance hearing
-
-**Summary:** The July 8 council hearing will show whether BTC collateral can move from credit design into a government approval process.
-
-**Why it matters:** The post New Hampshire rejects $100M Bitcoin-backed bond after public finance hearing appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/new-hampshire-rejects-100m-bitcoin-backed-bond/](https://cryptoslate.com/new-hampshire-rejects-100m-bitcoin-backed-bond/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/407923/sk-hynixs-26-5-billion-us-listing-brought-to-telegram-users-via-xstocks?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407923/sk-hynixs-26-5-billion-us-listing-brought-to-telegram-users-via-xstocks?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Ethereum Foundation says AI agents find real bugs, but most are false positives
+### 3. Cambridge research puts 31% of Ethereum node activity in the US, where a third offline can stall finalization
 
-**Summary:** The Ethereum Foundation's Protocol Security team has been using coordinated AI agents to test critical network infrastructure.
+**Summary:** Cambridge finds 31% of Ethereum node activity in the U.S., clustered on AWS, Hetzner and OVH, raising jurisdictional/counterparty questions.
 
-**Why it matters:** New development in ethereum foundation says ai agents find real bugs, but most are false positives.
+**Why it matters:** New development in cambridge research puts 31% of ethereum node activity in the us, where a third offline can stall finalization.
 
-**Link:** [https://www.theblock.co/post/407793/ethereum-foundation-says-ai-agents-find-real-bugs-but-most-are-false-positives?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407793/ethereum-foundation-says-ai-agents-find-real-bugs-but-most-are-false-positives?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/407909/cambridge-research-puts-ethereum-node-activity-in-us-where-third-offline-can-stall-finalization?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407909/cambridge-research-puts-ethereum-node-activity-in-us-where-third-offline-can-stall-finalization?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED
+
+
+### 4. ‘Communication challenge, nothing more’: Standard Chartered keeps $100,000 bitcoin target, calls Strategy selloff a signaling problem
+
+**Summary:** Standard Chartered retained its $100,000 end-2026 bitcoin target, calling Strategy's STRC pivot a signaling problem, not a solvency one.
+
+**Why it matters:** New development in ‘communication challenge, nothing more’.
+
+**Link:** [https://www.theblock.co/post/407884/communication-challenge-nothing-more-standard-chartered-keeps-100000-bitcoin-target-calls-strategy-selloff-a-signaling-problem?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407884/communication-challenge-nothing-more-standard-chartered-keeps-100000-bitcoin-target-calls-strategy-selloff-a-signaling-problem?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Bitcoin’s $10 billion credit market keeps growing after its first major selloff
+
+**Summary:** Bitcoin’s more than $10 billion corporate credit market is still attracting new entrants after a June selloff triggered margin calls and drove its leading preferred shares far below par.
+
+**Why it matters:** A new report from BitcoinTreasuries.net described the downturn as the sector’s first meaningful stress test, offering an early measure of whether companies can reliably build financing [&#8230;] The p
+
+**Link:** [https://cryptoslate.com/bitcoins-10-billion-credit-market-keeps-growing-after-its-first-major-selloff/](https://cryptoslate.com/bitcoins-10-billion-credit-market-keeps-growing-after-its-first-major-selloff/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. MulTTiPop: A Multitrack Transcription Dataset for Pop Music
+### 1. Reverse Engineering Compliance: A Dual-Graph Verification Framework for Auditing Legacy IT Security Concepts
 
-**Summary:** We present MulTTiPop, a dataset of pop music segments and their associated multitrack MIDI recordings for the evaluation of automatic music transcription models.
+**Summary:** The NIS-2 Directive increases the need for continuous, auditable compliance evidence and motivates a shift from document-based compliance toward machine-readable compliance artifacts.
 
-**Why it matters:** MulTTiPop contains 572 segments of popular music totaling 3.5 hours of audio, and contains songs from diverse genres and decades from the 1930s to 2000s.
+**Why it matters:** The Open Security Controls Assessment Language (OSCAL) is a standard for this purpose, which the German Federal Office for Information Security (BSI) is adapting with Grundschutz++.
 
-**Link:** [http://arxiv.org/abs/2607.08756v1](http://arxiv.org/abs/2607.08756v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Secure Decentralized Federated Learning via Gossip and Virtual Voting
-
-**Summary:** Decentralized federated learning (DFL) removes the central server by letting nodes exchange model updates through peer-to-peer gossip, but existing gossip-based methods often lack provenance finality and resilience to Byzantine or lazy participants.
-
-**Why it matters:** Ledger-assisted federated learning (FL) improves auditability, yet blockchains, shards, or settlement committees can reintroduce global coordination costs that conflict with DFL locality.
-
-**Link:** [http://arxiv.org/abs/2607.08651v1](http://arxiv.org/abs/2607.08651v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.08292v1](http://arxiv.org/abs/2607.08292v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 3. Federated Deep Learning for Privacy-Preserving Cardiovascular Disease Risk Prediction
+### 2. Dimensionality Reduction Meets Network Science: Sensemaking on UMAP's kNN Graph
 
-**Summary:** Cardiovascular disease risk prediction models often rely on data from a single institution or centrally pooled datasets.
+**Summary:** While UMAP is widely used for exploring high-dimensional data, typical workflows focus on its lower-dimensional embedding, largely overlooking the rich k-nearest-neighbor (kNN) graph that UMAP constructs internally.
 
-**Why it matters:** Extending these models across institutions could be limited by privacy regulations and constraints on sharing patient-level data.
+**Why it matters:** This graph encodes the data manifold in its original high-dimensional space, before the distortion that UMAP's 2D projection introduces.
 
-**Link:** [http://arxiv.org/abs/2607.08595v1](http://arxiv.org/abs/2607.08595v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.08746v1](http://arxiv.org/abs/2607.08746v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Regulation`
-
-
-### 4. Locality of Curve-Decoding and Improved Proximity Gaps
-
-**Summary:** Proximity gaps are a property of error correcting codes that arise in the study of Interactive Oracle Proofs (IOPs) and Succinct Non-interactive Arguments of Zero Knowledge (SNARKs).
-
-**Why it matters:** Recent work of Goyal and Guruswami has established near-optimal proximity gaps for many families of codes, including subspace design codes, as well as random ensembles like random linear codes, Reed-S
-
-**Link:** [http://arxiv.org/abs/2607.08516v1](http://arxiv.org/abs/2607.08516v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `ZK`
+**Confidence:** MED
 
 
-### 5. Securing Autonomous Vehicle Systems via Twin-Aware Federated Reinforcement Learning
+### 3. 2026.28: XBOX On the Rocks
 
-**Summary:** Federated reinforcement learning (FRL) is crucial for enabling collaborative learning across multiple agents without sharing raw data, thereby enhancing privacy and scalability in the decision-making process within dynamic vehicular environments.
+**Summary:** The best Stratechery content from the week of July 6, 2026, including a word from Mark Zuckerberg*, pulling the plug on XBOX, and toilet talk.
 
-**Why it matters:** However, poisoning attacks pose a significant threat to the security and reliability of FRL-based systems, particularly in safety-critical autonomous driving, where this vulnerability remains largely 
+**Why it matters:** New development in 2026.28.
 
-**Link:** [http://arxiv.org/abs/2607.08137v1](http://arxiv.org/abs/2607.08137v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/xbox-on-the-rocks/](https://stratechery.com/2026/xbox-on-the-rocks/) | Source: Stratechery by Ben Thompson
 
-**Confidence:** MED | **Tags:** `Security` `Rates` `Regulation`
+**Confidence:** MED
+
+
+### 4. Nuclear Energy Services Firm Holtec Joins Sector’s IPO Rush
+
+**Summary:** Holtec Nuclear Corp.
+
+**Why it matters:** filed for a US initial public offering, becoming the latest in the sector to try to capitalize on data centers’ growing power demands.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-07-10/nuclear-energy-services-firm-holtec-joins-sector-s-ipo-rush](https://www.bloomberg.com/news/articles/2026-07-10/nuclear-energy-services-firm-holtec-joins-sector-s-ipo-rush) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Gensler: Big Deals a Sign of 'High-Valuation Market'
+
+**Summary:** Gary Gensler, Former SEC Chair and professor at MIT Sloan School of Management, joins Romaine Bostick and Katie Greifeld on Bloomberg's 'The Close' and discusses the significant return of IPO activity including SK Hynix, which raised $26.5 billion in
+
+**Why it matters:** He says these big deals are a sign of 'high-valuation market.' (Source: Bloomberg)
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-07-10/gensler-big-deals-a-sign-of-high-valuation-market-video](https://www.bloomberg.com/news/videos/2026-07-10/gensler-big-deals-a-sign-of-high-valuation-market-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Deep Cuts
 
-### 1. ARDY: Autoregressive Diffusion with Hybrid Representation for Interactive Human Motion Generation
+### 1. Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems
 
-**Summary:** Generating realistic 3D human motions in real-time within interactive applications is key for animation, simulation, and humanoid robotics.
+**Summary:** Large language model (LLM) based multi-agent systems enable complex problem solving through coordinated reasoning and action, but their distributed structure also introduces new challenges in diagnosing system-level failures.
 
-**Why it matters:** While recent offline motion generation approaches offer precise control via text and kinematic constraints, they lack the inference speed required for interactive settings.
+**Why it matters:** When an execution fails, identifying which agent is responsible and at what point the trajectory first becomes irreversibly misdirected is difficult due to long-horizon interactions and tightly couple
 
-**Link:** [http://arxiv.org/abs/2607.08741v1](http://arxiv.org/abs/2607.08741v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Aligning Clinical Needs and AI Capabilities: A Survey on LLMs for Medical Reasoning
-
-**Summary:** arXiv:2607.07761v1 Announce Type: new Abstract: Large language models (LLMs) have emerged as important tools in healthcare, showing growing potential for clinical reasoning and patient care.
-
-**Why it matters:** This survey examines recent progress in medical LLMs, focusing on reasoning applications and requirements.
-
-**Link:** [https://arxiv.org/abs/2607.07761](https://arxiv.org/abs/2607.07761) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE
-
-**Summary:** arXiv:2607.07740v1 Announce Type: new Abstract: Modern LLMs are increasingly deployed in long-context applications such as retrieval-augmented generation, repository-level coding, and agentic workflows whose accumulated reasoning and tool traces rout
-
-**Why it matters:** Most existing zero-shot methods fix a single rescaling factor up front, so an aggres
-
-**Link:** [https://arxiv.org/abs/2607.07740](https://arxiv.org/abs/2607.07740) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.07989v1](http://arxiv.org/abs/2607.07989v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
 
 
-### 4. Multimodal Unlearning Across Vision, Language, Video, and Audio: Survey of Methods, Datasets, and Benchmarks
+### 2. A Multi-cluster Boundary Learning Method for Out-of-Scope Intent Detection via MiniLM Embedding
 
-**Summary:** arXiv:2607.07907v1 Announce Type: new Abstract: With the growing adoption of VLMs, DMs, LLMs, and AFMs, these multimodal foundation models can inadvertently encode sensitive, copyrighted, biased, or unsafe cross-modal associations that originate from
+**Summary:** arXiv:2607.07974v1 Announce Type: new Abstract: Intent detection is a critical task that bridges human intents and system actions in human-machine interaction systems.
 
-**Why it matters:** Retraining after deletion requests or policy updates is often impractical, and targeted forgetting remains difficult because knowledge is distributed across shared representations.
+**Why it matters:** However, there still exist challenges for detecting out-of-scope (OOS) intents.
 
-**Link:** [https://arxiv.org/abs/2607.07907](https://arxiv.org/abs/2607.07907) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.07974](https://arxiv.org/abs/2607.07974) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier
+### 3. Hallucination Self-Play: Bootstrapping Reinforced Detector via Evolved Generator
 
-**Summary:** arXiv:2607.07779v1 Announce Type: new Abstract: Recent developments in AI for Mathematics (AI4Math), especially Large Language Model (LLM)-driven theorem provers, has achieved remarkable success in formal proof generation for well-defined mathematica
+**Summary:** arXiv:2607.07993v1 Announce Type: new Abstract: Identifying faithfulness hallucinations in LLM-generated outputs remains challenging due to the scarcity of high-quality annotated data.
 
-**Why it matters:** However, current systems remain fundamentally limited in tackling frontier research mathematics, such as discovering new theorems or resolving open conjectures, which are often open-end
+**Why it matters:** Recent work relies on advanced LLMs to synthesize training data, including rationales, labels, and hallucinated claims.
 
-**Link:** [https://arxiv.org/abs/2607.07779](https://arxiv.org/abs/2607.07779) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.07993](https://arxiv.org/abs/2607.07993) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. From Execution to Education: A Bloom-Aligned Framework for Measuring Educational Control in LLMs
+
+**Summary:** arXiv:2607.08009v1 Announce Type: new Abstract: We introduce a Bloom-aligned framework for measuring educational control in Large Language Models (LLMs): the ability to preserve a task's instructional intent while shifting its cognitive demand toward
+
+**Why it matters:** We apply this framework to programming tasks in computer science education to study the gap between solving tasks and adapting them for learners.
+
+**Link:** [https://arxiv.org/abs/2607.08009](https://arxiv.org/abs/2607.08009) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
+### 5. Tool-Making and Self-Evolving LLM Agents in Low-Latency Systems
+
+**Summary:** arXiv:2607.08010v1 Announce Type: new Abstract: Production LLM agents often waste latency and reliability by regenerating code for the same procedural steps on every request.
+
+**Why it matters:** We replace this inference-time coding loop with an agentic tool-making pipeline that compiles repeated SOP steps into validated, versioned tools before deployment.
+
+**Link:** [https://arxiv.org/abs/2607.08010](https://arxiv.org/abs/2607.08010) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-10. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-11. Items are ranked by automated relevance scoring; verify before acting.*
