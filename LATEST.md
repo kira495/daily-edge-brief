@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-12
+# Daily Edge Brief — 2026-07-13
 
 ## TL;DR
 
-- Scientific ideas rarely start from a blank page. [Reasoning]
-- Recent advances in Vision-Language Models, Large Language Models, and Multimodal Large Language Models have improved autonomous driving tasks such as scene understanding, decision making, trajectory prediction, and visual question answering. [LLM] [Multimodal]
-- Post-training quantization is widely used to deploy large language models in resource-constrained settings, yet its evaluation relies almost exclusively on accuracy and perplexity. [LLM]
-- Repository-level code generation requires implementing target functions while accounting for complex cross-file dependencies and project-specific conventions. 
-- As agentic AI systems are increasingly applied to cyber-physical environments, their evaluation requires assessment of both task performance and trustworthiness. [Security]
-- CoreWeave's latest financing gives hard evidence for the idea that AI infrastructure is competing with Bitcoin for speculative capital, credit appetite, and macro liquidity. [Scaling]
+- The emergence of metaverse platforms has created virtual economies that introduce new challenges related to fraud, bot activity, and illicit financial behavior. [Multimodal]
+- arXiv:2607.09195v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly expected to play a central role in AI-driven scientific discovery. [LLM] [Reasoning]
+- arXiv:2607.09330v1 Announce Type: new Abstract: Embodied agent teams powered by heterogeneous large language models (LLMs) are being widely deployed in physical artificial intelligence such as smart factories, warehouses, and service robotics. [LLM] [Robotics]
+- arXiv:2607.07738v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly applied to reverse-engineering tasks, and recent threat-intelligence reporting shows them operating inside live offensive-security workflows. [LLM] [Regulation]
+- Recent advances in generative modeling have made generated tabular data a practical solution for privacy-sensitive data sharing, where watermarking enables ownership verification. 
+- Quantum information theory (QIT) characterizes the capabilities and fundamental limits of quantum information processing, underpinning quantum communication, computation, and error correction. [DeFi] [Scaling]
 
 ## AI Research
 
-### 1. Ideas Have Genomes: Benchmarking Scientific Lineage Reasoning and Lineage-Grounded Idea Generation
+### 1. TSAI-MetaFraud: A Benchmark Dataset for Financial Fraud Transaction and Behavioral Risk Detection in Metaverse Ecosystems
 
-**Summary:** Scientific ideas rarely start from a blank page.
+**Summary:** The emergence of metaverse platforms has created virtual economies that introduce new challenges related to fraud, bot activity, and illicit financial behavior.
 
-**Why it matters:** They inherit mechanisms, repair known limitations, and recombine pieces of earlier work, much like biological genomes.
+**Why it matters:** Despite growing interest in trustworthy metaverse analytics, existing datasets typically focus on user behavior, authentication, or financial transactions in isolation, limiting the development and re
 
-**Link:** [http://arxiv.org/abs/2607.08758v1](http://arxiv.org/abs/2607.08758v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.09528v1](http://arxiv.org/abs/2607.09528v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 2. AUTOPILOT VQA: Benchmarking Vision-Language Models for Incident-Centric Dashcam Understanding
-
-**Summary:** Recent advances in Vision-Language Models, Large Language Models, and Multimodal Large Language Models have improved autonomous driving tasks such as scene understanding, decision making, trajectory prediction, and visual question answering.
-
-**Why it matters:** However, evaluating whether these models can reliably reason about safety-critical incidents remains challenging.
-
-**Link:** [http://arxiv.org/abs/2607.08745v1](http://arxiv.org/abs/2607.08745v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 3. The Illusion of Equivalency: Statistical Characterization of Quantization Effects in LLMs
+### 2. Toward Auditable AI Scientists: A Hypothesis Evolution Protocol for LLM Agents
 
-**Summary:** Post-training quantization is widely used to deploy large language models in resource-constrained settings, yet its evaluation relies almost exclusively on accuracy and perplexity.
+**Summary:** arXiv:2607.09195v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly expected to play a central role in AI-driven scientific discovery.
 
-**Why it matters:** We show that these metrics fail to capture behavioral changes induced by quantization.
+**Why it matters:** Equipped with broad knowledge, flexible reasoning, and tool use, they have the potential to autonomously explore and solve scientific problems by repeatedly proposing hypotheses, testing them, and rev
 
-**Link:** [http://arxiv.org/abs/2607.08734v1](http://arxiv.org/abs/2607.08734v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.09195](https://arxiv.org/abs/2607.09195) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. ProjAgent: Procedural Similarity Retrieval for Repository-Level Code Generation
+### 3. Communication-Efficient Digital-Twin Coordination for Heterogeneous LLM Embodied Agents over Computing Power Networks
 
-**Summary:** Repository-level code generation requires implementing target functions while accounting for complex cross-file dependencies and project-specific conventions.
+**Summary:** arXiv:2607.09330v1 Announce Type: new Abstract: Embodied agent teams powered by heterogeneous large language models (LLMs) are being widely deployed in physical artificial intelligence such as smart factories, warehouses, and service robotics.
 
-**Why it matters:** Existing retrieval methods predominantly rely on lexical, structural, or semantic similarity, often overlooking repository functions that implement similar procedural logic despite differing in identi
+**Why it matters:** To enable collaboration among such an agent team, efficient coordination mechanisms that operate reliably under limited network resources are required.
 
-**Link:** [http://arxiv.org/abs/2607.08691v1](http://arxiv.org/abs/2607.08691v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.09330](https://arxiv.org/abs/2607.09330) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
+
+
+### 4. REFORGE: A Method for Benchmarking LLMs' Reverse Engineering Capabilities in Decompiled Binary Function Naming
+
+**Summary:** arXiv:2607.07738v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly applied to reverse-engineering tasks, and recent threat-intelligence reporting shows them operating inside live offensive-security workflows.
+
+**Why it matters:** Claims about their capability, however, outpace our ability to measure it.
+
+**Link:** [https://arxiv.org/abs/2607.07738](https://arxiv.org/abs/2607.07738) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. RaMark: Radioactive Watermarking for Generated Tabular Data
+
+**Summary:** Recent advances in generative modeling have made generated tabular data a practical solution for privacy-sensitive data sharing, where watermarking enables ownership verification.
+
+**Why it matters:** However, existing watermarking methods fundamentally fail under retraining attacks, in which an adversary retrains a generative model on a watermarked dataset and regenerates high-utility data that no
+
+**Link:** [http://arxiv.org/abs/2607.09000v1](http://arxiv.org/abs/2607.09000v1) | Source: arXiv
 
 **Confidence:** MED
-
-
-### 5. SolarChain-Eval: A Physics-Constrained Benchmark for Trustworthy Economic Agents in Decentralized Energy Markets
-
-**Summary:** As agentic AI systems are increasingly applied to cyber-physical environments, their evaluation requires assessment of both task performance and trustworthiness.
-
-**Why it matters:** In decentralized energy markets, autonomous agents may improve market utility, but may also exploit invalid physical data, create artificial liquidity, and produce unstable governance decisions.
-
-**Link:** [http://arxiv.org/abs/2607.08681v1](http://arxiv.org/abs/2607.08681v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
 
 
 ## Crypto / Web3
 
-### 1. CoreWeave’s $20 billion funding haul shows why Bitcoin is losing the competition for liquidity
+### 1. Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory
 
-**Summary:** CoreWeave's latest financing gives hard evidence for the idea that AI infrastructure is competing with Bitcoin for speculative capital, credit appetite, and macro liquidity.
+**Summary:** Quantum information theory (QIT) characterizes the capabilities and fundamental limits of quantum information processing, underpinning quantum communication, computation, and error correction.
 
-**Why it matters:** The post CoreWeave’s $20 billion funding haul shows why Bitcoin is losing the competition for liquidity appeared first on CryptoSlate.
+**Why it matters:** Formalizing its coding theorems requires connecting finite-block protocols, analytic inequalities, and asymptotic limits within a unified machine-checked framework.
 
-**Link:** [https://cryptoslate.com/coreweaves-20-billion-funding-haul-shows-why-bitcoin-is-losing-the-competition-for-liquidity/](https://cryptoslate.com/coreweaves-20-billion-funding-haul-shows-why-bitcoin-is-losing-the-competition-for-liquidity/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2607.09632v1](http://arxiv.org/abs/2607.09632v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Bitcoin, ether ETFs snap eight-week outflow streaks with $282 million combined inflow
-
-**Summary:** The preceding eight weeks drained a combined $9.46 billion from the two groups, meaning this week’s rebound recovered only about 3% of those outflows.
-
-**Why it matters:** New development in bitcoin, ether etfs snap eight-week outflow streaks with $282 million combined inflow.
-
-**Link:** [https://www.theblock.co/post/407957/bitcoin-ether-etfs-snap-eight-week-outflow-streaks-with-282-million-combined-inflow?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/407957/bitcoin-ether-etfs-snap-eight-week-outflow-streaks-with-282-million-combined-inflow?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
 
 
-### 3. Bitcoin’s $64K rebound has 3 days before its next big challenge threatens to derail momentum
+### 2. Ceci n'est pas une pipe: AI systems as semantic abstractions
 
-**Summary:** July 14 will show whether one day of ETF inflows can outlast firm yields and restrained leverage.
+**Summary:** arXiv:2607.09489v1 Announce Type: new Abstract: An AI system's output is not the fact or world state it appears to describe, but rather an engineered representation.
 
-**Why it matters:** The post Bitcoin’s $64K rebound has 3 days before its next big challenge threatens to derail momentum appeared first on CryptoSlate.
+**Why it matters:** We propose a semantic framework to describe AI systems, to be able to examine the correctness of such representations.
 
-**Link:** [https://cryptoslate.com/bitcoins-64k-rebound-has-three-days-before-its-next-big-challenge-threatens-to-derail-momentum/](https://cryptoslate.com/bitcoins-64k-rebound-has-three-days-before-its-next-big-challenge-threatens-to-derail-momentum/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2607.09489](https://arxiv.org/abs/2607.09489) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Trump’s crypto disclosure exposes an institutional problem that markets price in real time
+### 3. Adam Back’s 30,021 BTC Bitcoin treasury deal just lost the funding structure holding it together
 
-**Summary:** Donald Trump’s latest financial disclosure showed how closely digital-asset policy, personal financial interests, branded tokens, and presidential power now sit together.
+**Summary:** Cantor and BSTR are negotiating new terms after the old financing package stopped being binding, turning a Bitcoin treasury launch into a test of investor demand.
 
-**Why it matters:** His highly scrutinized recent filing points to a governance problem that extends well beyond any one politician, because crypto can convert access, symbolism, and regulatory attitudes into value faste
+**Why it matters:** The post Adam Back’s 30,021 BTC Bitcoin treasury deal just lost the funding structure holding it together appeared first on CryptoSlate.
 
-**Link:** [https://cryptoslate.com/trumps-crypto-disclosure-exposes-an-institutional-problem-that-markets-price-in-real-time/](https://cryptoslate.com/trumps-crypto-disclosure-exposes-an-institutional-problem-that-markets-price-in-real-time/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/adam-backs-30021-btc-bitcoin-treasury-deal-just-lost-the-funding-structure-holding-it-together/](https://cryptoslate.com/adam-backs-30021-btc-bitcoin-treasury-deal-just-lost-the-funding-structure-holding-it-together/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. When Routes Run Out: Adversarial Co-Learning and Explainable Robustness in Quantum Repeater Networks
+
+**Summary:** We study an adversarial bandit problem for entanglement-based quantum-network routing over a modest graph corpus.
+
+**Why it matters:** Alice selects an end-to-end repeater route for an Ekert-91 protocol (E91) representing her move, while Eve selects an attack surface, either edge intercept--resend or repeater memory degradation.
+
+**Link:** [http://arxiv.org/abs/2607.09378v1](http://arxiv.org/abs/2607.09378v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Judge lets Terraform use Jump lawsuit evidence while blocking four late creditor claims
+### 5. Directly Responsible Individuals (DRI)
 
-**Summary:** The trust can use disputed documents in its $4 billion-plus case, but the rulings still leave creditor payouts unresolved.
+**Summary:** Directly Responsible Individuals (DRI) I went looking for a definition of "Directly Responsible Individuals" and the best I found was in the GitLab handbook.
 
-**Why it matters:** The post Judge lets Terraform use Jump lawsuit evidence while blocking four late creditor claims appeared first on CryptoSlate.
+**Why it matters:** Apparently the term originated at Apple, where it's used to describe the person who is "ultimately accountable for the success or failure of a specific project, initiative, or activity".
 
-**Link:** [https://cryptoslate.com/judge-lets-terraform-use-jump-lawsuit-evidence-while-blocking-four-late-creditor-claims/](https://cryptoslate.com/judge-lets-terraform-use-jump-lawsuit-evidence-while-blocking-four-late-creditor-claims/) | Source: CryptoSlate
+**Link:** [https://simonwillison.net/2026/Jul/12/directly-responsible-individuals/#atom-everything](https://simonwillison.net/2026/Jul/12/directly-responsible-individuals/#atom-everything) | Source: Simon Willison's Weblog
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 07/11/26
+### 1. FairSelect: A Systematic Evaluation of Multi-Level and Intersectional Algorithmic Fairness
 
-**Summary:** Adults living with their parents, Samsung&#8217;s profits, Native American data centers, Puerto Rico&#8217;s electricity grid, and more.
+**Summary:** arXiv:2607.08953v1 Announce Type: new Abstract: Algorithmic fairness methods are increasingly used to identify and mitigate bias in machine learning models, yet most approaches are evaluated in isolation and along single demographic axes.
 
-**Why it matters:** New development in reading list 07/11/26.
+**Why it matters:** This limits practical guidance for selecting fairness strategies, where disparities may arise across intersectional subgroups and across multiple stages of the modeling lifecycle.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-071126](https://www.construction-physics.com/p/reading-list-071126) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2607.08953](https://arxiv.org/abs/2607.08953) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Google AI - How we're making AI helpful for everyone
-
-**Summary:** Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies.
-
-**Why it matters:** New development in google ai - how we're making ai helpful for everyone.
-
-**Link:** [https://ai.google/](https://ai.google/) | Source: DuckDuckGo
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Fuel Prices Are Slamming Consumers Even as Crude Crisis Fades
+### 2. A Formalization of the Mean-Field Derivation of the Vlasov Equation: AI-Assisted Lean Formalization as a Strategy Game
 
-**Summary:** Prices for gasoline, diesel and jet fuel are rebounding even as crude oil eases, a rare divergence that’s swelling costs for peak-season travelers and threatening to undermine President Donald Trump’s pledge to quash inflation ahead of midterm electi
+**Summary:** arXiv:2607.08986v1 Announce Type: new Abstract: We formalize a research result in the Lean 4 proof assistant by having a mathematician direct an AI system, and frame the activity as a formalization game.
 
-**Why it matters:** New development in fuel prices are slamming consumers even as crude crisis fades.
+**Why it matters:** The objective is to turn a LaTeX document into Lean.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-07-11/fuel-prices-are-slamming-consumers-even-as-crude-crisis-fades](https://www.bloomberg.com/news/articles/2026-07-11/fuel-prices-are-slamming-consumers-even-as-crude-crisis-fades) | Source: Bloomberg Markets
+**Link:** [https://arxiv.org/abs/2607.08986](https://arxiv.org/abs/2607.08986) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 4. Eni’s Descalzi Says Energy Crisis May Worsen in Short Term: Sole
+### 3. Group Invariant Spectral Embedding
 
-**Summary:** The global energy situation could deteriorate further as oil inventories decline and competition for supplies intensifies, Eni SpA’s Chief Executive Officer Claudio Descalzi told Italian daily Il Sole 24 Ore.
+**Summary:** arXiv:2607.08987v1 Announce Type: new Abstract: Spectral embedding methods are widely used for dimensionality reduction and clustering of high-dimensional datasets with intrinsic low-dimensional structures.
 
-**Why it matters:** New development in eni’s descalzi says energy crisis may worsen in short term.
+**Why it matters:** Although many datasets of practical interest exhibit invariance under symmetries such as rotations, standard spectral embedding methods do not account for this, treating symmetry-related data points a
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-07-11/eni-s-descalzi-says-energy-crisis-may-worsen-in-short-term-sole](https://www.bloomberg.com/news/articles/2026-07-11/eni-s-descalzi-says-energy-crisis-may-worsen-in-short-term-sole) | Source: Bloomberg Markets
+**Link:** [https://arxiv.org/abs/2607.08987](https://arxiv.org/abs/2607.08987) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. ‎Google Gemini
+### 4. HERO: A Heterogeneity-Aware Benchmark Library for Federated Continual Learning
 
-**Summary:** Meet Gemini, Google’s AI assistant.
+**Summary:** arXiv:2607.08784v1 Announce Type: new Abstract: Federated continual learning (FCL) evaluates how distributed clients learn from changing data streams while retaining previously learned knowledge.
 
-**Why it matters:** Get help with writing, planning, brainstorming, and more.
+**Why it matters:** Existing evaluations are difficult to compare because they often change datasets, task splits, client data splits, task orders, backbones, memory assumptions, and reporting rules simultaneously.
 
-**Link:** [https://gemini.google.com/](https://gemini.google.com/) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2607.08784](https://arxiv.org/abs/2607.08784) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
+
+
+### 5. Federated Low-Rank Koopman Learning for Multivariate Time-Series Anomaly Detection in IoT Systems
+
+**Summary:** arXiv:2607.08978v1 Announce Type: new Abstract: Distributed IoT systems generate multivariate time-series streams for monitoring physical assets, servers, and embedded sensing platforms.
+
+**Why it matters:** Detecting abnormal temporal behavior is critical for fault diagnosis, predictive maintenance, and security.
+
+**Link:** [https://arxiv.org/abs/2607.08978](https://arxiv.org/abs/2607.08978) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
 
 
 ## Deep Cuts
 
-### 1. UltraX: Refining Pre-Training Data at Scale with Adaptive Programmatic Editing
+### 1. L-MAD: A Systematic Evaluation of Multi-Agent Debate Structures in Legal Reasoning
 
-**Summary:** As available training data approaches its physical limit, gains from Scaling Laws have begun to diminish.
+**Summary:** arXiv:2607.09099v1 Announce Type: new Abstract: While multi-agent debate (MAD) frameworks have shown significant potential in general reasoning, their effectiveness in highly structured, knowledge-heavy legal domains remains under-explored.
 
-**Why it matters:** Consequently, improving Large Language Models (LLMs) now depends less on data expansion and more on higher-quality data utilization.
+**Why it matters:** In this work, we introduce the Legal Multi-Agent Debate (L-MAD) framework to systematically evaluate different debate structures and aggregation methods within Legal Textual Entailment.
 
-**Link:** [http://arxiv.org/abs/2607.08646v1](http://arxiv.org/abs/2607.08646v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.09099](https://arxiv.org/abs/2607.09099) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
-
-
-### 2. Super Weights in LLMs and the Failure of Selective Training
-
-**Summary:** Recent work identified Super Weights, individual parameters whose removal degrades model performance by orders of magnitude.
-
-**Why it matters:** We show that this degradation due to pruning Super Weights does not universally apply to all LLMs.
-
-**Link:** [http://arxiv.org/abs/2607.08733v1](http://arxiv.org/abs/2607.08733v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. BiSCo-LLM: Lookup-Free Binary Spherical Coding for Extreme Low-Bit Large Language Model Compression
+### 2. OpenProver: Agentic and Interactive Theorem Proving with Lean 4
 
-**Summary:** Large language models (LLMs) are increasingly constrained by memory capacity, weight bandwidth, and checkpoint storage during deployment.
+**Summary:** arXiv:2607.09217v1 Announce Type: new Abstract: In this system paper, we present OpenProver, an open-source system for LLM-driven automated theorem proving (ATP) with integrated Lean 4 formal verification.
 
-**Why it matters:** Existing low-bit compression methods mainly follow two directions.
+**Why it matters:** OpenProver integrates a Planner-Worker-Verifier architecture inspired by recent ATP agentic systems such as Aletheia.
 
-**Link:** [http://arxiv.org/abs/2607.08643v1](http://arxiv.org/abs/2607.08643v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.09217](https://arxiv.org/abs/2607.09217) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. It Takes a MAESTRO To Prune Bad Experts
-
-**Summary:** Sparsely-activated Mixture-of-Experts (MoE) language models achieve remarkable inference efficiency by activating only a small fraction of parameters per token, yet their full expert banks reside in memory at all times, creating a prohibitive deploym
-
-**Why it matters:** Existing structured pruning methods, largely designed for dense transformers, assess expert importance using locally derived heuristics that are blind to the interdependent nature of MoE routing.
-
-**Link:** [http://arxiv.org/abs/2607.08601v1](http://arxiv.org/abs/2607.08601v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Open Source`
 
 
-### 5. Two Axes of LLM Abstention: Answer Correctness and Question Answerability
+### 3. How are linear representations learned? Exact solutions to the dynamics of abstraction
 
-**Summary:** A model should refuse two different things: answers it would get wrong, and questions it should not answer at all, such as unanswerable ones or ones resting on a false premise.
+**Summary:** arXiv:2607.08843v1 Announce Type: new Abstract: In artificial and biological neural networks, concepts are often encoded as consistent linear directions in representation space.
 
-**Why it matters:** The usual recipe thresholds a single confidence score, which cannot tell these apart.
+**Why it matters:** In deep learning, this idea is known as the linear representation hypothesis and underpins many interpretability and control methods based on linear probes, from concept detection to activation steeri
 
-**Link:** [http://arxiv.org/abs/2607.08456v1](http://arxiv.org/abs/2607.08456v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.08843](https://arxiv.org/abs/2607.08843) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. TSRouter: Dynamic Modality-Model Selection for Time Series Reasoning
+
+**Summary:** arXiv:2607.08940v1 Announce Type: new Abstract: Time series reasoning is essential for real-world problem-solving.
+
+**Why it matters:** While both Large Language Models (LLMs) and Vision-Language Models (VLMs) can reason about time-series data, their capabilities are complementary: LLMs process time series as text sequences and thus p
+
+**Link:** [https://arxiv.org/abs/2607.08940](https://arxiv.org/abs/2607.08940) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 5. NL-PAC: Specification Ambiguity and Certified Minimax Risk Floors in LLM-Mediated Supervision
+
+**Summary:** arXiv:2607.08961v1 Announce Type: new Abstract: Large language models increasingly provide labels, evaluations, and feedback for tasks specified in natural language.
+
+**Why it matters:** When a specification admits multiple readings but the supervision channel does not reveal which is operative, additional labels reduce sampling error without resolving the resulting identification pro
+
+**Link:** [https://arxiv.org/abs/2607.08961](https://arxiv.org/abs/2607.08961) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-13. Items are ranked by automated relevance scoring; verify before acting.*
