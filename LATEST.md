@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-15
+# Daily Edge Brief — 2026-07-16
 
 ## TL;DR
 
-- arXiv:2607.11906v1 Announce Type: new Abstract: The development of decision-pretrained transformers, algorithm distillation, long-context meta-RL, and retrieval-augmented agents has renewed interest in in-context reinforcement learning (ICRL): the ab 
-- arXiv:2607.12233v1 Announce Type: new Abstract: Large language model (LLM) trading agents show promising performance in equity markets, yet remain narrowly focused on US equities with little evidence from live deployment. [LLM] [Regulation]
-- Math reasoning has achieved significant progress with the rapid advancement of Multimodal Large Language Models (MLLMs), however analytic geometry remains largely underexplored, primarily due to the scarcity of annotated samples. [LLM] [Reasoning] [Multimodal]
-- arXiv:2607.12085v1 Announce Type: new Abstract: Evaluating retail conversational agents requires methods beyond lexical-overlap metrics to assess intent alignment, factuality, helpfulness, clarity, tone, and overall response quality. [LLM]
-- arXiv:2607.12227v1 Announce Type: new Abstract: We revisit the evaluation of automatic harness evolution for LLM agents. [LLM] [Scaling]
-- arXiv:2607.11942v1 Announce Type: new Abstract: KV-cache compression methods are predominantly evaluated with the query appended to the context before compression -- a query-aware protocol. 
+- Multimodal agents that think with images iteratively manipulate visual evidence and invoke tools across many steps. [Reasoning] [Multimodal]
+- Sampling multiple solutions and returning the majority answer is among the most reliable ways to improve the reasoning accuracy of large language models without labels, and a growing family of methods converts this consensus signal into training supe [LLM] [Reasoning]
+- arXiv:2607.13548v1 Announce Type: new Abstract: Identifying root causes in production microservice failures requires reasoning over large-scale, multimodal telemetry spanning metrics, logs, and traces, a problem that has proved resistant to both clas [LLM] [Reasoning] [DeFi] [Multimodal]
+- arXiv:2607.13594v1 Announce Type: new Abstract: LLM agents act on real-world environments through tool calls, and a single misjudged action can cause irreversible harm. [LLM]
+- This paper presents Earthquaker-AI, a hybrid educational framework building upon a previously implemented educational robotics project by integrating a conversational AI assistant based on Retrieval-Augmented Generation. [Robotics]
+- arXiv:2607.13292v1 Announce Type: new Abstract: Autoformalization translates informal natural language into formal, machine-verifiable languages. [DeFi]
 
 ## AI Research
 
-### 1. In-Context Reinforcement Learning under Non-Stationarity: A Survey
+### 1. SPyCE: Skill-Policy Co-evolution for Multimodal Agents
 
-**Summary:** arXiv:2607.11906v1 Announce Type: new Abstract: The development of decision-pretrained transformers, algorithm distillation, long-context meta-RL, and retrieval-augmented agents has renewed interest in in-context reinforcement learning (ICRL): the ab
+**Summary:** Multimodal agents that think with images iteratively manipulate visual evidence and invoke tools across many steps.
 
-**Why it matters:** This line of work asks when trial-and-error evidence, rewards, transitions, demo
+**Why it matters:** Existing reinforcement learning methods reduce trajectories to scalar rewards, forcing the policy to discover reusable tool-use patterns from scratch on every new task; memory-based alternatives retai
 
-**Link:** [https://arxiv.org/abs/2607.11906](https://arxiv.org/abs/2607.11906) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.13854v1](http://arxiv.org/abs/2607.13854v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Fin-Analyst at FinMMEval 2026 Task 3: A Live Hybrid Trading Agent with LLM Specialists and Rule-Based Signals
-
-**Summary:** arXiv:2607.12233v1 Announce Type: new Abstract: Large language model (LLM) trading agents show promising performance in equity markets, yet remain narrowly focused on US equities with little evidence from live deployment.
-
-**Why it matters:** We present Fin-Analyst, a hybrid agent for FinMMEval 2026 Task 3: an eight-specialist LLM pipeline over news, SEC filings, fundamentals, analyst forecasts, technical indicators, and social sentiment, 
-
-**Link:** [https://arxiv.org/abs/2607.12233](https://arxiv.org/abs/2607.12233) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
-### 3. FormalAnalyticGeo: A Neural-Symbolic Based Framework for Multimodal Analytic Geometry Problem Generation
+### 2. Consensus as Privileged Context for Label-Free Self-Distillation
 
-**Summary:** Math reasoning has achieved significant progress with the rapid advancement of Multimodal Large Language Models (MLLMs), however analytic geometry remains largely underexplored, primarily due to the scarcity of annotated samples.
+**Summary:** Sampling multiple solutions and returning the majority answer is among the most reliable ways to improve the reasoning accuracy of large language models without labels, and a growing family of methods converts this consensus signal into training supe
 
-**Why it matters:** Existing diagram generation approaches struggle with analytic geometry: template methods cannot handle constraint-driven layouts, and generative models lack the geometric precision to render annotated
+**Why it matters:** However, existing approaches use consensus only in restricted forms: as a filter that selects solutions for fine-tuning, as a preference between answers, or as a scalar reward for reinforcement learni
 
-**Link:** [http://arxiv.org/abs/2607.12982v1](http://arxiv.org/abs/2607.12982v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.13643v1](http://arxiv.org/abs/2607.13643v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Operationalising Multi-Dimensional Evaluation for Conversational Agents: A Scalable, Governed Pipeline with Selective Re-evaluation and Model Benchmarking
+### 3. How Far Can Root Cause Analysis Go on Real-World Telemetry Data?
 
-**Summary:** arXiv:2607.12085v1 Announce Type: new Abstract: Evaluating retail conversational agents requires methods beyond lexical-overlap metrics to assess intent alignment, factuality, helpfulness, clarity, tone, and overall response quality.
+**Summary:** arXiv:2607.13548v1 Announce Type: new Abstract: Identifying root causes in production microservice failures requires reasoning over large-scale, multimodal telemetry spanning metrics, logs, and traces, a problem that has proved resistant to both clas
 
-**Why it matters:** Although LLM-as-a-judge methods provide scalable alternatives to human evaluation, production deployment introduces challenges in governance, reproducibility, cost, schema consistency, traceability, a
+**Why it matters:** The OpenRCA dataset exemplifies these challenges: it is large-scale, multimodal, and lacks detailed domain knowledge, and yields consistently low accuracy across all existing methods.
 
-**Link:** [https://arxiv.org/abs/2607.12085](https://arxiv.org/abs/2607.12085) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.13548](https://arxiv.org/abs/2607.13548) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
+
+
+### 4. SAFETY SENTRY: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing
+
+**Summary:** arXiv:2607.13594v1 Announce Type: new Abstract: LLM agents act on real-world environments through tool calls, and a single misjudged action can cause irreversible harm.
+
+**Why it matters:** The standard safeguard is a guard model that labels each proposed action as safe or unsafe, but this binary view conflates two distinct decisions: whether the action is harmful in itself, and whether 
+
+**Link:** [https://arxiv.org/abs/2607.13594](https://arxiv.org/abs/2607.13594) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Rethinking the Evaluation of Harness Evolution for Agents
+### 5. Earthquaker-AI: A Retrieval-Augmented Generation Framework with Rubric-Based Assessment for Primary School Earthquake Education
 
-**Summary:** arXiv:2607.12227v1 Announce Type: new Abstract: We revisit the evaluation of automatic harness evolution for LLM agents.
+**Summary:** This paper presents Earthquaker-AI, a hybrid educational framework building upon a previously implemented educational robotics project by integrating a conversational AI assistant based on Retrieval-Augmented Generation.
 
-**Why it matters:** Existing harness evolution methods use unit test cases to search for harness configurations and then report final performance on the same public benchmark.
+**Why it matters:** It aims to enhance earthquake preparedness and conscious action among primary-school students.
 
-**Link:** [https://arxiv.org/abs/2607.12227](https://arxiv.org/abs/2607.12227) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.14046v1](http://arxiv.org/abs/2607.14046v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. How Query Visibility Changes KV-Cache Compression Rankings: A Matched-Budget Audit
+### 1. Theory-Level Autoformalization: From Isolated Statements to Unified Formal Knowledge Bases
 
-**Summary:** arXiv:2607.11942v1 Announce Type: new Abstract: KV-cache compression methods are predominantly evaluated with the query appended to the context before compression -- a query-aware protocol.
+**Summary:** arXiv:2607.13292v1 Announce Type: new Abstract: Autoformalization translates informal natural language into formal, machine-verifiable languages.
 
-**Why it matters:** Yet the economic case for a compressed KV cache is reuse: compress a document once, answer many future questions against it.
+**Why it matters:** While most work focuses on individual statements, real formalization efforts are inherently theory-level: they require an entire web of axioms, definitions, and lemmas before target theorems can even 
 
-**Link:** [https://arxiv.org/abs/2607.11942](https://arxiv.org/abs/2607.11942) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Beyond Binary Detection: A Multi-Dimensional Taxonomy of Cancer Misinformation on Reddit
-
-**Summary:** arXiv:2607.12383v1 Announce Type: new Abstract: Cancer-related discussions on social media provide an important space for information exchange and peer support, but also facilitate the spread of misinformation that may influence prevention, screening
-
-**Why it matters:** Existing research on cancer misinformation often relies on narrow definitions, small-scale datasets, or binary labeling frameworks.
-
-**Link:** [https://arxiv.org/abs/2607.12383](https://arxiv.org/abs/2607.12383) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.13292](https://arxiv.org/abs/2607.13292) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Mirror Horizon: Viable Path Entropy as a Measure of Bounded Reflection
+### 2. Beyond the $d^{2.5}$-mixing bound for Dikin walks on polytopes
 
-**Summary:** arXiv:2607.11937v1 Announce Type: new Abstract: Mirror Theory proposes that an intelligent system should be studied not only by what it represents, but by what coherent continuations it can sustain under repeated reflection.
+**Summary:** Inspired by interior-point methods (IPM) for structured convex optimization, Kannan and Narayanan introduced the Dikin walk for sampling uniformly from polytopes in 2009.
 
-**Why it matters:** We make this claim operational through viable path entropy (VPE), a finite-budget measure of verified continuation capacity.
+**Why it matters:** As in IPMs, the Dikin walk is affine-invariant, and its convergence is governed by the barrier geometry used to define its local proposal.
 
-**Link:** [https://arxiv.org/abs/2607.11937](https://arxiv.org/abs/2607.11937) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.13943v1](http://arxiv.org/abs/2607.13943v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Distributed compute startup Boundless expands 4,000-GPU network from ZK to AI
-
-**Summary:** Boundless, which built a 4,000 GPU cluster to settle Ethereum and Base ZK proofs on Bitcoin, is expanding to AI compute.
-
-**Why it matters:** New development in distributed compute startup boundless expands 4,000-gpu network from zk to ai.
-
-**Link:** [https://www.theblock.co/post/408213/distributed-compute-startup-boundless-gpus-zk-to-ai?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408213/distributed-compute-startup-boundless-gpus-zk-to-ai?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `ZK` `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Galaxy blends Aave, Morpho and other DeFi rates in new GOFR crypto borrowing product
+### 3. From Classification to Consistent Templates: Multiple Permuted-Label Classifier Encoding for Biometric Template Protection
 
-**Summary:** Galaxy will act as the sole intermediary between the accredited borrowers and the blockchain-based lending protocols.
+**Summary:** Biometric template protection (BTP) must secure stored templates while tolerating intra-class variations.
 
-**Why it matters:** New development in galaxy blends aave, morpho and other defi rates in new gofr crypto borrowing product.
+**Why it matters:** Existing methods rely on protected-domain similarity matching, error correction, or predefined-template mappings, potentially retaining exploitable similarity structures, introducing helper-data risks
 
-**Link:** [https://www.theblock.co/post/408267/galaxy-blends-aave-morpho-other-defi-rates-new-gofr-crypto-borrowing-product?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408267/galaxy-blends-aave-morpho-other-defi-rates-new-gofr-crypto-borrowing-product?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2607.13845v1](http://arxiv.org/abs/2607.13845v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
+
+
+### 4. Towards quantum machine learning for assessing the resilience of post-quantum cryptography
+
+**Summary:** The potential capabilities of quantum computers motivated the development of cryptographic protocols suitable for securing communication against adversaries with access to large fault-tolerant quantum computers.
+
+**Why it matters:** However, even though current quantum computers are limited in terms of size and precision, they can still be useful for finding loopholes and weaknesses in the post-quantum cryptographic protocols.
+
+**Link:** [http://arxiv.org/abs/2607.13722v1](http://arxiv.org/abs/2607.13722v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Kraken Institutional taps Upshift to build vaults that earn yield on idle bitcoin, ETH and stablecoins
+
+**Summary:** Upshift will build dedicated vaults tailored to each client’s specific investment strategy and risk considerations.
+
+**Why it matters:** New development in kraken institutional taps upshift to build vaults that earn yield on idle bitcoin, eth and stablecoins.
+
+**Link:** [https://www.theblock.co/post/408448/kraken-institutional-taps-upshift-to-build-vaults-that-earn-yield-on-idle-bitcoin-eth-and-stablecoins?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408448/kraken-institutional-taps-upshift-to-build-vaults-that-earn-yield-on-idle-bitcoin-eth-and-stablecoins?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. MAGE: Understanding Stability-Performance Trade-offs in Multi-component Prompt Optimization
+### 1. PriEval-Protect: A Unified Framework for Privacy Evaluation and Protection in Healthcare Systems
 
-**Summary:** arXiv:2607.11944v1 Announce Type: new Abstract: How do different components of iterative prompt optimization interact, and what happens when they are combined?
+**Summary:** Safeguarding patient privacy while enabling meaningful healthcare data use remains critical under GDPR and HIPAA.
 
-**Why it matters:** We investigate this through MAGE (Memory-Augmented Goal-directed Prompt Evolution), a controlled analysis framework for studying component interaction in prompt optimization.
+**Why it matters:** Existing compliance methods are manual, error-prone, and separate policy audits from data-level assessments.
 
-**Link:** [https://arxiv.org/abs/2607.11944](https://arxiv.org/abs/2607.11944) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.13754v1](http://arxiv.org/abs/2607.13754v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 2. CayleyR: Solving the TopSpin puzzle via cycle intersection
+
+**Summary:** arXiv:2607.13219v1 Announce Type: new Abstract: We present cayleyR, an R package for solving permutation puzzles by detecting cycle intersections in Cayley graphs.
+
+**Why it matters:** The core algorithm performs an iterative bidirectional search: from both the initial and target permutation states, random operation sequences generate cycles in the Cayley graph of the symmetric grou
+
+**Link:** [https://arxiv.org/abs/2607.13219](https://arxiv.org/abs/2607.13219) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 3. HEDGEHOG: Hierarchical Evaluation of Drug Generators Through Rigorous Filtration
+
+**Summary:** arXiv:2607.13155v1 Announce Type: new Abstract: Generative molecular models can support early drug discovery by proposing new candidate compounds de novo.
+
+**Why it matters:** In practice, useful candidates must balance target-relevant activity, synthetic accessibility, physicochemical properties, and other multiparameter design constraints.
+
+**Link:** [https://arxiv.org/abs/2607.13155](https://arxiv.org/abs/2607.13155) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Win by Silence: Deletion Non-Monotonicity, Autonomous Exploitation, and Typed-State Gating in LLM Plan Evaluation
+### 4. Tabular Foundation Models for Discrete Choice Estimation
 
-**Summary:** Plan evaluators can reward a strategic plan for becoming less explicit.
+**Summary:** arXiv:2607.13314v1 Announce Type: new Abstract: Tabular foundation models (TFMs) generate predictions on structured data via in-context learning, without task-specific estimation.
 
-**Why it matters:** This paper studies that failure in a staged expected-value scorer for LLM-generated venture routes.
+**Why it matters:** We ask whether TFMs can be effectively applied to discrete choice, a central demand estimation framework in marketing and operations, and find that directly applying TFMs yields limited performance.
 
-**Link:** [http://arxiv.org/abs/2607.12986v1](http://arxiv.org/abs/2607.12986v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 3. Reproducible Reservoir Computing with Thermally Driven Superparamagnets: Controlling Temperature Sensitivity
-
-**Summary:** Unconventional computing systems must demonstrate robust performance under real-world environmental conditions to enable practical deployments.
-
-**Why it matters:** We have recently proposed superparamagnetic nanodot ensembles driven by strain-induced magnetoelectric coupling as exciting candidates for use as ultra-low energy consumption reservoir computing subst
-
-**Link:** [http://arxiv.org/abs/2607.12840v1](http://arxiv.org/abs/2607.12840v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Optimal Adaptive Market Making: A Theoretical Framework for High-Yield Liquidity Provision in Perpetual Futures Markets
-
-**Summary:** arXiv:2607.11888v1 Announce Type: new Abstract: We develop a rigorous theoretical framework for optimal market making in perpetual futures markets with zero maker fees.
-
-**Why it matters:** We model the market maker's problem as a stochastic optimal control problem on a filtered probability space, where the controls are adaptive bid-ask spreads and inventory hedging decisions across two 
-
-**Link:** [https://arxiv.org/abs/2607.11888](https://arxiv.org/abs/2607.11888) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.13314](https://arxiv.org/abs/2607.13314) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Evaluating Nonuniform Dependability Across Response Conditions: A Conditional Generalizability Framework Illustrated in Automated Essay Scoring
+### 5. CODA: How to Mitigate ColumnDisturb for (Almost) Free?
 
-**Summary:** arXiv:2607.11981v1 Announce Type: new Abstract: Aggregate reliability estimates can obscure heterogeneity in measurement-design burden across response conditions, so a single G- or D-study may mischaracterize a design's adequacy for particular strata
+**Summary:** ColumnDisturb is a new data-disturbance error in which activations to an aggressor row cause bitflips in a victim row located hundreds of rows away (intra-subarray bitflips) and in victim rows in adjacent subarrays (inter-subarray bitflips).
 
-**Why it matters:** This study introduces a conditional generalizability framework with three components.
+**Why it matters:** Intra-subarray ColumnDisturb can be tolerated by solutions (such as SALT and REGA) that operate at subarray granularity.
 
-**Link:** [https://arxiv.org/abs/2607.11981](https://arxiv.org/abs/2607.11981) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.13505v1](http://arxiv.org/abs/2607.13505v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. On-Device Deep Research at 4B: Exposure Bounds Faithfulness, Retrieval Bounds Coverage
+### 1. Groc-PO: Grounded Context Preference Optimization for Truthful Multimodal LLMs
 
-**Summary:** arXiv:2607.12257v1 Announce Type: new Abstract: On-device research agents search a corpus, read sources, and write a cited brief on a personal laptop.
+**Summary:** Despite the rapid progress of Multimodal Large Language Models (MLLMs), they still suffer from untruthfulness issues, such as visual hallucinations, content fabrication, and unfaithful reasoning, which substantially undermine their faithfulness and p
 
-**Why it matters:** Whether their citations are faithful, and at what cost, is unmeasured for a deployable small model.
+**Why it matters:** Alignment methods based on human preference, such as Direct Preference Optimization (DPO), have been widely adopted to address these issues.
 
-**Link:** [https://arxiv.org/abs/2607.12257](https://arxiv.org/abs/2607.12257) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.13712v1](http://arxiv.org/abs/2607.13712v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 2. Interventional Grounding Audits: Black-Box Premise-Dependency Tests for LLM Chain-of-Thought via Predicate Substitution
+
+**Summary:** arXiv:2607.13069v1 Announce Type: new Abstract: Large language models produce chain-of-thought (CoT) reasoning that appears logically sound yet may not genuinely depend on its stated premises.
+
+**Why it matters:** We introduce interventional grounding audits, a black-box, step-level test of premise dependency: we intervene on a single premise by substituting its target predicate with a fresh symbol, re-run the 
+
+**Link:** [https://arxiv.org/abs/2607.13069](https://arxiv.org/abs/2607.13069) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Learning Safe Agent Behaviour from Human Preferences and Justifications via World Models
+
+**Summary:** arXiv:2607.13172v1 Announce Type: new Abstract: We address the problem of safely training an agent policy and deploying a good and safe policy, in settings where the environment dynamics are unknown and no suitable reward function is available.
+
+**Why it matters:** In the context of safety-critical environments, we consider traditional reinforcement learning impractical and resort to the resource of human input.
+
+**Link:** [https://arxiv.org/abs/2607.13172](https://arxiv.org/abs/2607.13172) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. How Many Tasks Are Enough for Agent Benchmark Decisions? A Replay Analysis of Public LLM Agent Benchmarks
+### 4. Set-shifting Behavioral Test for Harnessed Agents
 
-**Summary:** arXiv:2607.12338v1 Announce Type: new Abstract: Agent benchmarks often compare two agents after all tasks have run, but costly evaluations make partial runs tempting.
+**Summary:** arXiv:2607.13396v1 Announce Type: new Abstract: What happens to an LLM agent's tool choice when the reliable tool silently changes within an ongoing session?
 
-**Why it matters:** A task fraction alone does not show whether a partial run supports the same pairwise conclusion as the completed benchmark.
+**Why it matters:** We borrow set-shifting from cognitive psychology to study how well agents adapt to hidden reliability shifts.
 
-**Link:** [https://arxiv.org/abs/2607.12338](https://arxiv.org/abs/2607.12338) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Isolation as a First-Class Principle for LLM-Agent System Safety: Concepts, Taxonomy, Challenges and Future Directions
-
-**Summary:** arXiv:2607.12406v1 Announce Type: new Abstract: The capability of LLM agents to function as the ``brain'' of a system fundamentally expands the scope of analysis beyond a standalone model.
-
-**Why it matters:** Consequently, safety is no longer only about input--output content alignment.
-
-**Link:** [https://arxiv.org/abs/2607.12406](https://arxiv.org/abs/2607.12406) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.13396](https://arxiv.org/abs/2607.13396) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. PFAdapter: Hierarchical LoRA Decomposition for Personalized Federated MLLMs
+### 5. LAPO: Leave-One-Turn Attribution for Self-Generated Process Rewards in Multi-Turn Search Reasoning
 
-**Summary:** arXiv:2607.12111v1 Announce Type: new Abstract: Agentic AI systems are reshaping communications and networking by deploying autonomous intelligent agents capable of collaborative learning while maintaining data privacy at network edges.
+**Summary:** arXiv:2607.13501v1 Announce Type: new Abstract: Reinforcement learning for multi-turn search reasoning typically relies on terminal outcome rewards, which cannot distinguish useful, redundant, and harmful intermediate interactions.
 
-**Why it matters:** Within distributed network environments, Multimodal Large Language Models (MLLMs) serve as cognitive engines for edge devices, yet federated fine-tuning faces substantial challenges in balancing globa
+**Why it matters:** We propose LAPO, a self-generated process-supervision method based on backward leave-one-turn attribution.
 
-**Link:** [https://arxiv.org/abs/2607.12111](https://arxiv.org/abs/2607.12111) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Rates` `Scaling` `Multimodal`
-
-
-### 5. The Emerging Paradigm of Geospatial Foundation Models: From Pre-Training to Agentic Reasoning
-
-**Summary:** arXiv:2607.12177v1 Announce Type: new Abstract: The analysis of satellite and aerial imagery has entered a new era with the advent of foundation models.
-
-**Why it matters:** This paper describes the concept of Geospatial Foundation Models (GeoFMs), which are artificial intelligence/machine learning (AI/ML) models pre-trained on massive geospatial datasets through varied m
-
-**Link:** [https://arxiv.org/abs/2607.12177](https://arxiv.org/abs/2607.12177) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.13501](https://arxiv.org/abs/2607.13501) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-16. Items are ranked by automated relevance scoring; verify before acting.*
