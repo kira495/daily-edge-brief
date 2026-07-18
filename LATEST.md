@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-17
+# Daily Edge Brief — 2026-07-18
 
 ## TL;DR
 
-- arXiv:2607.14171v1 Announce Type: new Abstract: Reinforcement learning has emerged as the dominant paradigm for training large language model (LLM) agents that interact with executable sandboxes. [LLM] [DeFi]
-- arXiv:2607.14373v1 Announce Type: new Abstract: We propose a noise-robust elicit-to-optimize framework that integrates inverse reinforcement learning (IRL) and reinforcement learning (RL) for eliciting agents' risk preferences and optimizing policies 
-- arXiv:2607.14277v1 Announce Type: new Abstract: Large language models are increasingly deployed as agents, but reliable agentic behavior requires more than next-token prediction. [LLM] [Reasoning]
-- arXiv:2607.14385v1 Announce Type: new Abstract: Large language models achieve strong scores on medical benchmarks, yet these benchmarks evaluate each question in isolation, providing no measure of whether a system can distinguish clinically similar p [LLM]
-- World models are usually evaluated as components of model-based reinforcement learning (MBRL) systems, while the world models themselves are rarely studied in isolation. 
-- The growing use of Bitcoin as a decentralized digital asset and investment tool has sparked strong interest in understanding its market behavior. 
+- Large language models (LLMs) increasingly serve as high-level planners for embodied agents, where linguistically benign instructions can become unsafe once grounded in the physical world. [LLM] [Robotics]
+- Healthcare multimodal AI must combine visual and textual evidence while remaining reliable and interpretable. [Reasoning] [Multimodal]
+- The formation of political coalitions is a complex negotiation driven by both concrete policy objectives and deep-seated ideological convictions. [LLM]
+- The Model Context Protocol (MCP) enables LLM agents to interact with external tools through metadata exchange, tool invocation, and response consumption. [LLM] [Regulation]
+- Large language models (LLMs) exhibit a well-documented gap between latent capability and consistent activation: the router hypothesis posits that models possess the knowledge to solve a task but lack reliable internal routing to activate it. [LLM] [Reasoning] [Security] [Regulation]
+- Qubes OS is a revealing case for security measurement because its architecture makes component boundaries security-relevant. [Security] [Regulation]
 
 ## AI Research
 
-### 1. Branching Policy Optimization: Sandbox-Native Language Agent Reinforcement Learning
+### 1. When Words Are Safe But Actions Kill: Probing Physical Danger Beyond Text Safety in Hidden-State Risk Space
 
-**Summary:** arXiv:2607.14171v1 Announce Type: new Abstract: Reinforcement learning has emerged as the dominant paradigm for training large language model (LLM) agents that interact with executable sandboxes.
+**Summary:** Large language models (LLMs) increasingly serve as high-level planners for embodied agents, where linguistically benign instructions can become unsafe once grounded in the physical world.
 
-**Why it matters:** State-of-the-art algorithms such as PPO, RLOO, and GRPO inherit their rollout topology from RLHF: for each prompt, N independent trajectories are sampled from the initial state, and an advantage is co
+**Why it matters:** We study whether this physically grounded danger is the same safety problem as ordinary text-level content danger.
 
-**Link:** [https://arxiv.org/abs/2607.14171](https://arxiv.org/abs/2607.14171) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15218v1](http://arxiv.org/abs/2607.15218v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. A Noise-Robust Elicit-to-Optimize Framework for Distortion Riskmetrics via Inverse Reinforcement Learning
-
-**Summary:** arXiv:2607.14373v1 Announce Type: new Abstract: We propose a noise-robust elicit-to-optimize framework that integrates inverse reinforcement learning (IRL) and reinforcement learning (RL) for eliciting agents' risk preferences and optimizing policies
-
-**Why it matters:** On the elicitation side, we propose an adaptive Bayesian IRL method that infers agents' latent risk objectives from their noisy observed decisions, explicitly allowing
-
-**Link:** [https://arxiv.org/abs/2607.14373](https://arxiv.org/abs/2607.14373) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
 
 
-### 3. Multi-Head Latent Control: A Unified Interface for LLM Agent Decision Making
+### 2. Beyond the Leaderboard: Design Lessons for Trustworthy Multimodal VQA
 
-**Summary:** arXiv:2607.14277v1 Announce Type: new Abstract: Large language models are increasingly deployed as agents, but reliable agentic behavior requires more than next-token prediction.
+**Summary:** Healthcare multimodal AI must combine visual and textual evidence while remaining reliable and interpretable.
 
-**Why it matters:** At inference time, it is preferred that an agent can decide whether to proceed with its current reasoning, defer to a stronger model, request additional information, invoke external tools, or abstain 
+**Why it matters:** Using MediaEval Medico 2025 as a retrospective GI endoscopy case study, we analyze design choices across nine documented systems for question answering and explanation quality.
 
-**Link:** [https://arxiv.org/abs/2607.14277](https://arxiv.org/abs/2607.14277) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15241v1](http://arxiv.org/abs/2607.15241v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
-### 4. MamaBench: Benchmarking LLM Robustness in Maternal and Child Health Diagnosis through Counterfactual Clinical Perturbation
+### 3. Digital Pantheon: Simulating and Auditing Coalition Formation with LLM Agents
 
-**Summary:** arXiv:2607.14385v1 Announce Type: new Abstract: Large language models achieve strong scores on medical benchmarks, yet these benchmarks evaluate each question in isolation, providing no measure of whether a system can distinguish clinically similar p
+**Summary:** The formation of political coalitions is a complex negotiation driven by both concrete policy objectives and deep-seated ideological convictions.
 
-**Why it matters:** We introduce MamaBench, the first counterfactual benchmark for maternal and paediatric AI: 434 expert-authored clinical narratives in 217 pairs across 371 pathologies, evaluated via the Bias Trap Rate
+**Why it matters:** While Large Language Models (LLMs) open new avenues for computational political science, the neutrality and helpfulness biases instilled by Reinforcement Learning from Human Feedback (RLHF) prevent th
 
-**Link:** [https://arxiv.org/abs/2607.14385](https://arxiv.org/abs/2607.14385) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15095v1](http://arxiv.org/abs/2607.15095v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Concept-Guided Spatial Regularization for World Models in Atari Pong
+### 4. FlowGuard: From Signals to Evidence for MCP Security Detection
 
-**Summary:** World models are usually evaluated as components of model-based reinforcement learning (MBRL) systems, while the world models themselves are rarely studied in isolation.
+**Summary:** The Model Context Protocol (MCP) enables LLM agents to interact with external tools through metadata exchange, tool invocation, and response consumption.
 
-**Why it matters:** We examine five representative visual world-model agents in Atari Pong: DreamerV3, DIAMOND, TWISTER, Simulus, and STORM.
+**Why it matters:** Existing MCP security scanners primarily reason about suspicious semantic signals rather than real execution behaviors, which can lead to unreliable risk assessment.
 
-**Link:** [http://arxiv.org/abs/2607.15142v1](http://arxiv.org/abs/2607.15142v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.14754v1](http://arxiv.org/abs/2607.14754v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Routing Ceilings Are Domain-Independent: Structural Prior Injection in Code Security Vulnerability Detection
+
+**Summary:** Large language models (LLMs) exhibit a well-documented gap between latent capability and consistent activation: the router hypothesis posits that models possess the knowledge to solve a task but lack reliable internal routing to activate it.
+
+**Why it matters:** Prior work in formal mathematical reasoning (SAIR, Cázares 2026) reports that structural priors (cheatsheets) raise in-distribution performance dramatically, yet collapse below the zero-shot baseline 
+
+**Link:** [http://arxiv.org/abs/2607.14628v1](http://arxiv.org/abs/2607.14628v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. Decoding Market Emotion from Blockchain Activity: A Data-Driven Sentiment Classifier
+### 1. Qubes OS Security in the Public Record
 
-**Summary:** The growing use of Bitcoin as a decentralized digital asset and investment tool has sparked strong interest in understanding its market behavior.
+**Summary:** Qubes OS is a revealing case for security measurement because its architecture makes component boundaries security-relevant.
 
-**Why it matters:** This study presents a new approach to analyze Bitcoin market sentiment by combining on-chain and financial data with social media posts.
+**Why it matters:** We present a protocol-driven longitudinal analysis of 109 public Qubes Security Bulletins (QSBs, 2011--2025), the official Qubes-maintained Xen Security Advisory (XSA) tracker, and a secondary vulnera
 
-**Link:** [http://arxiv.org/abs/2607.15258v1](http://arxiv.org/abs/2607.15258v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.14587v1](http://arxiv.org/abs/2607.14587v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Bitcoin treasury troubles reach London as company votes to sell its entire BTC stack and delist
-
-**Summary:** Both resolutions need 75% of votes cast, and failure of either keeps the sale and delisting off the table.
-
-**Why it matters:** The post Bitcoin treasury troubles reach London as company votes to sell its entire BTC stack and delist appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/bitcoin-treasury-troubles-reach-london-as-company-weighs-selling-its-entire-btc-stack-and-delisting/](https://cryptoslate.com/bitcoin-treasury-troubles-reach-london-as-company-weighs-selling-its-entire-btc-stack-and-delisting/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 3. What is DeFi? | Benefits and Use of Decentralised Finance | ethereum.org
+### 2. Semiconductor | Definition, Examples, Types, Uses, Materials…
 
-**Summary:** May 15, 2026 · What's DeFi?
+**Summary:** Semiconductor, any of a class of crystalline solids …
 
-**Why it matters:** DeFi is a collective term for financial products and services that are accessible to anyone who can use Ethereum – anyone with an internet connection.
+**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials….
 
-**Link:** [https://ethereum.org/defi/](https://ethereum.org/defi/) | Source: DuckDuckGo
+**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Ethereum - Wikipedia
+### 3. Robotics | Definition, Applications, & Facts | Britannica
 
-**Summary:** Development was funded by an online public crowd sale from July to August 2014, in which participants bought the Ethereum value token (ether) with another digital currency, bitcoin.
+**Summary:** 5 days ago · Robotics, design, construction, and use of machines (robots) to perform tasks done traditionally by human beings.
 
-**Why it matters:** While there was early …
+**Why it matters:** …
 
-**Link:** [https://en.wikipedia.org/wiki/Ethereum](https://en.wikipedia.org/wiki/Ethereum) | Source: DuckDuckGo
+**Link:** [https://www.britannica.com/technology/robotics](https://www.britannica.com/technology/robotics) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+
+
+### 4. What Is Robotics? | Definition from TechTarget
+
+**Summary:** Sep 4, 2024 · Robotics is a branch of engineering and computer science that involves the conception, design, …
+
+**Why it matters:** New development in what is robotics? | definition from techtarget.
+
+**Link:** [https://www.techtarget.com/whatis/definition/robotics](https://www.techtarget.com/whatis/definition/robotics) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+
+
+### 5. Bitcoin slides toward $63,000 as Coinbase premium stays negative for a record 60 days
+
+**Summary:** Bitcoin fell near $63,000 as chip stocks sold off, the Coinbase premium stayed negative a record 60 days, and ETF flows remain thin.
+
+**Why it matters:** New development in bitcoin slides toward $63,000 as coinbase premium stays negative for a record 60 days.
+
+**Link:** [https://www.theblock.co/post/408793/bitcoin-slides-63000-coinbase-premium-stays-negative-record-60-days?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408793/bitcoin-slides-63000-coinbase-premium-stays-negative-record-60-days?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
-
-
-### 5. USDT vs USDC: Comparing the Two Largest Stablecoins
-
-**Summary:** USDT and USDC are stablecoins pegged one-to-one to the U.S.
-
-**Why it matters:** dollar, each backed by reserves covering every token in circulation.
-
-**Link:** [https://www.theblock.co/learn/408738/usdt-vs-usdc-comparing-the-two-largest-stablecoins?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/408738/usdt-vs-usdc-comparing-the-two-largest-stablecoins?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Chat2Scenic: An Iterative RAG-Based Framework for Scenario Generation in Autonomous Driving
+### 1. Mutable Low-Rank Sketches for Retrain-Free Recommendation
 
-**Summary:** arXiv:2607.14387v1 Announce Type: new Abstract: Validating autonomous driving systems requires diverse, regulation-compliant test scenarios.
+**Summary:** A common bottleneck in two-stage recommendation is embedding staleness: when a user rates a new item, their embedding remains fixed until the next retrain cycle.
 
-**Why it matters:** In simulation-based testing, scenarios are defined as executable scripts.
+**Why it matters:** We propose mutable sketches, which store each user's preferences in a KP-tree (a sparse segment tree with sum aggregation), fit a low-rank projection once, and recompute embeddings on-the-fly as ratin
 
-**Link:** [https://arxiv.org/abs/2607.14387](https://arxiv.org/abs/2607.14387) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. UzWordnet and Generative AI for Learning Uzbek by Game Playing
-
-**Summary:** arXiv:2607.14104v1 Announce Type: new Abstract: This paper presents an educational system architecture that enables learners to practice the Uzbek language through game-playing.
-
-**Why it matters:** The architecture integrates UzWordnet and the largest currently available orthographic dictionary for Uzbek as core lexical resources, together with generative AI as a fundamental component for learni
-
-**Link:** [https://arxiv.org/abs/2607.14104](https://arxiv.org/abs/2607.14104) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15242v1](http://arxiv.org/abs/2607.15242v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Instrument Effects in Language-Model Honesty Evaluation: An Auditable Single-System Demonstration
+### 2. Delocalization of bias in unadjusted Hamiltonian Monte Carlo and underdamped Langevin
 
-**Summary:** arXiv:2607.14399v1 Announce Type: new Abstract: Evaluations of language-model honesty read the model's verdicts as evidence about the model.
+**Summary:** Unadjusted samplers such as unadjusted Hamiltonian Monte Carlo and underdamped Langevin are well-known to be biased.
 
-**Why it matters:** We test the instrument instead.
+**Why it matters:** Metropolis--Hastings adjustment has been conventionally incorporated into Hamiltonian Monte Carlo to eliminate the bias.
 
-**Link:** [https://arxiv.org/abs/2607.14399](https://arxiv.org/abs/2607.14399) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Position: Explainability Research Must Prioritize Foundations over Ad-hoc Methods
-
-**Summary:** arXiv:2607.14123v1 Announce Type: new Abstract: Despite the proliferation of Explainable AI (XAI) techniques -- from feature attributions to sparse autoencoders -- explanations rarely influence real-world workflows.
-
-**Why it matters:** In practice, they are often generated and discarded without guiding meaningful action.
-
-**Link:** [https://arxiv.org/abs/2607.14123](https://arxiv.org/abs/2607.14123) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15208v1](http://arxiv.org/abs/2607.15208v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Privacy Leakage in Federated Learning in Radiology Reports: A Comparative Evaluation of Tokenizer-Driven Privacy Risks
+### 3. Kernel weighted importance sampling for off-policy evaluation in contextual bandits
 
-**Summary:** arXiv:2607.14205v1 Announce Type: new Abstract: Federated learning (FL) enables multi-institutional training on clinical text without sharing raw data, but gradient inversion can reconstruct sensitive information from shared model updates.
+**Summary:** This article presents a novel estimator for performing off-policy evaluation using only offline data for contextual bandits.
 
-**Why it matters:** The extent of this leakage for radiology reports, and the role of tokenizer design, remains unclear.
+**Why it matters:** The proposed estimator, Kernel-WIS is demonstrated to be asymptotically consistent and to empirically outperform strong baselines (including vanilla weighted importance sampling), particularly under c
 
-**Link:** [https://arxiv.org/abs/2607.14205](https://arxiv.org/abs/2607.14205) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.15067v1](http://arxiv.org/abs/2607.15067v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
+
+
+### 4. Latent Trajectory Discrimination for AI-Generated Text Detection
+
+**Summary:** Most existing approaches to AI-Generated Text Detection (AIGTD) treat documents as static objects and base their decisions on aggregate statistics or globally compressed embeddings.
+
+**Why it matters:** However, this perspective overlooks the inherently dynamic nature of autoregressive generation, where content evolves progressively through the latent space.
+
+**Link:** [http://arxiv.org/abs/2607.14967v1](http://arxiv.org/abs/2607.14967v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. 2026.29: Mainframes and Main Characters
+
+**Summary:** The best Stratechery content from the week of July 13, 2026, including the end of the mainframe, the continuing adventures of OpenAI, and answering the question, "Is Netflix Washed?".
+
+**Why it matters:** New development in 2026.29.
+
+**Link:** [https://stratechery.com/2026/mainframes-and-main-characters/](https://stratechery.com/2026/mainframes-and-main-characters/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. MemoHarness: Agent Harnesses That Learn from Experience
+### 1. DialogueVPR: Towards Conversational Visual Place Recognition
 
-**Summary:** arXiv:2607.14159v1 Announce Type: new Abstract: An agent harness is the external control layer that turns a base LLM into an executable agent by managing context, tools, orchestration, memory, decoding, and output handling.
+**Summary:** arXiv:2607.14115v1 Announce Type: new Abstract: Inspired by how humans communicate spatial information, language-guided geo-localization has gained significant traction for its intuitive and practical value.
 
-**Why it matters:** While harness design strongly affects agent behavior, most automatic improvement methods optimize narrower artifacts such as prompts, pipelines, or workflows, and deployed agents usually reuse a singl
+**Why it matters:** Despite this progress, most methods still rely on a static, one-shot retrieval paradigm, which fails to handle the ambiguity and incompleteness inherent in real-world natural language descriptions.
 
-**Link:** [https://arxiv.org/abs/2607.14159](https://arxiv.org/abs/2607.14159) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.14115](https://arxiv.org/abs/2607.14115) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 2. Measuring How Students Rely on Generative AI in Academic Writing: Development and Multi-Source Validation of the Generative AI Reliance Types Scale (GenAI-RTS)
+### 2. RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination
 
-**Summary:** arXiv:2607.14301v1 Announce Type: new Abstract: As generative AI (GenAI) becomes increasingly embedded in undergraduate academic writing, how students rely on these tools, rather than simply whether they use them, has become a central question for le
+**Summary:** arXiv:2607.14187v1 Announce Type: new Abstract: Embodied cognition requires agents to connect high-level task reasoning with the physical states to be achieved.
 
-**Why it matters:** Existing measures of reliance were developed inductively, focused on discrete problem-solving tasks, and validated mainly with homogeneous samples.
+**Why it matters:** We introduce Hy-Embodied-RxBrain, an embodied cognition foundation model with joint language-visual reasoning and imagination.
 
-**Link:** [https://arxiv.org/abs/2607.14301](https://arxiv.org/abs/2607.14301) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.14187](https://arxiv.org/abs/2607.14187) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
+
+
+### 3. AI Agents Do Not Fail Alone:The Context Fails First
+
+**Summary:** arXiv:2607.14275v1 Announce Type: new Abstract: Context engineering has become central to building reliable AI agents, yet it remains largely unmeasured.
+
+**Why it matters:** Agents do not fail in isolation: their behavior is shaped by the instructions, tools, memory, retrieved knowledge, guardrails, and untrusted inputs accumulated in their context.
+
+**Link:** [https://arxiv.org/abs/2607.14275](https://arxiv.org/abs/2607.14275) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. LATTICE: Graph Self-Supervised Learning for Multimodal Spatial Omics Integration
+### 4. Integration Matters: Rollout-Based Training for Constrained Diffusion Models
 
-**Summary:** arXiv:2607.14410v1 Announce Type: new Abstract: Spatially resolved omics studies increasingly combine transcriptomic and epigenomic assays, yet downstream analysis is often still performed using single-modality pipelines.
+**Summary:** arXiv:2607.14398v1 Announce Type: new Abstract: Constrained generative models aim to produce samples that satisfy complex feasibility constraints while remaining faithful to the data distribution.
 
-**Why it matters:** We present LATTICE (Latent Alignment of Tissue-level and Transcriptomic Information for Cross-modal Embedding), a graph-based self-supervised framework that learns spot-level representations from harm
+**Why it matters:** Existing constrained generation methods typically enforce constraints either through training-time optimization or sampling-time correction.
 
-**Link:** [https://arxiv.org/abs/2607.14410](https://arxiv.org/abs/2607.14410) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.14398](https://arxiv.org/abs/2607.14398) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. MM-IssueLoc: A Controlled Benchmark for Evaluating Visual Evidence in Multimodal Repository-Level Issue Localization
+
+**Summary:** Real repository issues routinely include visual evidence such as screenshots, error dialogs, rendered UI states, and logs, yet repository-level issue localization is evaluated mostly as a text-only task.
+
+**Why it matters:** Existing multimodal SE benchmarks evaluate end-to-end repair, entangling localization with patch synthesis and obscuring whether visual input helped, hurt, or was ignored.
+
+**Link:** [http://arxiv.org/abs/2607.15205v1](http://arxiv.org/abs/2607.15205v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 4. Eta Given Delta: Defining LLM Tool Efficiency With Marginal Tool Utility
-
-**Summary:** arXiv:2607.14108v1 Announce Type: new Abstract: This paper introduces tool efficiency, a new quantitative metric to evaluate the rate of useful tool calls in an LLM agent trajectory.
-
-**Why it matters:** To ensure that tool efficiency is well-defined, we also introduce marginal tool utility, a new quantitative metric defined per tool call indicating whether a tool is useful or whether it can be safely
-
-**Link:** [https://arxiv.org/abs/2607.14108](https://arxiv.org/abs/2607.14108) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. CoEvoT: Co-Evolving Chain-of-Thought Prompting for Graph-LLM Reasoning
-
-**Summary:** arXiv:2607.14114v1 Announce Type: new Abstract: Graph learning under distribution shift presents a persistent challenge, where models adapt to new graphs with limited or even no supervision.
-
-**Why it matters:** Recent graph--LLM approaches move toward label-efficient prediction by linearizing graphs into prompts and using large language models (LLMs) as predictors, and can adopt Chain-of-Thought (CoT) prompt
-
-**Link:** [https://arxiv.org/abs/2607.14114](https://arxiv.org/abs/2607.14114) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-18. Items are ranked by automated relevance scoring; verify before acting.*
