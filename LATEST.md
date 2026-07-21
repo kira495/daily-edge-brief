@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-20
+# Daily Edge Brief — 2026-07-21
 
 ## TL;DR
 
-- arXiv:2607.15592v1 Announce Type: new Abstract: Multimodal Knowledge Graph Completion (MKGC) requires inferring missing entities from structural, textual, and visual cues. [LLM] [Multimodal]
-- arXiv:2607.15660v1 Announce Type: new Abstract: While LLM agents demonstrate strong reasoning abilities in compact and well-defined scenarios, they struggle to maintain robustness and effectiveness when faced with large-scale, diverse, and dynamic re [LLM] [Reasoning] [DeFi]
-- arXiv:2607.15686v1 Announce Type: new Abstract: We present S1-Omni, a unified multimodal reasoning model for scientific understanding, prediction, and generation. [LLM] [Reasoning] [Multimodal]
-- arXiv:2607.15610v1 Announce Type: new Abstract: Reinforcement learning (RL) has become a key approach for training LLM agents, yet popular methods such as GRPO/RLOO rely on multiple independently sampled complete trajectories for advantage estimation [LLM]
-- arXiv:2607.15736v1 Announce Type: new Abstract: Large reasoning models often solve problems through long chain-of-thought (CoT) traces, yet much of this computation is spent on redundant derivations, repeated self-verification, and detours that do no [Reasoning]
-- Gasp is a decentralized exchange designed as an application-specific Layer 2 (L2) rollup with omnichain connectivity, leveraging EigenLayer's restaked ETH for computation correctness and finalization. [DeFi] [Regulation]
+- arXiv:2607.17250v1 Announce Type: new Abstract: This paper introduces EvolvingWorld, a framework and benchmark for character and world co-evolution in interactive literary worlds. 
+- arXiv:2607.16421v1 Announce Type: new Abstract: It has long been recognized that humans have the ability to switch between fast, reactive decision-making and slower, deliberative planning. [Reasoning]
+- Background: LLM judges increasingly score whether clinical language models give overconfident answers under incomplete evidence, yet whether a measured "safety gain" reflects real behavior change or the judge's calibration is unresolved. [LLM]
+- arXiv:2607.16206v1 Announce Type: new Abstract: This paper introduces PPO-HSC (Proximal Policy Optimization with High-order Sampling Coverage), an exploratory reinforcement learning framework designed to address the "Invisible Shackles" of mode colla [LLM] [Security]
+- arXiv:2607.16693v1 Announce Type: new Abstract: Large language models often succeed on one formulation of a problem while failing on an equivalent formulation. [LLM]
+- Security firms PeckShield and CertiK flagged that the attacker has bridged the stolen funds from Solana to Ethereum. [Security] [Regulation]
 
 ## AI Research
 
-### 1. MGDT: MLLM-Guided Diffusion Transformer with Relation-Adaptive Mixture-of-Experts for Multimodal Knowledge Graph Completion
+### 1. EvolvingWorld: An Open-Schema Framework for Co-Evolving Role-Play Agents and World Model in Interactive Literary World
 
-**Summary:** arXiv:2607.15592v1 Announce Type: new Abstract: Multimodal Knowledge Graph Completion (MKGC) requires inferring missing entities from structural, textual, and visual cues.
+**Summary:** arXiv:2607.17250v1 Announce Type: new Abstract: This paper introduces EvolvingWorld, a framework and benchmark for character and world co-evolution in interactive literary worlds.
 
-**Why it matters:** Existing diffusion-based MKGC methods usually denoise directly on raw multimodal features.
+**Why it matters:** Existing systems either treat interactive literary simulation as static persona imitation or isolated scene generation, failing to capture how characters and worlds evolve together over time.
 
-**Link:** [https://arxiv.org/abs/2607.15592](https://arxiv.org/abs/2607.15592) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.17250](https://arxiv.org/abs/2607.17250) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 2. ToolVerse: Unlocking Massive Environments and Long-Horizon Tasks for Agentic Reinforcement Learning
-
-**Summary:** arXiv:2607.15660v1 Announce Type: new Abstract: While LLM agents demonstrate strong reasoning abilities in compact and well-defined scenarios, they struggle to maintain robustness and effectiveness when faced with large-scale, diverse, and dynamic re
-
-**Why it matters:** To address this gap, we introduce ToolVerse, a comprehensive framework that scales up agentic RL environments and enables agents to perform complex long-horizon reasoning in Tool-Integrate
-
-**Link:** [https://arxiv.org/abs/2607.15660](https://arxiv.org/abs/2607.15660) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED
 
 
-### 3. S1-Omni: A Unified Multimodal Reasoning Model for Scientific Understanding, Prediction, and Generation
+### 2. When to Plan: Learning to Select Between Reactive Control and Deliberative Planning
 
-**Summary:** arXiv:2607.15686v1 Announce Type: new Abstract: We present S1-Omni, a unified multimodal reasoning model for scientific understanding, prediction, and generation.
+**Summary:** arXiv:2607.16421v1 Announce Type: new Abstract: It has long been recognized that humans have the ability to switch between fast, reactive decision-making and slower, deliberative planning.
 
-**Why it matters:** AI for Science (AI4S) has advanced significantly through domain-specific models, tool-augmented LLMs, and scientific language models.
+**Why it matters:** In this paper, we study the question of how to learn this ability, known as meta-reasoning, in artificial agents.
 
-**Link:** [https://arxiv.org/abs/2607.15686](https://arxiv.org/abs/2607.15686) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. Process Reward Informed Tree Rollout for Effective Multi-Turn RL
-
-**Summary:** arXiv:2607.15610v1 Announce Type: new Abstract: Reinforcement learning (RL) has become a key approach for training LLM agents, yet popular methods such as GRPO/RLOO rely on multiple independently sampled complete trajectories for advantage estimation
-
-**Why it matters:** In long-horizon agentic tasks, such a uniform rollout strategy can waste budget on uninformative dead-end attempts, while promising intermediate states do not receive sufficient exploration.
-
-**Link:** [https://arxiv.org/abs/2607.15610](https://arxiv.org/abs/2607.15610) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Better Starts, Better Ends: Bootstrapped Iterative Self-Reasoning Distillation for Compressed Reasoning
-
-**Summary:** arXiv:2607.15736v1 Announce Type: new Abstract: Large reasoning models often solve problems through long chain-of-thought (CoT) traces, yet much of this computation is spent on redundant derivations, repeated self-verification, and detours that do no
-
-**Why it matters:** Existing on-policy self-distillation methods reduce this cost by matching a student model to a concise copy of itself on prefixes sampled from the student's own rollouts.
-
-**Link:** [https://arxiv.org/abs/2607.15736](https://arxiv.org/abs/2607.15736) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.16421](https://arxiv.org/abs/2607.16421) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
+### 3. Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs
+
+**Summary:** Background: LLM judges increasingly score whether clinical language models give overconfident answers under incomplete evidence, yet whether a measured "safety gain" reflects real behavior change or the judge's calibration is unresolved.
+
+**Why it matters:** Using a structured evidence-sufficiency prompt as a test case, we asked whether it reduces unsafe overconfident answers, how far that effect depends on the scoring judge, and what it costs in helpfuln
+
+**Link:** [http://arxiv.org/abs/2607.18086v1](http://arxiv.org/abs/2607.18086v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. PPO-HSC: An Exploratory Reinforcement Learning Framework Based on Wide-Area Policy Coverage Optimization
+
+**Summary:** arXiv:2607.16206v1 Announce Type: new Abstract: This paper introduces PPO-HSC (Proximal Policy Optimization with High-order Sampling Coverage), an exploratory reinforcement learning framework designed to address the "Invisible Shackles" of mode colla
+
+**Why it matters:** While standard Reinforcement Learning from Verifiable Rewards (RLVR) effectively reinforces high-reward trajectories, it often leads models to over-optimize known solutions, sacrificing curiosity and 
+
+**Link:** [https://arxiv.org/abs/2607.16206](https://arxiv.org/abs/2607.16206) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 5. Are Arithmetic Heuristic Neurons Form-Invariant? A Mechanistic Analysis of Symbols, Text, and Code in LLMs
+
+**Summary:** arXiv:2607.16693v1 Announce Type: new Abstract: Large language models often succeed on one formulation of a problem while failing on an equivalent formulation.
+
+**Why it matters:** Whether these failures arise from distinct internal circuits or different activation states of a shared circuit remains unknown.
+
+**Link:** [https://arxiv.org/abs/2607.16693](https://arxiv.org/abs/2607.16693) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ## Crypto / Web3
 
-### 1. Gasp: A DeFi Application Specic Rollup as a Consolidation Layer for All Assets
+### 1. Allbridge Core pauses protocol after $1.65 million flash loan exploit: onchain analysts
 
-**Summary:** Gasp is a decentralized exchange designed as an application-specific Layer 2 (L2) rollup with omnichain connectivity, leveraging EigenLayer's restaked ETH for computation correctness and finalization.
+**Summary:** Security firms PeckShield and CertiK flagged that the attacker has bridged the stolen funds from Solana to Ethereum.
 
-**Why it matters:** With a goal of being a consolidation layer for all crypto assets, the Gasp platform employs optimistic rollup technology to facilitate gas-free, native cross-chain swaps without reliance on traditiona
+**Why it matters:** New development in allbridge core pauses protocol after $1.65 million flash loan exploit.
 
-**Link:** [http://arxiv.org/abs/2607.16052v1](http://arxiv.org/abs/2607.16052v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Contextual Semantic Relevance Tracks fMRI BOLD Responses During Naturalistic Speech Comprehension
-
-**Summary:** arXiv:2607.15856v1 Announce Type: new Abstract: Naturalistic language comprehension requires listeners to process both local probabilistic expectations and contextual semantic relations.
-
-**Why it matters:** Surprisal has been widely used to quantify local word unexpectedness, but evidence that it robustly predicts fMRI BOLD responses during continuous comprehension has been mixed.
-
-**Link:** [https://arxiv.org/abs/2607.15856](https://arxiv.org/abs/2607.15856) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Beyond Detection: Agentic Attack Synthesis and Simulation for Smart Contracts
-
-**Summary:** Smart contract vulnerabilities pose severe financial risks, yet existing security tools largely stop at vulnerability detection, offering limited support for explaining whether reported flaws are exploitable, how attacks unfold, and what concrete dam
-
-**Why it matters:** To bridge this gap, we propose KASS (Knowledge-Augmented Attack Synthesis and Simulation), a multi-agent framework for executable smart contract exploit verification.
-
-**Link:** [http://arxiv.org/abs/2607.15673v1](http://arxiv.org/abs/2607.15673v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/408855/allbridge-core-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408855/allbridge-core-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 4. Who Became Financially Vulnerable After COVID-19? A Population-Level Machine Learning Analysis Using MEPS Data
+### 2. Bitmine expands Ethereum treasury to 5.78 million ETH, repurchases 5.5 million shares
 
-**Summary:** arXiv:2607.15446v1 Announce Type: new Abstract: The cost of healthcare remains a concern in the United States and may have been influenced by disruptions associated with the COVID-19 pandemic.
+**Summary:** Bitmine expanded its ether treasury to 5.78 million ETH and repurchased 5.5 million shares under its $4 billion buyback program.
 
-**Why it matters:** This study examines healthcare financial vulnerability before and after the pandemic using Medical Expenditure Panel Survey (MEPS) data from 2019 and 2021.
+**Why it matters:** New development in bitmine expands ethereum treasury to 5.78 million eth, repurchases 5.5 million shares.
 
-**Link:** [https://arxiv.org/abs/2607.15446](https://arxiv.org/abs/2607.15446) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 5. Publicly-Verifiable Certificates for Statistical Algorithms
-
-**Summary:** arXiv:2607.15528v1 Announce Type: new Abstract: Following Goldwasser, Rothblum, Shafer, and Yehudayoff, who defined a framework for interactive proofs of learning [ITCS'21], we initiate the study of non-interactive proofs of learning.
-
-**Why it matters:** We define and study a new notion: Publicly-Verifiable Certificates of Statistical Validity (pvCSVs), which allow for public, distributionally-robust certification that the result of a learning algorit
-
-**Link:** [https://arxiv.org/abs/2607.15528](https://arxiv.org/abs/2607.15528) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Markets / Tech / Finance
-
-### 1. AI Watermark Evidence Fails Forensic Readiness: An Empirical Evaluation
-
-**Summary:** Governments are increasingly mandating that LLM-generated content carry watermarks.
-
-**Why it matters:** The EU AI Act calls for markings that are "sufficiently reliable and robust." California's SB 942 requires disclosure that is "permanent or extraordinarily difficult to remove." Both mandates rest on 
-
-**Link:** [http://arxiv.org/abs/2607.16010v1](http://arxiv.org/abs/2607.16010v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. FLINT: Fingerprinting Federated Learning Architectures from 5G PHY-Layer Side Channels
-
-**Summary:** Federated Learning (FL) over 5G cellular networks protects raw data but remains vulnerable to side-channel leakage.
-
-**Why it matters:** Prior fingerprinting attacks assume packet-level network visibility, an assumption that does not hold at the 5G Physical (PHY) layer, where user payloads are encrypted and Radio Network Temporary Iden
-
-**Link:** [http://arxiv.org/abs/2607.15469v1](http://arxiv.org/abs/2607.15469v1) | Source: arXiv
+**Link:** [https://www.theblock.co/post/408913/bitmine-expands-ethereum-treasury-5-78-million-eth-repurchases-5-5-million-shares?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408913/bitmine-expands-ethereum-treasury-5-78-million-eth-repurchases-5-5-million-shares?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Regularity-Aware Stochastic MGDA with Adaptive Conflict-Avoidant Update Direction Control
+### 3. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
 
-**Summary:** arXiv:2607.15412v1 Announce Type: new Abstract: Multi-objective learning (MOL) aims to optimize multiple objectives simultaneously.
+**Summary:** Jun 10, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of …
 
-**Why it matters:** The multi-gradient descent algorithm (MGDA) is a workhorse that iteratively updates along a common descent or conflict-avoidant (CA) direction across objectives.
+**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
 
-**Link:** [https://arxiv.org/abs/2607.15412](https://arxiv.org/abs/2607.15412) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Bitcoin whale dumps $122 million 40x long right before liquidation can strike
+
+**Summary:** The Hyperliquid account closed 1,897.74 BTC before its recorded exit trades reached the listed $61,605 marker.
+
+**Why it matters:** The post Bitcoin whale dumps $122 million 40x long right before liquidation can strike appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoin-whale-dumps-122-million-40x-long-before-liquidation-can-strike/](https://cryptoslate.com/bitcoin-whale-dumps-122-million-40x-long-before-liquidation-can-strike/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. Improving Improved Kernel PLS
+### 5. Ethereum bridge users have 24 hours to exit before chain shuts down after just 5 week warning
 
-**Summary:** Improved Kernel Partial Least Squares (IKPLS) algorithms 1 and 2 are among the fastest PLS calibration algorithms.
+**Summary:** Claims and unstaking are already closed, leaving liquid balances one final bridge route to Ethereum before 6:00 AM UTC on July 21.
 
-**Why it matters:** This article focuses on two shared steps, the computation of the ${X}$ rotations, ${R}$, and the ${Y}$ loadings, ${Q}$, and accelerates both.
+**Why it matters:** The post Ethereum bridge users have 24 hours to exit before chain shuts down after just 5 week warning appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2607.16138v1](http://arxiv.org/abs/2607.16138v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/ethereum-bridge-users-have-24-hours-to-exit-before-chain-shutdown-announced-just-five-weeks-ago/](https://cryptoslate.com/ethereum-bridge-users-have-24-hours-to-exit-before-chain-shutdown-announced-just-five-weeks-ago/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Converging Safety and Security: IO-Link Wireless and OPC UA over 5G under prEN 50742
+## Markets / Tech / Finance
 
-**Summary:** The integration of wireless communication technologies in industrial automation offers greater flexibility, but also exposes safety systems to a broader threat vector.
+### 1. RouteCost: A Production-Inspired Multi-Stage Framework for Pre-Order Shipping Cost Estimation in E-Commerce
 
-**Why it matters:** Emerging regulations, such as the draft standard prEN 50742, mandate the convergence of functional safety and cybersecurity by requiring cryptographic security mechanisms directly in safety-critical c
+**Summary:** arXiv:2607.16230v1 Announce Type: new Abstract: Accurate pre-order shipping cost estimation is important in e-commerce because it affects price presentation, margin planning, and conversion.
 
-**Link:** [http://arxiv.org/abs/2607.15840v1](http://arxiv.org/abs/2607.15840v1) | Source: arXiv
+**Why it matters:** In practice, shipping cost is shaped not only by distance but also by destination demand mix, billable weight, dimensional pricing, surcharge triggers, and latent operational effects such as shipment 
+
+**Link:** [https://arxiv.org/abs/2607.16230](https://arxiv.org/abs/2607.16230) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. FST.ai 2.5: Explainable and Uncertainty-Aware AI for Olympic and Para-Taekwondo Decision Support, Athlete Digital Twins, and Federation-Scale Analytics
+
+**Summary:** arXiv:2607.16597v1 Announce Type: new Abstract: The rapid digitalisation of elite sport has created new opportunities for integrating artificial intelligence (AI), performance analytics, and decision-support systems into athlete development and compe
+
+**Why it matters:** However, existing solutions remain fragmented, typically addressing isolated tasks such as performance analysis, athlete monitoring, or referee support.
+
+**Link:** [https://arxiv.org/abs/2607.16597](https://arxiv.org/abs/2607.16597) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. HantaWatch: Federated Learning for Hantavirus Genomic Surveillance
+
+**Summary:** arXiv:2607.16234v1 Announce Type: new Abstract: Hantavirus genomic surveillance is limited by the distribution of sequence data, non-IID source heterogeneity, and constrained expert-review capacity.
+
+**Why it matters:** We propose HantaWatch, a federated learning framework that enables laboratories and surveillance sites to collaboratively train sequence-based models without sharing raw data.
+
+**Link:** [https://arxiv.org/abs/2607.16234](https://arxiv.org/abs/2607.16234) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. BLAD: A Historically Contextualized, Multilingual Dataset of Bangladeshi Legal Acts (1799 to 2025)
+
+**Summary:** arXiv:2607.17111v1 Announce Type: new Abstract: We present the Bangladesh Legal Acts Dataset (BLAD), a curated collection of 1{,}484 legislative acts enacted between 1799 and 2025.
+
+**Why it matters:** Each act is represented with its full text, structured sections and footnotes, repeal status, and metadata linking it to the governing regime, head of state, and prevailing legal framework at the time
+
+**Link:** [https://arxiv.org/abs/2607.17111](https://arxiv.org/abs/2607.17111) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
+### 5. AI_LectureNote: A Retrospective Pilot Study of a Post-ASR Workflow for English-Script Rendering and Semantic Drift in Korean-English Medical Lectures
+
+**Summary:** arXiv:2607.17237v1 Announce Type: new Abstract: AI_LectureNote is a historical, readability-oriented post-ASR workflow for Korean-English medical lectures.
+
+**Why it matters:** It rewrites speech-to-text output into study transcripts while restoring Latin-script medical terms rather than Korean phonetic transliterations.
+
+**Link:** [https://arxiv.org/abs/2607.17237](https://arxiv.org/abs/2607.17237) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. Frontier Language Models Struggle to Copy: Text Can Be Better Viewed in 2D
+### 1. Schema-Constrained Document-Level Event Argument Extraction with Lightweight LLM Fine-Tuning
 
-**Summary:** arXiv:2607.16072v1 Announce Type: new Abstract: While large language models (LLMs) can solve advanced reasoning problems in seconds, we show that even frontier models fail to perform a much simpler operation: exactly copying an input string that lies
+**Summary:** arXiv:2607.16808v1 Announce Type: new Abstract: Event Argument Extraction (EAE) converts documents into structured event records by identifying argument spans and assigning them schema-defined roles.
 
-**Why it matters:** We attribute this failure to positional encodings in Transformer architectures, whose inductive bias favors copying through a shortcut based on matching local contexts rather than carefully locating t
+**Why it matters:** Document-level EAE is challenging due to long-range dependencies between triggers and arguments, cross-sentence context, and strict role constraints, which often lead to boundary errors, uncertainty i
 
-**Link:** [https://arxiv.org/abs/2607.16072](https://arxiv.org/abs/2607.16072) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.16808](https://arxiv.org/abs/2607.16808) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 2. ToolSciVer: Multimodal Scientific Claim Verification with Visual Tool Augmented Reinforcement Learning
-
-**Summary:** arXiv:2607.16131v1 Announce Type: new Abstract: Multimodal Scientific Claim Verification (MSCV) requires models to verify scientific claims using visually grounded evidence from papers, including figures, tables, charts, and textual context.
-
-**Why it matters:** However, existing methods often fail because they struggle to locate decisive visual evidence, accurately read structured scientific visuals, and integrate multimodal observations into reliable reason
-
-**Link:** [https://arxiv.org/abs/2607.16131](https://arxiv.org/abs/2607.16131) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. Understanding Reasoning from Pretraining to Post-Training
+### 2. TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization
 
-**Summary:** Reinforcement learning (RL) has become central to improving large language models (LLMs) on complex reasoning tasks, yet RL post-training is largely studied in isolation from the pretraining that precedes it.
+**Summary:** Coding agents are increasingly used to accelerate code generation in many downstream tasks, such as fixing bugs, building applications, and prototyping.
 
-**Why it matters:** As a result, two basic questions remain open: (1) how do pretraining choices (model size, data) shape the returns to RL compute, and (2) what does RL actually do to the model?
+**Why it matters:** However, despite their value as coding assistants, agent-generated code tends to be larger and more verbose than the corresponding human-written implementation.
 
-**Link:** [http://arxiv.org/abs/2607.16097v1](http://arxiv.org/abs/2607.16097v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.18161v1](http://arxiv.org/abs/2607.18161v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Causal-Audit: Explicit and Auditable Graph-based Reasoning via Target-Aware Causal Chain Construction
-
-**Summary:** arXiv:2607.15281v1 Announce Type: new Abstract: Causal and intervention-based question answering is fundamental to advancing large language models (LLMs) toward reasoning beyond surface-level correlations and understanding underlying causal mechanism
-
-**Why it matters:** However, existing LLM-based methods often rely on implicit language-level reasoning, resulting in opaque causal assumptions, unverifiable reasoning paths, and fragile predictions under complex interve
-
-**Link:** [https://arxiv.org/abs/2607.15281](https://arxiv.org/abs/2607.15281) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
-### 5. Cura 1T: Specialized Model for Agentic Healthcare
+### 3. Do Language Models Dream of Binding Molecules? Benchmarking LLMs under Spatial Constraints
 
-**Summary:** arXiv:2607.15314v1 Announce Type: new Abstract: Healthcare spans high-stakes communication, expert reasoning, and workflow execution, yet specialized LLMs that cover these use cases together remain limited.
+**Summary:** Structure-based drug design (SBDD) leverages the 3D structure of protein targets, often complemented by other spatial constraints, to generate candidate binding molecules.
 
-**Why it matters:** A healthcare model must handle patient consultation, clinical reasoning over text and images, interactive diagnosis, and electronic health record (EHR) tool use.
+**Why it matters:** While diffusion models have dominated as a leading paradigm for high-quality 3D molecule generation, LLM-based methods are rapidly emerging in molecular design and have shown competitive performance i
 
-**Link:** [https://arxiv.org/abs/2607.15314](https://arxiv.org/abs/2607.15314) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.18144v1](http://arxiv.org/abs/2607.18144v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Can We Break LLMs Out of Self-Loops? Fine-Grained Reasoning Control with Activation Steering
+
+**Summary:** Extended reasoning has become standard for frontier Large Language Models (LLMs), yet the trajectories these models produce remain largely uncontrollable.
+
+**Why it matters:** Existing methods for shaping how a model reasons are prompt based approaches and operate at the input level, offering no fine-grained control over the reasoning process itself.
+
+**Link:** [http://arxiv.org/abs/2607.18100v1](http://arxiv.org/abs/2607.18100v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Some Large Language Models Exhibit Consistent Risk Attitudes
+
+**Summary:** arXiv:2607.16197v1 Announce Type: new Abstract: As artificial intelligence systems are deployed in open-ended, high-stakes settings, a critical dimension remains unmeasured: how perceived risk is translated into action.
+
+**Why it matters:** We test whether large language models (LLMs) exhibit systematic and consistent risk attitudes under uncertainty.
+
+**Link:** [https://arxiv.org/abs/2607.16197](https://arxiv.org/abs/2607.16197) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-20. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-21. Items are ranked by automated relevance scoring; verify before acting.*
