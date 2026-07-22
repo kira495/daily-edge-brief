@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-21
+# Daily Edge Brief — 2026-07-22
 
 ## TL;DR
 
-- arXiv:2607.17250v1 Announce Type: new Abstract: This paper introduces EvolvingWorld, a framework and benchmark for character and world co-evolution in interactive literary worlds. 
-- arXiv:2607.16421v1 Announce Type: new Abstract: It has long been recognized that humans have the ability to switch between fast, reactive decision-making and slower, deliberative planning. [Reasoning]
-- Background: LLM judges increasingly score whether clinical language models give overconfident answers under incomplete evidence, yet whether a measured "safety gain" reflects real behavior change or the judge's calibration is unresolved. [LLM]
-- arXiv:2607.16206v1 Announce Type: new Abstract: This paper introduces PPO-HSC (Proximal Policy Optimization with High-order Sampling Coverage), an exploratory reinforcement learning framework designed to address the "Invisible Shackles" of mode colla [LLM] [Security]
-- arXiv:2607.16693v1 Announce Type: new Abstract: Large language models often succeed on one formulation of a problem while failing on an equivalent formulation. [LLM]
-- Security firms PeckShield and CertiK flagged that the attacker has bridged the stolen funds from Solana to Ethereum. [Security] [Regulation]
+- arXiv:2607.18264v1 Announce Type: new Abstract: Language models solve complex problems by articulating intermediate reasoning steps in natural language. [LLM] [Reasoning]
+- arXiv:2607.18266v1 Announce Type: new Abstract: Small language models are attractive for local deployment, but they often struggle with multi-step arithmetic reasoning. [LLM] [Reasoning]
+- arXiv:2607.18413v1 Announce Type: new Abstract: Large language models (LLMs) largely rely on Transformers, where self-attention provides global token interaction but does not explicitly encode the locality of natural language. [LLM]
+- arXiv:2607.18730v1 Announce Type: new Abstract: Recent work extends Transformer residual pathways along two complementary axes: historical retrieval selects information from earlier depths, whereas multi-stream methods maintain multiple residual traj 
+- Large language models that generate step-by-step reasoning traces have achieved strong performance on complex tasks, and extending them to long-context settings has emerged as an important frontier. [LLM] [Reasoning]
+- With the rapid advancement of decentralized finance (DeFi), security incidents related to cryptocurrency have become increasingly prevalent. [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. EvolvingWorld: An Open-Schema Framework for Co-Evolving Role-Play Agents and World Model in Interactive Literary World
+### 1. MUX: Continuous Reasoning via Multiplexed Tokens
 
-**Summary:** arXiv:2607.17250v1 Announce Type: new Abstract: This paper introduces EvolvingWorld, a framework and benchmark for character and world co-evolution in interactive literary worlds.
+**Summary:** arXiv:2607.18264v1 Announce Type: new Abstract: Language models solve complex problems by articulating intermediate reasoning steps in natural language.
 
-**Why it matters:** Existing systems either treat interactive literary simulation as static persona imitation or isolated scene generation, failing to capture how characters and worlds evolve together over time.
+**Why it matters:** While effective, this process is computationally bottlenecked: each reasoning step conveys only a single subword, and many are spent expressing a thought instead of carrying out computation.
 
-**Link:** [https://arxiv.org/abs/2607.17250](https://arxiv.org/abs/2607.17250) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.18264](https://arxiv.org/abs/2607.18264) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. Structured Synthetic Reasoning Data for Arithmetic Fine-Tuning of Small Language Models
+
+**Summary:** arXiv:2607.18266v1 Announce Type: new Abstract: Small language models are attractive for local deployment, but they often struggle with multi-step arithmetic reasoning.
+
+**Why it matters:** We study whether structured synthetic reasoning data can improve this behaviour under consumer-hardware constraints.
+
+**Link:** [https://arxiv.org/abs/2607.18266](https://arxiv.org/abs/2607.18266) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Convolution for Large Language Models
+
+**Summary:** arXiv:2607.18413v1 Announce Type: new Abstract: Large language models (LLMs) largely rely on Transformers, where self-attention provides global token interaction but does not explicitly encode the locality of natural language.
+
+**Why it matters:** We study whether lightweight depthwise convolutions can supply this local inductive bias without materially increasing model size.
+
+**Link:** [https://arxiv.org/abs/2607.18413](https://arxiv.org/abs/2607.18413) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Dual Attention Residuals
+
+**Summary:** arXiv:2607.18730v1 Announce Type: new Abstract: Recent work extends Transformer residual pathways along two complementary axes: historical retrieval selects information from earlier depths, whereas multi-stream methods maintain multiple residual traj
+
+**Why it matters:** These capabilities have largely been studied in isolation, and assigning an independent retriever to each stream still prevents one trajectory from influencing depth selection in another.
+
+**Link:** [https://arxiv.org/abs/2607.18730](https://arxiv.org/abs/2607.18730) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. When to Plan: Learning to Select Between Reactive Control and Deliberative Planning
+### 5. Copy Less, Ground More: Overcoming Repetitive Copying in Long-Context Reasoning via Evidence-Aware Reinforcement Learning
 
-**Summary:** arXiv:2607.16421v1 Announce Type: new Abstract: It has long been recognized that humans have the ability to switch between fast, reactive decision-making and slower, deliberative planning.
+**Summary:** Large language models that generate step-by-step reasoning traces have achieved strong performance on complex tasks, and extending them to long-context settings has emerged as an important frontier.
 
-**Why it matters:** In this paper, we study the question of how to learn this ability, known as meta-reasoning, in artificial agents.
+**Why it matters:** However, we identify a critical failure mode in this regime: repetitive copying, where models extensively copy text from the input into their reasoning traces rather than productively solving the prob
 
-**Link:** [https://arxiv.org/abs/2607.16421](https://arxiv.org/abs/2607.16421) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.19345v1](http://arxiv.org/abs/2607.19345v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. Judge-dependent safety gains and model-specific helpfulness costs of evidence-sufficiency prompting in clinical LLMs
-
-**Summary:** Background: LLM judges increasingly score whether clinical language models give overconfident answers under incomplete evidence, yet whether a measured "safety gain" reflects real behavior change or the judge's calibration is unresolved.
-
-**Why it matters:** Using a structured evidence-sufficiency prompt as a test case, we asked whether it reduces unsafe overconfident answers, how far that effect depends on the scoring judge, and what it costs in helpfuln
-
-**Link:** [http://arxiv.org/abs/2607.18086v1](http://arxiv.org/abs/2607.18086v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. PPO-HSC: An Exploratory Reinforcement Learning Framework Based on Wide-Area Policy Coverage Optimization
-
-**Summary:** arXiv:2607.16206v1 Announce Type: new Abstract: This paper introduces PPO-HSC (Proximal Policy Optimization with High-order Sampling Coverage), an exploratory reinforcement learning framework designed to address the "Invisible Shackles" of mode colla
-
-**Why it matters:** While standard Reinforcement Learning from Verifiable Rewards (RLVR) effectively reinforces high-reward trajectories, it often leads models to over-optimize known solutions, sacrificing curiosity and 
-
-**Link:** [https://arxiv.org/abs/2607.16206](https://arxiv.org/abs/2607.16206) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 5. Are Arithmetic Heuristic Neurons Form-Invariant? A Mechanistic Analysis of Symbols, Text, and Code in LLMs
-
-**Summary:** arXiv:2607.16693v1 Announce Type: new Abstract: Large language models often succeed on one formulation of a problem while failing on an equivalent formulation.
-
-**Why it matters:** Whether these failures arise from distinct internal circuits or different activation states of a shared circuit remains unknown.
-
-**Link:** [https://arxiv.org/abs/2607.16693](https://arxiv.org/abs/2607.16693) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Allbridge Core pauses protocol after $1.65 million flash loan exploit: onchain analysts
+### 1. Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis
 
-**Summary:** Security firms PeckShield and CertiK flagged that the attacker has bridged the stolen funds from Solana to Ethereum.
+**Summary:** With the rapid advancement of decentralized finance (DeFi), security incidents related to cryptocurrency have become increasingly prevalent.
 
-**Why it matters:** New development in allbridge core pauses protocol after $1.65 million flash loan exploit.
+**Why it matters:** After such incidents, attackers typically attempt to rapidly move stolen assets, concealing the origin of illicit funds and ultimately converting them into fiat currency.
 
-**Link:** [https://www.theblock.co/post/408855/allbridge-core-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408855/allbridge-core-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2607.18869v1](http://arxiv.org/abs/2607.18869v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 2. Bitmine expands Ethereum treasury to 5.78 million ETH, repurchases 5.5 million shares
-
-**Summary:** Bitmine expanded its ether treasury to 5.78 million ETH and repurchased 5.5 million shares under its $4 billion buyback program.
-
-**Why it matters:** New development in bitmine expands ethereum treasury to 5.78 million eth, repurchases 5.5 million shares.
-
-**Link:** [https://www.theblock.co/post/408913/bitmine-expands-ethereum-treasury-5-78-million-eth-repurchases-5-5-million-shares?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408913/bitmine-expands-ethereum-treasury-5-78-million-eth-repurchases-5-5-million-shares?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 3. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
+### 2. Real-time optimal control with shallow recurrent decoder networks
 
-**Summary:** Jun 10, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of …
+**Summary:** Controlling dynamical systems in real-time across multiple scenarios is critical to enabling adaptive control strategies, ensuring stability and efficiency.
 
-**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
+**Why it matters:** However, to tailor control actions in response to varying scenarios, traditional optimal control problems typically require several system simulations, which are often computationally demanding due to
 
-**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2607.19302v1](http://arxiv.org/abs/2607.19302v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 4. Bitcoin whale dumps $122 million 40x long right before liquidation can strike
+### 3. Exploiting Load/Store Leakage of Sparse Vectors for Key Recovery in HQC
 
-**Summary:** The Hyperliquid account closed 1,897.74 BTC before its recorded exit trades reached the listed $61,605 marker.
+**Summary:** Hamming Quasi-Cyclic (HQC) is a code-based key encapsulation mechanism selected by NIST for standardization, making its resistance to implementation attacks critically important.
 
-**Why it matters:** The post Bitcoin whale dumps $122 million 40x long right before liquidation can strike appeared first on CryptoSlate.
+**Why it matters:** We present a side-channel attack that exploits load/store leakage in the manipulation of HQC's sparse secret vectors.
 
-**Link:** [https://cryptoslate.com/bitcoin-whale-dumps-122-million-40x-long-before-liquidation-can-strike/](https://cryptoslate.com/bitcoin-whale-dumps-122-million-40x-long-before-liquidation-can-strike/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2607.19109v1](http://arxiv.org/abs/2607.19109v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation` `Robotics`
+
+
+### 4. Solana, Hyperliquid ETFs dominate altcoin fund flows despite flying under the radar
+
+**Summary:** Solana ETFs boast an impressive $904 million AUM, while the Hyperliquid funds have $350 million in net inflows.
+
+**Why it matters:** New development in solana, hyperliquid etfs dominate altcoin fund flows despite flying under the radar.
+
+**Link:** [https://www.theblock.co/post/408963/solana-hyperliquid-etfs-dominate-altcoin-fund-flows-despite-flying-under-the-radar?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408963/solana-hyperliquid-etfs-dominate-altcoin-fund-flows-despite-flying-under-the-radar?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Ethereum bridge users have 24 hours to exit before chain shuts down after just 5 week warning
+### 5. Jack Mallers leaves Twenty One as Strike exits Tether’s three-way bitcoin merger
 
-**Summary:** Claims and unstaking are already closed, leaving liquid balances one final bridge route to Ethereum before 6:00 AM UTC on July 21.
+**Summary:** Twenty One Capital named Raphael Zagury CEO, replacing founder Jack Mallers, as Strike exits a Tether-backed three-way merger.
 
-**Why it matters:** The post Ethereum bridge users have 24 hours to exit before chain shuts down after just 5 week warning appeared first on CryptoSlate.
+**Why it matters:** New development in jack mallers leaves twenty one as strike exits tether’s three-way bitcoin merger.
 
-**Link:** [https://cryptoslate.com/ethereum-bridge-users-have-24-hours-to-exit-before-chain-shutdown-announced-just-five-weeks-ago/](https://cryptoslate.com/ethereum-bridge-users-have-24-hours-to-exit-before-chain-shutdown-announced-just-five-weeks-ago/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/post/409075/jack-mallers-leaves-twenty-one-as-strike-exits-tethers-three-way-bitcoin-merger?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409075/jack-mallers-leaves-twenty-one-as-strike-exits-tethers-three-way-bitcoin-merger?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. RouteCost: A Production-Inspired Multi-Stage Framework for Pre-Order Shipping Cost Estimation in E-Commerce
+### 1. Deep Reinforcement Learning to Master the Asymmetric Strategy of Baghchal
 
-**Summary:** arXiv:2607.16230v1 Announce Type: new Abstract: Accurate pre-order shipping cost estimation is important in e-commerce because it affects price presentation, margin planning, and conversion.
+**Summary:** arXiv:2607.18296v1 Announce Type: new Abstract: Baghchal is a two-player asymmetric board game with Nepali origins where four tigers are to capture goats and twenty goats desire to keep tigers in immobility.
 
-**Why it matters:** In practice, shipping cost is shaped not only by distance but also by destination demand mix, billable weight, dimensional pricing, surcharge triggers, and latent operational effects such as shipment 
+**Why it matters:** Although Baghchal has a complex structure which is strategic, has perfect information structure, and has cultural meaning, it has not been adequately covered in deep reinforcement learning (RL) litera
 
-**Link:** [https://arxiv.org/abs/2607.16230](https://arxiv.org/abs/2607.16230) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.18296](https://arxiv.org/abs/2607.18296) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. FST.ai 2.5: Explainable and Uncertainty-Aware AI for Olympic and Para-Taekwondo Decision Support, Athlete Digital Twins, and Federation-Scale Analytics
+### 2. ChemHyperMag: Physics-informed magnetic hypergraph learning improves molecular ADMET prediction
 
-**Summary:** arXiv:2607.16597v1 Announce Type: new Abstract: The rapid digitalisation of elite sport has created new opportunities for integrating artificial intelligence (AI), performance analytics, and decision-support systems into athlete development and compe
+**Summary:** arXiv:2607.18332v1 Announce Type: new Abstract: Accurate prediction of ADMET (Absorption, Distribution, Metabolism, Excretion, and Toxicity) is important for drug discovery.
 
-**Why it matters:** However, existing solutions remain fragmented, typically addressing isolated tasks such as performance analysis, athlete monitoring, or referee support.
+**Why it matters:** Most predictors use undirected molecular graphs and pairwise edges.
 
-**Link:** [https://arxiv.org/abs/2607.16597](https://arxiv.org/abs/2607.16597) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.18332](https://arxiv.org/abs/2607.18332) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. FedCC: A Low-Resource Federated Adaptation of Foundation Models for Robust Corpus Callosum localization in Fetal Ultrasound Images
+
+**Summary:** arXiv:2607.18283v1 Announce Type: new Abstract: Accurate localization of the corpus callosum (CC) in fetal ultrasound (US) images is crucial for the early identification of neurodevelopmental abnormalities.
+
+**Why it matters:** However, this task remains highly challenging due to the intrinsic limitations of US imaging, including low contrast, speckle noise, and the considerable anatomical variability of the CC.
+
+**Link:** [https://arxiv.org/abs/2607.18283](https://arxiv.org/abs/2607.18283) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. HantaWatch: Federated Learning for Hantavirus Genomic Surveillance
+### 4. Chi-MERA: Defending Orbit-Based Authentication of LEO Satellites with the Space Oddity of MLAT (Long Version)
 
-**Summary:** arXiv:2607.16234v1 Announce Type: new Abstract: Hantavirus genomic surveillance is limited by the distribution of sequence data, non-IID source heterogeneity, and constrained expert-review capacity.
+**Summary:** An active research area, physical layer security can be a last resort in insecure legacy systems, a resource-efficient alternative, or a complementary backup for cryptographic techniques.
 
-**Why it matters:** We propose HantaWatch, a federated learning framework that enables laboratories and surveillance sites to collaboratively train sequence-based models without sharing raw data.
+**Why it matters:** In this paper, we demonstrate that previously established authentication schemes for LEO satellites are vulnerable to attackers that control multiple devices.
 
-**Link:** [https://arxiv.org/abs/2607.16234](https://arxiv.org/abs/2607.16234) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. BLAD: A Historically Contextualized, Multilingual Dataset of Bangladeshi Legal Acts (1799 to 2025)
-
-**Summary:** arXiv:2607.17111v1 Announce Type: new Abstract: We present the Bangladesh Legal Acts Dataset (BLAD), a curated collection of 1{,}484 legislative acts enacted between 1799 and 2025.
-
-**Why it matters:** Each act is represented with its full text, structured sections and footnotes, repeal status, and metadata linking it to the governing regime, head of state, and prevailing legal framework at the time
-
-**Link:** [https://arxiv.org/abs/2607.17111](https://arxiv.org/abs/2607.17111) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.19047v1](http://arxiv.org/abs/2607.19047v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. AI_LectureNote: A Retrospective Pilot Study of a Post-ASR Workflow for English-Script Rendering and Semantic Drift in Korean-English Medical Lectures
+### 5. Position: AI/ML Deepfake Research is Misaligned with AI-Generated Non-Consensual Intimate Imagery (AIG-NCII)
 
-**Summary:** arXiv:2607.17237v1 Announce Type: new Abstract: AI_LectureNote is a historical, readability-oriented post-ASR workflow for Korean-English medical lectures.
+**Summary:** arXiv:2607.18263v1 Announce Type: new Abstract: AI-generated non-consensual intimate imagery (AIG-NCII) is not adequately addressed in AI/ML literature regarding AI-generated media, commonly referred to as "deepfakes".
 
-**Why it matters:** It rewrites speech-to-text output into study transcripts while restoring Latin-script medical terms rather than Korean phonetic transliterations.
+**Why it matters:** While research on deepfakes currently focuses on its epistemic harms -- or harms relating to truth and authenticity -- this is misaligned with the dominant reality of generative AI abuse involving sex
 
-**Link:** [https://arxiv.org/abs/2607.17237](https://arxiv.org/abs/2607.17237) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.18263](https://arxiv.org/abs/2607.18263) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Schema-Constrained Document-Level Event Argument Extraction with Lightweight LLM Fine-Tuning
+### 1. Agents in the Wild: Where Research Meets Deployment
 
-**Summary:** arXiv:2607.16808v1 Announce Type: new Abstract: Event Argument Extraction (EAE) converts documents into structured event records by identifying argument spans and assigning them schema-defined roles.
+**Summary:** Agentic systems large language model (LLM) based architectures capable of reasoning, planning, acting, and coordinating with tools and other agents are rapidly transitioning from research prototypes to production scale deployments across domains such
 
-**Why it matters:** Document-level EAE is challenging due to long-range dependencies between triggers and arguments, cross-sentence context, and strict role constraints, which often lead to boundary errors, uncertainty i
+**Why it matters:** While academic work has emphasized benchmarks and algorithmic innovation, deployment raises new challenges around robustness, safety, and reliability.
 
-**Link:** [https://arxiv.org/abs/2607.16808](https://arxiv.org/abs/2607.16808) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization
-
-**Summary:** Coding agents are increasingly used to accelerate code generation in many downstream tasks, such as fixing bugs, building applications, and prototyping.
-
-**Why it matters:** However, despite their value as coding assistants, agent-generated code tends to be larger and more verbose than the corresponding human-written implementation.
-
-**Link:** [http://arxiv.org/abs/2607.18161v1](http://arxiv.org/abs/2607.18161v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Do Language Models Dream of Binding Molecules? Benchmarking LLMs under Spatial Constraints
-
-**Summary:** Structure-based drug design (SBDD) leverages the 3D structure of protein targets, often complemented by other spatial constraints, to generate candidate binding molecules.
-
-**Why it matters:** While diffusion models have dominated as a leading paradigm for high-quality 3D molecule generation, LLM-based methods are rapidly emerging in molecular design and have shown competitive performance i
-
-**Link:** [http://arxiv.org/abs/2607.18144v1](http://arxiv.org/abs/2607.18144v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Can We Break LLMs Out of Self-Loops? Fine-Grained Reasoning Control with Activation Steering
-
-**Summary:** Extended reasoning has become standard for frontier Large Language Models (LLMs), yet the trajectories these models produce remain largely uncontrollable.
-
-**Why it matters:** Existing methods for shaping how a model reasons are prompt based approaches and operate at the input level, offering no fine-grained control over the reasoning process itself.
-
-**Link:** [http://arxiv.org/abs/2607.18100v1](http://arxiv.org/abs/2607.18100v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.19336v1](http://arxiv.org/abs/2607.19336v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Some Large Language Models Exhibit Consistent Risk Attitudes
+### 2. The Price of Reasoning: Cost-Quality Tradeoffs in Reinforcement Learning for Neural Machine Translation
 
-**Summary:** arXiv:2607.16197v1 Announce Type: new Abstract: As artificial intelligence systems are deployed in open-ended, high-stakes settings, a critical dimension remains unmeasured: how perceived risk is translated into action.
+**Summary:** Reinforcement learning with verifiable rewards (RLVR) has been established as a viable paradigm for the post-training of Large Language Models (LLMs), including downstream tasks, such as Neural Machine Translation (NMT).
 
-**Why it matters:** We test whether large language models (LLMs) exhibit systematic and consistent risk attitudes under uncertainty.
+**Why it matters:** With the latest research indicating that RLVR could be the preferred training method for translating legal documents due to the induced reasoning capabilities, it raises the question whether it is rea
 
-**Link:** [https://arxiv.org/abs/2607.16197](https://arxiv.org/abs/2607.16197) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.19226v1](http://arxiv.org/abs/2607.19226v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Inference-Time Steering for Cross-Lingual Factual Consistency in LLMs
+
+**Summary:** Although Large Language Models (LLMs) demonstrate remarkable multilingual fluency, their internal knowledge representations remain disproportionately biased toward high-resource languages.
+
+**Why it matters:** This leads to cross-lingual factual inconsistency, where they shift their empirical answer distributions based solely on the prompt language.
+
+**Link:** [http://arxiv.org/abs/2607.19243v1](http://arxiv.org/abs/2607.19243v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers
+
+**Summary:** arXiv:2607.18252v1 Announce Type: new Abstract: Machine learning methods have shown that data-driven policies can accelerate mixed-integer linear programming (MILP) solvers, but many such approaches remain difficult to inspect, adapt, and deploy beca
+
+**Why it matters:** By contrast, explicit solver logic is easier to understand and integrate, but is usually hand-designed rather than learned from solver feedback.
+
+**Link:** [https://arxiv.org/abs/2607.18252](https://arxiv.org/abs/2607.18252) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Semantic Cooperative Games for Contribution Attribution in LLM-Based Multi-Agent Systems
+
+**Summary:** arXiv:2607.18255v1 Announce Type: new Abstract: Contribution attribution has become a central problem in LLM-based multi-agent systems, where final outputs are produced through multiple agents, message exchanges, and ordered workflow dependencies.
+
+**Why it matters:** Existing attribution methods often rely on counterfactual valuation, such as removing agents or comparing score changes across altered agent subsets.
+
+**Link:** [https://arxiv.org/abs/2607.18255](https://arxiv.org/abs/2607.18255) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-21. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-22. Items are ranked by automated relevance scoring; verify before acting.*
