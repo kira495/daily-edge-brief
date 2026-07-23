@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-22
+# Daily Edge Brief — 2026-07-23
 
 ## TL;DR
 
-- arXiv:2607.18264v1 Announce Type: new Abstract: Language models solve complex problems by articulating intermediate reasoning steps in natural language. [LLM] [Reasoning]
-- arXiv:2607.18266v1 Announce Type: new Abstract: Small language models are attractive for local deployment, but they often struggle with multi-step arithmetic reasoning. [LLM] [Reasoning]
-- arXiv:2607.18413v1 Announce Type: new Abstract: Large language models (LLMs) largely rely on Transformers, where self-attention provides global token interaction but does not explicitly encode the locality of natural language. [LLM]
-- arXiv:2607.18730v1 Announce Type: new Abstract: Recent work extends Transformer residual pathways along two complementary axes: historical retrieval selects information from earlier depths, whereas multi-stream methods maintain multiple residual traj 
-- Large language models that generate step-by-step reasoning traces have achieved strong performance on complex tasks, and extending them to long-context settings has emerged as an important frontier. [LLM] [Reasoning]
-- With the rapid advancement of decentralized finance (DeFi), security incidents related to cryptocurrency have become increasingly prevalent. [DeFi] [Regulation]
+- Humans distill experience into reusable abstractions, e.g., strategies and cautionary reminders, and apply them to gradually solve problems more effectively. [LLM]
+- Federated Graph Neural Networks (FedGNNs) are highly vulnerable to backdoor poisoning, yet existing defenses typically rely on rule-based approaches that lack semantic understanding, making them vulnerable to stealthy triggers and harmful to benign s [LLM] [Rates]
+- arXiv:2607.19398v1 Announce Type: new Abstract: Multi-entity compositional questions pose significant challenges to existing retrieval-augmented language models. [LLM] [Reasoning]
+- arXiv:2607.19405v1 Announce Type: new Abstract: The CoTFormer architecture formalizes Chain-of-Thought as a form of recurrent latent computation, preserving intermediate states as attendable representations to mimic explicit reasoning traces. [Reasoning]
+- arXiv:2607.19678v1 Announce Type: new Abstract: AI-generated answers in high-stakes domains are often fluent but difficult to verify, especially when they contain multi-step reasoning rather than a single final answer. [LLM] [Reasoning]
+- Quantum-kernel methods encode a dataset's geometry in a Gram matrix, so learning claims on hardware kernels assume the intended geometry survives execution. [DeFi]
 
 ## AI Research
 
-### 1. MUX: Continuous Reasoning via Multiplexed Tokens
+### 1. Notes to Self: Can LLMs Benefit from Experiential Abstractions?
 
-**Summary:** arXiv:2607.18264v1 Announce Type: new Abstract: Language models solve complex problems by articulating intermediate reasoning steps in natural language.
+**Summary:** Humans distill experience into reusable abstractions, e.g., strategies and cautionary reminders, and apply them to gradually solve problems more effectively.
 
-**Why it matters:** While effective, this process is computationally bottlenecked: each reasoning step conveys only a single subword, and many are spent expressing a thought instead of carrying out computation.
+**Why it matters:** We study whether Large Language Models (LLMs) can similarly benefit from such experiential abstractions.
 
-**Link:** [https://arxiv.org/abs/2607.18264](https://arxiv.org/abs/2607.18264) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Structured Synthetic Reasoning Data for Arithmetic Fine-Tuning of Small Language Models
-
-**Summary:** arXiv:2607.18266v1 Announce Type: new Abstract: Small language models are attractive for local deployment, but they often struggle with multi-step arithmetic reasoning.
-
-**Why it matters:** We study whether structured synthetic reasoning data can improve this behaviour under consumer-hardware constraints.
-
-**Link:** [https://arxiv.org/abs/2607.18266](https://arxiv.org/abs/2607.18266) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Convolution for Large Language Models
-
-**Summary:** arXiv:2607.18413v1 Announce Type: new Abstract: Large language models (LLMs) largely rely on Transformers, where self-attention provides global token interaction but does not explicitly encode the locality of natural language.
-
-**Why it matters:** We study whether lightweight depthwise convolutions can supply this local inductive bias without materially increasing model size.
-
-**Link:** [https://arxiv.org/abs/2607.18413](https://arxiv.org/abs/2607.18413) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.20372v1](http://arxiv.org/abs/2607.20372v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Dual Attention Residuals
+### 2. FedLSG: LLM-Enhanced Semantic Calibration for Federated Graph Backdoor Defense
 
-**Summary:** arXiv:2607.18730v1 Announce Type: new Abstract: Recent work extends Transformer residual pathways along two complementary axes: historical retrieval selects information from earlier depths, whereas multi-stream methods maintain multiple residual traj
+**Summary:** Federated Graph Neural Networks (FedGNNs) are highly vulnerable to backdoor poisoning, yet existing defenses typically rely on rule-based approaches that lack semantic understanding, making them vulnerable to stealthy triggers and harmful to benign s
 
-**Why it matters:** These capabilities have largely been studied in isolation, and assigning an independent retriever to each stream still prevents one trajectory from influencing depth selection in another.
+**Why it matters:** To solve this, we present FedLSG, the first framework that integrates large language models (LLMs) into federated graph backdoor defense.
 
-**Link:** [https://arxiv.org/abs/2607.18730](https://arxiv.org/abs/2607.18730) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.19674v1](http://arxiv.org/abs/2607.19674v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Rates`
 
 
-### 5. Copy Less, Ground More: Overcoming Repetitive Copying in Long-Context Reasoning via Evidence-Aware Reinforcement Learning
+### 3. HyGRL: Adaptive Hybrid Graph Reasoning for Multi-Entity Questions
 
-**Summary:** Large language models that generate step-by-step reasoning traces have achieved strong performance on complex tasks, and extending them to long-context settings has emerged as an important frontier.
+**Summary:** arXiv:2607.19398v1 Announce Type: new Abstract: Multi-entity compositional questions pose significant challenges to existing retrieval-augmented language models.
 
-**Why it matters:** However, we identify a critical failure mode in this regime: repetitive copying, where models extensively copy text from the input into their reasoning traces rather than productively solving the prob
+**Why it matters:** Conventional methods fall into a dilemma: standard RAG lacks dynamic reasoning, traditional Graph-RAG is limited by structural sparsity, and LLM-constructed Graph-RAG incurs prohibitive costs.
 
-**Link:** [http://arxiv.org/abs/2607.19345v1](http://arxiv.org/abs/2607.19345v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.19398](https://arxiv.org/abs/2607.19398) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Reproducing Recurrent Transformers: The CoTFormer
+
+**Summary:** arXiv:2607.19405v1 Announce Type: new Abstract: The CoTFormer architecture formalizes Chain-of-Thought as a form of recurrent latent computation, preserving intermediate states as attendable representations to mimic explicit reasoning traces.
+
+**Why it matters:** In this work, we evaluate CoTFormer and its structural variants across perplexity and compute efficiency metrics.
+
+**Link:** [https://arxiv.org/abs/2607.19405](https://arxiv.org/abs/2607.19405) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Reference-Free Evaluation of Reasoning in Open-Ended Question Answering
+
+**Summary:** arXiv:2607.19678v1 Announce Type: new Abstract: AI-generated answers in high-stakes domains are often fluent but difficult to verify, especially when they contain multi-step reasoning rather than a single final answer.
+
+**Why it matters:** We propose a reasoning-based, reference-free framework for auditing LLM-generated outputs.
+
+**Link:** [https://arxiv.org/abs/2607.19678](https://arxiv.org/abs/2607.19678) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Tracing the Shadows: Automatic Tracking and Analysis of Crypto Money Laundering via Transaction Semantic Analysis
+### 1. Statevector-Referenced Geometry Survival of a Four-Qubit ZZ Quantum Kernel on IBM Quantum Hardware: A Fixed-Subset Diagnostic Across Three Execution Configurations
 
-**Summary:** With the rapid advancement of decentralized finance (DeFi), security incidents related to cryptocurrency have become increasingly prevalent.
+**Summary:** Quantum-kernel methods encode a dataset's geometry in a Gram matrix, so learning claims on hardware kernels assume the intended geometry survives execution.
 
-**Why it matters:** After such incidents, attackers typically attempt to rapidly move stolen assets, concealing the origin of illicit funds and ultimately converting them into fiat currency.
+**Why it matters:** We measure that survival for one frozen four-qubit ZZ feature-map kernel on $N=24$ real indoor air-quality windows, reconstructed on ibm_fez (1024 shots per circuit) under baseline, dynamical decoupli
 
-**Link:** [http://arxiv.org/abs/2607.18869v1](http://arxiv.org/abs/2607.18869v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.20377v1](http://arxiv.org/abs/2607.20377v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Real-time optimal control with shallow recurrent decoder networks
+### 2. When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments
 
-**Summary:** Controlling dynamical systems in real-time across multiple scenarios is critical to enabling adaptive control strategies, ensuring stability and efficiency.
+**Summary:** x402 is an emerging payment protocol for Web APIs and autonomous AI agents.
 
-**Why it matters:** However, to tailor control actions in response to varying scenarios, traditional optimal control problems typically require several system simulations, which are often computationally demanding due to
+**Why it matters:** x402 extends HTTP 402 with a payment negotiation flow and delegates payment proof verification and on-chain settlement to third-party facilitators.
 
-**Link:** [http://arxiv.org/abs/2607.19302v1](http://arxiv.org/abs/2607.19302v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.19545v1](http://arxiv.org/abs/2607.19545v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. Quoting Seth Larson
+
+**Summary:** The Python Package Index (PyPI) now rejects new files being uploaded to releases that are older than 14 days.
+
+**Why it matters:** This restriction was put in place to prevent old and long-stable releases from being poisoned in case publishing tokens or workflows of PyPI projects were compromised.
+
+**Link:** [https://simonwillison.net/2026/Jul/23/seth-larson/#atom-everything](https://simonwillison.net/2026/Jul/23/seth-larson/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Arbitrum protocol AFX Trade hit by $24 million bridge exploit: Blockaid
+
+**Summary:** PeckShield flagged that the attacker bridged the stolen funds from Arbitrum to Ethereum and swapped them for 12,467 ETH.
+
+**Why it matters:** New development in arbitrum protocol afx trade hit by $24 million bridge exploit.
+
+**Link:** [https://www.theblock.co/post/409482/arbitrum-protocol-afx-trade-exploit?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409482/arbitrum-protocol-afx-trade-exploit?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 3. Exploiting Load/Store Leakage of Sparse Vectors for Key Recovery in HQC
+### 5. Bitcoin breaks $66,000 but 4 key signals show this rally is far from normal
 
-**Summary:** Hamming Quasi-Cyclic (HQC) is a code-based key encapsulation mechanism selected by NIST for standardization, making its resistance to implementation attacks critically important.
+**Summary:** Bitcoin surged past $66,000 for the first time since early June, extending a recovery that is beginning to repair some of the losses left by the market’s recent downturn.
 
-**Why it matters:** We present a side-channel attack that exploits load/store leakage in the manipulation of HQC's sparse secret vectors.
+**Why it matters:** The rebound comes from a much weaker starting point than the price alone suggests.
 
-**Link:** [http://arxiv.org/abs/2607.19109v1](http://arxiv.org/abs/2607.19109v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation` `Robotics`
-
-
-### 4. Solana, Hyperliquid ETFs dominate altcoin fund flows despite flying under the radar
-
-**Summary:** Solana ETFs boast an impressive $904 million AUM, while the Hyperliquid funds have $350 million in net inflows.
-
-**Why it matters:** New development in solana, hyperliquid etfs dominate altcoin fund flows despite flying under the radar.
-
-**Link:** [https://www.theblock.co/post/408963/solana-hyperliquid-etfs-dominate-altcoin-fund-flows-despite-flying-under-the-radar?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/408963/solana-hyperliquid-etfs-dominate-altcoin-fund-flows-despite-flying-under-the-radar?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Jack Mallers leaves Twenty One as Strike exits Tether’s three-way bitcoin merger
-
-**Summary:** Twenty One Capital named Raphael Zagury CEO, replacing founder Jack Mallers, as Strike exits a Tether-backed three-way merger.
-
-**Why it matters:** New development in jack mallers leaves twenty one as strike exits tether’s three-way bitcoin merger.
-
-**Link:** [https://www.theblock.co/post/409075/jack-mallers-leaves-twenty-one-as-strike-exits-tethers-three-way-bitcoin-merger?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409075/jack-mallers-leaves-twenty-one-as-strike-exits-tethers-three-way-bitcoin-merger?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal/](https://cryptoslate.com/bitcoin-breaks-66000-but-4-key-signals-show-this-rally-is-far-from-normal/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Deep Reinforcement Learning to Master the Asymmetric Strategy of Baghchal
+### 1. SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning
 
-**Summary:** arXiv:2607.18296v1 Announce Type: new Abstract: Baghchal is a two-player asymmetric board game with Nepali origins where four tigers are to capture goats and twenty goats desire to keep tigers in immobility.
+**Summary:** arXiv:2607.19384v1 Announce Type: new Abstract: Real-world intelligent systems often require both distributed collaboration across data-isolated clients and continual adaptation to evolving tasks.
 
-**Why it matters:** Although Baghchal has a complex structure which is strategic, has perfect information structure, and has cultural meaning, it has not been adequately covered in deep reinforcement learning (RL) litera
+**Why it matters:** This setting naturally gives rise to Federated Class Incremental Learning (FCIL), which combines Federated Learning (FL) and Continual Learning (CL).
 
-**Link:** [https://arxiv.org/abs/2607.18296](https://arxiv.org/abs/2607.18296) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.19384](https://arxiv.org/abs/2607.19384) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. ChemHyperMag: Physics-informed magnetic hypergraph learning improves molecular ADMET prediction
-
-**Summary:** arXiv:2607.18332v1 Announce Type: new Abstract: Accurate prediction of ADMET (Absorption, Distribution, Metabolism, Excretion, and Toxicity) is important for drug discovery.
-
-**Why it matters:** Most predictors use undirected molecular graphs and pairwise edges.
-
-**Link:** [https://arxiv.org/abs/2607.18332](https://arxiv.org/abs/2607.18332) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
-### 3. FedCC: A Low-Resource Federated Adaptation of Foundation Models for Robust Corpus Callosum localization in Fetal Ultrasound Images
+### 2. DQAOA-GPT: AI-Accelerated Distributed Quantum Optimization for Combinatorial Problems
 
-**Summary:** arXiv:2607.18283v1 Announce Type: new Abstract: Accurate localization of the corpus callosum (CC) in fetal ultrasound (US) images is crucial for the early identification of neurodevelopmental abnormalities.
+**Summary:** While combinatorial optimization problems are central to many scientific and engineering applications, their solution remains challenging due to exponentially large search spaces.
 
-**Why it matters:** However, this task remains highly challenging due to the intrinsic limitations of US imaging, including low contrast, speckle noise, and the considerable anatomical variability of the CC.
+**Why it matters:** Variational quantum algorithms offer a promising route for tackling such problems, yet their practical performance is limited by repeated quantum circuit evaluations and classical parameter updates.
 
-**Link:** [https://arxiv.org/abs/2607.18283](https://arxiv.org/abs/2607.18283) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.20225v1](http://arxiv.org/abs/2607.20225v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 4. Chi-MERA: Defending Orbit-Based Authentication of LEO Satellites with the Space Oddity of MLAT (Long Version)
+### 3. Predictive single cell foundation model for gene regulation and aging with privacy-preserving tabular learning
 
-**Summary:** An active research area, physical layer security can be a last resort in insecure legacy systems, a resource-efficient alternative, or a complementary backup for cryptographic techniques.
+**Summary:** arXiv:2607.19400v1 Announce Type: new Abstract: Pre-trained foundation models (FMs) have begun transforming single-cell genomics, but scaling them raises privacy concerns.
 
-**Why it matters:** In this paper, we demonstrate that previously established authentication schemes for LEO satellites are vulnerable to attackers that control multiple devices.
+**Why it matters:** Moreover, unlike text data, single-cell data is unordered and exhibits a unique tabular structure that current single-cell FMs overlook.
 
-**Link:** [http://arxiv.org/abs/2607.19047v1](http://arxiv.org/abs/2607.19047v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.19400](https://arxiv.org/abs/2607.19400) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+
+
+### 4. TalentCLEF at CLEF2026: Skill and Job Title Intelligence for Human Capital Management
+
+**Summary:** arXiv:2607.20009v1 Announce Type: new Abstract: This paper presents the second edition of the TalentCLEF Challenge, which will run as an evaluation lab as part of CLEF 2026.
+
+**Why it matters:** The aim of TalentCLEF is to promote the development of systems and methods that use Natural Language Processing (NLP) in the field of Human Capital Management (HCM), fostering approaches that ensure f
+
+**Link:** [https://arxiv.org/abs/2607.20009](https://arxiv.org/abs/2607.20009) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Position: AI/ML Deepfake Research is Misaligned with AI-Generated Non-Consensual Intimate Imagery (AIG-NCII)
+### 5. RALS: Resources and Baselines for Romanian Automatic Lexical Simplification
 
-**Summary:** arXiv:2607.18263v1 Announce Type: new Abstract: AI-generated non-consensual intimate imagery (AIG-NCII) is not adequately addressed in AI/ML literature regarding AI-generated media, commonly referred to as "deepfakes".
+**Summary:** arXiv:2607.20078v1 Announce Type: new Abstract: We introduce the first dataset that jointly covers both lexical complexity prediction (LCP) annotations and lexical simplification (LS) for Romanian, along with a comparison of lexical simplification ap
 
-**Why it matters:** While research on deepfakes currently focuses on its epistemic harms -- or harms relating to truth and authenticity -- this is misaligned with the dominant reality of generative AI abuse involving sex
+**Why it matters:** We propose a methodology for ordering simplification suggestions using a pairwise ranking approximation method, arranging candidates from simple to complex based on a separate set of human judgments.
 
-**Link:** [https://arxiv.org/abs/2607.18263](https://arxiv.org/abs/2607.18263) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.20078](https://arxiv.org/abs/2607.20078) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Agents in the Wild: Where Research Meets Deployment
+### 1. VizRAG: Enhancing Retrieval-Augmented Generation with Hypergraph Visualization
 
-**Summary:** Agentic systems large language model (LLM) based architectures capable of reasoning, planning, acting, and coordinating with tools and other agents are rapidly transitioning from research prototypes to production scale deployments across domains such
+**Summary:** arXiv:2607.19830v1 Announce Type: new Abstract: Hypergraph-based RAG systems surpass traditional graph-based approaches by organizing complex n-ary atomic facts among entities, rather than relying solely on binary relationships.
 
-**Why it matters:** While academic work has emphasized benchmarks and algorithmic innovation, deployment raises new challenges around robustness, safety, and reliability.
+**Why it matters:** Despite the advancements in multimodal large language models (MLLMs) with enhanced visual capabilities, current hypergraph-based RAG frameworks predominantly restrict knowledge retrieval and reconstru
 
-**Link:** [http://arxiv.org/abs/2607.19336v1](http://arxiv.org/abs/2607.19336v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.19830](https://arxiv.org/abs/2607.19830) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. The Price of Reasoning: Cost-Quality Tradeoffs in Reinforcement Learning for Neural Machine Translation
-
-**Summary:** Reinforcement learning with verifiable rewards (RLVR) has been established as a viable paradigm for the post-training of Large Language Models (LLMs), including downstream tasks, such as Neural Machine Translation (NMT).
-
-**Why it matters:** With the latest research indicating that RLVR could be the preferred training method for translating legal documents due to the induced reasoning capabilities, it raises the question whether it is rea
-
-**Link:** [http://arxiv.org/abs/2607.19226v1](http://arxiv.org/abs/2607.19226v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. Inference-Time Steering for Cross-Lingual Factual Consistency in LLMs
+### 2. Overview of FinMMEval 2026 Task 1: Multilingual Financial Multiple-Choice Question Answering
 
-**Summary:** Although Large Language Models (LLMs) demonstrate remarkable multilingual fluency, their internal knowledge representations remain disproportionately biased toward high-resource languages.
+**Summary:** arXiv:2607.19856v1 Announce Type: new Abstract: FinMMEval 2026 Task 1 evaluates multilingual financial multiple-choice question answering in English, Chinese, Arabic, and Hindi.
 
-**Why it matters:** This leads to cross-lingual factual inconsistency, where they shift their empirical answer distributions based solely on the prompt language.
+**Why it matters:** The task tests whether systems can select the correct answer to finance questions involving domain terminology, numerical interpretation, and conceptual financial reasoning across languages and script
 
-**Link:** [http://arxiv.org/abs/2607.19243v1](http://arxiv.org/abs/2607.19243v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.19856](https://arxiv.org/abs/2607.19856) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers
-
-**Summary:** arXiv:2607.18252v1 Announce Type: new Abstract: Machine learning methods have shown that data-driven policies can accelerate mixed-integer linear programming (MILP) solvers, but many such approaches remain difficult to inspect, adapt, and deploy beca
-
-**Why it matters:** By contrast, explicit solver logic is easier to understand and integrate, but is usually hand-designed rather than learned from solver feedback.
-
-**Link:** [https://arxiv.org/abs/2607.18252](https://arxiv.org/abs/2607.18252) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Semantic Cooperative Games for Contribution Attribution in LLM-Based Multi-Agent Systems
+### 3. Generative AI floods and dilutes the market for books
 
-**Summary:** arXiv:2607.18255v1 Announce Type: new Abstract: Contribution attribution has become a central problem in LLM-based multi-agent systems, where final outputs are produced through multiple agents, message exchanges, and ordered workflow dependencies.
+**Summary:** Generative AI can produce book-length works of fiction at near-zero cost.
 
-**Why it matters:** Existing attribution methods often rely on counterfactual valuation, such as removing agents or comparing score changes across altered agent subsets.
+**Why it matters:** These books are often dismissed as low-quality ``slop'' that buyers will ignore, and are assumed to carry little commercial weight.
 
-**Link:** [https://arxiv.org/abs/2607.18255](https://arxiv.org/abs/2607.18255) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.20349v1](http://arxiv.org/abs/2607.20349v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. The Ethics of Autonomous AI Agents for Offensive Security
+
+**Summary:** LLM-driven autonomous agents are reshaping offensive security.
+
+**Why it matters:** Unlike traditional penetration-testing tooling -- deterministic, narrowly scoped, and operated by trained practitioners -- agentic security tools exhibit indeterminacy along three independent dimensio
+
+**Link:** [http://arxiv.org/abs/2607.20255v1](http://arxiv.org/abs/2607.20255v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Label-Free Finite-Volume-Residual Training of Attention Graph Neural Networks for Coupled Thermo-Fluid Fields
+
+**Summary:** Neural surrogates are widely used in scientific machine learning for fast prediction of three-dimensional (3D) thermo-fluid fields.
+
+**Why it matters:** However, generating training data using conventional numerical solvers often incurs substantial computational and storage costs.
+
+**Link:** [http://arxiv.org/abs/2607.20321v1](http://arxiv.org/abs/2607.20321v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-23. Items are ranked by automated relevance scoring; verify before acting.*
