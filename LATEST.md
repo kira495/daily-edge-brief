@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-25
+# Daily Edge Brief — 2026-07-26
 
 ## TL;DR
 
-- Barzilai--Borwein (BB) method has shown strong practical performance in continuous optimization, yet its convergence dynamics remains poorly understood. 
-- Unlike large language models (LLMs) that exhibit strong reasoning capabilities, vision-language models (VLMs) struggle with visual reasoning, even on geometry problems that admit equivalent text, diagram, and combined diagram+text views. [LLM] [Reasoning] [Multimodal]
-- Even a current high-capability LLM can appear safer when shown a dangerous objective directly than when other agents transform and relay its direction. [LLM]
-- The ability to handle long-term memory in LLMs is becoming increasingly critical, yet existing benchmarks remain English-centric and rely on aggregate retrieval metrics, failing to capture interactions between long-range context, temporal information [LLM] [Reasoning]
-- Security protocol verification relies on formal tools such as ProVerif and OFMC. [LLM] [Reasoning] [Regulation]
-- Electron is a popular framework for building cross-platform desktop applications using web technologies. [Security]
+- In capital-markets workflows the question is rarely whether a large language model can produce a fluent draft, but whether the draft is bankable: defensible in front of a counter-party or a regulator, with the documents in hand. [LLM]
+- LLM-based coding tools enable non-expert users to generate routine automation scripts that may enter enterprise workflows without meaningful security review. [LLM] [Security] [Regulation]
+- Faithful explanations of time-series classifiers should identify subsequences that are not only sufficient to preserve a black-box model's prediction, but also necessary for maintaining it. 
+- Building socially calibrated large language models, which can learn from others without simply yielding to them, requires more than reducing sycophancy as a one-dimensional failure mode. [LLM] [Reasoning] [DeFi] [Regulation]
+- Modern AI agents rely on elaborate inference harnesses such as Claude Code, Codex, and OpenClaw to drive multi-turn reasoning, tool use, and access to external systems. [LLM] [Reasoning] [DeFi] [Scaling]
+- 6 hours ago · Ethereum and Bitcoin both use blockchain technology, but they serve different purposes. 
 
 ## AI Research
 
-### 1. Barzilai-Borwein Fails Superlinear Convergence on an Open Set of Quadratics for Every Dimension $n\geq 4$
+### 1. Capital Markets LLM Reliability Score (CM-LRS): From Plausible to Bankable
 
-**Summary:** Barzilai--Borwein (BB) method has shown strong practical performance in continuous optimization, yet its convergence dynamics remains poorly understood.
+**Summary:** In capital-markets workflows the question is rarely whether a large language model can produce a fluent draft, but whether the draft is bankable: defensible in front of a counter-party or a regulator, with the documents in hand.
 
-**Why it matters:** In particular, a central unresolved question is whether BB converges superlinearly for almost every strictly convex quadratic problem and initialization.
+**Why it matters:** Existing methods address parts of that gap: open-domain QA benchmarks reward surface accuracy, and finance benchmarks (FinanceBench, FinQA, ConvFinQA) advance document-grounded and numerical QA but ev
 
-**Link:** [http://arxiv.org/abs/2607.21579v1](http://arxiv.org/abs/2607.21579v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. MIRROR: Learning from the Other View for Multi-Modal Reasoning
-
-**Summary:** Unlike large language models (LLMs) that exhibit strong reasoning capabilities, vision-language models (VLMs) struggle with visual reasoning, even on geometry problems that admit equivalent text, diagram, and combined diagram+text views.
-
-**Why it matters:** We show that these views often elicit different behaviors: a model may solve a problem from text but fail on the corresponding diagram, or succeed visually while failing textually.
-
-**Link:** [http://arxiv.org/abs/2607.21552v1](http://arxiv.org/abs/2607.21552v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. Same Dangerous Objective, Opposite Advice: Direct Exposure versus Multi-Agent Mediation
-
-**Summary:** Even a current high-capability LLM can appear safer when shown a dangerous objective directly than when other agents transform and relay its direction.
-
-**Why it matters:** Using OpenAI's gpt-5.6-sol model alias, we test 25 pre-specified mirrored trade-off profiles.
-
-**Link:** [http://arxiv.org/abs/2607.21518v1](http://arxiv.org/abs/2607.21518v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.21340v1](http://arxiv.org/abs/2607.21340v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. RUMBA: Russian User Memory Benchmark
+### 2. Security Vulnerability Patterns in AI-Generated Code: A Cross-Model Comparative Study
 
-**Summary:** The ability to handle long-term memory in LLMs is becoming increasingly critical, yet existing benchmarks remain English-centric and rely on aggregate retrieval metrics, failing to capture interactions between long-range context, temporal information
+**Summary:** LLM-based coding tools enable non-expert users to generate routine automation scripts that may enter enterprise workflows without meaningful security review.
 
-**Why it matters:** To address this, we introduce RUMBA (Russian User Memory BenchmArk) - a new benchmark for long-term conversational memory that provides a fine-grained taxonomy of memory-centric question types and a u
+**Why it matters:** This study examines that risk directly.
 
-**Link:** [http://arxiv.org/abs/2607.21447v1](http://arxiv.org/abs/2607.21447v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.20713v1](http://arxiv.org/abs/2607.20713v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
 
 
-### 5. Evaluating Large Language Models for Symbolic Security Protocol Analysis
+### 3. Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity
 
-**Summary:** Security protocol verification relies on formal tools such as ProVerif and OFMC.
+**Summary:** Faithful explanations of time-series classifiers should identify subsequences that are not only sufficient to preserve a black-box model's prediction, but also necessary for maintaining it.
 
-**Why it matters:** This study evaluates whether Large Language Models (LLMs) can perform comparable analysis.
+**Why it matters:** However, existing sufficiency-oriented methods can assign high importance to spurious subsequences that support the prediction without being essential to the model's decision.
 
-**Link:** [http://arxiv.org/abs/2607.20712v1](http://arxiv.org/abs/2607.20712v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.21573v1](http://arxiv.org/abs/2607.21573v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+**Confidence:** MED
+
+
+### 4. Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning
+
+**Summary:** Building socially calibrated large language models, which can learn from others without simply yielding to them, requires more than reducing sycophancy as a one-dimensional failure mode.
+
+**Why it matters:** Models must distinguish when to incorporate others' perspectives from when to maintain a well-grounded moral judgment.
+
+**Link:** [http://arxiv.org/abs/2607.21558v1](http://arxiv.org/abs/2607.21558v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Regulation`
+
+
+### 5. OpenForgeRL: Train Harness-native Agents in Any Environment
+
+**Summary:** Modern AI agents rely on elaborate inference harnesses such as Claude Code, Codex, and OpenClaw to drive multi-turn reasoning, tool use, and access to external systems.
+
+**Why it matters:** While powerful, these complex harnesses also make agents hard to train end-to-end with open infrastructure, whose SFT/RL stacks cannot natively express stateful, multi-process harness inference.
+
+**Link:** [http://arxiv.org/abs/2607.21557v1](http://arxiv.org/abs/2607.21557v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. Buzz to Boom: Detecting Message Progression Vulnerabilities in Electron Applications via Segmented Directed Fuzzing
+### 1. Ethereum Price Today | Live ETH Price, Chart & Market Data
 
-**Summary:** Electron is a popular framework for building cross-platform desktop applications using web technologies.
+**Summary:** 6 hours ago · Ethereum and Bitcoin both use blockchain technology, but they serve different purposes.
 
-**Why it matters:** Such applications consist of multiple processes with different privilege levels that communicate via message passing.
+**Why it matters:** Ethereum is a …
 
-**Link:** [http://arxiv.org/abs/2607.20698v1](http://arxiv.org/abs/2607.20698v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. ‘Not currently the right capital solution’: Smarter Web sells 178 bitcoin to repay $11.7M convertible instrument
-
-**Summary:** The Smarter Web Company sold 177.89 BTC at $65,762 to repay $11.7 million to TOBAM early, cancelling 7.7 million in potential share issuance.
-
-**Why it matters:** New development in ‘not currently the right capital solution’.
-
-**Link:** [https://www.theblock.co/post/409506/not-currently-the-right-capital-solution-smarter-web-sells-178-bitcoin-to-repay-11-7m-convertible-instrument?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409506/not-currently-the-right-capital-solution-smarter-web-sells-178-bitcoin-to-repay-11-7m-convertible-instrument?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.binance.com/en/price/ethereum](https://www.binance.com/en/price/ethereum) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 3. FBI used Google cookies, 500 food orders and a Monero seed phrase to identify Steam malware funder
+### 2. Bitcoin ETF weekly trading volume falls to lowest since October 2024 as ether funds lead inflows again
 
-**Summary:** A 15-page federal criminal complaint details how investigators combined a Bitcoin trail with Google cookies, phone records, and more than 500 Uber Eats deliveries to identify Zyaire Dontaevious Zamarion Wilkins as the alleged financier and marketer o
+**Summary:** Ether funds have drawn nearly as much capital as bitcoin ETFs over the past three weeks despite holding about one-eighth as much in net assets.
 
-**Why it matters:** A later search uncovered a Monero seed phrase tied to roughly $382,000 in cumulative [&#8230;] The post <a href="https://cryptoslate.com/fbi-used-google-cookies-500-food-orders-and-a-monero-seed-phras
+**Why it matters:** New development in bitcoin etf weekly trading volume falls to lowest since october 2024 as ether funds lead inflows again.
 
-**Link:** [https://cryptoslate.com/fbi-used-google-cookies-500-food-orders-and-a-monero-seed-phrase-to-identify-steam-malware-funder/](https://cryptoslate.com/fbi-used-google-cookies-500-food-orders-and-a-monero-seed-phrase-to-identify-steam-malware-funder/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Galaxy cuts Clarity Act passage odds to 30%, says bill needs ‘last-ditch effort’
-
-**Summary:** Seven Democratic negotiators say the latest Clarity Act draft needs stronger ethics and consumer protections.
-
-**Why it matters:** New development in galaxy cuts clarity act passage odds to 30%, says bill needs ‘last-ditch effort’.
-
-**Link:** [https://www.theblock.co/post/409608/galaxy-says-clarity-act-now-needs-last-ditch-effort-cuts-passage-odds-30?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409608/galaxy-says-clarity-act-now-needs-last-ditch-effort-cuts-passage-odds-30?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/post/409660/bitcoin-etf-weekly-trading-volume-falls-to-lowest-since-october-2024-as-ether-funds-lead-inflows-again?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409660/bitcoin-etf-weekly-trading-volume-falls-to-lowest-since-october-2024-as-ether-funds-lead-inflows-again?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Swan CEO claims Twenty One serves Tether’s US political interests, calls Mallers’ role ‘ceremonial’
+### 3. Samsung Wallet is getting native stablecoins – and it could make one token the default for 800M users
 
-**Summary:** Twenty One Capital is Tether's "U.S.
+**Summary:** Issuer, chain, custody, redemption, market and launch choices will determine whether Wallet becomes a native transaction route or a narrower integration.
 
-**Why it matters:** entity for them to ...
+**Why it matters:** The post Samsung Wallet is getting native stablecoins &#8211; and it could make one token the default for 800M users appeared first on CryptoSlate</
 
-**Link:** [https://www.theblock.co/post/409538/swan-ceo-twenty-one-serves-tethers-us-political-interests-mallers-role-ceremonial?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409538/swan-ceo-twenty-one-serves-tethers-us-political-interests-mallers-role-ceremonial?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. GraphVid: Interactive Graph-Controllable Video Generation
-
-**Summary:** Controllable video generation remains challenging due to the difficulty of specifying precise multi-object interactions using text prompts or motion-control inputs that primarily constrain pixel movement.
-
-**Why it matters:** In practice, trajectory-based control often requires users to draw accurate tracks for multiple objects, which scales poorly with scene complexity and becomes ambiguous under occlusion or overlap.
-
-**Link:** [http://arxiv.org/abs/2607.21580v1](http://arxiv.org/abs/2607.21580v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/samsung-wallets-stablecoin-plan-could-redraw-crypto-distribution-while-its-biggest-decisions-are-still-unannounced/](https://cryptoslate.com/samsung-wallets-stablecoin-plan-could-redraw-crypto-distribution-while-its-biggest-decisions-are-still-unannounced/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. Improved lower bounds for the Shannon capacity of odd cycles
+### 4. Two Ethereum bridges lose $31.7M within hours as third protocol halts staking
 
-**Summary:** The Shannon capacity $Θ(G)$ of a graph $G$ quantifies the maximum rate at which information can be transmitted with zero error over a noisy channel.
+**Summary:** About $31.69M in combined bridge losses and B²'s July 22 staking suspension reveal three distinct control failures.
 
-**Why it matters:** It is lower bounded by $α(G^d)^{1/d}$ for any $d$, where $α(G^d)$ is the independence number of the $d$-th strong power of $G$.
+**Why it matters:** The post Two Ethereum bridges lose $31.7M within hours as third protocol halts staking appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2607.21517v1](http://arxiv.org/abs/2607.21517v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/two-ethereum-bridges-lose-31-7m-within-hours-as-third-protocol-halts-staking/](https://cryptoslate.com/two-ethereum-bridges-lose-31-7m-within-hours-as-third-protocol-halts-staking/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. BlackRock Gets Soft Demand for Bond Sale After AI Debt Selloff
+### 5. Ethereum - The complete guide from ethereum.org
 
-**Summary:** BlackRock Inc.
+**Summary:** 3 days ago · Ethereum is a decentralized platform for resilient apps and infrastructure.
 
-**Why it matters:** has seen weaker-than-usual demand for a corporate bond sale tied to a Meta Platforms Inc.
+**Why it matters:** Control your money, data, …
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-07-24/blackrock-kicks-off-12-3-billion-bond-sale-for-meta-data-center](https://www.bloomberg.com/news/articles/2026-07-24/blackrock-kicks-off-12-3-billion-bond-sale-for-meta-data-center) | Source: Bloomberg Markets
+**Link:** [https://ethereum.org/](https://ethereum.org/) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. Can We Lower Construction Costs with Cheaper Labor or Materials?
+## Markets / Tech / Finance
 
-**Summary:** Last time in our series on the nature of the construction productivity problem, we looked at economies of scale, finding that capturing economies of scale in homebuilding is difficult.
+### 1. Reading List 07/25/26
 
-**Why it matters:** New development in can we lower construction costs with cheaper labor or materials?.
+**Summary:** China&#8217;s EV subsidies, the future of aeroderivative gas turbines, a US-Saudi nuclear deal, defective roadway guardrails, and more.
 
-**Link:** [https://www.construction-physics.com/p/can-we-lower-construction-costs-with](https://www.construction-physics.com/p/can-we-lower-construction-costs-with) | Source: Construction Physics
+**Why it matters:** New development in reading list 07/25/26.
+
+**Link:** [https://www.construction-physics.com/p/reading-list-072526](https://www.construction-physics.com/p/reading-list-072526) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 5. What is Nuclear Energy? The Science of Nuclear Power
+### 2. Robotics - Wikipedia
 
-**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and neutrons.
+**Summary:** Robotics usually combines four aspects of design work: a power source (e.g.
 
-**Why it matters:** …
+**Why it matters:** a battery), mechanical construction, a control system …
 
-**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
+**Link:** [https://en.wikipedia.org/wiki/Robotics](https://en.wikipedia.org/wiki/Robotics) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 3. ROBOTS: Your Guide to the World of Robotics
+
+**Summary:** The world's largest catalog of robots, drones, and self-driving cars, with thousands of photos, videos, tech specs, news, and information on …
+
+**Why it matters:** New development in robots.
+
+**Link:** [https://robotsguide.com/](https://robotsguide.com/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. What is Robotics? Its Types, Applications, and Future
+
+**Summary:** Jan 23, 2023 · Robotics is the branch of technology that deals with the design, construction, operation, and use of robots, as …
+
+**Why it matters:** New development in what is robotics? its types, applications, and future.
+
+**Link:** [https://www.electronicsforu.com/tech-zone/tech-of-robotics/robotics-types-applications](https://www.electronicsforu.com/tech-zone/tech-of-robotics/robotics-types-applications) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 5. Maga’s creepy baby obsession won’t solve the fertility crisis
+
+**Summary:** But neither will pretending that it’s merely an economic issue
+
+**Why it matters:** New development in maga’s creepy baby obsession won’t solve the fertility crisis.
+
+**Link:** [https://www.ft.com/content/ad635fef-8785-47be-b264-e74582413ed6?syn-25a6b1a6=1](https://www.ft.com/content/ad635fef-8785-47be-b264-e74582413ed6?syn-25a6b1a6=1) | Source: UK homepage
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. What, Where, and How: Disentangling the Roles of Task, Language, and Model in Code Model Representations
+### 1. GS-Agent: Creating 4D Physical Worlds With Generative Simulation
 
-**Summary:** Do independently trained language models come to represent the same thing in the same way?
+**Summary:** Creating dynamic and physically realistic 4D worlds from natural language descriptions is both fascinating and challenging.
 
-**Why it matters:** We answer for code, extending a recently introduced concept-circuit extraction method to a 2x2 design -- Python and Rust crossed with Qwen2.5-Coder-7B and DeepSeek-Coder-V1-6.7B -- and measuring a com
+**Why it matters:** Traditional computer graphics methods rely on manual creation, requiring extensive human effort to fine-tune materials, motions, and visual fidelity.
 
-**Link:** [http://arxiv.org/abs/2607.21491v1](http://arxiv.org/abs/2607.21491v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.21522v1](http://arxiv.org/abs/2607.21522v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Test-Time Scaling via Error Localization
-
-**Summary:** Scaling inference-time computation has emerged as a reliable method to improve the performance of large language models on complex reasoning and programming tasks.
-
-**Why it matters:** However, standard approaches such as independent sampling and sequential multi-turn refinement operate without token-level credit assignment, resulting in computational inefficiency, since valid reaso
-
-**Link:** [http://arxiv.org/abs/2607.21453v1](http://arxiv.org/abs/2607.21453v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Scaling`
+**Confidence:** MED
 
 
-### 3. When Trivia Is Not Trivial: Everyday Knowledge Failures in Multilingual LLMs
+### 2. Compact Latent Coordination for Autonomous Vehicles at Unsignalized Intersections
 
-**Summary:** Quiz rooms, trivia nights, and quiz shows challenge human knowledge across a wide range of topics, from canonical facts to everyday culture.
+**Summary:** Coordinating autonomous vehicles at unsignalized intersections remains a critical challenge for multi-agent reinforcement learning (MARL) systems, which typically struggle with combinatorial action spaces, reliance on privileged information, or rigid
 
-**Why it matters:** In this paper, we examine whether large language models (LLMs) can perform competitively in such settings, using quiz-style questions to test them on both common and niche topics.
+**Why it matters:** We propose Master-Agent Proto-plan System (MAPS), a hierarchical deep reinforcement learning (DRL) architecture in which a centralized Master agent generates a compact, continuous embedding, denoted a
 
-**Link:** [http://arxiv.org/abs/2607.21445v1](http://arxiv.org/abs/2607.21445v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.21488v1](http://arxiv.org/abs/2607.21488v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Token Budget Saturation and Mechanistic Early Detection of Reasoning Non-Convergence in Chain-of-Thought Models
-
-**Summary:** Chain-of-thought reasoning models such as DeepSeek-R1-Distill-Qwen-7B exhibit a bimodal convergence pattern: generations either terminate within a token budget (converged) or exhaust it without reaching a conclusion (non-converged).
-
-**Why it matters:** We characterize this phenomenon empirically, showing that converged generations achieve 90.3% accuracy on AIME 1983-2024 while non-converged ones achieve only 6.6%, with an overall convergence rate of
-
-**Link:** [http://arxiv.org/abs/2607.21433v1](http://arxiv.org/abs/2607.21433v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Euclid-MCP: A Model Context Protocol Server for Deterministic Logical Reasoning via Prolog
+### 3. Graph Learning on Ensembles of Cyclic Peptides: An Investigation of Molecular Ensemble Modeling
 
-**Summary:** Large Language Models (LLMs) excel at natural language understanding and generation but remain unreliable for multi-step logical reasoning, especially in safety-critical or compliance-sensitive domains.
+**Summary:** Molecular property prediction from structure often uses a single representative conformation, even though many molecules exist as conformational ensembles in solution.
 
-**Why it matters:** Recent neuro-symbolic approaches address this gap by coupling neural models with external symbolic engines, yet most integrations are bespoke and lack a standardized interface for tool-augmented agent
+**Why it matters:** We introduce EnsembleEGNN, a molecular ensemble foundation model that encodes an ensemble by first encoding each conformer with shared Equivariant Graph Neural Network (EGNN) layers, then pooling the 
 
-**Link:** [http://arxiv.org/abs/2607.21412v1](http://arxiv.org/abs/2607.21412v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.21561v1](http://arxiv.org/abs/2607.21561v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source` `Regulation`
+**Confidence:** MED
+
+
+### 4. X$^3$-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment
+
+**Summary:** While large audio-language models have achieved remarkable progress in auditory perception, they still lag behind text-based large language models in deep logical reasoning, primarily due to the scarcity of high-quality audio reasoning data.
+
+**Why it matters:** To bridge this gap, we propose X$^3$-OPD, a cross-modal on-policy distillation framework that transfers reasoning capabilities from a powerful text teacher to an audio-language student.
+
+**Link:** [http://arxiv.org/abs/2607.21550v1](http://arxiv.org/abs/2607.21550v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge
+
+**Summary:** The coupled ghost and gluon Dyson--Schwinger equations (DSEs) of four-dimensional Landau-gauge Yang--Mills (YM) theory are solved with a neural representation trained only from renormalized equation residuals.
+
+**Why it matters:** The neural and fixed-point solutions agree at the percent level and remain stable under changes of initialization, network size, integration grid, and infrared boundary condition.
+
+**Link:** [http://arxiv.org/abs/2607.21548v1](http://arxiv.org/abs/2607.21548v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-26. Items are ranked by automated relevance scoring; verify before acting.*
