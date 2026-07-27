@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-26
+# Daily Edge Brief — 2026-07-27
 
 ## TL;DR
 
-- In capital-markets workflows the question is rarely whether a large language model can produce a fluent draft, but whether the draft is bankable: defensible in front of a counter-party or a regulator, with the documents in hand. [LLM]
-- LLM-based coding tools enable non-expert users to generate routine automation scripts that may enter enterprise workflows without meaningful security review. [LLM] [Security] [Regulation]
-- Faithful explanations of time-series classifiers should identify subsequences that are not only sufficient to preserve a black-box model's prediction, but also necessary for maintaining it. 
-- Building socially calibrated large language models, which can learn from others without simply yielding to them, requires more than reducing sycophancy as a one-dimensional failure mode. [LLM] [Reasoning] [DeFi] [Regulation]
-- Modern AI agents rely on elaborate inference harnesses such as Claude Code, Codex, and OpenClaw to drive multi-turn reasoning, tool use, and access to external systems. [LLM] [Reasoning] [DeFi] [Scaling]
-- 6 hours ago · Ethereum and Bitcoin both use blockchain technology, but they serve different purposes. 
+- Multimodal Large Language Models (MLLMs) are emerging as core reasoning modules for embodied agents, yet it remains unclear how well general-purpose models can solve long-horizon embodied tasks from a single high-level instruction. [LLM] [Reasoning] [Robotics] [Multimodal]
+- arXiv:2607.21637v1 Announce Type: new Abstract: This paper explores the efficacy of quasi-Monte Carlo (QMC) weight initialization for meta-reinforcement learning within modern benchmark environments. 
+- Accurate on-device fluid identification is essential for microfluidic applications, yet maintaining reliability under varying flow, pressure, and temperature remains a key challenge. [Multimodal]
+- We present a self-supervised acoustic eavesdropping attack that reconstructs typed text solely from keystroke sounds, without requiring labeled data for the target device. [LLM]
+- arXiv:2607.21635v1 Announce Type: new Abstract: Personal agents maintain memories, learned skills, tool configurations, and policy state that evolve with each user. [LLM] [Regulation]
+- Ethereum non-fungible tokens (NFTs) implement ownership, transfer, authorization, and metadata operations through smart contracts, making contract vulnerabilities a direct risk to digital assets. [LLM] [Security]
 
 ## AI Research
 
-### 1. Capital Markets LLM Reliability Score (CM-LRS): From Plausible to Bankable
+### 1. Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents
 
-**Summary:** In capital-markets workflows the question is rarely whether a large language model can produce a fluent draft, but whether the draft is bankable: defensible in front of a counter-party or a regulator, with the documents in hand.
+**Summary:** Multimodal Large Language Models (MLLMs) are emerging as core reasoning modules for embodied agents, yet it remains unclear how well general-purpose models can solve long-horizon embodied tasks from a single high-level instruction.
 
-**Why it matters:** Existing methods address parts of that gap: open-domain QA benchmarks reward surface accuracy, and finance benchmarks (FinanceBench, FinQA, ConvFinQA) advance document-grounded and numerical QA but ev
+**Why it matters:** We introduce MissionBench, a benchmark for mission-level evaluation of MLLMs in aerial 3D environments.
 
-**Link:** [http://arxiv.org/abs/2607.21340v1](http://arxiv.org/abs/2607.21340v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.22014v1](http://arxiv.org/abs/2607.22014v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
+
+
+### 2. Quasi-Monte Carlo Initialization for Meta-Reinforcement Learning
+
+**Summary:** arXiv:2607.21637v1 Announce Type: new Abstract: This paper explores the efficacy of quasi-Monte Carlo (QMC) weight initialization for meta-reinforcement learning within modern benchmark environments.
+
+**Why it matters:** Various sampling methods are used to bound a population-based search and aggregate an optimal prior from a baseline set of tasks.
+
+**Link:** [https://arxiv.org/abs/2607.21637](https://arxiv.org/abs/2607.21637) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. PRIMS: Physics-guided Representation for Fluid Identification in Multimodal Sensing
+
+**Summary:** Accurate on-device fluid identification is essential for microfluidic applications, yet maintaining reliability under varying flow, pressure, and temperature remains a key challenge.
+
+**Why it matters:** Existing learning-based methods often treat sensor signals as domain-agnostic features, neglecting the underlying physical relationships that govern fluid behavior, thereby limiting generalization and
+
+**Link:** [http://arxiv.org/abs/2607.22422v1](http://arxiv.org/abs/2607.22422v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 4. Transforming Keystroke Noise to Text: Self-Supervised Acoustic Eavesdropping Attacks on Keyboards
+
+**Summary:** We present a self-supervised acoustic eavesdropping attack that reconstructs typed text solely from keystroke sounds, without requiring labeled data for the target device.
+
+**Why it matters:** The proposed attack enables stealthy eavesdropping in two real-world scenarios-physical spaces (public and semi-public) and online meetings.
+
+**Link:** [http://arxiv.org/abs/2607.22094v1](http://arxiv.org/abs/2607.22094v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Security Vulnerability Patterns in AI-Generated Code: A Cross-Model Comparative Study
+### 5. Toward User-Conditioned Evaluation of Personal LLM Agents under Temporal Interventions
 
-**Summary:** LLM-based coding tools enable non-expert users to generate routine automation scripts that may enter enterprise workflows without meaningful security review.
+**Summary:** arXiv:2607.21635v1 Announce Type: new Abstract: Personal agents maintain memories, learned skills, tool configurations, and policy state that evolve with each user.
 
-**Why it matters:** This study examines that risk directly.
+**Why it matters:** Existing agent benchmarks often evaluate these capabilities in isolation: tool benchmarks test invocation under fixed APIs, memory benchmarks test recall or forgetting, and safety benchmarks test stat
 
-**Link:** [http://arxiv.org/abs/2607.20713v1](http://arxiv.org/abs/2607.20713v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.21635](https://arxiv.org/abs/2607.21635) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
-
-
-### 3. Beyond Sufficiency: Time Series Explanation with Counterfactual Necessity
-
-**Summary:** Faithful explanations of time-series classifiers should identify subsequences that are not only sufficient to preserve a black-box model's prediction, but also necessary for maintaining it.
-
-**Why it matters:** However, existing sufficiency-oriented methods can assign high importance to spurious subsequences that support the prediction without being essential to the model's decision.
-
-**Link:** [http://arxiv.org/abs/2607.21573v1](http://arxiv.org/abs/2607.21573v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Beyond Sycophancy: Structured Resistance and Compliance in LLM Moral Reasoning
-
-**Summary:** Building socially calibrated large language models, which can learn from others without simply yielding to them, requires more than reducing sycophancy as a one-dimensional failure mode.
-
-**Why it matters:** Models must distinguish when to incorporate others' perspectives from when to maintain a well-grounded moral judgment.
-
-**Link:** [http://arxiv.org/abs/2607.21558v1](http://arxiv.org/abs/2607.21558v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Regulation`
-
-
-### 5. OpenForgeRL: Train Harness-native Agents in Any Environment
-
-**Summary:** Modern AI agents rely on elaborate inference harnesses such as Claude Code, Codex, and OpenClaw to drive multi-turn reasoning, tool use, and access to external systems.
-
-**Why it matters:** While powerful, these complex harnesses also make agents hard to train end-to-end with open infrastructure, whose SFT/RL stacks cannot natively express stateful, multi-process harness inference.
-
-**Link:** [http://arxiv.org/abs/2607.21557v1](http://arxiv.org/abs/2607.21557v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. Ethereum Price Today | Live ETH Price, Chart & Market Data
+### 1. Ethereum NFT Smart Contracts: Knowledge-Guided Vulnerability Detection with LLM and Code Slicing
 
-**Summary:** 6 hours ago · Ethereum and Bitcoin both use blockchain technology, but they serve different purposes.
+**Summary:** Ethereum non-fungible tokens (NFTs) implement ownership, transfer, authorization, and metadata operations through smart contracts, making contract vulnerabilities a direct risk to digital assets.
 
-**Why it matters:** Ethereum is a …
+**Why it matters:** Existing static analyzers provide efficient rule-based screening but can struggle with application-specific logic, whereas unconstrained large language model analysis may be distracted by irrelevant c
 
-**Link:** [https://www.binance.com/en/price/ethereum](https://www.binance.com/en/price/ethereum) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2607.21983v1](http://arxiv.org/abs/2607.21983v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Bitcoin ETF weekly trading volume falls to lowest since October 2024 as ether funds lead inflows again
-
-**Summary:** Ether funds have drawn nearly as much capital as bitcoin ETFs over the past three weeks despite holding about one-eighth as much in net assets.
-
-**Why it matters:** New development in bitcoin etf weekly trading volume falls to lowest since october 2024 as ether funds lead inflows again.
-
-**Link:** [https://www.theblock.co/post/409660/bitcoin-etf-weekly-trading-volume-falls-to-lowest-since-october-2024-as-ether-funds-lead-inflows-again?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409660/bitcoin-etf-weekly-trading-volume-falls-to-lowest-since-october-2024-as-ether-funds-lead-inflows-again?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 3. Samsung Wallet is getting native stablecoins – and it could make one token the default for 800M users
+### 2. FSE: Continual Learning for Named Entity Recognition by Fast-Slow Experts
 
-**Summary:** Issuer, chain, custody, redemption, market and launch choices will determine whether Wallet becomes a native transaction route or a narrower integration.
+**Summary:** arXiv:2607.22075v1 Announce Type: new Abstract: Continual Learning for Named Entity Recognition (CLNER) enable models to incrementally learn new entity types without forgetting previously acquired ones.
 
-**Why it matters:** The post Samsung Wallet is getting native stablecoins &#8211; and it could make one token the default for 800M users appeared first on CryptoSlate</
+**Why it matters:** However, existing methods suffer from catastrophic forgetting and insufficient exploitation of shared information across tasks.
 
-**Link:** [https://cryptoslate.com/samsung-wallets-stablecoin-plan-could-redraw-crypto-distribution-while-its-biggest-decisions-are-still-unannounced/](https://cryptoslate.com/samsung-wallets-stablecoin-plan-could-redraw-crypto-distribution-while-its-biggest-decisions-are-still-unannounced/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2607.22075](https://arxiv.org/abs/2607.22075) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. Two Ethereum bridges lose $31.7M within hours as third protocol halts staking
-
-**Summary:** About $31.69M in combined bridge losses and B²'s July 22 staking suspension reveal three distinct control failures.
-
-**Why it matters:** The post Two Ethereum bridges lose $31.7M within hours as third protocol halts staking appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/two-ethereum-bridges-lose-31-7m-within-hours-as-third-protocol-halts-staking/](https://cryptoslate.com/two-ethereum-bridges-lose-31-7m-within-hours-as-third-protocol-halts-staking/) | Source: CryptoSlate
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 5. Ethereum - The complete guide from ethereum.org
+### 3. PoCEvolve: Generating Proof-of-Concept Exploits from Security Patches with Vulnerability-Aware Prompt Evolution
 
-**Summary:** 3 days ago · Ethereum is a decentralized platform for resilient apps and infrastructure.
+**Summary:** Ideally, the detailed information about a vulnerability should be made available together with the fixing commit.
 
-**Why it matters:** Control your money, data, …
+**Why it matters:** In practice, however, such details often become available only long after the commit, even when a CVE has already been published.
 
-**Link:** [https://ethereum.org/](https://ethereum.org/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2607.22076v1](http://arxiv.org/abs/2607.22076v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 4. Dysphagia Risk Stratification in Head and Neck Cancer via Two-Stage PRO-Clinical Stacking
+
+**Summary:** Dysphagia is a debilitating late effect of head and neck cancer (HNC) treatment, yet timely identification of at-risk patients remains challenging in survivorship care.
+
+**Why it matters:** Definitive assessment relies on videofluoroscopic imaging, as captured by the Dynamic Imaging Grade of Swallowing Toxicity (CTCAE-DIGEST), which, while validated, requires specialized equipment, train
+
+**Link:** [http://arxiv.org/abs/2607.22514v1](http://arxiv.org/abs/2607.22514v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Graph-Based Correlation Matrix Generation: A Convex Optimization Approach
+
+**Summary:** This work addresses the generation of theoretical correlation matrices with prescribed sparsity patterns associated to graph structures.
+
+**Why it matters:** We propose a novel convex optimization framework in which an initial matrix is projected onto an elliptope under a positive semidefiniteness constraint.
+
+**Link:** [http://arxiv.org/abs/2607.22436v1](http://arxiv.org/abs/2607.22436v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 07/25/26
+### 1. Analyzing Toxic Behavior and Its Impact on the Mastodon Community
 
-**Summary:** China&#8217;s EV subsidies, the future of aeroderivative gas turbines, a US-Saudi nuclear deal, defective roadway guardrails, and more.
+**Summary:** arXiv:2607.21980v1 Announce Type: new Abstract: Mastodon as a decentralized federation of independently moderated social servers poses unique challenges for the detection and mitigation of toxic content.
 
-**Why it matters:** New development in reading list 07/25/26.
+**Why it matters:** There are no unified moderation standards.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-072526](https://www.construction-physics.com/p/reading-list-072526) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2607.21980](https://arxiv.org/abs/2607.21980) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. Explainable Reinforcement Learning for assisting Air Traffic Controllers
+
+**Summary:** To effectively integrate AI into high-stakes, critical environments such as healthcare, autonomous driving, and aviation--and to advance toward higher levels of automation and seamless human-AI collaboration--building trust in AI-driven solutions is 
+
+**Why it matters:** Trust, in turn, is closely linked to the explainability of AI systems.
+
+**Link:** [http://arxiv.org/abs/2607.22525v1](http://arxiv.org/abs/2607.22525v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Cloud-Native Evaluation-as-a-Service: A Microservices Architecture for Scalable AI Monitoring with Conformal Guarantees
+
+**Summary:** arXiv:2607.21623v1 Announce Type: new Abstract: We present EaaS, a cloud-native reference architecture that operationalizes AI evaluation methods as six stateless Kubernetes microservices: conformal prediction with finite-sample-corrected Adaptive Pr
+
+**Why it matters:** We validate four key methodol
+
+**Link:** [https://arxiv.org/abs/2607.21623](https://arxiv.org/abs/2607.21623) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Robotics - Wikipedia
+### 4. grapheme-kit: Grapheme-Level Metrics and Text Processing for Multilingual NLP
 
-**Summary:** Robotics usually combines four aspects of design work: a power source (e.g.
+**Summary:** arXiv:2607.22456v1 Announce Type: new Abstract: Existing lexical distance, similarity, and evaluation metrics operate on Unicode code points, which can misrepresent errors in writing systems where a single grapheme is represented by multiple Unicode 
 
-**Why it matters:** a battery), mechanical construction, a control system …
+**Why it matters:** We introduce grapheme-kit, an open-source Python library that extends these metrics to operate on grapheme clusters instead.
 
-**Link:** [https://en.wikipedia.org/wiki/Robotics](https://en.wikipedia.org/wiki/Robotics) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2607.22456](https://arxiv.org/abs/2607.22456) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 3. ROBOTS: Your Guide to the World of Robotics
-
-**Summary:** The world's largest catalog of robots, drones, and self-driving cars, with thousands of photos, videos, tech specs, news, and information on …
-
-**Why it matters:** New development in robots.
-
-**Link:** [https://robotsguide.com/](https://robotsguide.com/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `Open Source`
 
 
-### 4. What is Robotics? Its Types, Applications, and Future
+### 5. trasgoDP: An Open Source Framework for Releasing Noised Tabular Microdata under Local Differential Privacy
 
-**Summary:** Jan 23, 2023 · Robotics is the branch of technology that deals with the design, construction, operation, and use of robots, as …
+**Summary:** trasgoDP is a modular, open-source, and easy-to-use Python framework for releasing tabular microdata under ε-local differential privacy guarantees, as well as location data under geo-indistinguishability assumptions, designed to be installed and inte
 
-**Why it matters:** New development in what is robotics? its types, applications, and future.
+**Why it matters:** The software enables systematic exploration of privacy-utility trade-offs across multiple mechanisms, data types, and ε values.
 
-**Link:** [https://www.electronicsforu.com/tech-zone/tech-of-robotics/robotics-types-applications](https://www.electronicsforu.com/tech-zone/tech-of-robotics/robotics-types-applications) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2607.22230v1](http://arxiv.org/abs/2607.22230v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 5. Maga’s creepy baby obsession won’t solve the fertility crisis
-
-**Summary:** But neither will pretending that it’s merely an economic issue
-
-**Why it matters:** New development in maga’s creepy baby obsession won’t solve the fertility crisis.
-
-**Link:** [https://www.ft.com/content/ad635fef-8785-47be-b264-e74582413ed6?syn-25a6b1a6=1](https://www.ft.com/content/ad635fef-8785-47be-b264-e74582413ed6?syn-25a6b1a6=1) | Source: UK homepage
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Open Source`
 
 
 ## Deep Cuts
 
-### 1. GS-Agent: Creating 4D Physical Worlds With Generative Simulation
+### 1. Multi-Horizon Consistency as Geometry: When Latent Dynamics Contract, and When They Do Not
 
-**Summary:** Creating dynamic and physically realistic 4D worlds from natural language descriptions is both fascinating and challenging.
+**Summary:** arXiv:2607.21645v1 Announce Type: new Abstract: Multi-horizon latent consistency is a common training knob in video predictors and world models, but practitioners rarely know what it does to transition geometry.
 
-**Why it matters:** Traditional computer graphics methods rely on manual creation, requiring extensive human effort to fine-tune materials, motions, and visual fidelity.
+**Why it matters:** We treat lambda, the weight on multi-step latent agreement, as a diagnostic control and measure an empirical expansion proxy L20,q95 together with horizon-20 prediction error E20.
 
-**Link:** [http://arxiv.org/abs/2607.21522v1](http://arxiv.org/abs/2607.21522v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Compact Latent Coordination for Autonomous Vehicles at Unsignalized Intersections
-
-**Summary:** Coordinating autonomous vehicles at unsignalized intersections remains a critical challenge for multi-agent reinforcement learning (MARL) systems, which typically struggle with combinatorial action spaces, reliance on privileged information, or rigid
-
-**Why it matters:** We propose Master-Agent Proto-plan System (MAPS), a hierarchical deep reinforcement learning (DRL) architecture in which a centralized Master agent generates a compact, continuous embedding, denoted a
-
-**Link:** [http://arxiv.org/abs/2607.21488v1](http://arxiv.org/abs/2607.21488v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Graph Learning on Ensembles of Cyclic Peptides: An Investigation of Molecular Ensemble Modeling
-
-**Summary:** Molecular property prediction from structure often uses a single representative conformation, even though many molecules exist as conformational ensembles in solution.
-
-**Why it matters:** We introduce EnsembleEGNN, a molecular ensemble foundation model that encodes an ensemble by first encoding each conformer with shared Equivariant Graph Neural Network (EGNN) layers, then pooling the 
-
-**Link:** [http://arxiv.org/abs/2607.21561v1](http://arxiv.org/abs/2607.21561v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.21645](https://arxiv.org/abs/2607.21645) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. X$^3$-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment
+### 2. An Introduction to Bayesian and Frequentist Simulation-Based Inference with Machine Learning
 
-**Summary:** While large audio-language models have achieved remarkable progress in auditory perception, they still lag behind text-based large language models in deep logical reasoning, primarily due to the scarcity of high-quality audio reasoning data.
+**Summary:** arXiv:2607.21702v1 Announce Type: new Abstract: Simulation-based inference (SBI) with machine learning is an increasingly important tool for solving inverse problems in science and engineering, including parameter inference and the inversion of detec
 
-**Why it matters:** To bridge this gap, we propose X$^3$-OPD, a cross-modal on-policy distillation framework that transfers reasoning capabilities from a powerful text teacher to an audio-language student.
+**Why it matters:** We provide an overview of the Bayesian and frequentist statistical frameworks, describe how machine-learning-based SBI methods, such as neural posterior estimation and neural likelihood estimation, ca
 
-**Link:** [http://arxiv.org/abs/2607.21550v1](http://arxiv.org/abs/2607.21550v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.21702](https://arxiv.org/abs/2607.21702) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
-### 5. Neural solutions of coupled ghost and gluon Dyson--Schwinger equations in Landau gauge
+### 3. Agentic Evaluation of Copyright Law Compliance
 
-**Summary:** The coupled ghost and gluon Dyson--Schwinger equations (DSEs) of four-dimensional Landau-gauge Yang--Mills (YM) theory are solved with a neural representation trained only from renormalized equation residuals.
+**Summary:** arXiv:2607.21799v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly perform commercial tasks that involve retrieving external content such as images and, where appropriate, reproducing that content.
 
-**Why it matters:** The neural and fixed-point solutions agree at the percent level and remain stable under changes of initialization, network size, integration grid, and infrared boundary condition.
+**Why it matters:** LLM agents should comply with the law, including copyright law.
 
-**Link:** [http://arxiv.org/abs/2607.21548v1](http://arxiv.org/abs/2607.21548v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.21799](https://arxiv.org/abs/2607.21799) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs
+
+**Summary:** arXiv:2607.22039v1 Announce Type: new Abstract: Model merging plays a crucial role in consolidating multiple specialized models into a single, unified model, especially in the era of large language models (LLMs).
+
+**Why it matters:** Recent research has primarily focused on developing strategies to enhance merging performance with the trained models, while the impact of training paradigms, such as supervised fine-tuning (SFT) and 
+
+**Link:** [https://arxiv.org/abs/2607.22039](https://arxiv.org/abs/2607.22039) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. SM4RT: Learning Structured Motion Geometry for 4D Reconstruction
+
+**Summary:** Geometry Foundation Models (GFMs) have substantially advanced monocular 3D reconstruction, yet extending this capability to 4D dynamic understanding remains a fundamental challenge.
+
+**Why it matters:** Most existing motion perception methods (e.g., sparse tracking, dense point-wise flow) treat motion as independent point-wise displacements, ignoring the structured nature of physical motion.
+
+**Link:** [http://arxiv.org/abs/2607.22534v1](http://arxiv.org/abs/2607.22534v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-26. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-27. Items are ranked by automated relevance scoring; verify before acting.*
