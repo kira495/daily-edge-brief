@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-07-29
+# Daily Edge Brief — 2026-07-30
 
 ## TL;DR
 
-- Clinical diagnostic evaluation should not only assess whether models can provide correct diagnoses, but also reflect the realities of clinical practice, including progressive disclosure of multimodal information, dynamic updating of diagnostic hypoth [LLM] [Reasoning] [Multimodal]
-- arXiv:2607.24833v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards is a powerful paradigm for eliciting reasoning in large language models, yet it suffers from severe reward sparsity on competition-level mathematics. [LLM] [Reasoning]
-- arXiv:2607.25186v1 Announce Type: new Abstract: Background: Most medical large language model (LLM) benchmarks focus on examination knowledge or isolated tasks and may not reflect the longitudinal, multimodal, and safety-critical workflow of cardiova [LLM] [Multimodal]
-- arXiv:2607.24750v1 Announce Type: new Abstract: Large Language Models (LLMs) are temporally overexposed: trained on vast contemporary corpora, they encode present-day concepts that make them unreliable narrators of the past. [LLM]
-- arXiv:2607.25308v1 Announce Type: new Abstract: Training large language models (LLMs) to act in long-horizon games is a promising step toward generalist decision-making, yet reinforcement learning with verifiable rewards (RLVR) relies on sparse final [LLM]
-- The firm launching its ETH- and SOL-based funds comes roughly two and half years after the first spot bitcoin ETFs started trading. 
+- Closed yes/no spatial benchmarks can reward a correct answer even when the image adds little support beyond no-image contexts. [Reasoning] [DeFi] [Multimodal]
+- arXiv:2607.26094v1 Announce Type: new Abstract: Reinforcement Learning from Human Feedback (RLHF) is the standard approach for aligning large language models with human preferences, but its quality is limited by static, task-agnostic reward models. [LLM]
+- arXiv:2607.26457v1 Announce Type: new Abstract: Reinforcement learning is a natural post-training paradigm for code-oriented large language models because generated programs can be evaluated through parsing, execution, unit tests, and structural anal [LLM]
+- arXiv:2607.26060v1 Announce Type: new Abstract: LLM-based chatbots are transforming customer service in regulated domains such as banking, but scalable and cost-effective validation remains a critical barrier to safe deployment. [LLM]
+- arXiv:2607.26654v1 Announce Type: new Abstract: Post-training alignment is often shallow, eroding under fine-tuning. 
+- arXiv:2607.26640v1 Announce Type: new Abstract: Current human evaluation of machine translation typically assesses single outputs in isolation, a paradigm that suffers from high annotator noise and cost. 
 
 ## AI Research
 
-### 1. Evaluating Multi-Turn Multimodal Diagnostic Reasoning on Challenging Real-World Clinical Cases
+### 1. Visual Credit Audit for Multimodal Spatial Reasoning
 
-**Summary:** Clinical diagnostic evaluation should not only assess whether models can provide correct diagnoses, but also reflect the realities of clinical practice, including progressive disclosure of multimodal information, dynamic updating of diagnostic hypoth
+**Summary:** Closed yes/no spatial benchmarks can reward a correct answer even when the image adds little support beyond no-image contexts.
 
-**Why it matters:** However, existing evaluations of multimodal large language models (MLLMs) typically rely on single-turn or isolated tasks, making it difficult to fully capture the complexity of real-world clinic
+**Why it matters:** Under a fixed forced-choice interface, Visual Credit Audit (VCA) separates two estimands: whether the benchmark image gives the model's declared decision more support than text-only and blank controls
 
-**Link:** [http://arxiv.org/abs/2607.25933v1](http://arxiv.org/abs/2607.25933v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.27069v1](http://arxiv.org/abs/2607.27069v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 2. AdaKP: Online Adaptive Knowledge-Point Selection for Reasoning-Oriented Reinforcement Learning
-
-**Summary:** arXiv:2607.24833v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards is a powerful paradigm for eliciting reasoning in large language models, yet it suffers from severe reward sparsity on competition-level mathematics.
-
-**Why it matters:** A common remedy injects atomic knowledge points (KPs) - short natural-language hints distilled from gold solutions - into the prompt.
-
-**Link:** [https://arxiv.org/abs/2607.24833](https://arxiv.org/abs/2607.24833) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
 
 
-### 3. MyoCardBench: A Real-World Data Benchmark for Evaluating Large Language Models in Clinically Authentic Cardiovascular Care Scenarios
+### 2. Meta-Learned Reward Shaping for Reinforcement Learning from Human Feedback
 
-**Summary:** arXiv:2607.25186v1 Announce Type: new Abstract: Background: Most medical large language model (LLM) benchmarks focus on examination knowledge or isolated tasks and may not reflect the longitudinal, multimodal, and safety-critical workflow of cardiova
+**Summary:** arXiv:2607.26094v1 Announce Type: new Abstract: Reinforcement Learning from Human Feedback (RLHF) is the standard approach for aligning large language models with human preferences, but its quality is limited by static, task-agnostic reward models.
 
-**Why it matters:** Objective: To develop MyoCardBench, a real-world benchmark spanning the cardiovascular care continuum, and assess LLM performance across clinical dimensions and specialist tasks.
+**Why it matters:** This mismatch leads to sparse learning signals and suboptimal alignment.
 
-**Link:** [https://arxiv.org/abs/2607.25186](https://arxiv.org/abs/2607.25186) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. TimeCapsule: Generative Hallucination as a Method for Historical Sensemaking
-
-**Summary:** arXiv:2607.24750v1 Announce Type: new Abstract: Large Language Models (LLMs) are temporally overexposed: trained on vast contemporary corpora, they encode present-day concepts that make them unreliable narrators of the past.
-
-**Why it matters:** We present TimeCapsule, a 1.2B-parameter LLaMA-style causal model trained exclusively on Victorian texts (1800-1875) as an epistemologically isolated generative archive.
-
-**Link:** [https://arxiv.org/abs/2607.24750](https://arxiv.org/abs/2607.24750) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.26094](https://arxiv.org/abs/2607.26094) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. CAST: Game Solvers as Turn-Level Teachers for LLM Agents
+### 3. DHRCL:Training Code LLMs with Dense Hierarchical Rewards and Curriculum Learning
 
-**Summary:** arXiv:2607.25308v1 Announce Type: new Abstract: Training large language models (LLMs) to act in long-horizon games is a promising step toward generalist decision-making, yet reinforcement learning with verifiable rewards (RLVR) relies on sparse final
+**Summary:** arXiv:2607.26457v1 Announce Type: new Abstract: Reinforcement learning is a natural post-training paradigm for code-oriented large language models because generated programs can be evaluated through parsing, execution, unit tests, and structural anal
 
-**Why it matters:** Denser process signals could supply this missing turn-level credit, but existing sources are hard to keep both cheap and accurate.
+**Why it matters:** New development in dhrcl.
 
-**Link:** [https://arxiv.org/abs/2607.25308](https://arxiv.org/abs/2607.25308) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.26457](https://arxiv.org/abs/2607.26457) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Large-Scale ChatBot Validation Through Customer Digital Twin Simulations
+
+**Summary:** arXiv:2607.26060v1 Announce Type: new Abstract: LLM-based chatbots are transforming customer service in regulated domains such as banking, but scalable and cost-effective validation remains a critical barrier to safe deployment.
+
+**Why it matters:** We present a two-part contribution for large-scale chatbot validation.
+
+**Link:** [https://arxiv.org/abs/2607.26060](https://arxiv.org/abs/2607.26060) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Constitutional Midtraining: Content Presence Drives Alignment Gains
+
+**Summary:** arXiv:2607.26654v1 Announce Type: new Abstract: Post-training alignment is often shallow, eroding under fine-tuning.
+
+**Why it matters:** Whether midtraining interventions, cleanly isolated from post-training, can produce durable alignment remains untested.
+
+**Link:** [https://arxiv.org/abs/2607.26654](https://arxiv.org/abs/2607.26654) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Morgan Stanley debuts Ethereum and Solana ETFs with market’s lowest fee, staking rewards
+### 1. Contrastive ESA: Human Evaluation of Multiple Translations at Once
 
-**Summary:** The firm launching its ETH- and SOL-based funds comes roughly two and half years after the first spot bitcoin ETFs started trading.
+**Summary:** arXiv:2607.26640v1 Announce Type: new Abstract: Current human evaluation of machine translation typically assesses single outputs in isolation, a paradigm that suffers from high annotator noise and cost.
 
-**Why it matters:** New development in morgan stanley debuts ethereum and solana etfs with market’s lowest fee, staking rewards.
+**Why it matters:** We introduce Contrastive Error Span Annotation (cESA), a protocol that presents multiple translations of the source input (text, video, audio, image).
 
-**Link:** [https://www.theblock.co/post/409898/morgan-stanley-debuts-ethereum-solana-etfs-markets-lowest-fee-staking-rewards?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409898/morgan-stanley-debuts-ethereum-solana-etfs-markets-lowest-fee-staking-rewards?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Understanding Semantic IDs: From Item Representation to Item Selection in Generative Recommendation
-
-**Summary:** arXiv:2607.24995v1 Announce Type: new Abstract: Semantic IDs (SIDs) are now a central component of generative recommendation.
-
-**Why it matters:** Current SID-based systems assign three roles to the same token sequence.
-
-**Link:** [https://arxiv.org/abs/2607.24995](https://arxiv.org/abs/2607.24995) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2607.26640](https://arxiv.org/abs/2607.26640) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Crypto hacks hit record high in H1 2026 as losses top $1 billion, Blockaid says
+### 2. Voronoi Histograms for Adaptive Vectorization of Expected Persistence Diagrams
 
-**Summary:** Ethereum and Solana projects lost the most during the first half of 2026, at $332 million and $326 million, respectively.
+**Summary:** Persistence Diagram (PD) is known to capture point cloud topology effectively, but its computation has high time complexity.
 
-**Why it matters:** New development in crypto hacks hit record high in h1 2026 as losses top $1 billion, blockaid says.
+**Why it matters:** Expected Persistence Diagram (EPD) has been developed to reduce the time cost by studying the topology of multiple subsets of a point cloud and it serves as a distribution of topological features.
 
-**Link:** [https://www.theblock.co/post/409944/crypto-hacks-hit-record-high-in-h1-2026-as-losses-top-1-billion-blockaid-says?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409944/crypto-hacks-hit-record-high-in-h1-2026-as-losses-top-1-billion-blockaid-says?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. Ionic Digital jumps 25% in Nasdaq debut after expanding Celsius bitcoin mining assets into AI infrastructure
-
-**Summary:** Ionic Digital was formed from Celsius Mining’s assets and later took direct control of its sites from Hut 8.
-
-**Why it matters:** New development in ionic digital jumps 25% in nasdaq debut after expanding celsius bitcoin mining assets into ai infrastructure.
-
-**Link:** [https://www.theblock.co/post/409945/ionic-digital-jumps-22-nasdaq-debut-celsius-bitcoin-mining-assets-ai-infrastructure?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409945/ionic-digital-jumps-22-nasdaq-debut-celsius-bitcoin-mining-assets-ai-infrastructure?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 5. Ethereum L2 ecosystem loses momentum as TVL drops to 2-year low
-
-**Summary:** Total value locked in Ethereum Layer 2s has slid back to roughly $5 billion, a level last seen in 2023.
-
-**Why it matters:** New development in ethereum l2 ecosystem loses momentum as tvl drops to 2-year low.
-
-**Link:** [https://www.theblock.co/post/409811/ethereum-l2-ecosystem-loses-momentum-as-tvl-drops-to-two-year-low?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/409811/ethereum-l2-ecosystem-loses-momentum-as-tvl-drops-to-two-year-low?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. MusiChat: Vibe Composing for Music Creation
-
-**Summary:** arXiv:2607.24873v1 Announce Type: new Abstract: Recent advances in AI music generation have enabled users to create complete musical pieces from natural-language prompts.
-
-**Why it matters:** However, most existing systems follow a prompt-and-regenerate paradigm, making iterative refinement difficult because users must repeatedly recreate compositions instead of directly evolving existing 
-
-**Link:** [https://arxiv.org/abs/2607.24873](https://arxiv.org/abs/2607.24873) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Research Report on Noise-Shaped One-Bit Coefficients in Discrete Polynomial Fourier Extension
-
-**Summary:** arXiv:2607.24868v1 Announce Type: new Abstract: This report studies noise-shaped one-bit coefficients in normalized discrete polynomial Fourier extension.
-
-**Why it matters:** For first-order Sigma-Delta quantization, the error is written as $e_k=u_k-q_k= v_k$ with a uniformly bounded state.
-
-**Link:** [https://arxiv.org/abs/2607.24868](https://arxiv.org/abs/2607.24868) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.27126v1](http://arxiv.org/abs/2607.27126v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Evaluation of forced alignment of code-mixed speech: the case of Hindi-English
+### 3. Morgan Stanley is using $7.4 trillion in client assets and rock-bottom fees to hijack Wall Street’s crypto boom
 
-**Summary:** arXiv:2607.25581v1 Announce Type: new Abstract: Code-mixed speech poses unique challenges to forced alignment: expanded inventories, orthographic errors, and speaker variation.
+**Summary:** Morgan Stanley’s new Ethereum and Solana exchange-traded products generated roughly $38 million in combined trading volume on their first day, giving the Wall Street firm an immediate presence in two crypto fund markets dominated by earlier entrants.
 
-**Why it matters:** We evaluate forced alignment of Hindi-English code-mixed speech using the Montreal Forced Aligner.
+**Why it matters:** The Morgan Stanley Ethereum Trust (MSSE) recorded 933,715 shares traded Tuesday and attracted $5.15 million of net inflows.
 
-**Link:** [https://arxiv.org/abs/2607.25581](https://arxiv.org/abs/2607.25581) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Face De-Identification: A Domain-Centric Survey from Capture to Processing
-
-**Summary:** Face de-identification (De-ID) aims to remove or conceal personally identifiable facial features in images or videos to prevent identity recognition while preserving utility for downstream tasks.
-
-**Why it matters:** With the rising emphasis on data privacy and responsible AI, face De-ID has emerged as an active research area spanning computer vision and privacy-preserving communities.
-
-**Link:** [http://arxiv.org/abs/2607.25926v1](http://arxiv.org/abs/2607.25926v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/morgan-stanley-is-using-7-4-trillion-in-client-assets-and-rock-bottom-fees-to-hijack-wall-streets-crypto-boom/](https://cryptoslate.com/morgan-stanley-is-using-7-4-trillion-in-client-assets-and-rock-bottom-fees-to-hijack-wall-streets-crypto-boom/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Vacation: Week of July 27
+### 4. One Bitcoin treasury just hit 20,000 BTC, but rapid share dilution meant investors ended up owning less of it
 
-**Summary:** Stratechery is on vacation the week of July 27.
+**Summary:** The filing shows 79 more BTC, 430,000 more effective common shares and an unresolved funding link.
 
-**Why it matters:** There will be no Weekly Article or Updates.
+**Why it matters:** The post One Bitcoin treasury just hit 20,000 BTC, but rapid share dilution meant investors ended up owning less of it appeared first on CryptoSlate.
 
-**Link:** [https://stratechery.com/2026/vacation-week-of-july-27/](https://stratechery.com/2026/vacation-week-of-july-27/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/strive-grew-its-bitcoin-stack-while-bitcoin-per-effective-share-fell/](https://cryptoslate.com/strive-grew-its-bitcoin-stack-while-bitcoin-per-effective-share-fell/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Verifiable Random Sampling
+
+**Summary:** Verifiable random functions (VRF) underpin a wide range of applications that require publicly verifiable evaluations of a pseudorandom function on a given input.
+
+**Why it matters:** However, once the public key is published, the induced function is fixed and is a deterministic function of the input.
+
+**Link:** [http://arxiv.org/abs/2607.26734v1](http://arxiv.org/abs/2607.26734v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. Choosing Where and How to Moderate: End-to-End Trade-offs in Filter Placement and Response Rewriting
+
+**Summary:** arXiv:2607.26200v1 Announce Type: new Abstract: Content-moderation classifiers are usually evaluated in isolation, but deployment requires choosing where to intervene and what follows a flag.
+
+**Why it matters:** We evaluate these choices using two end-to-end customer-outcome metrics rather than component accuracy: Usefulness, the fraction of turns with a shown, non-harmful, relevant response, and Harmful Expo
+
+**Link:** [https://arxiv.org/abs/2607.26200](https://arxiv.org/abs/2607.26200) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Can AI agents conduct open-ended AI research? Early evidence from two case studies
+
+**Summary:** Forecasts of explosive AI progress hinge on AI agents automating AI research.
+
+**Why it matters:** But evidence on whether agents can carry out open-ended AI research is thin.
+
+**Link:** [http://arxiv.org/abs/2607.27191v1](http://arxiv.org/abs/2607.27191v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Early Verdicts, Better Budgets: Sequential Adaptive Rollout Allocation for Compute-Efficient RLVR
+
+**Summary:** arXiv:2607.26253v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) is bottlenecked by rollout generation, yet many sampled prompts produce saturated groups (all responses correct or all incorrect) whose zero reward 
+
+**Why it matters:** Existing remedies either oversample a larger candidate pool and discard saturated prompts (dynamic sampling), paying heavy extra rollouts, or predict prompt difficulty before sampling, which is fragil
+
+**Link:** [https://arxiv.org/abs/2607.26253](https://arxiv.org/abs/2607.26253) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Characterizing Human-Likeness in AI Generated Poetry: A Zero-shot Classification Study
+
+**Summary:** arXiv:2607.26221v1 Announce Type: new Abstract: With the advancement of AI technologies, Generative AI (GenAI) and human written text have become nearly indistinguishable.
+
+**Why it matters:** Additionally, the global standardization of AI chatbots made academic malpractice more frequent.
+
+**Link:** [https://arxiv.org/abs/2607.26221](https://arxiv.org/abs/2607.26221) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Inverse Learning of Latent Risk-Neutral Densities from Irregular Option Quotes
+
+**Summary:** Accurate option prices do not imply accurate recovery of the latent risk-neutral density.
+
+**Why it matters:** We study this distinction with two complementary benchmarks.
+
+**Link:** [http://arxiv.org/abs/2607.27188v1](http://arxiv.org/abs/2607.27188v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?
+### 1. APEX-Accounting
 
-**Summary:** Computer-use agents (CUAs) increasingly act through desktop GUIs to complete long-horizon tasks.
+**Summary:** We introduce APEX-Accounting, a benchmark built by Mercor in partnership with Ramp, to assess whether frontier models can do the real work of accountants.
 
-**Why it matters:** Current benchmarks primarily measure end-task success or single-frame grounding.
+**Why it matters:** Tasks include reconciling accounts, accruing expenses, posting transactions, and producing reports.
 
-**Link:** [http://arxiv.org/abs/2607.26041v1](http://arxiv.org/abs/2607.26041v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.27189v1](http://arxiv.org/abs/2607.27189v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. RSMeM: Knowledge-Enhanced Memory Evolution for Remote Sensing Agents with Systematic Evaluation
+### 2. OmegaUse-OfficeVal: Benchmarking LLM Agents on Long-Horizon Office-Suite Tasks with Economic Grounding
 
-**Summary:** arXiv:2607.24772v1 Announce Type: new Abstract: Geoscience research requires complex analysis and domain expertise, with remote sensing (RS) observations as a key foundation.
+**Summary:** Large language model (LLM) agents are increasingly expected to assist users in completing tasks.
 
-**Why it matters:** However, existing RS agents built on general-purpose LLMs remain largely domain-agnostic, resulting in brittle and error-prone workflows.
+**Why it matters:** However, existing benchmarks provide limited support for evaluating whether agents can carry out office-suite workflows at a reasonable cost.
 
-**Link:** [https://arxiv.org/abs/2607.24772](https://arxiv.org/abs/2607.24772) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.27155v1](http://arxiv.org/abs/2607.27155v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Steering topology distributions for unified generative design of architected metamaterials
+### 3. SpecFirst: Behavioral Specification Elicitation as a First-Class Step in Agent-Based Program Synthesis from Scratch
 
-**Summary:** arXiv:2607.24777v1 Announce Type: new Abstract: Architected metamaterials derive their functions from structure, creating vast opportunities to program physical responses through topology design.
+**Summary:** LLM-based agents excel at software engineering tasks where an existing codebase provides context, but constructing a program from scratch remains fundamentally harder.
 
-**Why it matters:** However, existing design methods are often tailored to individual design problems, making limited use of topology knowledge for effective and broadly applicable design as objectives, constraints, and 
+**Why it matters:** Recent benchmarks such as ProgramBench quantify this gap: given only natural-language documentation and an execute-only binary as a behavioral oracle, even frontier models solve fewer than 1% of insta
 
-**Link:** [https://arxiv.org/abs/2607.24777](https://arxiv.org/abs/2607.24777) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.27167v1](http://arxiv.org/abs/2607.27167v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. CC-AOS: Cost- and Horizon-Conditioned Amortized Backward Induction for Finite-Horizon Optimal Stopping
-
-**Summary:** arXiv:2607.22774v1 Announce Type: new Abstract: Finite-horizon optimal stopping is a central problem in early time-series classification, where a system must decide at each sequence prefix whether the expected benefit of another observation justifies
-
-**Why it matters:** Existing data-driven backward-induction methods typically solve each cost-horizon operating point separately, so changing operating conditions requires repeated optimization and separate model stacks,
-
-**Link:** [https://arxiv.org/abs/2607.22774](https://arxiv.org/abs/2607.22774) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. CogArena: A Multimethod Evaluation of Cognitive Ability Structure in Large Language Models
+### 4. AgentSnare: Learning to Delay, Divert, and Defuse Autonomous Penetration Agents
 
-**Summary:** arXiv:2607.24999v1 Announce Type: new Abstract: LLM cognitive scores are increasingly summarized as per-ability profiles whose dimensions should converge across tasks, respond selectively to matched interventions, and generalize beyond the models use
+**Summary:** Large language model (LLM) agents automate penetration testing through an observation-action loop, selecting actions based on observations returned by tools.
 
-**Why it matters:** We introduce CogArena, a procedurally generated 13-paradigm benchmark built around a multimethod framework for determining when cognitive-task scores warrant dimensional labels across five theory-moti
+**Why it matters:** This dependence allows defenders to inject deceptive observations that can mislead the agent's decision-making process.
 
-**Link:** [https://arxiv.org/abs/2607.24999](https://arxiv.org/abs/2607.24999) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2607.26998v1](http://arxiv.org/abs/2607.26998v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. OptimismBench: Forecasting Bias and the Alignment Effect in Language Model Judgment
+
+**Summary:** Large language models are increasingly used as decision aids whose probability judgments shape downstream choices.
+
+**Why it matters:** Whether those judgments carry a systematic directional tilt has been hard to detect: calibration metrics aggregate unsigned errors, and naturalistic uncertainty offers no ground-truth probability.
+
+**Link:** [http://arxiv.org/abs/2607.26981v1](http://arxiv.org/abs/2607.26981v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-07-30. Items are ranked by automated relevance scoring; verify before acting.*
