@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-01
+# Daily Edge Brief — 2026-08-02
 
 ## TL;DR
 
-- Large language models can write, patch, and search code, but oncall root cause analysis (RCA) demands something different: reasoning over noisy metrics, logs, traces, and source code, starting from ambiguous user-facing reports, often hours after the [LLM] [Reasoning]
-- Scientific hypothesis generation for AI for Science typically involves Scientific Inspiration Retrieval (SIR) followed by hypothesis composition. 
-- Metallic magnets exhibit complex spin dynamics governed by electronically generated interactions. 
-- A major issue in Security Operations Centers (SOCs) is alert fatigue, as the number of detections reported is more than staff can triage in a given day. [LLM] [Reasoning] [Regulation]
-- As large language models (LLMs) continue to advance in complex reasoning tasks, they have learned to heavily prioritize explicit conditions provided in the input. [LLM] [Reasoning] [Security]
-- Galaxy said nearly 1,200 addresses were drained of more than 1,000 BTC worth roughly $70 million tied to a Coldcard vulnerability. [Security]
+- Many cloud providers for IoT technologies offer access control mechanisms whose proper configuration is critical for security. [DeFi] [Regulation]
+- Large language model safeguards decide whether to answer before seeing how an answer will be used. [LLM]
+- Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems. 
+- Methods that make a language model plan, criticise and rewrite its own answer, reflect on mistakes, pick the best of several attempts, or debate with copies of itself nearly all make it generate far more text than a single chain of thought. [LLM]
+- We study the computational complexity of winner determination problems in approval-based committee elections under Thiele voting rules. 
+- Ten advances in mathematics and theoretical computer science A few days ago it was Anthropic discovering cryptographic weaknesses with Claude using Mythos Preview, spending $100,000 on tokens and with prompts that included "again we are not looking f [LLM] [DeFi]
 
 ## AI Research
 
-### 1. ORCA-bench: How Ready Are Language Model Agents for Oncall?
+### 1. Checking Information Flow in Cloud-based IoT Access Control Policies (Extended Version)
 
-**Summary:** Large language models can write, patch, and search code, but oncall root cause analysis (RCA) demands something different: reasoning over noisy metrics, logs, traces, and source code, starting from ambiguous user-facing reports, often hours after the
+**Summary:** Many cloud providers for IoT technologies offer access control mechanisms whose proper configuration is critical for security.
 
-**Why it matters:** We introduce ORCA-bench, a benchmark that puts general-purpose coding agents in a production-fidelity oncall setting.
+**Why it matters:** However, verifying permissions in isolation is insufficient in a setting where devices have different levels of trust or are compartmentalised in various subsystems.
 
-**Link:** [http://arxiv.org/abs/2607.28545v1](http://arxiv.org/abs/2607.28545v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28088v1](http://arxiv.org/abs/2607.28088v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 2. TCA-SIR: Learning Target-Conditioned Abstractions for Scientific Inspiration Retrieval
+### 2. Safeguards Based on Copyable Context Cannot Provide Reliable Safety for LLMs
 
-**Summary:** Scientific hypothesis generation for AI for Science typically involves Scientific Inspiration Retrieval (SIR) followed by hypothesis composition.
+**Summary:** Large language model safeguards decide whether to answer before seeing how an answer will be used.
 
-**Why it matters:** Existing SIR methods rank papers by topical similarity and do not explicitly represent how a candidate inspiration transfers to a target problem.
+**Why it matters:** This creates a basic problem for dual-use tasks: the same answer can help an authorized professional or an attacker, while an attacker can imitate a benign request and interaction history.
 
-**Link:** [http://arxiv.org/abs/2607.28498v1](http://arxiv.org/abs/2607.28498v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.27951v1](http://arxiv.org/abs/2607.27951v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Learning to Trace Seiberg Dualities
+
+**Summary:** Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems.
+
+**Why it matters:** In practice, though, it can often be computationally challenging to establish when two systems are dual, even when all of the "rules of the game" are well-known.
+
+**Link:** [http://arxiv.org/abs/2607.28628v1](http://arxiv.org/abs/2607.28628v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Graph Neural Network Force Fields for Spin Dynamics in Metallic Magnets
+### 4. Sample More, Reflect Less: Self-Refine and Reflexion Lose to Repeated Sampling at Equal Token Cost, from 1.5B to 7B
 
-**Summary:** Metallic magnets exhibit complex spin dynamics governed by electronically generated interactions.
+**Summary:** Methods that make a language model plan, criticise and rewrite its own answer, reflect on mistakes, pick the best of several attempts, or debate with copies of itself nearly all make it generate far more text than a single chain of thought.
 
-**Why it matters:** Predictive simulations of such dynamics typically require repeated solutions of an underlying electronic problem throughout the time evolution, creating a major computational bottleneck.
+**Why it matters:** Because generating more text raises accuracy by itself, a gain over one chain of thought does not show the method's idea is what helped.
 
-**Link:** [http://arxiv.org/abs/2607.28537v1](http://arxiv.org/abs/2607.28537v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28576v1](http://arxiv.org/abs/2607.28576v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Algorithms for Structured Elections under Thiele Voting Rules
+
+**Summary:** We study the computational complexity of winner determination problems in approval-based committee elections under Thiele voting rules.
+
+**Why it matters:** These form a class of rules parameterized by a fixed weight vector that specifies how a voter's satisfaction depends on the number of approved candidates elected.
+
+**Link:** [http://arxiv.org/abs/2607.28575v1](http://arxiv.org/abs/2607.28575v1) | Source: arXiv
 
 **Confidence:** MED
-
-
-### 4. Cybersecurity Detection Classification with Reasoning-enabled Language Models
-
-**Summary:** A major issue in Security Operations Centers (SOCs) is alert fatigue, as the number of detections reported is more than staff can triage in a given day.
-
-**Why it matters:** Prior work prompts or fine-tunes large language models (LLMs) to emit a triage label directly, but does not train them to reason about whether a detection is a genuine threat.
-
-**Link:** [http://arxiv.org/abs/2607.28460v1](http://arxiv.org/abs/2607.28460v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-### 5. Would You Walk to the Car Wash? Revealing the Salience Bias of Large Language Models in Commonsense Reasoning
-
-**Summary:** As large language models (LLMs) continue to advance in complex reasoning tasks, they have learned to heavily prioritize explicit conditions provided in the input.
-
-**Why it matters:** However, in everyday commonsense reasoning, this mechanism exposes a critical vulnerability which we term Salience Bias: models become easily hijacked by useless explicit distractors (e.g., numerical 
-
-**Link:** [http://arxiv.org/abs/2607.28478v1](http://arxiv.org/abs/2607.28478v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
 
 
 ## Crypto / Web3
 
-### 1. Bitcoin losses linked to Coldcard vulnerability grow to $70 million, Galaxy Research says
+### 1. Ten advances in mathematics and theoretical computer science
 
-**Summary:** Galaxy said nearly 1,200 addresses were drained of more than 1,000 BTC worth roughly $70 million tied to a Coldcard vulnerability.
+**Summary:** Ten advances in mathematics and theoretical computer science A few days ago it was Anthropic discovering cryptographic weaknesses with Claude using Mythos Preview, spending $100,000 on tokens and with prompts that included "again we are not looking f
 
-**Why it matters:** New development in bitcoin losses linked to coldcard vulnerability grow to $70 million, galaxy research says.
+**Why it matters:** New development in ten advances in mathematics and theoretical computer science.
 
-**Link:** [https://www.theblock.co/post/410332/bitcoin-losses-linked-coldcard-vulnerability-70-million-galaxy-research?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410332/bitcoin-losses-linked-coldcard-vulnerability-70-million-galaxy-research?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://simonwillison.net/2026/Aug/1/ten-advances-in-mathematics/#atom-everything](https://simonwillison.net/2026/Aug/1/ten-advances-in-mathematics/#atom-everything) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Ethereum’s 43-day staking queue isn’t a clean demand signal, Sygnum says
-
-**Summary:** Sygnum's Thomas Brunner says Ethereum’s 43-day staking queue reflects mechanics, not just fresh demand from investors.
-
-**Why it matters:** New development in ethereum’s 43-day staking queue isn’t a clean demand signal, sygnum says.
-
-**Link:** [https://www.theblock.co/post/410285/ethereum-43-day-staking-queue-isnt-clean-demand-signal-sygnum?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410285/ethereum-43-day-staking-queue-isnt-clean-demand-signal-sygnum?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. TD Cowen cuts Sharplink price target to $13 on lower 2026 ether outlook
+### 2. Bitcoin ETFs just bled $265M in a brutal 24 hours, and Ethereum’s supposed rescue is another BlackRock illusion
 
-**Summary:** TD Cowen cut Sharplink's price target after lowering its 2026 ether forecast while maintaining its long-term Ethereum investment thesis.
+**Summary:** ETHB alone kept Ether funds positive, leaving the $9 million gain too concentrated to confirm broad rotation.
 
-**Why it matters:** New development in td cowen cuts sharplink price target to $13 on lower 2026 ether outlook.
+**Why it matters:** The post Bitcoin ETFs just bled $265M in a brutal 24 hours, and Ethereum’s supposed rescue is another BlackRock illusion appeared first on CryptoSlate.
 
-**Link:** [https://www.theblock.co/post/410273/td-cowen-cuts-sharplink-price-target-to-13-on-lower-2026-ether-outlook?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410273/td-cowen-cuts-sharplink-price-target-to-13-on-lower-2026-ether-outlook?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-etfs-shed-265m-as-blackrocks-staked-ether-fund-takes-15-4m/](https://cryptoslate.com/bitcoin-etfs-shed-265m-as-blackrocks-staked-ether-fund-takes-15-4m/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. Tether’s excess reserves fall by more than $4 billion amid weaker Q2 financial results
+### 3. Digital asset SPAC delays crucial merger vote, leaving a deeply undercapitalized Old Glory Bank waiting on a $50M lifeline
 
-**Summary:** Tether swung from $4.9 billion in net profit for Q2 2025 to $1.5 in net operating profit during the second quarter of this year.
+**Summary:** DAAQ disclosed no reason for the delay and no redemption tally showing what remains in trust.
 
-**Why it matters:** New development in tether’s excess reserves fall by more than $4 billion amid weaker q2 financial results.
+**Why it matters:** The post Digital asset SPAC delays crucial merger vote, leaving a deeply undercapitalized Old Glory Bank waiting on a $50M lifeline appeared first on CryptoSlate.
 
-**Link:** [https://www.theblock.co/post/410305/tethers-excess-reserves-fall-by-more-than-4-billion-amid-weaker-q2-financial-results?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410305/tethers-excess-reserves-fall-by-more-than-4-billion-amid-weaker-q2-financial-results?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/old-glory-bank-spac-delays-vote-as-50-million-cash-test-stays-unresolved/](https://cryptoslate.com/old-glory-bank-spac-delays-vote-as-50-million-cash-test-stays-unresolved/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
-### 5. ‘Funds may be at risk’: Coinkite issues warning for Coldcard Mk3 users amid 594 BTC theft reports
+### 4. Stablecoin Reserve Requirements Explained
 
-**Summary:** Coinkite recommends that Mk3 users create a strong, unique BIP-39 passphrase on the device and move funds to the resulting wallet.
+**Summary:** A stablecoin is a digital asset designed to maintain a steady value by pegging its price to another asset, most commonly a fiat currency like the U.S.
 
-**Why it matters:** New development in ‘funds may be at risk’.
+**Why it matters:** dollar.
 
-**Link:** [https://www.theblock.co/post/410235/coinkite-coldcard-mk3-warning?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410235/coinkite-coldcard-mk3-warning?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/learn/410234/stablecoin-reserve-requirements-explained?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/410234/stablecoin-reserve-requirements-explained?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Stablecoins and Cross-Border Payments: How Digital Dollars Move Across Borders
+
+**Summary:** Stablecoins are a type of cryptocurrency designed to hold a fixed value against a reference currency, most commonly one U.S.
+
+**Why it matters:** dollar.
+
+**Link:** [https://www.theblock.co/learn/410227/stablecoins-and-cross-border-payments?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/410227/stablecoins-and-cross-border-payments?utm_source=rss&utm_medium=rss) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Quoting D. Richard Hipp
+### 1. Open letters about AI development
 
-**Summary:** Years ago, we didn’t have SQL.
+**Summary:** Open letters about AI development I wrote this summary of the past few weeks of open letters as a section of my sponsors-only newsletter but I've decided to share it here as well.
 
-**Why it matters:** There were people whose job was to generate software that would query large data sets.
+**Why it matters:** Open Weights and American AI Leadership was shepherded by Microsoft, dated July 24th, and signed by 235 AI-adjacent
 
-**Link:** [https://simonwillison.net/2026/Jul/29/d-richard-hipp/#atom-everything](https://simonwillison.net/2026/Jul/29/d-richard-hipp/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://simonwillison.net/2026/Aug/2/open-letters/#atom-everything](https://simonwillison.net/2026/Aug/2/open-letters/#atom-everything) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Lawmakers Unveil E15 Proposal Allowing Blending Exemptions
-
-**Summary:** US lawmakers unveiled legislation that would expand sales of higher-ethanol gasoline and give exemptions from annual blending mandates for some small oil refineries that have received them in the past.
-
-**Why it matters:** New development in lawmakers unveil e15 proposal allowing blending exemptions.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-08-01/lawmakers-unveil-e15-legislation-allowing-blending-exemptions](https://www.bloomberg.com/news/articles/2026-08-01/lawmakers-unveil-e15-legislation-allowing-blending-exemptions) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. From crypto treasury to AI data centers: Inside the aggressive 4,375 ETH selloff that just hit a massive collateral wall
+### 2. Can Mergers Close Europe’s Tech Gap?
 
-**Summary:** The company raised its ceiling to 4,375 ETH, but only 1,714.8 ETH now sits outside the disclosed pledge.
+**Summary:** The European Union is rewriting its merger rules for the first time in two decades, hoping to create business “champions” capable of competing with the US.
 
-**Why it matters:** The post From crypto treasury to AI data centers: Inside the aggressive 4,375 ETH selloff that just hit a massive collateral wall appeared first on CryptoSlate.
+**Why it matters:** Ingrid Vandenborre of Skadden and Yale’s Fiona Scott Morton break down what's changing, why it matters for investors, and whether competition policy can really solve Europe's innovation problem.
 
-**Link:** [https://cryptoslate.com/from-crypto-treasury-to-ai-data-centers-inside-the-aggressive-4375-eth-selloff-that-just-hit-a-massive-collateral-wall/](https://cryptoslate.com/from-crypto-treasury-to-ai-data-centers-inside-the-aggressive-4375-eth-selloff-that-just-hit-a-massive-collateral-wall/) | Source: CryptoSlate
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-01/can-mergers-close-europe-s-tech-gap-video](https://www.bloomberg.com/news/videos/2026-08-01/can-mergers-close-europe-s-tech-gap-video) | Source: Bloomberg Markets
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Zitron: "Everyone Has Been Sold a Lie" on AI
-
-**Summary:** Following earnings this week that saw tech giants like Microsoft and Amazon report aggressive AI spending plans, EZ Primary Research CEO Ed Zitron gives his more skeptical take on the industry.
-
-**Why it matters:** In speaking about OpenAI and Anthropic Zitron argues "everyone is buying into these stocks because they believe all of that CapEx is going towards diverse and spread out AI demand, when in fact, what 
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-07-31/zitron-everyone-has-been-sold-a-lie-on-ai-video](https://www.bloomberg.com/news/videos/2026-07-31/zitron-everyone-has-been-sold-a-lie-on-ai-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. George Santos to Pay $35,000 Over ‘Manipulative’ Kalshi Bet
+### 3. Reading List 08/01/26
 
-**Summary:** Former Congressman George Santos agreed to pay more than $35,000 to settle allegations he manipulated a wager on prediction market platform Kalshi about whether he’d attend the 2026 State of the Union.
+**Summary:** Pepper-spray drones, China&#8217;s chip Manhattan Project, Commonwealth Fusion&#8217;s fundraise, and a proposed Dulles Airport renovation.
 
-**Why it matters:** New development in george santos to pay $35,000 over ‘manipulative’ kalshi bet.
+**Why it matters:** New development in reading list 08/01/26.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-07-31/george-santos-must-pay-35-000-over-manipulative-kalshi-trade](https://www.bloomberg.com/news/articles/2026-07-31/george-santos-must-pay-35-000-over-manipulative-kalshi-trade) | Source: Bloomberg Markets
+**Link:** [https://www.construction-physics.com/p/reading-list-080126](https://www.construction-physics.com/p/reading-list-080126) | Source: Construction Physics
 
 **Confidence:** MED
 
 
+### 4. Funding stock buybacks by selling your primary reserve asset is a dangerous game, but Lite Strategy just pulled it off without using a dime of debt
+
+**Summary:** The company sold part of its treasury without debt, while its share count only narrowly outpaced an 11.89% LTC decline.
+
+**Why it matters:** The post Funding stock buybacks by selling your primary reserve asset is a dangerous game, but Lite Strategy just pulled it off without using a dime of debt appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/lite-strategy-retired-13-of-its-shares-but-estimated-litecoin-per-share-rose-just-1-66/](https://cryptoslate.com/lite-strategy-retired-13-of-its-shares-but-estimated-litecoin-per-share-rose-just-1-66/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. One public crypto firm just staked its way to breaking even, but a $50M paper loss and 66% dilution threat tell a darker story
+
+**Summary:** The token rewards roughly matched its non-GAAP cash-cost proxy but remained unsold as warrants for up to 33.5 million shares became exercisable.
+
+**Why it matters:** The post One public crypto firm just staked its way to breaking even, but a $50M paper loss and 66% dilution threat tell a darker story appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/sdevs-2-2m-sky-staking-revenue-is-dwarfed-by-a-50-6m-unrealized-token-loss/](https://cryptoslate.com/sdevs-2-2m-sky-staking-revenue-is-dwarfed-by-a-50-6m-unrealized-token-loss/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
 ## Deep Cuts
 
-### 1. PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks
+### 1. MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems
 
-**Summary:** SWE-bench-like benchmarks are widely used for evaluating LLM's issue resolution capability.
+**Summary:** Large language model-based multi-agent systems improve complex problem solving through task decomposition, agent specialization, information exchange, and intermediate validation.
 
-**Why it matters:** They typically follow a common construction pipeline: each PR (Pull Request) is paired with its linked issue by extracting issue references from the PR description; the issue description is used as th
+**Why it matters:** However, existing systems typically treat communication topology as a fixed design choice or an offline optimization target.
 
-**Link:** [http://arxiv.org/abs/2607.28587v1](http://arxiv.org/abs/2607.28587v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28527v1](http://arxiv.org/abs/2607.28527v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Rethinking Inference-Time Scaling in Local Computer-Use Agents: Failure Modes and Compute Tradeoffs
+### 2. What to Remove, What to Preserve: Dual-Ambiguity Rectification for All-in-One Image Restoration
 
-**Summary:** Deploying autonomous computer-use agents (CUAs) locally is increasingly important for privacy, cost efficiency, and practical usability, yet improving their performance under strict hardware constraints remains challenging.
+**Summary:** All-in-one image restoration aims to handle diverse degradations within a unified framework.
 
-**Why it matters:** While recent studies show that inference-time scaling can improve frontier computer-use agents through additional computation during execution, its effectiveness for resource-constrained local models 
+**Why it matters:** Existing methods commonly encode heterogeneous degradation conditions in a shared latent space, where degradation-related cues and scene content can remain entangled.
 
-**Link:** [http://arxiv.org/abs/2607.28573v1](http://arxiv.org/abs/2607.28573v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28526v1](http://arxiv.org/abs/2607.28526v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. Security of World-Model-Based Embodied AI: A Lifecycle of Threats, Defenses, and Evaluation
-
-**Summary:** World models give embodied AI a predictive core: they compress observations into states, simulate action-conditioned futures, and enable planning beyond reactive control.
-
-**Why it matters:** This predictive layer, however, opens a new security boundary-compromise can propagate from data, sensors, prompts, or feedback into physical action.
-
-**Link:** [http://arxiv.org/abs/2607.28226v1](http://arxiv.org/abs/2607.28226v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation` `Robotics`
+**Confidence:** MED
 
 
-### 4. Old Tricks, New Models: How Simple Image Transformations Break Modern AI-based Content Moderation
+### 3. SCOPE: Supply-Chain Operations through Coupled Policies for End-to-End Coordination
 
-**Summary:** While automated content-moderation systems have become essential for screening harmful content at scale, conventional task-specific classifiers often provide limited policy cov- erage and contextual understanding.
+**Summary:** Can supply-chain AI move beyond isolated decision modules toward unified operational planning?
 
-**Why it matters:** Recently, commercial multimodal moderation APIs built on large foundation models have been introduced with the promise of providing broader and more capable safety filters.
+**Why it matters:** A complete replenishment plan specifies which products each location carries, which upstream facility supplies it, how often it is replenished, and how deliveries are routed.
 
-**Link:** [http://arxiv.org/abs/2607.28187v1](http://arxiv.org/abs/2607.28187v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28488v1](http://arxiv.org/abs/2607.28488v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+**Confidence:** MED
 
 
-### 5. Piggybacking on Perception: Stealthy Concurrent Audio Prompt Injections against Multimodal LLM Agents
+### 4. The Role of Causality in Algorithmic Recourse
 
-**Summary:** Large Language Model (LLM)-driven multimodal agents are increasingly deployed to execute autonomous tasks via continuous audio interaction.
+**Summary:** Algorithmic recourse aims to provide individuals with actionable changes to improve their predicted outcomes in high-stakes classification settings, such as loan and mortgage applications.
 
-**Why it matters:** While this paradigm enhances interaction naturalness, it introduces a critical yet under-explored attack surface, as audio inputs inevitably contain environmental noise beyond user control.
+**Why it matters:** However, most existing approaches focus only on flipping a model's prediction, without accounting for whether the recommended changes lead to genuine improvement in an individual's true qualifications
 
-**Link:** [http://arxiv.org/abs/2607.28165v1](http://arxiv.org/abs/2607.28165v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.28497v1](http://arxiv.org/abs/2607.28497v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED
+
+
+### 5. Kohn-Sham Spectral Embedding on Sparse Graphs at the Nishimori Temperature for Image Classification
+
+**Summary:** We introduce Kohn--Sham Spectral Embedding (KSSE), a physics-inspired energy-based model replacing dense CNN classifiers with a sparse-graph spectral embedding evaluated at the Nishimori temperature of an associated Random-Bond Ising Model.
+
+**Why it matters:** By mapping pre-trained features onto quasi-cyclic low-density parity-check graphs and constructing a regularized Laplacian acting as a Kohn--Sham Hamiltonian, we solve $D$ independent channel spectral
+
+**Link:** [http://arxiv.org/abs/2607.28428v1](http://arxiv.org/abs/2607.28428v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-01. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-02. Items are ranked by automated relevance scoring; verify before acting.*
