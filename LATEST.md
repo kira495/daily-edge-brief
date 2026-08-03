@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-02
+# Daily Edge Brief — 2026-08-03
 
 ## TL;DR
 
-- Many cloud providers for IoT technologies offer access control mechanisms whose proper configuration is critical for security. [DeFi] [Regulation]
-- Large language model safeguards decide whether to answer before seeing how an answer will be used. [LLM]
-- Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems. 
-- Methods that make a language model plan, criticise and rewrite its own answer, reflect on mistakes, pick the best of several attempts, or debate with copies of itself nearly all make it generate far more text than a single chain of thought. [LLM]
-- We study the computational complexity of winner determination problems in approval-based committee elections under Thiele voting rules. 
-- Ten advances in mathematics and theoretical computer science A few days ago it was Anthropic discovering cryptographic weaknesses with Claude using Mythos Preview, spending $100,000 on tokens and with prompts that included "again we are not looking f [LLM] [DeFi]
+- Enterprise workflows increasingly rely on agents for schema-guided extraction: given a document and a user-defined schema, the agent faithfully follows the schema to produce the correct output with source evidence as grounding metadata. [DeFi]
+- As large language model (LLM) agents evolve into personalized companions, memory has emerged as a core capability. [LLM]
+- arXiv:2607.28947v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to solve complex problems by searching over program space, offering a general paradigm for scientific problems that can be naturally represented and so [LLM]
+- arXiv:2607.28640v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) should generate consistent responses given semantically equivalent inputs across modalities. [LLM] [DeFi] [Multimodal]
+- arXiv:2607.28641v1 Announce Type: new Abstract: We introduce the Agentic Formalism Trap and the Evaluative Dissonance Index ($D_E$), quantifying how LLM-as-a-Judge systems conflate structural proceduralism with semantic truth under adversarial load. [LLM] [DeFi]
+- arXiv:2607.28737v1 Announce Type: new Abstract: We investigate imitation learning through the lens of third-person observation and propose a framework for mirror learning: acquiring actionable policies from passive observation. [Security]
 
 ## AI Research
 
-### 1. Checking Information Flow in Cloud-based IoT Access Control Policies (Extended Version)
+### 1. ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction
 
-**Summary:** Many cloud providers for IoT technologies offer access control mechanisms whose proper configuration is critical for security.
+**Summary:** Enterprise workflows increasingly rely on agents for schema-guided extraction: given a document and a user-defined schema, the agent faithfully follows the schema to produce the correct output with source evidence as grounding metadata.
 
-**Why it matters:** However, verifying permissions in isolation is insufficient in a setting where devices have different levels of trust or are compartmentalised in various subsystems.
+**Why it matters:** We present ExtractBench, a benchmark for schema-guided extraction and, to our knowledge, the first to score value accuracy, record completeness at scale, grounding, and measured cost together.
 
-**Link:** [http://arxiv.org/abs/2607.28088v1](http://arxiv.org/abs/2607.28088v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.29677v1](http://arxiv.org/abs/2607.29677v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Safeguards Based on Copyable Context Cannot Provide Reliable Safety for LLMs
-
-**Summary:** Large language model safeguards decide whether to answer before seeing how an answer will be used.
-
-**Why it matters:** This creates a basic problem for dual-use tasks: the same answer can help an authorized professional or an attacker, while an attacker can imitate a benign request and interaction history.
-
-**Link:** [http://arxiv.org/abs/2607.27951v1](http://arxiv.org/abs/2607.27951v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Learning to Trace Seiberg Dualities
+### 2. Know It, Act on It: Investigating Memory Utilization in LLM Personalization
 
-**Summary:** Dualities play an important role in establishing both microscopic and emergent phenomena in a wide range of physical systems.
+**Summary:** As large language model (LLM) agents evolve into personalized companions, memory has emerged as a core capability.
 
-**Why it matters:** In practice, though, it can often be computationally challenging to establish when two systems are dual, even when all of the "rules of the game" are well-known.
+**Why it matters:** However, LLMs face a knowledge utilization problem: they may fail to act on relevant user preferences even when they are fully present in context.
 
-**Link:** [http://arxiv.org/abs/2607.28628v1](http://arxiv.org/abs/2607.28628v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Sample More, Reflect Less: Self-Refine and Reflexion Lose to Repeated Sampling at Equal Token Cost, from 1.5B to 7B
-
-**Summary:** Methods that make a language model plan, criticise and rewrite its own answer, reflect on mistakes, pick the best of several attempts, or debate with copies of itself nearly all make it generate far more text than a single chain of thought.
-
-**Why it matters:** Because generating more text raises accuracy by itself, a gain over one chain of thought does not show the method's idea is what helped.
-
-**Link:** [http://arxiv.org/abs/2607.28576v1](http://arxiv.org/abs/2607.28576v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.29433v1](http://arxiv.org/abs/2607.29433v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Algorithms for Structured Elections under Thiele Voting Rules
+### 3. Overcoming the Weakest-Link Effect in LLM-Driven Program Optimization via Heterogeneous Edit Recombination
 
-**Summary:** We study the computational complexity of winner determination problems in approval-based committee elections under Thiele voting rules.
+**Summary:** arXiv:2607.28947v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to solve complex problems by searching over program space, offering a general paradigm for scientific problems that can be naturally represented and so
 
-**Why it matters:** These form a class of rules parameterized by a fixed weight vector that specifies how a voter's satisfaction depends on the number of approved candidates elected.
+**Why it matters:** Despite recent progress, identifying effective optimization directions for a candidate program remains challenging.
 
-**Link:** [http://arxiv.org/abs/2607.28575v1](http://arxiv.org/abs/2607.28575v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2607.28947](https://arxiv.org/abs/2607.28947) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-## Crypto / Web3
+### 4. TokenSwap: Benchmarking and Reducing the Modality Gap in Multimodal LLMs
 
-### 1. Ten advances in mathematics and theoretical computer science
+**Summary:** arXiv:2607.28640v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) should generate consistent responses given semantically equivalent inputs across modalities.
 
-**Summary:** Ten advances in mathematics and theoretical computer science A few days ago it was Anthropic discovering cryptographic weaknesses with Claude using Mythos Preview, spending $100,000 on tokens and with prompts that included "again we are not looking f
+**Why it matters:** However, we observe a systematic discrepancy in model predictions under such cross-modal variations.
 
-**Why it matters:** New development in ten advances in mathematics and theoretical computer science.
+**Link:** [https://arxiv.org/abs/2607.28640](https://arxiv.org/abs/2607.28640) | Source: cs.CL updates on arXiv.org
 
-**Link:** [https://simonwillison.net/2026/Aug/1/ten-advances-in-mathematics/#atom-everything](https://simonwillison.net/2026/Aug/1/ten-advances-in-mathematics/#atom-everything) | Source: Simon Willison's Weblog
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
+
+
+### 5. The Formalism Trap: Are LLM-as-a-Judge Evaluators Blinded by Consensus Mimicry under Social Load?
+
+**Summary:** arXiv:2607.28641v1 Announce Type: new Abstract: We introduce the Agentic Formalism Trap and the Evaluative Dissonance Index ($D_E$), quantifying how LLM-as-a-Judge systems conflate structural proceduralism with semantic truth under adversarial load.
+
+**Why it matters:** Analyzing 22,500 trajectories across 3 domains (GAIA, SWE-bench, Multi-Challenge), we extract a semantic taxonomy of hallucination maneuvers, validated via deterministic lexical grounding ($p < 10^{-1
+
+**Link:** [https://arxiv.org/abs/2607.28641](https://arxiv.org/abs/2607.28641) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. Bitcoin ETFs just bled $265M in a brutal 24 hours, and Ethereum’s supposed rescue is another BlackRock illusion
+## Crypto / Web3
 
-**Summary:** ETHB alone kept Ether funds positive, leaving the $9 million gain too concentrated to confirm broad rotation.
+### 1. Mirror Learning
 
-**Why it matters:** The post Bitcoin ETFs just bled $265M in a brutal 24 hours, and Ethereum’s supposed rescue is another BlackRock illusion appeared first on CryptoSlate.
+**Summary:** arXiv:2607.28737v1 Announce Type: new Abstract: We investigate imitation learning through the lens of third-person observation and propose a framework for mirror learning: acquiring actionable policies from passive observation.
 
-**Link:** [https://cryptoslate.com/bitcoin-etfs-shed-265m-as-blackrocks-staked-ether-fund-takes-15-4m/](https://cryptoslate.com/bitcoin-etfs-shed-265m-as-blackrocks-staked-ether-fund-takes-15-4m/) | Source: CryptoSlate
+**Why it matters:** While behavior cloning (BC) excels under dense, well-aligned first-person data, it fundamentally fails to leverage the rich observational signals arising from third-person demonstrations that humans a
 
-**Confidence:** MED
+**Link:** [https://arxiv.org/abs/2607.28737](https://arxiv.org/abs/2607.28737) | Source: cs.LG updates on arXiv.org
 
-
-### 3. Digital asset SPAC delays crucial merger vote, leaving a deeply undercapitalized Old Glory Bank waiting on a $50M lifeline
-
-**Summary:** DAAQ disclosed no reason for the delay and no redemption tally showing what remains in trust.
-
-**Why it matters:** The post Digital asset SPAC delays crucial merger vote, leaving a deeply undercapitalized Old Glory Bank waiting on a $50M lifeline appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/old-glory-bank-spac-delays-vote-as-50-million-cash-test-stays-unresolved/](https://cryptoslate.com/old-glory-bank-spac-delays-vote-as-50-million-cash-test-stays-unresolved/) | Source: CryptoSlate
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 4. Stablecoin Reserve Requirements Explained
+### 2. XRP extends the longest active ETF inflow streak in crypto as rival funds struggle for fresh cash
 
-**Summary:** A stablecoin is a digital asset designed to maintain a steady value by pegging its price to another asset, most commonly a fiat currency like the U.S.
+**Summary:** XRP funds led altcoin inflows in July, extending a four-month streak that increasingly separates them from most rival products.
 
-**Why it matters:** dollar.
+**Why it matters:** The US-listed funds attracted $27.29 million during the month, nearly twice Solana’s $14.62 million intake, according to SoSoValue data.
 
-**Link:** [https://www.theblock.co/learn/410234/stablecoin-reserve-requirements-explained?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/410234/stablecoin-reserve-requirements-explained?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/xrp-extends-the-longest-active-etf-inflow-streak-in-crypto-as-rival-funds-struggle-for-fresh-cash/](https://cryptoslate.com/xrp-extends-the-longest-active-etf-inflow-streak-in-crypto-as-rival-funds-struggle-for-fresh-cash/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Stablecoins and Cross-Border Payments: How Digital Dollars Move Across Borders
+### 3. Hierarchical Copula-Gumbel-Top-\texorpdfstring{$K$}{K} Routing: Two-Sided Dependence Control for Frozen Mixture-of-Experts at Fixed Per-Token Routing Laws
 
-**Summary:** Stablecoins are a type of cryptocurrency designed to hold a fixed value against a reference currency, most commonly one U.S.
+**Summary:** arXiv:2607.28670v1 Announce Type: new Abstract: A stochastic Gumbel-Top-$K$ router defines, for every token of a mixture-of-experts (MoE) model, a routing law: a distribution over ordered expert lists and mixture weights.
 
-**Why it matters:** dollar.
+**Why it matters:** We ask which joint distributions over the routing choices of different tokens are reachable while every individual token's complete routing law is held exactly fixed.
 
-**Link:** [https://www.theblock.co/learn/410227/stablecoins-and-cross-border-payments?utm_source=rss&utm_medium=rss](https://www.theblock.co/learn/410227/stablecoins-and-cross-border-payments?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2607.28670](https://arxiv.org/abs/2607.28670) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Technological Advances in Detecting and Managing Cognitive Impairment in Older Adults: Trends, Challenges, and Future Directions
+
+**Summary:** arXiv:2607.28687v1 Announce Type: new Abstract: As populations age, cognitive decline from mild cognitive impairment (MCI) to dementia is a defining health challenge of the coming decades, yet routine assessment often misses its earliest signs.
+
+**Why it matters:** This article critically synthesizes recent technological advances for detecting and managing cognitive impairment in older adults, spanning neurophysiological signals (chiefly electroencephalography, 
+
+**Link:** [https://arxiv.org/abs/2607.28687](https://arxiv.org/abs/2607.28687) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. COntExt: Towards Context-Aware Ontology Extension from Operational Metrics
+
+**Summary:** Organizations increasingly define operational metrics in structured, machine-readable formats to monitor systems, processes, and compliance.
+
+**Why it matters:** These metric definitions implicitly encode domain knowledge, such as referencing concepts, properties, and relationships, that often extends what is captured in formal ontologies.
+
+**Link:** [http://arxiv.org/abs/2607.29553v1](http://arxiv.org/abs/2607.29553v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Open letters about AI development
+### 1. On the Resilience of 5G NR Against Jamming
 
-**Summary:** Open letters about AI development I wrote this summary of the past few weeks of open letters as a section of my sponsors-only newsletter but I've decided to share it here as well.
+**Summary:** With the increasing use of 5G networks in availability-critical systems, including industrial networks and critical infrastructure, a comprehensive understanding of their resilience to cellular jamming has become imperative.
 
-**Why it matters:** Open Weights and American AI Leadership was shepherded by Microsoft, dated July 24th, and signed by 235 AI-adjacent
+**Why it matters:** However, research so far has focused on isolated evaluations under fixed 5G physical-layer configurations, making it difficult to perform sound comparisons, for example, to identify differences betwee
 
-**Link:** [https://simonwillison.net/2026/Aug/2/open-letters/#atom-everything](https://simonwillison.net/2026/Aug/2/open-letters/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2607.29384v1](http://arxiv.org/abs/2607.29384v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Can Mergers Close Europe’s Tech Gap?
-
-**Summary:** The European Union is rewriting its merger rules for the first time in two decades, hoping to create business “champions” capable of competing with the US.
-
-**Why it matters:** Ingrid Vandenborre of Skadden and Yale’s Fiona Scott Morton break down what's changing, why it matters for investors, and whether competition policy can really solve Europe's innovation problem.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-01/can-mergers-close-europe-s-tech-gap-video](https://www.bloomberg.com/news/videos/2026-08-01/can-mergers-close-europe-s-tech-gap-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
 
 
-### 3. Reading List 08/01/26
+### 2. Predicting Steel Fatigue Life from Micrographs Using Physics-Informed Deep Learning
 
-**Summary:** Pepper-spray drones, China&#8217;s chip Manhattan Project, Commonwealth Fusion&#8217;s fundraise, and a proposed Dulles Airport renovation.
+**Summary:** arXiv:2607.28695v1 Announce Type: new Abstract: Here is the plain text version optimized for arXiv's submission form.
 
-**Why it matters:** New development in reading list 08/01/26.
+**Why it matters:** Custom macros (like and ) have been converted to standard text/math so they render correctly on the webpage: Evaluating the fatigue life of structural steels conventionally requires mechanical testing
 
-**Link:** [https://www.construction-physics.com/p/reading-list-080126](https://www.construction-physics.com/p/reading-list-080126) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2607.28695](https://arxiv.org/abs/2607.28695) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Funding stock buybacks by selling your primary reserve asset is a dangerous game, but Lite Strategy just pulled it off without using a dime of debt
+### 3. CalibratedRubric: Task-Adaptive Rubric Banks for Open-Ended LLM Evaluation
 
-**Summary:** The company sold part of its treasury without debt, while its share count only narrowly outpaced an 11.89% LTC decline.
+**Summary:** Reliable evaluation of open-ended LLM outputs requires fine-grained rubrics, yet expert curation is costly and difficult to scale.
 
-**Why it matters:** The post Funding stock buybacks by selling your primary reserve asset is a dangerous game, but Lite Strategy just pulled it off without using a dime of debt appeared first on CryptoSlate.
+**Why it matters:** Existing automated pipelines rely on strict judge unanimity and binary variance filters, which cannot distinguish measurable rubrics from informative ones.
 
-**Link:** [https://cryptoslate.com/lite-strategy-retired-13-of-its-shares-but-estimated-litecoin-per-share-rose-just-1-66/](https://cryptoslate.com/lite-strategy-retired-13-of-its-shares-but-estimated-litecoin-per-share-rose-just-1-66/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. One public crypto firm just staked its way to breaking even, but a $50M paper loss and 66% dilution threat tell a darker story
-
-**Summary:** The token rewards roughly matched its non-GAAP cash-cost proxy but remained unsold as warrants for up to 33.5 million shares became exercisable.
-
-**Why it matters:** The post One public crypto firm just staked its way to breaking even, but a $50M paper loss and 66% dilution threat tell a darker story appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/sdevs-2-2m-sky-staking-revenue-is-dwarfed-by-a-50-6m-unrealized-token-loss/](https://cryptoslate.com/sdevs-2-2m-sky-staking-revenue-is-dwarfed-by-a-50-6m-unrealized-token-loss/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Deep Cuts
-
-### 1. MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems
-
-**Summary:** Large language model-based multi-agent systems improve complex problem solving through task decomposition, agent specialization, information exchange, and intermediate validation.
-
-**Why it matters:** However, existing systems typically treat communication topology as a fixed design choice or an offline optimization target.
-
-**Link:** [http://arxiv.org/abs/2607.28527v1](http://arxiv.org/abs/2607.28527v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.29252v1](http://arxiv.org/abs/2607.29252v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. What to Remove, What to Preserve: Dual-Ambiguity Rectification for All-in-One Image Restoration
+### 4. QASP: Query-Adaptive Robust Vector Search Policy
 
-**Summary:** All-in-one image restoration aims to handle diverse degradations within a unified framework.
+**Summary:** A fundamental challenge of vector search is achieving consistently high recall while minimizing computational costs.
 
-**Why it matters:** Existing methods commonly encode heterogeneous degradation conditions in a shared latent space, where degradation-related cues and scene content can remain entangled.
+**Why it matters:** Fixed search parameters cause significant performance variance across queries, and conventional evaluation on average recall masks these per-query disparities.
 
-**Link:** [http://arxiv.org/abs/2607.28526v1](http://arxiv.org/abs/2607.28526v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. SCOPE: Supply-Chain Operations through Coupled Policies for End-to-End Coordination
-
-**Summary:** Can supply-chain AI move beyond isolated decision modules toward unified operational planning?
-
-**Why it matters:** A complete replenishment plan specifies which products each location carries, which upstream facility supplies it, how often it is replenished, and how deliveries are routed.
-
-**Link:** [http://arxiv.org/abs/2607.28488v1](http://arxiv.org/abs/2607.28488v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.29606v1](http://arxiv.org/abs/2607.29606v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. The Role of Causality in Algorithmic Recourse
+### 5. Mind the Gap: Policy vs Reality in Post-Quantum TLS Deployment
 
-**Summary:** Algorithmic recourse aims to provide individuals with actionable changes to improve their predicted outcomes in high-stakes classification settings, such as loan and mortgage applications.
+**Summary:** Post-quantum cryptography (PQC) has evolved from a long-term planning concern into an operational priority.
 
-**Why it matters:** However, most existing approaches focus only on flipping a model's prediction, without accounting for whether the recommended changes lead to genuine improvement in an individual's true qualifications
+**Why it matters:** Following NIST's standardization of PQC, governments and standard bodies published transition roadmaps outlining migration timelines, priority sectors, and deployment strategies.
 
-**Link:** [http://arxiv.org/abs/2607.28497v1](http://arxiv.org/abs/2607.28497v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2607.29005v1](http://arxiv.org/abs/2607.29005v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Kohn-Sham Spectral Embedding on Sparse Graphs at the Nishimori Temperature for Image Classification
+## Deep Cuts
 
-**Summary:** We introduce Kohn--Sham Spectral Embedding (KSSE), a physics-inspired energy-based model replacing dense CNN classifiers with a sparse-graph spectral embedding evaluated at the Nishimori temperature of an associated Random-Bond Ising Model.
+### 1. Benchmarks Are Not Monolithic: Sample-Level Auditing and Orchestration for LLM Evaluation
 
-**Why it matters:** By mapping pre-trained features onto quasi-cyclic low-density parity-check graphs and constructing a regularized Laplacian acting as a Kohn--Sham Hamiltonian, we solve $D$ independent channel spectral
+**Summary:** arXiv:2607.28801v1 Announce Type: new Abstract: Benchmark datasets are central to evaluating Large Language Models (LLMs), yet they are typically conceived as monolithic tasks, obscuring substantial variation in the demands of individual samples.
 
-**Link:** [http://arxiv.org/abs/2607.28428v1](http://arxiv.org/abs/2607.28428v1) | Source: arXiv
+**Why it matters:** We introduce a dataset-centric meta-evaluation framework that audits benchmark datasets at the sample level along five latent dimensions: 1.
 
-**Confidence:** MED
+**Link:** [https://arxiv.org/abs/2607.28801](https://arxiv.org/abs/2607.28801) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. AgentHPOBench: A Benchmark For Evaluating LLM Agents as Sequential Hyperparameter Optimizers
+
+**Summary:** As LLMs evolve from code completion systems into autonomous scientific agents, evaluating their ability to conduct experiments has become increasingly important.
+
+**Why it matters:** Existing benchmarks typically focus on static code generation, paper replication, or final answer correctness, but do not directly assess whether agents can interpret experimental evidence and use it 
+
+**Link:** [http://arxiv.org/abs/2607.29626v1](http://arxiv.org/abs/2607.29626v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. MOT-SR: Multi-Objective Tool-Augmented Scientific Equation Discovery with Large Language Models
+
+**Summary:** Symbolic Regression (SR) aims to discover analytical equations from observational data and plays a central role in scientific modeling.
+
+**Why it matters:** While recent Large Language Model (LLM) based approaches show promise, they face two limitations.
+
+**Link:** [http://arxiv.org/abs/2607.29561v1](http://arxiv.org/abs/2607.29561v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. AMTFV: Agentic Mathematical Tool-Flow Verification for LLM Self-Correction
+
+**Summary:** Large language models have demonstrated strong mathematical problem-solving capabilities, yet reliably verifying their candidate answers remains challenging.
+
+**Why it matters:** Existing representative methods mainly revise outputs through natural-language reflection or assist verification by directly generating verification programs; the former may not reliably support exact
+
+**Link:** [http://arxiv.org/abs/2607.29549v1](http://arxiv.org/abs/2607.29549v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. How Hard Does It Think? Analyzing Step-Aware Reasoning Energy in LLM Chain-of-Thought Trajectories
+
+**Summary:** arXiv:2607.28674v1 Announce Type: new Abstract: Understanding how computational effort is allocated across individual chain-of-thought (CoT) reasoning steps remains an open challenge: existing interpretability methods rely on output-level signals or 
+
+**Why it matters:** We propose Step-Aware Reasoning Energy (SARE), a geometric framework that quantifies effort at the granularity of individual CoT steps via Centered Ker
+
+**Link:** [https://arxiv.org/abs/2607.28674](https://arxiv.org/abs/2607.28674) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-02. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-03. Items are ranked by automated relevance scoring; verify before acting.*
