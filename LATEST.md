@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-05
+# Daily Edge Brief — 2026-08-06
 
 ## TL;DR
 
-- arXiv:2608.02867v1 Announce Type: new Abstract: Although reinforcement learning with verifiable rewards (RLVR) has improved the performance of large language models (LLMs) across a variety of reasoning tasks, there is significant debate as to whether [LLM] [Reasoning]
-- Tool-Integrated Reasoning (TIR) enables LLMs to solve complex tasks through iterative tool interactions. [LLM] [Reasoning]
-- arXiv:2608.02615v1 Announce Type: new Abstract: Cancer diagnosis and characterization require integrating complementary evidence from radiology, pathology, genomics, and clinical metadata. [LLM] [Reasoning] [Multimodal]
-- Modern agent frameworks equip large language models with external skill libraries to solve complex tasks. [LLM]
-- Causal Discovery (CD) from observational data faces two fundamental challenges. [LLM] [Reasoning] [Regulation]
-- Tensor cross-concentrated sampling (t-CCS) bridges entrywise sampling and t-CUR slice-wise sampling by observing entries only within selected horizontal and lateral slices. 
+- arXiv:2608.04289v1 Announce Type: new Abstract: Long-horizon agents increasingly use persistent memory and tools to take actions with external side effects. [Reasoning]
+- arXiv:2608.04519v1 Announce Type: new Abstract: Benchmarking machine unlearning methods is critical to understand whether sensitive knowledge is removed from large language models (LLMs) or not. [LLM] [Reasoning]
+- arXiv:2608.04071v1 Announce Type: new Abstract: Automatically generating professional multimodal reports comprising both textual analysis and visual charts from structured tabular data is a critical challenge in data intelligence. [Multimodal]
+- arXiv:2608.04190v1 Announce Type: new Abstract: Deploying pre-trained perception models in novel environments degrades their accuracy under distributional shift, and assembling them alone does not recover it: combiners such as majority voting trade r 
+- arXiv:2608.04384v1 Announce Type: new Abstract: Neural PDE solver auto-design is fundamentally a search-space representation problem. [LLM] [Reasoning]
+- arXiv:2608.04794v1 Announce Type: new Abstract: Self-distillation (SD) has emerged as a compute-efficient alternative to reinforcement learning with verifiable rewards: a self-teacher, conditioned on privileged information (PI) about the answer such  
 
 ## AI Research
 
-### 1. BODHI: Do LLMs Branch Out and Discover Heterogeneous Inferences?
+### 1. SafeCommit: Certifying When Memory-Grounded Agents May Safely Act
 
-**Summary:** arXiv:2608.02867v1 Announce Type: new Abstract: Although reinforcement learning with verifiable rewards (RLVR) has improved the performance of large language models (LLMs) across a variety of reasoning tasks, there is significant debate as to whether
+**Summary:** arXiv:2608.04289v1 Announce Type: new Abstract: Long-horizon agents increasingly use persistent memory and tools to take actions with external side effects.
 
-**Why it matters:** In this paper, we investigate the nature of test-time exploration in RLVR-trained LLMs by employing controlled maze-solving experiments and extracting a tree stru
+**Why it matters:** A central failure mode is premature commitment: an agent acts before resolving whether its memory grounding is stale, conflicting, incomplete, or corrupted.
 
-**Link:** [https://arxiv.org/abs/2608.02867](https://arxiv.org/abs/2608.02867) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning
-
-**Summary:** Tool-Integrated Reasoning (TIR) enables LLMs to solve complex tasks through iterative tool interactions.
-
-**Why it matters:** However, existing reinforcement learning methods often rely on trajectory-level supervision, limiting fine-grained credit assignment in long-horizon TIR scenarios.
-
-**Link:** [http://arxiv.org/abs/2608.04007v1](http://arxiv.org/abs/2608.04007v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. OncoTriad-QA: A Patient-Level Radiology-Pathology-Genomics Benchmark for Pan-Cancer Reasoning
-
-**Summary:** arXiv:2608.02615v1 Announce Type: new Abstract: Cancer diagnosis and characterization require integrating complementary evidence from radiology, pathology, genomics, and clinical metadata.
-
-**Why it matters:** However, most medical large language model (LLM) and vision-language model (VLM) benchmarks focus on isolated modalities or narrow image-text tasks, leaving patient-level oncology assessment across mu
-
-**Link:** [https://arxiv.org/abs/2608.02615](https://arxiv.org/abs/2608.02615) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. ContinualSkillBench: Can LLM Agents Truly Evolve Their Capabilities?
-
-**Summary:** Modern agent frameworks equip large language models with external skill libraries to solve complex tasks.
-
-**Why it matters:** However, it remains unclear whether these systems can effectively evolve their skills and whether the resulting skills improve task-solving capabilities.
-
-**Link:** [http://arxiv.org/abs/2608.03874v1](http://arxiv.org/abs/2608.03874v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. GENESIS: Towards Explainable Causal Discovery
-
-**Summary:** Causal Discovery (CD) from observational data faces two fundamental challenges.
-
-**Why it matters:** First, purely statistical methods often lack the power to resolve structural ambiguities in low-sample regimes.
-
-**Link:** [http://arxiv.org/abs/2608.03868v1](http://arxiv.org/abs/2608.03868v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
-
-
-## Crypto / Web3
-
-### 1. Robust Low-Tubal-Rank Tensor Completion under Cross-Concentrated Sampling
-
-**Summary:** Tensor cross-concentrated sampling (t-CCS) bridges entrywise sampling and t-CUR slice-wise sampling by observing entries only within selected horizontal and lateral slices.
-
-**Why it matters:** Existing t-CCS completion methods, however, assume that the observations are free of gross corruption.
-
-**Link:** [http://arxiv.org/abs/2608.03928v1](http://arxiv.org/abs/2608.03928v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Right Divisibility in Erasing Semi-Thue Systems: A Minimal View of Intruder Deduction
-
-**Summary:** The intruder deduction problem is central to symbolic security-protocol analysis: it asks whether an attacker can derive a target message from observed messages using (cryptographic) operators available to the attacker.
-
-**Why it matters:** Although convergent rewrite systems provide canonical normal forms, deduction modulo convergent theories remains undecidable in general, and existing decidable fragments are often shaped by practical 
-
-**Link:** [http://arxiv.org/abs/2608.03274v1](http://arxiv.org/abs/2608.03274v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Predictive Set Theory: A Generative Framework for Cognitive Architecture with Operationalized Core Mechanisms
-
-**Summary:** arXiv:2608.02704v1 Announce Type: new Abstract: Predictive processing theories portray the brain as a hierarchical prediction engine that minimizes prediction error, yet they lack operational definitions for the structure of a "prediction," the stand
-
-**Why it matters:** Bayesian cognitive science attempts to subsume all uncertainty under probabilistic belief updating, but it presupposes a closed hypothesi
-
-**Link:** [https://arxiv.org/abs/2608.02704](https://arxiv.org/abs/2608.02704) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. BlackRock’s spot Ethereum ETF to undergo 1-for-3 reverse share split in October
-
-**Summary:** The split will consolidate every three ETHA shares into one, increasing the fund’s per-share net asset value.
-
-**Why it matters:** New development in blackrock’s spot ethereum etf to undergo 1-for-3 reverse share split in october.
-
-**Link:** [https://www.theblock.co/post/410663/blackrocks-spot-ethereum-etf-to-undergo-1-for-3-reverse-share-split-in-october?utm_source=rss&utm_medium=rss](https://www.theblock.co/post/410663/blackrocks-spot-ethereum-etf-to-undergo-1-for-3-reverse-share-split-in-october?utm_source=rss&utm_medium=rss) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Devtools must be open source (exe.dev)
-
-**Summary:** My comment on Devtools must be open source (exe.dev) &mdash; Hacker News.One of the arguments for open source software for end-users has always been the freedom to examine and modify how that software works.
-
-**Why it matters:** The reality for most people - even expert programmers - has been that the freedom is more about being able to lean on other people to do
-
-**Link:** [https://simonwillison.net/2026/Aug/3/devtools-must-be-open-source-exedev/#atom-everything](https://simonwillison.net/2026/Aug/3/devtools-must-be-open-source-exedev/#atom-everything) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security` `DeFi` `Open Source`
-
-
-## Markets / Tech / Finance
-
-### 1. Forecasting Revenue with its Customer-Base Drivers: When and Why Coordination Helps
-
-**Summary:** arXiv:2608.02911v1 Announce Type: new Abstract: Revenue forecasts guide acquisition budgets, demand planning, and customer-based valuations, yet an aggregate forecast does not show whether change reflects acquisition, repeat purchasing, spending per 
-
-**Why it matters:** Using weekly transaction panels for 966 companies in 25 industries, the authors develop the Customer-Based Multi-task Transformer (CBMT), which learns shared structure, retains separate primitive fore
-
-**Link:** [https://arxiv.org/abs/2608.02911](https://arxiv.org/abs/2608.02911) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Self-Organising Digital Circuits
-
-**Summary:** arXiv:2608.02606v1 Announce Type: new Abstract: Fault tolerance in classical computing has traditionally relied on static strategies like hardware redundancy and error-correcting codes.
-
-**Why it matters:** Biological systems, in contrast, exhibit adaptive plasticity, maintaining function through dynamic re-organisation around damage.
-
-**Link:** [https://arxiv.org/abs/2608.02606](https://arxiv.org/abs/2608.02606) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. ProPRL: Property-Aware Prerequisite Relation Learning in Educational Knowledge Graphs
-
-**Summary:** arXiv:2608.03006v1 Announce Type: new Abstract: Prerequisite relation learning is central to adaptive instruction, yet existing methods often formulate it as conventional link prediction, limiting their ability to adaptively integrate complementary e
-
-**Why it matters:** We propose ProPRL, a Property-aware Prerequisite Relation Learning framework.
-
-**Link:** [https://arxiv.org/abs/2608.03006](https://arxiv.org/abs/2608.03006) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Adaptive Sampling for Automated Post-Disaster Rapid Damage Assessment via Level-Set Cost-Aware Bayesian Optimization
-
-**Summary:** arXiv:2608.02868v1 Announce Type: new Abstract: Natural disasters frequently inflict severe damage to the built environment, which demands a rapid, reliable, and cost-effective damage assessment for emergency response.
-
-**Why it matters:** However, traditional methods for post-disaster damage assessment often rely on static, labor-intensive data collection strategies that can be prohibitively expensive and struggle to adapt to dynamic p
-
-**Link:** [https://arxiv.org/abs/2608.02868](https://arxiv.org/abs/2608.02868) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Microsoft Earnings, Microsoft vs. Meta, The Efficiency Payoff
-
-**Summary:** Microsoft's earnings were compelling because they showed a clarity of strategy, lower costs, and a tangibility of application.
-
-**Why it matters:** The reason why is scarier.
-
-**Link:** [https://stratechery.com/2026/microsoft-earnings-microsoft-vs-meta-the-efficiency-payoff/](https://stratechery.com/2026/microsoft-earnings-microsoft-vs-meta-the-efficiency-payoff/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-## Deep Cuts
-
-### 1. On the missing data layer and a potential solution
-
-**Summary:** arXiv:2608.02949v1 Announce Type: new Abstract: Latin America is missing two foundational layers of AI infrastructure: the dataset layer and the benchmark layer.
-
-**Why it matters:** This paper targets the dataset layer.
-
-**Link:** [https://arxiv.org/abs/2608.02949](https://arxiv.org/abs/2608.02949) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 2. Evaluating Counterfactual Sensitivity to Patient Information in Medication-Safety Reasoning
-
-**Summary:** arXiv:2608.03028v1 Announce Type: new Abstract: Applying a valid medication-safety rule when its patient-specific conditions are not met can produce an incorrect decision.
-
-**Why it matters:** Existing medical evaluations largely use isolated and fixed scenarios.
-
-**Link:** [https://arxiv.org/abs/2608.03028](https://arxiv.org/abs/2608.03028) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.04289](https://arxiv.org/abs/2608.04289) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. CVPO: Enhancing LLM Reinforcement Learning Reasoning via Value-Variance Adaptation and Dynamic Curriculum Learning
+### 2. Leak-Resistant Unlearning: A New Benchmark for Evaluating Multi-Hop Reasoning Consistency and Recovery Robustness
 
-**Summary:** arXiv:2608.03068v1 Announce Type: new Abstract: Reinforcement learning (RL) has emerged as an effective method for enhancing the reasoning capabilities of large language models (LLMs).
+**Summary:** arXiv:2608.04519v1 Announce Type: new Abstract: Benchmarking machine unlearning methods is critical to understand whether sensitive knowledge is removed from large language models (LLMs) or not.
 
-**Why it matters:** However, existing methods suffer from insufficient precision in feedback on generated answer trajectories and exhibit the phenomenon of problem difficulty drift.
+**Why it matters:** Current unlearning benchmarks include mainly single-hop questions and a narrow set of multi-hop questions.
 
-**Link:** [https://arxiv.org/abs/2608.03068](https://arxiv.org/abs/2608.03068) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.04519](https://arxiv.org/abs/2608.04519) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. ParVL: Parallel Scaling and Expandable Compute Allocation for Multimodal LLMs
+### 3. Monte Carlo Tree Search for Table-to-Multimodal Report Generation
 
-**Summary:** Existing scaling strategies for Multimodal Large Language Models (MLLMs) typically expand either model parameters or sequential inference computation, incurring substantial memory or latency overhead.
+**Summary:** arXiv:2608.04071v1 Announce Type: new Abstract: Automatically generating professional multimodal reports comprising both textual analysis and visual charts from structured tabular data is a critical challenge in data intelligence.
 
-**Why it matters:** More importantly, most existing methods fail to alter the rigid, fixed computation allocation between the Vision Transformer and the Large Language Model components, limiting task-specific optimizatio
+**Why it matters:** Existing methods suffer from fixed linear pipelines and isolated subtask processing, which hinder joint optimization of factual accuracy, visual quality, and narrative coherence.
 
-**Link:** [http://arxiv.org/abs/2608.04010v1](http://arxiv.org/abs/2608.04010v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.04071](https://arxiv.org/abs/2608.04071) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Multimodal`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 5. PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents
+### 4. Adversarially Robust Abductive Fusion of Pre-trained Transformer-based Perception Models
 
-**Summary:** Recursive self-improvement requires agents to turn accumulated experience into better future behavior.
+**Summary:** arXiv:2608.04190v1 Announce Type: new Abstract: Deploying pre-trained perception models in novel environments degrades their accuracy under distributional shift, and assembling them alone does not recover it: combiners such as majority voting trade r
 
-**Why it matters:** Personal AI agents offer a concrete setting for studying this capability because they retain preferences, task histories, tool routines, and learned skills across sessions.
+**Why it matters:** Prior metacognitive methods learn logical rules that flag a model's errors, but rely on hand-authored domain-knowledge cues (object-size priors, segmentation masks) that do not transfer to
 
-**Link:** [http://arxiv.org/abs/2608.04003v1](http://arxiv.org/abs/2608.04003v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.04190](https://arxiv.org/abs/2608.04190) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
+### 5. Improving Auto-Design of Neural PDE Solvers with a Domain-Specific Language
+
+**Summary:** arXiv:2608.04384v1 Announce Type: new Abstract: Neural PDE solver auto-design is fundamentally a search-space representation problem.
+
+**Why it matters:** In the space of unrestricted Python programs, valid solvers form an extremely sparse subset: most candidate programs are syntactically incorrect, semantically incompatible, or numerically unstable.
+
+**Link:** [https://arxiv.org/abs/2608.04384](https://arxiv.org/abs/2608.04384) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+## Crypto / Web3
+
+### 1. Privileged, but Biased: How PI-Conditioned Teachers Break Self-Distillation
+
+**Summary:** arXiv:2608.04794v1 Announce Type: new Abstract: Self-distillation (SD) has emerged as a compute-efficient alternative to reinforcement learning with verifiable rewards: a self-teacher, conditioned on privileged information (PI) about the answer such 
+
+**Why it matters:** Reported gains, however, come almost exclusively from narrow, low-difficulty settings, leaving open a basic question: as a lone objective, with no reward
+
+**Link:** [https://arxiv.org/abs/2608.04794](https://arxiv.org/abs/2608.04794) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Stable Density Ridges: Consistency and Convergence of Subspace Constrained Mean Shift
+
+**Summary:** The Subspace Constrained Mean Shift (SCMS) algorithm is a popular nonparametric method for extracting density ridges, which serve as a low-dimensional representation of high-dimensional data.
+
+**Why it matters:** It is a widely held belief in the literature that SCMS trajectories converge to the classical density ridge, which we call the "static ridge", defined via the density gradient and the eigenvalues and 
+
+**Link:** [http://arxiv.org/abs/2608.05112v1](http://arxiv.org/abs/2608.05112v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Sample Complexity of Multicalibration for Multilevel Properties
+
+**Summary:** arXiv:2608.04288v1 Announce Type: new Abstract: Calibration requires a predictor to be unbiased after conditioning on its own predictions.
+
+**Why it matters:** Multicalibration asks for this guarantee simultaneously across a collection of groups.
+
+**Link:** [https://arxiv.org/abs/2608.04288](https://arxiv.org/abs/2608.04288) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Towards Decentralized Searcher Competition in MEV Markets
+
+**Summary:** Centralization in maximal extractable value (MEV) markets is a significant concern for blockchain systems, as persistent concentration of economic power can weaken competition, reduce openness, and undermine the decentralization goals of permissionle
+
+**Why it matters:** While much of the existing analysis has focused on builders, validators, and block-building markets, this paper studies centralization from the perspective of searcher competition.
+
+**Link:** [http://arxiv.org/abs/2608.05011v1](http://arxiv.org/abs/2608.05011v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond
+
+**Summary:** Web caches support the scalability needs of contemporary web applications by storing frequently accessed objects closer to clients.
+
+**Why it matters:** Web caches are conceptually associative arrays, tracking stored objects using cache keys consisting of HTTP request fields.
+
+**Link:** [http://arxiv.org/abs/2608.04744v1](http://arxiv.org/abs/2608.04744v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. PURPOSE: Poisoning Conflict Resolution in RAG via Proxy-Fact-Grounded Updates
+
+**Summary:** In Retrieval-Augmented Generation (RAG), post-retrieval conflict resolution arbitrates among noisy or contradictory retrieved passages.
+
+**Why it matters:** However, the robustness of this safeguard against knowledge poisoning has not been adequately studied.
+
+**Link:** [http://arxiv.org/abs/2608.04756v1](http://arxiv.org/abs/2608.04756v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Mind the Cap: Output-Budget Regimes Change the Measured Multilingual Reasoning Gap
+
+**Summary:** arXiv:2608.04160v1 Announce Type: new Abstract: Multilingual evaluations report accuracy at a single output-token cap, but languages need different numbers of tokens to express the same content, so the cap is a hidden experimental variable.
+
+**Why it matters:** We test whether the native-vs-translate gap on MGSM (German, Thai, Swahili) is a token-budget artifact for Qwen3-8B and Llama-3.1-8B-Instruct under four prompting strategies.
+
+**Link:** [https://arxiv.org/abs/2608.04160](https://arxiv.org/abs/2608.04160) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Towards End-to-End Multilingual Metaphor Processing: Integrating Detection, Translation, and Evaluation
+
+**Summary:** arXiv:2608.04260v1 Announce Type: new Abstract: Metaphorical language remains a major challenge for multilingual natural language processing because successful interpretation and translation require reasoning beyond literal lexical meaning.
+
+**Why it matters:** Existing research has largely investigated metaphor detection, machine translation, and translation evaluation as separate tasks, while little work has explored how these components can be integrated 
+
+**Link:** [https://arxiv.org/abs/2608.04260](https://arxiv.org/abs/2608.04260) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. Google Earnings, The Frontier Case, Amazon Earnings
+
+**Summary:** Google's earnings seemed to confirm the Anthropic hedge; it was Andy Jassy who explained why their — and Amazon's — capex was justifiable.
+
+**Why it matters:** New development in google earnings, the frontier case, amazon earnings.
+
+**Link:** [https://stratechery.com/2026/google-earnings-the-frontier-case-amazon-earnings/](https://stratechery.com/2026/google-earnings-the-frontier-case-amazon-earnings/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. Robust and Personalized Federated Learning for Aircraft-Engine Prognostics under Benign and Adversarial Client Heterogeneity
+
+**Summary:** arXiv:2608.04045v1 Announce Type: new Abstract: Federated learning (FL) enables aircraft fleet operators to jointly train remaining-useful-life (RUL) models from engine sensor telemetry without sharing raw data.
+
+**Why it matters:** This study examines two complementary challenges: benign heterogeneity, where honest operators observe different operating conditions and fault modes, and adversarial heterogeneity, where compromised 
+
+**Link:** [https://arxiv.org/abs/2608.04045](https://arxiv.org/abs/2608.04045) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+## Deep Cuts
+
+### 1. When Prompts Become Pixels: Prompt-Region Grounding for Multimodal Reasoning
+
+**Summary:** arXiv:2608.04726v1 Announce Type: new Abstract: Multimodal large language models increasingly reason over screenshots and documents where the task itself may be written in pixels.
+
+**Why it matters:** Yet benchmarks usually place questions in text, leaving it unclear whether models use the same instruction equally well across channels.
+
+**Link:** [https://arxiv.org/abs/2608.04726](https://arxiv.org/abs/2608.04726) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 2. Fewer Tokens, Smaller Cache: Reward-Coordinated Efficient Reasoning
+
+**Summary:** arXiv:2608.04771v1 Announce Type: new Abstract: Large Reasoning Models (LRMs) excel on complex tasks through long chain-of-thought (CoT) reasoning, but their lengthy intermediate steps cause severe overthinking that inflates inference cost.
+
+**Why it matters:** KV-cache compression is a common solution, yet existing reasoning-oriented methods apply a uniform policy across the trajectory and judge compression only by what it removes from the cache.
+
+**Link:** [https://arxiv.org/abs/2608.04771](https://arxiv.org/abs/2608.04771) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. From Non-Convex Self-Concordant Regularization to Scalable Quasi-Newton Training of PINNs
+
+**Summary:** arXiv:2608.04206v1 Announce Type: new Abstract: Physics-informed neural networks (PINNs) often require high-accuracy quasi-Newton refinement to obtain reliable partial differential equation solutions, but their residual objectives can exhibit indefin
+
+**Why it matters:** Regularized quasi-Newton methods provide established mechanisms for stabilizing secant models, while self-concordant methods provide local-metric rules for curvature-dependent step selection.
+
+**Link:** [https://arxiv.org/abs/2608.04206](https://arxiv.org/abs/2608.04206) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 4. OPD-V: Visual On-Policy Self-Distillation with Modality Balance
+
+**Summary:** On-Policy Self-Distillation (OPSD) has become a standard post-training approach for improving visual reasoning in multimodal large language models (MLLMs).
+
+**Why it matters:** Existing methods draw privileged information from diverse input sources to guide self-distillation.
+
+**Link:** [http://arxiv.org/abs/2608.05131v1](http://arxiv.org/abs/2608.05131v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 5. Hierarchical Graph Memory for LLM Agents with Path-level Localization and Rewrite
+
+**Summary:** Agents for long term reasoning require a memory that can be efficiently and effectively updated over time, as new facts and external feedback continue to arrive.
+
+**Why it matters:** Recently, graph memory has been adopted to offer structural organization for multi-hop retrieval and reasoning.
+
+**Link:** [http://arxiv.org/abs/2608.05095v1](http://arxiv.org/abs/2608.05095v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-05. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-06. Items are ranked by automated relevance scoring; verify before acting.*
