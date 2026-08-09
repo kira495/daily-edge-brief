@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-08
+# Daily Edge Brief — 2026-08-09
 
 ## TL;DR
 
-- Measuring political bias in large language models (LLMs) remains challenging as it can manifest through subtle differences in framing, argumentation, and legal reasoning that are difficult to capture with a single metric. [LLM] [Reasoning]
-- arXiv:2608.05151v1 Announce Type: new Abstract: Wastewater operators need answers grounded in how their plant's variables interact and how fast effects propagate, not in generic pretraining text, when asking causal questions such as "why is N2O risin [LLM] [Reasoning]
-- arXiv:2608.05161v1 Announce Type: new Abstract: Instruction-tuned LLMs are deployed into environments where domains evolve, yet extending a fine-tuned model's capabilities without full retraining remains an unsolved practical challenge. [LLM]
-- arXiv:2608.05162v1 Announce Type: new Abstract: Pooling is a consequential but under-examined design choice in decoder-only concept representation work: practitioners must collapse token-level hidden states into a passage-level vector, yet no shared  [LLM]
-- arXiv:2608.05164v1 Announce Type: new Abstract: Independently trained large language models may develop shared internal representations of semantic concepts despite architectural differences -- but whether this geometric similarity has functional con [LLM] [Security]
-- Quantum cryptographic primitives beyond key distribution remain a less well understood area of research. 
+- Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning. [Scaling]
+- On-policy (Self-)Distillation (OPD / OPSD) has shown strong potential for post-training large language models (LLMs). [LLM]
+- Web agents observe a browser through text, pixels, or both, and the choice is usually fixed once for all tasks. 
+- Positional embeddings (PE) in Transformers encode token distance and order but are largely agnostic to syntactic structure. 
+- While Large Language Models (LLMs) show great promise for personalization, they often lack specialized domain knowledge. [LLM] [Security]
+- Crypto’s favorite buy-the-dip strategy failed to make money for Ethereum and Cardano investors who stuck with it since the start of 2022. 
 
 ## AI Research
 
-### 1. Poli-Bias: Understanding and Measuring Large Language Model Biases in International Political Conflicts
+### 1. CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks
 
-**Summary:** Measuring political bias in large language models (LLMs) remains challenging as it can manifest through subtle differences in framing, argumentation, and legal reasoning that are difficult to capture with a single metric.
+**Summary:** Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning.
 
-**Why it matters:** In this work, we introduce Poli-Bias, a counterfactual framework for measuring whether LLMs treat legally equivalent conflict scenarios differently depending on the countries involved.
+**Why it matters:** Executable validation establishes feasibility, yet does not reveal how a task behaves relative to a given solver setting.
 
-**Link:** [http://arxiv.org/abs/2608.06123v1](http://arxiv.org/abs/2608.06123v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.06352v1](http://arxiv.org/abs/2608.06352v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Simulator-Grounded Large Language Models for Industrial Causal Reasoning: Tool-Use, Structured Injection, and Plant-Portable Retrieval for Wastewater Treatment Decision Support
-
-**Summary:** arXiv:2608.05151v1 Announce Type: new Abstract: Wastewater operators need answers grounded in how their plant's variables interact and how fast effects propagate, not in generic pretraining text, when asking causal questions such as "why is N2O risin
-
-**Why it matters:** We compare three concrete ways to ground a frozen Qwen2.5-32B-Instruct model in an architecturally interpretable wastewater simulator (CCSS-IX): a live simulator oracle (Method 1), structured paramete
-
-**Link:** [https://arxiv.org/abs/2608.05151](https://arxiv.org/abs/2608.05151) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. SemiAdapt-Instruct: Extensible Instruction Tuning via Latent Domain-Specialised Adapters
+### 2. On-Policy Self-Distillation without Any Supervision
 
-**Summary:** arXiv:2608.05161v1 Announce Type: new Abstract: Instruction-tuned LLMs are deployed into environments where domains evolve, yet extending a fine-tuned model's capabilities without full retraining remains an unsolved practical challenge.
+**Summary:** On-policy (Self-)Distillation (OPD / OPSD) has shown strong potential for post-training large language models (LLMs).
 
-**Why it matters:** We present SemiAdapt-Instruct, a modular framework that discovers latent instruction domains, trains per-domain LoRA adapters in parallel, and performs parameter-free routing, incorporating new domain
+**Why it matters:** However, existing methods still rely heavily on external supervision, including ground-truth signals, environmental feedback, or guidance from larger models, and therefore fall short of genuine "self"
 
-**Link:** [https://arxiv.org/abs/2608.05161](https://arxiv.org/abs/2608.05161) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06296v1](http://arxiv.org/abs/2608.06296v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. PoolBench: A Benchmark for Pooling Strategies in Concept Representation Evaluation for Decoder-Only LLMs
+### 3. Routing Is Least Learnable Where It Is Most Valuable: Bounds on Representation Routing for Web Agents
 
-**Summary:** arXiv:2608.05162v1 Announce Type: new Abstract: Pooling is a consequential but under-examined design choice in decoder-only concept representation work: practitioners must collapse token-level hidden states into a passage-level vector, yet no shared 
+**Summary:** Web agents observe a browser through text, pixels, or both, and the choice is usually fixed once for all tasks.
 
-**Why it matters:** Reported gains are confounded by simultaneous changes in dataset, layer, construction method, and pooling rule, making principled decisions impossible.
+**Why it matters:** We measure six observation modes across eight site-model combinations (cells) on VisualWebArena and WebArena and ask what choosing per task would buy.
 
-**Link:** [https://arxiv.org/abs/2608.05162](https://arxiv.org/abs/2608.05162) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06171v1](http://arxiv.org/abs/2608.06171v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. Cross-Architecture Steering Transfer in Language Models: A Systematic Empirical Study
+### 4. Beyond Sequence Order: Syntax-Informed Positional Embeddings for Transformers
 
-**Summary:** arXiv:2608.05164v1 Announce Type: new Abstract: Independently trained large language models may develop shared internal representations of semantic concepts despite architectural differences -- but whether this geometric similarity has functional con
+**Summary:** Positional embeddings (PE) in Transformers encode token distance and order but are largely agnostic to syntactic structure.
 
-**Why it matters:** We present the first systematic evaluation of cross-model steering transfer and show that shared LLM geometry is functionally exploitable, conditionally: concept directions from one mod
+**Why it matters:** We introduce Syntax-informed Positional Embeddings (SiPE), which learns a lightweight syntactic prior from dependency parses during pretraining and injects it across all three dominant PE families (ab
 
-**Link:** [https://arxiv.org/abs/2608.05164](https://arxiv.org/abs/2608.05164) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06111v1](http://arxiv.org/abs/2608.06111v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Training-Free Token-Level Steering for LLM Personalized Co-Writing
+
+**Summary:** While Large Language Models (LLMs) show great promise for personalization, they often lack specialized domain knowledge.
+
+**Why it matters:** Conventional solutions like fine-tuning struggle with high computational costs and rapid data updates, while Retrieval-Augmented Generation fails to provide fine-grained, token-level steering.
+
+**Link:** [http://arxiv.org/abs/2608.06069v1](http://arxiv.org/abs/2608.06069v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Security`
 
 
 ## Crypto / Web3
 
-### 1. Quantum One-Way Functions and Related Cryptographic Primitives
+### 1. Bitcoin, XRP, Solana and Tron beat Ethereum and Cardano every month since 2022 on investor buying
 
-**Summary:** Quantum cryptographic primitives beyond key distribution remain a less well understood area of research.
+**Summary:** Crypto’s favorite buy-the-dip strategy failed to make money for Ethereum and Cardano investors who stuck with it since the start of 2022.
 
-**Why it matters:** In classical cryptography, one-way functions underpin nearly all standard cryptographic protocols, motivating the search for meaningful quantum analogues and for a clear understanding of the physical 
+**Why it matters:** An investor who placed $100 into Ethereum every month from January 2022 through August 2026 would have contributed $5,600 but ended up with about $4,898, a 12.5% loss, CryptoRank data showed.
 
-**Link:** [http://arxiv.org/abs/2608.05754v1](http://arxiv.org/abs/2608.05754v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. JPMorgan says Hyperliquid faces growing competition while HYPE ETF inflows stall
-
-**Summary:** "Whether Hyperliquid eventually surpasses in market cap other tokens such as Solana and XRP remains to be seen," analysts said.
-
-**Why it matters:** New development in jpmorgan says hyperliquid faces growing competition while hype etf inflows stall.
-
-**Link:** [https://www.theblock.co/news/markets/2026-08-06-jpmorgan-hyperliquid-competition-hype-etf-inflows-stall-411001?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/markets/2026-08-06-jpmorgan-hyperliquid-competition-hype-etf-inflows-stall-411001?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-xrp-solana-and-tron-beat-ethereum-and-cardano-every-month-since-2022-on-investor-buying/](https://cryptoslate.com/bitcoin-xrp-solana-and-tron-beat-ethereum-and-cardano-every-month-since-2022-on-investor-buying/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. MARA sold almost all its mined Bitcoin, then pledged 18,750 BTC for an AI dream with no disclosed safety net
+### 2. Bitcoin and Ethereum ETFs break $1B in their best week since April and BlackRock brought in 80% of the cash
 
-**Summary:** The miner sold 2,213 BTC and later pledged 18,750 BTC, while the differently dated collateral pools cannot be reconciled.
+**Summary:** US-listed spot Bitcoin and Ethereum exchange-traded funds pulled in more than $1 billion in fresh cash this week, with both groups registering their strongest inflows since April as demand for regulated crypto investment products rebounded.
 
-**Why it matters:** The post MARA sold almost all its mined Bitcoin, then pledged 18,750 BTC for an AI dream with no disclosed safety net appeared first on CryptoSlate.
+**Why it matters:** Data from SoSoValue shows that spot Bitcoin ETFs attracted $853.54 million during the week ended Aug.
 
-**Link:** [https://cryptoslate.com/mara-bitcoin-collateral-long-ridge-financing/](https://cryptoslate.com/mara-bitcoin-collateral-long-ridge-financing/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 4. The Tokenpocalypse Is Here: Companies Are Scrambling To Stop Spending So Much on AI
-
-**Summary:** The Tokenpocalypse Is Here: Companies Are Scrambling To Stop Spending So Much on AI There's a fun anecdote from Accenture (apparently via leaked meeting audio recordings) in this 404 Media piece from June 24th: “We’re seeing from some of the data int
-
-**Why it matters:** New development in the tokenpocalypse is here.
-
-**Link:** [https://simonwillison.net/2026/Aug/7/pdfs-are-terrible/#atom-everything](https://simonwillison.net/2026/Aug/7/pdfs-are-terrible/#atom-everything) | Source: Simon Willison's Weblog
+**Link:** [https://cryptoslate.com/bitcoin-and-ethereum-etfs-break-1b-in-their-best-week-since-april-and-blackrock-brought-in-80-of-the-cash/](https://cryptoslate.com/bitcoin-and-ethereum-etfs-break-1b-in-their-best-week-since-april-and-blackrock-brought-in-80-of-the-cash/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Bitcoin miners MARA and CleanSpark post double-digit revenue drops as AI infrastructure pivot continues
+### 3. Bitcoin, ether ETFs draw $1.1 billion in best inflow week since April, despite low volume
 
-**Summary:** MARA's net loss widened to $611.3 million, or $1.60 per diluted share, while CleanSpark’s was $239.8 million, or $0.89 per basic share.
+**Summary:** Bloomberg analyst Eric Balchunas tied the run to the Coldcard wallet exploit, noting several Bitcoin funds have drawn inflows daily since the hack.
 
-**Why it matters:** New development in bitcoin miners mara and cleanspark post double-digit revenue drops as ai infrastructure pivot continues.
+**Why it matters:** New development in bitcoin, ether etfs draw $1.1 billion in best inflow week since april, despite low volume.
 
-**Link:** [https://www.theblock.co/news/business/2026-08-06-bitcoin-miners-mara-cleanspark-double-digital-revenue-drops-ai-infrastructure-pivot-411049?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/business/2026-08-06-bitcoin-miners-mara-cleanspark-double-digital-revenue-drops-ai-infrastructure-pivot-411049?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://www.theblock.co/news/markets/2026-08-08-bitcoin-ether-etfs-draw-1-1-billion-in-best-inflow-week-since-april-despite-low-volume-411204?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/markets/2026-08-08-bitcoin-ether-etfs-draw-1-1-billion-in-best-inflow-week-since-april-despite-low-volume-411204?utm_source=rss&utm_medium=rss) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. SharpLink CEO warns EIP-8363 could kill ETH’s biggest advantage over Bitcoin
+
+**Summary:** The "Tapered Issuance Burn" proposal would phase in a rising burn of consensus rewards to limit the amount of ETH staked.
+
+**Why it matters:** New development in sharplink ceo warns eip-8363 could kill eth’s biggest advantage over bitcoin.
+
+**Link:** [https://www.theblock.co/news/defi/2026-08-07-sharplink-ceo-warns-eip-8363-could-kill-eths-biggest-advantage-over-bitcoin-411186?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/defi/2026-08-07-sharplink-ceo-warns-eip-8363-could-kill-eths-biggest-advantage-over-bitcoin-411186?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. BTCPay warns of actively exploited vulnerability that could drain funds
+
+**Summary:** Makers of the open source bitcoin payment processor BTCPay urged users to update their servers to version 2.4.2.
+
+**Why it matters:** New development in btcpay warns of actively exploited vulnerability that could drain funds.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-08-07-btcpay-warns-actively-exploited-vulnerability-could-drain-funds-411170?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/ecosystems/2026-08-07-btcpay-warns-actively-exploited-vulnerability-could-drain-funds-411170?utm_source=rss&utm_medium=rss) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Security` `Open Source`
 
 
 ## Markets / Tech / Finance
 
-### 1. 2026.32: Earnings and Learnings
+### 1. Reading List 08/08/2026
 
-**Summary:** The best Stratechery content from the week of August 3, 2026, including earnings exposure, OpenAI's answer to Apple, and all about LeBron in Philly.
+**Summary:** The Endangered Species Act and housing production, why it&#8217;s hard for LEGO to use 3D printing, robotic welding and shipbuilding, modular data centers, and more.
 
-**Why it matters:** New development in 2026.32.
+**Why it matters:** New development in reading list 08/08/2026.
 
-**Link:** [https://stratechery.com/2026/earnings-and-learnings/](https://stratechery.com/2026/earnings-and-learnings/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/reading-list-08082026](https://www.construction-physics.com/p/reading-list-08082026) | Source: Construction Physics
 
-**Confidence:** MED
-
-
-### 2. Scalable estimation of VARMA models
-
-**Summary:** Vector autoregressive moving-average (VARMA) models have long been considered impractical beyond moderate dimensions: the likelihood is non-convex, the parametrization is identified only up to equivalence, and every evaluation costs a pass over the e
-
-**Why it matters:** Yet their moving-average term captures with a few parameters what a pure autoregression matches only with many lags.
-
-**Link:** [http://arxiv.org/abs/2608.06340v1](http://arxiv.org/abs/2608.06340v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 3. What Will the 21st Century ROAD to Housing Act Do for Housing Supply?
+### 2. Trump Media’s $6.4 billion crypto venture canceled amid escalating Trump ethics concerns
 
-**Summary:** A few weeks ago the 21st Century ROAD to Housing Act became law.
+**Summary:** Trump Media &#038; Technology Group and Crypto.com scrapped plans for a $6.42 billion digital-asset treasury venture.
 
-**Why it matters:** This is an enormous housing bill that&#8217;s been in the works for roughly a year &#8212; I first discussed it on Statecraft back in 2025 &#8212; and folks are optimistic that it will, per its descri
+**Why it matters:** The move unwinds one of the largest crypto projects connected to President Donald Trump as scrutiny of his family’s digital-asset businesses intensifies in Washington.
 
-**Link:** [https://www.construction-physics.com/p/what-will-the-21st-century-road-to](https://www.construction-physics.com/p/what-will-the-21st-century-road-to) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 4. Trump revives threat to sack Fed governor Lisa Cook
-
-**Summary:** Move comes after Supreme Court ruled in June that policymaker could remain in her position while case is resolved
-
-**Why it matters:** New development in trump revives threat to sack fed governor lisa cook.
-
-**Link:** [https://www.ft.com/content/0012c7c9-fb31-4c90-a2e7-e65bd4629b22?syn-25a6b1a6=1](https://www.ft.com/content/0012c7c9-fb31-4c90-a2e7-e65bd4629b22?syn-25a6b1a6=1) | Source: UK homepage
+**Link:** [https://cryptoslate.com/trump-medias-6-4-billion-crypto-venture-canceled-amid-escalating-trump-ethics-concerns/](https://cryptoslate.com/trump-medias-6-4-billion-crypto-venture-canceled-amid-escalating-trump-ethics-concerns/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Bitcoin tops $65,000 after ‘massive surprise’ US jobs miss
+### 3. Bitcoin faces $70,000 breakout or $60,000 drop this weekend as Hormuz tensions rise
 
-**Summary:** Bitcoin topped $65,000 after U.S.
+**Summary:** Bitcoin traded near $65,000 heading into the weekend, sitting at the center of two macro forces pulling in opposite directions.
 
-**Why it matters:** payrolls fell 23,000 in July versus an 80,000 forecast, pushing traders to price out a September Fed rate hike.
+**Why it matters:** The Aug.
 
-**Link:** [https://www.theblock.co/news/markets/2026-08-07-bitcoin-tops-65000-after-massive-surprise-us-jobs-miss-411154?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/markets/2026-08-07-bitcoin-tops-65000-after-massive-surprise-us-jobs-miss-411154?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://cryptoslate.com/bitcoin-faces-70000-breakout-or-60000-drop-this-weekend-as-hormuz-tensions-rise/](https://cryptoslate.com/bitcoin-faces-70000-breakout-or-60000-drop-this-weekend-as-hormuz-tensions-rise/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Weak Jobs Data Masked by Falling Unemployment
+
+**Summary:** The US unexpectedly lost 23,000 jobs in July while unemployment fell to 4.1%, a decline driven by fewer people participating in the labor force rather than stronger employment.
+
+**Why it matters:** Bloomberg News Economics Chief US Economist Anna Wong joins Bloomberg This Weekend and explains to hosts David Gura and Christina Ruffini that the weak payrolls and persistent downward revisions point
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-08/weak-jobs-data-masked-by-falling-unemployment-video](https://www.bloomberg.com/news/videos/2026-08-08/weak-jobs-data-masked-by-falling-unemployment-video) | Source: Bloomberg Markets
 
 **Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Fintech That Soared on Trump Sells Core Business for $12 Million
+
+**Summary:** A virtually unknown fintech that catapulted into the headlines and cracked a $1 billion market value after signing a deal with the Trump family’s crypto platform last year has sold its core business for about $12 million.
+
+**Why it matters:** New development in fintech that soared on trump sells core business for $12 million.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-08-08/fintech-that-soared-on-trump-sells-core-business-for-12-million](https://www.bloomberg.com/news/articles/2026-08-08/fintech-that-soared-on-trump-sells-core-business-for-12-million) | Source: Bloomberg Markets
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. DREAM: LLM-based Dynamic Role-playing via Event-Aware Memory Graph
+### 1. DreamGuard: Efficient Runtime Guardrail for LLM Agents via Risk-Aware World Model
 
-**Summary:** arXiv:2608.05170v1 Announce Type: new Abstract: Role-playing agents (RPAs) have emerged as a key application of large language models, enabling immersive and high-fidelity character simulation.
+**Summary:** As large language model (LLM) agents increasingly invoke external tools and interact with real-world systems, unsafe actions may cause irreversible consequences on external states, user data, and downstream services.
 
-**Why it matters:** Accurate role-playing of established characters requires not only stylistic imitation but also temporally consistent and causally grounded behavioral reasoning.
+**Why it matters:** Recent runtime guardrails mitigate such risks by checking proposed actions before execution, but many remain reactive: they primarily assess the apparent safety of the current action, lacking an expli
 
-**Link:** [https://arxiv.org/abs/2608.05170](https://arxiv.org/abs/2608.05170) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.05695v1](http://arxiv.org/abs/2608.05695v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering
+
+**Summary:** Electronic health record (EHR) feature engineering is a major bottleneck in clinical research and AI, accounting for 39-45% of data scientists' workload.
+
+**Why it matters:** This is especially pronounced in heart failure, which affects an estimated 6.7 million U.S.
+
+**Link:** [http://arxiv.org/abs/2608.06366v1](http://arxiv.org/abs/2608.06366v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Constraint-First Reasoning: A Training-Free Protocol for Exploiting Answer-Space Constraints in Mathematical Problem Solving
+### 3. The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping
 
-**Summary:** arXiv:2608.05254v1 Announce Type: new Abstract: Large language models can derive a plausible mathematical object yet still violate explicit requirements--for example, by omitting a modular reduction, returning a non-integer, or using the wrong encode
+**Summary:** Real-world video benchmarks provide broad coverage, but their fixed clips entangle event count, rate, duration, and visual complexity, making failure modes hard to isolate.
 
-**Why it matters:** We introduce Constraint-First Reasoning (CFR), a training-free two-stage prompting protocol: Stage 1 extracts and summarizes constraints entailed by the problem, and Stage 2 solves while checking inte
+**Why it matters:** While existing programmatic benchmarks offer better control, they score only the final answer rather than auditing reported events against executable ground truth.
 
-**Link:** [https://arxiv.org/abs/2608.05254](https://arxiv.org/abs/2608.05254) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06361v1](http://arxiv.org/abs/2608.06361v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
-
-
-### 3. Example-Guided Prompting for Document-Level Text Simplification
-
-**Summary:** arXiv:2608.05447v1 Announce Type: new Abstract: Document-level text simplification requires large language models (LLMs) to rewrite complex documents while preserving meaning, readability, and discourse coherence.
-
-**Why it matters:** Although prompt-based LLMs have shown promising performance, they often produce inconsistent simplifications because textual instructions alone provide limited guidance for complex document-level tran
-
-**Link:** [https://arxiv.org/abs/2608.05447](https://arxiv.org/abs/2608.05447) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 4. Different Perturbations, Different Mechanisms: Understanding Continued Pre-training for Zero-Shot Dialect Robustness
+### 4. Benchmarking the Benchmarks: Evaluating Benchmarks for Conversational Agents
 
-**Summary:** arXiv:2608.05510v1 Announce Type: new Abstract: Dialectal variation remains a major challenge for multilingual language models.
+**Summary:** Task-oriented conversational agents are evaluated using curated or automatically generated benchmarks, yet benchmark quality is rarely assessed.
 
-**Why it matters:** Perturbation-based continued pre-training (CPT) has emerged as a promising approach to improving robustness, yet existing work largely evaluates individual perturbation strategies in isolation and pro
+**Why it matters:** Poor benchmarks may contain inconsistent tasks, simplistic scenarios, or limited policy coverage, leading to unreliable evaluations.
 
-**Link:** [https://arxiv.org/abs/2608.05510](https://arxiv.org/abs/2608.05510) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06329v1](http://arxiv.org/abs/2608.06329v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. FOCUS: Decoupling Expert Personas in LLMs to Enhance Domain Expert Capabilities
+### 5. Bias Analysis of L2 Speaking Assessment Systems Using Concept Activation Vectors
 
-**Summary:** arXiv:2608.05611v1 Announce Type: new Abstract: Large Language Models (LLMs) can exhibit diverse personas, and activating expert personas has been shown to improve domain expertise and task accuracy.
+**Summary:** Automatic speaking assessment systems are increasingly deployed in high-stakes settings to mark second language (L2) learners' speaking tests, making it critical to show that their scores depend on speaking proficiency rather than irrelevant speaker 
 
-**Why it matters:** However, existing persona control methods often suffer from cross-domain coupling, which may lead to overly aggressive behavior in high-caution domains such as healthcare, or excessive conservatism in
+**Why it matters:** Transformer-based foundation models have improved the accuracy of these L2 speaking graders, but their black-box representations make fairness and interpretability analysis more difficult.
 
-**Link:** [https://arxiv.org/abs/2608.05611](https://arxiv.org/abs/2608.05611) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.06300v1](http://arxiv.org/abs/2608.06300v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-09. Items are ranked by automated relevance scoring; verify before acting.*
