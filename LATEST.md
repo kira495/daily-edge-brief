@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-09
+# Daily Edge Brief — 2026-08-10
 
 ## TL;DR
 
-- Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning. [Scaling]
-- On-policy (Self-)Distillation (OPD / OPSD) has shown strong potential for post-training large language models (LLMs). [LLM]
-- Web agents observe a browser through text, pixels, or both, and the choice is usually fixed once for all tasks. 
-- Positional embeddings (PE) in Transformers encode token distance and order but are largely agnostic to syntactic structure. 
-- While Large Language Models (LLMs) show great promise for personalization, they often lack specialized domain knowledge. [LLM] [Security]
-- Crypto’s favorite buy-the-dip strategy failed to make money for Ethereum and Cardano investors who stuck with it since the start of 2022. 
+- arXiv:2608.06735v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved strong results in improving large language models (LLMs) on tasks with stationary, verifiable rewards, such as mathematical reasoning and code execution. [LLM] [Reasoning]
+- arXiv:2608.06631v1 Announce Type: new Abstract: Cryptanalytic extraction has been demonstrated for ReLU networks, for networks using componentwise activations such as GELU or SiLU, and for a Transformer's final projection matrix. [LLM] [Regulation]
+- arXiv:2608.06410v1 Announce Type: new Abstract: Automated agent design improves agent harnesses through iterative revision, evaluation, and feedback summarization. 
+- arXiv:2608.06699v1 Announce Type: new Abstract: Agentic multimodal large language models (MLLMs) extend multimodal perception and reasoning with planning, tool use, and interaction in dynamic environments. [LLM] [Reasoning] [Multimodal]
+- arXiv:2608.06663v1 Announce Type: new Abstract: Frontier language models solve reasoning problems in a single forward pass that would have been research contributions years ago, yet fail at multi-hour tasks: losing track of earlier decisions, declari [LLM] [Reasoning]
+- Cooperative UAV-swarm defenses commonly cross-check GNSS positions against measured inter-drone geometry. [DeFi]
 
 ## AI Research
 
-### 1. CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks
+### 1. IB-RL: Isolated Bilateral Reinforcement Learning for Strategic Dialogue Agents
 
-**Summary:** Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning.
+**Summary:** arXiv:2608.06735v1 Announce Type: new Abstract: Reinforcement learning (RL) has achieved strong results in improving large language models (LLMs) on tasks with stationary, verifiable rewards, such as mathematical reasoning and code execution.
 
-**Why it matters:** Executable validation establishes feasibility, yet does not reveal how a task behaves relative to a given solver setting.
+**Why it matters:** In these settings, the environment follows fixed rules and does not adapt strategically to the agent.
 
-**Link:** [http://arxiv.org/abs/2608.06352v1](http://arxiv.org/abs/2608.06352v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06735](https://arxiv.org/abs/2608.06735) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. On-Policy Self-Distillation without Any Supervision
-
-**Summary:** On-policy (Self-)Distillation (OPD / OPSD) has shown strong potential for post-training large language models (LLMs).
-
-**Why it matters:** However, existing methods still rely heavily on external supervision, including ground-truth signals, environmental feedback, or guidance from larger models, and therefore fall short of genuine "self"
-
-**Link:** [http://arxiv.org/abs/2608.06296v1](http://arxiv.org/abs/2608.06296v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Routing Is Least Learnable Where It Is Most Valuable: Bounds on Representation Routing for Web Agents
+### 2. Cryptanalytic Extraction of Isolated Bias-Free GLU Feed-Forward Blocks by Antipodal Separation
 
-**Summary:** Web agents observe a browser through text, pixels, or both, and the choice is usually fixed once for all tasks.
+**Summary:** arXiv:2608.06631v1 Announce Type: new Abstract: Cryptanalytic extraction has been demonstrated for ReLU networks, for networks using componentwise activations such as GELU or SiLU, and for a Transformer's final projection matrix.
 
-**Why it matters:** We measure six observation modes across eight site-model combinations (cells) on VisualWebArena and WebArena and ask what choosing per task would buy.
+**Why it matters:** These methods do not recover the bias-free Gated Linear Unit (GLU) feed-forward blocks used in many modern language models.
 
-**Link:** [http://arxiv.org/abs/2608.06171v1](http://arxiv.org/abs/2608.06171v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06631](https://arxiv.org/abs/2608.06631) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 4. Beyond Sequence Order: Syntax-Informed Positional Embeddings for Transformers
+### 3. ADIAS: Automated Design of Interactive Agentic Systems
 
-**Summary:** Positional embeddings (PE) in Transformers encode token distance and order but are largely agnostic to syntactic structure.
+**Summary:** arXiv:2608.06410v1 Announce Type: new Abstract: Automated agent design improves agent harnesses through iterative revision, evaluation, and feedback summarization.
 
-**Why it matters:** We introduce Syntax-informed Positional Embeddings (SiPE), which learns a lightweight syntactic prior from dependency parses during pretraining and injects it across all three dominant PE families (ab
+**Why it matters:** Existing methods are largely candidate-centric: cross-round experience is organized around candidate agents, which leaves the repair progress implicit.
 
-**Link:** [http://arxiv.org/abs/2608.06111v1](http://arxiv.org/abs/2608.06111v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06410](https://arxiv.org/abs/2608.06410) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Training-Free Token-Level Steering for LLM Personalized Co-Writing
+### 4. AgentPatch: Coarse-to-Fine Weak-Task Repair for Merging Agentic Multimodal Large Language Models
 
-**Summary:** While Large Language Models (LLMs) show great promise for personalization, they often lack specialized domain knowledge.
+**Summary:** arXiv:2608.06699v1 Announce Type: new Abstract: Agentic multimodal large language models (MLLMs) extend multimodal perception and reasoning with planning, tool use, and interaction in dynamic environments.
 
-**Why it matters:** Conventional solutions like fine-tuning struggle with high computational costs and rapid data updates, while Retrieval-Augmented Generation fails to provide fine-grained, token-level steering.
+**Why it matters:** Yet current models are specialized for particular tools or environments, complicating consolidation into a single generalist.
 
-**Link:** [http://arxiv.org/abs/2608.06069v1](http://arxiv.org/abs/2608.06069v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06699](https://arxiv.org/abs/2608.06699) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 5. The Horizon Gap: Planning, Memory, Execution, Training, and Evaluation for Long-Horizon LLM Agents
+
+**Summary:** arXiv:2608.06663v1 Announce Type: new Abstract: Frontier language models solve reasoning problems in a single forward pass that would have been research contributions years ago, yet fail at multi-hour tasks: losing track of earlier decisions, declari
+
+**Why it matters:** We call this the horizon gap and survey 1,547 arXiv papers (2024-2026) collected via systematic seed harvest with a disclosed 26.8% bleed filter, extended by targeted supplementation.
+
+**Link:** [https://arxiv.org/abs/2608.06663](https://arxiv.org/abs/2608.06663) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Bitcoin, XRP, Solana and Tron beat Ethereum and Cardano every month since 2022 on investor buying
+### 1. Rigid-Covert GNSS Spoofing of UAV Swarms: A Structural Blind Spot, Its Detection Limit, and Absolute-Anchor Defenses
 
-**Summary:** Crypto’s favorite buy-the-dip strategy failed to make money for Ethereum and Cardano investors who stuck with it since the start of 2022.
+**Summary:** Cooperative UAV-swarm defenses commonly cross-check GNSS positions against measured inter-drone geometry.
 
-**Why it matters:** An investor who placed $100 into Ethereum every month from January 2022 through August 2026 would have contributed $5,600 but ended up with about $4,898, a 12.5% loss, CryptoRank data showed.
+**Why it matters:** We show that this relative-geometry channel has a structural blind spot: a common, slowly varying translation (a rigid-covert shift, RigidShift) preserves all pairwise distances and is therefore unobs
 
-**Link:** [https://cryptoslate.com/bitcoin-xrp-solana-and-tron-beat-ethereum-and-cardano-every-month-since-2022-on-investor-buying/](https://cryptoslate.com/bitcoin-xrp-solana-and-tron-beat-ethereum-and-cardano-every-month-since-2022-on-investor-buying/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2608.06885v1](http://arxiv.org/abs/2608.06885v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Bitcoin and Ethereum ETFs break $1B in their best week since April and BlackRock brought in 80% of the cash
-
-**Summary:** US-listed spot Bitcoin and Ethereum exchange-traded funds pulled in more than $1 billion in fresh cash this week, with both groups registering their strongest inflows since April as demand for regulated crypto investment products rebounded.
-
-**Why it matters:** Data from SoSoValue shows that spot Bitcoin ETFs attracted $853.54 million during the week ended Aug.
-
-**Link:** [https://cryptoslate.com/bitcoin-and-ethereum-etfs-break-1b-in-their-best-week-since-april-and-blackrock-brought-in-80-of-the-cash/](https://cryptoslate.com/bitcoin-and-ethereum-etfs-break-1b-in-their-best-week-since-april-and-blackrock-brought-in-80-of-the-cash/) | Source: CryptoSlate
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Bitcoin, ether ETFs draw $1.1 billion in best inflow week since April, despite low volume
+### 2. CoinRAG: Contextualized Information Nugget KV Cache Reuse for Long-Context RAG
 
-**Summary:** Bloomberg analyst Eric Balchunas tied the run to the Coldcard wallet exploit, noting several Bitcoin funds have drawn inflows daily since the hack.
+**Summary:** Recent optimization studies on Retrieval-Augmented Generation (RAG) have exploited chunk-level KV cache reuse to avoid processing long retrieved contexts for higher efficiency, while significant information redundancy and noise still remain in the co
 
-**Why it matters:** New development in bitcoin, ether etfs draw $1.1 billion in best inflow week since april, despite low volume.
+**Why it matters:** This paper optimizes the Pareto frontier under low prefill latency constraints while maximizing accuracy by proposing CoinRAG (Contextualized Information Nugget KV Cache Reuse for Long-Context RAG).
 
-**Link:** [https://www.theblock.co/news/markets/2026-08-08-bitcoin-ether-etfs-draw-1-1-billion-in-best-inflow-week-since-april-despite-low-volume-411204?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/markets/2026-08-08-bitcoin-ether-etfs-draw-1-1-billion-in-best-inflow-week-since-april-despite-low-volume-411204?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2608.07458v1](http://arxiv.org/abs/2608.07458v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 4. SharpLink CEO warns EIP-8363 could kill ETH’s biggest advantage over Bitcoin
+### 3. "Operator, can you hear me?" A Faithful Line into the UNISOC Baseband
 
-**Summary:** The "Tapered Issuance Burn" proposal would phase in a rising burn of consensus rewards to limit the amount of ETH staked.
+**Summary:** Baseband processors are reachable over the radio at all times.
 
-**Why it matters:** New development in sharplink ceo warns eip-8363 could kill eth’s biggest advantage over bitcoin.
+**Why it matters:** Their most security-relevant logic runs deep inside protocol state machines: the control-plane handlers that gate registration, authentication, and session setup.
 
-**Link:** [https://www.theblock.co/news/defi/2026-08-07-sharplink-ceo-warns-eip-8363-could-kill-eths-biggest-advantage-over-bitcoin-411186?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/defi/2026-08-07-sharplink-ceo-warns-eip-8363-could-kill-eths-biggest-advantage-over-bitcoin-411186?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [http://arxiv.org/abs/2608.07143v1](http://arxiv.org/abs/2608.07143v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. BTCPay warns of actively exploited vulnerability that could drain funds
+### 4. Sharding Prevents LLM Oversight Failures and Adversarial Exploitation
 
-**Summary:** Makers of the open source bitcoin payment processor BTCPay urged users to update their servers to version 2.4.2.
+**Summary:** arXiv:2608.06422v1 Announce Type: new Abstract: Giving an LLM judge more compute does not necessarily make it check more requirements.
 
-**Why it matters:** New development in btcpay warns of actively exploited vulnerability that could drain funds.
+**Why it matters:** When one call must return many verdicts, some decisions become weakly grounded in the evidence, even when that call receives the same token or tool budget as a panel of separate calls.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-08-07-btcpay-warns-actively-exploited-vulnerability-could-drain-funds-411170?utm_source=rss&utm_medium=rss](https://www.theblock.co/news/ecosystems/2026-08-07-btcpay-warns-actively-exploited-vulnerability-could-drain-funds-411170?utm_source=rss&utm_medium=rss) | Source: The Block
+**Link:** [https://arxiv.org/abs/2608.06422](https://arxiv.org/abs/2608.06422) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 5. RIS-Aided mmWave Localization Under Cross-Link Interference via Beam-Domain ML Fingerprinting
+
+**Summary:** Accurate user equipment (UE) localization is critical for beam management in reconfigurable intelligent surface (RIS)-assisted millimeter-wave (mmWave) based sixth-generation (6G) networks, especially if the direct base-station-UE links are unavailab
+
+**Why it matters:** This paper proposes a beam-domain fingerprint framework that maps the received signal-to-noise ratio (SNR) across a small set of predefined RIS reflection states to the UE azimuth angle and range, wit
+
+**Link:** [http://arxiv.org/abs/2608.07444v1](http://arxiv.org/abs/2608.07444v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 08/08/2026
+### 1. Theoretical Foundations of Communication-Efficient, Robust, and Practical Distributed and Federated Optimization
 
-**Summary:** The Endangered Species Act and housing production, why it&#8217;s hard for LEGO to use 3D printing, robotic welding and shipbuilding, modular data centers, and more.
+**Summary:** arXiv:2608.06563v1 Announce Type: new Abstract: Machine learning and optimization have advanced together, with practical demands motivating new theory and theoretical breakthroughs enabling new applications.
 
-**Why it matters:** New development in reading list 08/08/2026.
+**Why it matters:** Modern large-scale training relies on classical optimization principles, but the constraints of distributed systems require these foundations to be reconsidered.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-08082026](https://www.construction-physics.com/p/reading-list-08082026) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2608.06563](https://arxiv.org/abs/2608.06563) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Trump Media’s $6.4 billion crypto venture canceled amid escalating Trump ethics concerns
-
-**Summary:** Trump Media &#038; Technology Group and Crypto.com scrapped plans for a $6.42 billion digital-asset treasury venture.
-
-**Why it matters:** The move unwinds one of the largest crypto projects connected to President Donald Trump as scrutiny of his family’s digital-asset businesses intensifies in Washington.
-
-**Link:** [https://cryptoslate.com/trump-medias-6-4-billion-crypto-venture-canceled-amid-escalating-trump-ethics-concerns/](https://cryptoslate.com/trump-medias-6-4-billion-crypto-venture-canceled-amid-escalating-trump-ethics-concerns/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
 
 
-### 3. Bitcoin faces $70,000 breakout or $60,000 drop this weekend as Hormuz tensions rise
+### 2. Bypassing Krum: Selection-Aware Backdoor Attacks in Federated Learning
 
-**Summary:** Bitcoin traded near $65,000 heading into the weekend, sitting at the center of two macro forces pulling in opposite directions.
+**Summary:** arXiv:2608.06637v1 Announce Type: new Abstract: Robust aggregation methods are widely used in federated learning to mitigate the impact of adversarial client behavior.
 
-**Why it matters:** The Aug.
+**Why it matters:** Distance-based aggregation rules, such as Krum and Multi-Krum, select updates that are closest to the majority under the assumption that benign updates form a compact cluster.
 
-**Link:** [https://cryptoslate.com/bitcoin-faces-70000-breakout-or-60000-drop-this-weekend-as-hormuz-tensions-rise/](https://cryptoslate.com/bitcoin-faces-70000-breakout-or-60000-drop-this-weekend-as-hormuz-tensions-rise/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2608.06637](https://arxiv.org/abs/2608.06637) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `Rates`
+
+
+### 3. MolBioKG: Grounding Out-of-Graph Molecules in Biomedical Knowledge Graphs via Multi-Resolution Structural Anchoring
+
+**Summary:** arXiv:2608.06713v1 Announce Type: new Abstract: Biomedical knowledge graphs (KGs) accelerate drug discovery, but standard pipelines assume query molecules already exist as graph entities, leaving unregistered molecules disconnected.
+
+**Why it matters:** We address this cold-start challenge, termed the out-of-graph molecule problem, by introducing MolBioKG.
+
+**Link:** [https://arxiv.org/abs/2608.06713](https://arxiv.org/abs/2608.06713) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Unmasking Removal-Budget Confounding: A Matched Operating-Point Evaluation Framework for Adaptive Data Cleaning
+
+**Summary:** arXiv:2608.06511v1 Announce Type: new Abstract: Adaptive data-cleaning methods replace manual filtering thresholds with data-driven partitions.
+
+**Why it matters:** However, changing the partition granularity, the number of groups used to segment samples by estimated corruption risk, can implicitly shift the decision boundary and alter the overall number of remov
+
+**Link:** [https://arxiv.org/abs/2608.06511](https://arxiv.org/abs/2608.06511) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Weak Jobs Data Masked by Falling Unemployment
+### 5. Residual Algebra for Representation-Preserving Learning
 
-**Summary:** The US unexpectedly lost 23,000 jobs in July while unemployment fell to 4.1%, a decline driven by fewer people participating in the labor force rather than stronger employment.
+**Summary:** Learning from heterogeneous representations is usually reduced to feature concatenation, which erases which representation produced an error.
 
-**Why it matters:** Bloomberg News Economics Chief US Economist Anna Wong joins Bloomberg This Weekend and explains to hosts David Gura and Christina Ruffini that the weak payrolls and persistent downward revisions point
+**Why it matters:** We instead algebraize the residual: a representation is a typed object that owns both a coordinate system and the residual it leaves unresolved, and learning is an ordered composition of operators tha
 
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-08/weak-jobs-data-masked-by-falling-unemployment-video](https://www.bloomberg.com/news/videos/2026-08-08/weak-jobs-data-masked-by-falling-unemployment-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. Fintech That Soared on Trump Sells Core Business for $12 Million
-
-**Summary:** A virtually unknown fintech that catapulted into the headlines and cracked a $1 billion market value after signing a deal with the Trump family’s crypto platform last year has sold its core business for about $12 million.
-
-**Why it matters:** New development in fintech that soared on trump sells core business for $12 million.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-08-08/fintech-that-soared-on-trump-sells-core-business-for-12-million](https://www.bloomberg.com/news/articles/2026-08-08/fintech-that-soared-on-trump-sells-core-business-for-12-million) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2608.07349v1](http://arxiv.org/abs/2608.07349v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. DreamGuard: Efficient Runtime Guardrail for LLM Agents via Risk-Aware World Model
+### 1. PsychoAgent: An Affect-Sensitive Cognitive Architecture for Conflict-Aware Memory in LLM Agents
 
-**Summary:** As large language model (LLM) agents increasingly invoke external tools and interact with real-world systems, unsafe actions may cause irreversible consequences on external states, user data, and downstream services.
+**Summary:** Human-like cognition does not select past experience by topical similarity alone: affective significance and unresolved conflict also shape what becomes accessible.
 
-**Why it matters:** Recent runtime guardrails mitigate such risks by checking proposed actions before execution, but many remain reactive: they primarily assess the apparent safety of the current action, lacking an expli
+**Why it matters:** We present PsychoAgent, a cognitive architecture for LLM agents that separates factual and affective memory and integrates both through a conflict-aware executive controller.
 
-**Link:** [http://arxiv.org/abs/2608.05695v1](http://arxiv.org/abs/2608.05695v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.07438v1](http://arxiv.org/abs/2608.07438v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Tracing the Heart: An Evidence-Linked Pipeline for Heart-Failure Feature Engineering
+### 2. CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing
 
-**Summary:** Electronic health record (EHR) feature engineering is a major bottleneck in clinical research and AI, accounting for 39-45% of data scientists' workload.
+**Summary:** Test-time scaling is often implemented by spending more compute along one axis: sampling more solutions, extending a chain of thought, or applying a stronger evaluator.
 
-**Why it matters:** This is especially pronounced in heart failure, which affects an estimated 6.7 million U.S.
+**Why it matters:** Under a fixed inference budget, these choices compete.
 
-**Link:** [http://arxiv.org/abs/2608.06366v1](http://arxiv.org/abs/2608.06366v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.07424v1](http://arxiv.org/abs/2608.07424v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Scaling`
+
+
+### 3. ResidencyRL: Reinforcement Learning in Simulated Clinical Environments
+
+**Summary:** In medical education, physicians convert academic knowledge into clinical expertise through residency: years of training across thousands of encounters, with diverse sources of feedback and progressively greater autonomy.
+
+**Why it matters:** Much of clinical reasoning relies on the patient encounter, a dialogue in which a clinician elicits history, refines diagnostic hypotheses, and decides management under uncertainty.
+
+**Link:** [http://arxiv.org/abs/2608.07418v1](http://arxiv.org/abs/2608.07418v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. The Low Frequency Trap: Video Language Models Fail at Simple Event Bookkeeping
+### 4. Interpretable Unsupervised Community Detection with LLM-Symbolized Structured Processes
 
-**Summary:** Real-world video benchmarks provide broad coverage, but their fixed clips entangle event count, rate, duration, and visual complexity, making failure modes hard to isolate.
+**Summary:** arXiv:2608.06402v1 Announce Type: new Abstract: Community detection is a fundamental task in graph analytics that aims to identify cohesive groups of entities with similar behaviors or interests.
 
-**Why it matters:** While existing programmatic benchmarks offer better control, they score only the final answer rather than auditing reported events against executable ground truth.
+**Why it matters:** Classic objective-driven methods struggle with complex graph structures, while deep-learning approaches improve performance at the expense of interpretability and rely on labeled data and training.
 
-**Link:** [http://arxiv.org/abs/2608.06361v1](http://arxiv.org/abs/2608.06361v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06402](https://arxiv.org/abs/2608.06402) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. Benchmarking the Benchmarks: Evaluating Benchmarks for Conversational Agents
-
-**Summary:** Task-oriented conversational agents are evaluated using curated or automatically generated benchmarks, yet benchmark quality is rarely assessed.
-
-**Why it matters:** Poor benchmarks may contain inconsistent tasks, simplistic scenarios, or limited policy coverage, leading to unreliable evaluations.
-
-**Link:** [http://arxiv.org/abs/2608.06329v1](http://arxiv.org/abs/2608.06329v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Bias Analysis of L2 Speaking Assessment Systems Using Concept Activation Vectors
+### 5. A Multi-Agent Framework for Automated Coarse-Grained Molecular Dynamics of Polymers
 
-**Summary:** Automatic speaking assessment systems are increasingly deployed in high-stakes settings to mark second language (L2) learners' speaking tests, making it critical to show that their scores depend on speaking proficiency rather than irrelevant speaker 
+**Summary:** arXiv:2608.06694v1 Announce Type: new Abstract: Coarse-grained (CG) molecular dynamics extends polymer simulation beyond the scales accessible to all-atom (AA) methods, but bottom-up CG modeling is laborious.
 
-**Why it matters:** Transformer-based foundation models have improved the accuracy of these L2 speaking graders, but their black-box representations make fairness and interpretability analysis more difficult.
+**Why it matters:** The CG resolution is a design choice, so a transferable parameter set is generally not available and the potentials are derived anew for each polymer mapping.
 
-**Link:** [http://arxiv.org/abs/2608.06300v1](http://arxiv.org/abs/2608.06300v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.06694](https://arxiv.org/abs/2608.06694) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-09. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-10. Items are ranked by automated relevance scoring; verify before acting.*
