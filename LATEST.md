@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-11
+# Daily Edge Brief — 2026-08-12
 
 ## TL;DR
 
-- arXiv:2608.07538v1 Announce Type: new Abstract: As LLM agents move from decision support to autonomous procurement, firms need to know whether delegated negotiators create value, divide it predictably, and avoid money-losing contracts. [LLM]
-- arXiv:2608.07639v1 Announce Type: new Abstract: Agent Skills provide reusable capabilities to LLM agents. [LLM] [DeFi] [Regulation]
-- Test-time scaling often uses an external verifier, such as compilers and test cases in coding or trained value functions in robotics applications, to obtain high-quality rollouts. [LLM] [Reasoning] [Scaling] [Robotics]
-- arXiv:2608.07870v1 Announce Type: new Abstract: Improving sample efficiency remains a core challenge in reinforcement learning (RL), especially in real-world settings like robotics, where data collection is costly. [Robotics]
-- Advances in advanced artificial intelligence tools have sparked research in robot autonomy, but the development of such systems has largely focused on execution rather than verifying the feasibility actions planning models propose. [LLM] [Robotics]
-- arXiv:2608.07772v1 Announce Type: new Abstract: We study policy-based reinforcement learning under the $$-resets interaction protocol of Kakade and Langford [KL02]. 
+- arXiv:2608.10149v1 Announce Type: new Abstract: Due to the diversity of real-world time series, no single forecasting model consistently dominates across all samples. [LLM] [Reasoning]
+- ReRound (Reconstructive Rounding) is a post-training quantization method that addresses the midpoint ambiguity inherent in standard round-to-nearest (RTN) schemes when quantizing weights near the centers of quantization intervals. [LLM]
+- arXiv:2608.10333v1 Announce Type: new Abstract: LLM agents execute heterogeneous sequences of model calls within a single task: some invocations require careful reasoning, while others are structured steps such as formatting or tool-argument construc [LLM] [Reasoning] [Security]
+- arXiv:2608.10021v1 Announce Type: new Abstract: Self-attention models content-dependent interactions between tokens but does not by itself encode token order. [Scaling]
+- arXiv:2608.10258v1 Announce Type: new Abstract: Large language models (LLMs) increasingly provide conversational health information that may influence treatment decisions, yet existing benchmarks do not isolate whether medication-safety boundaries pe [LLM]
+- arXiv:2608.10204v1 Announce Type: new Abstract: Safe reinforcement learning maximizes reward subject to safety constraints. [Security] [DeFi]
 
 ## AI Research
 
-### 1. When LLM Agents Negotiate: Private Information and Dynamic Bargaining in Supply Chains
+### 1. REATS: LLM Reasoning-based Ensemble Learning for Adaptive Time Series Forecasting
 
-**Summary:** arXiv:2608.07538v1 Announce Type: new Abstract: As LLM agents move from decision support to autonomous procurement, firms need to know whether delegated negotiators create value, divide it predictably, and avoid money-losing contracts.
+**Summary:** arXiv:2608.10149v1 Announce Type: new Abstract: Due to the diversity of real-world time series, no single forecasting model consistently dominates across all samples.
 
-**Why it matters:** We study this in a canonical supply chain bargaining problem: a buyer with private demand information negotiates a quantity-payment contract with an uninformed seller.
+**Why it matters:** Ensemble learning addresses this by combining complementary model strengths, yet existing methods rely on fixed rules or black-box models based solely on numerical inputs, failing to leverage LLM reas
 
-**Link:** [https://arxiv.org/abs/2608.07538](https://arxiv.org/abs/2608.07538) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.10149](https://arxiv.org/abs/2608.10149) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. ReRound: Reconstructive Rounding to Resolve Midpoint Ambiguity in Calibration-Free LLM Quantization
+
+**Summary:** ReRound (Reconstructive Rounding) is a post-training quantization method that addresses the midpoint ambiguity inherent in standard round-to-nearest (RTN) schemes when quantizing weights near the centers of quantization intervals.
+
+**Why it matters:** Starting from a pretrained LLM, ReRound trains a conditional diffusion model to produce continuous reconstructions of low-bit weights for the LLM.
+
+**Link:** [http://arxiv.org/abs/2608.11045v1](http://arxiv.org/abs/2608.11045v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. SkillConsist: Detecting Inconsistencies in Agent Skills via Bidirectional Graph Alignment
+### 3. MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale
 
-**Summary:** arXiv:2608.07639v1 Announce Type: new Abstract: Agent Skills provide reusable capabilities to LLM agents.
+**Summary:** arXiv:2608.10333v1 Announce Type: new Abstract: LLM agents execute heterogeneous sequences of model calls within a single task: some invocations require careful reasoning, while others are structured steps such as formatting or tool-argument construc
 
-**Why it matters:** Agent Skill inconsistencies can expose undisclosed dangerous behavior or cause wrong Skill selection.
+**Why it matters:** Prior routing methods exploit this asymmetry by assigning easy invocations to a cheaper small model and difficult ones to a large model.
 
-**Link:** [https://arxiv.org/abs/2608.07639](https://arxiv.org/abs/2608.07639) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.10333](https://arxiv.org/abs/2608.10333) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
-
-
-### 3. Consilience for Verifier-Free Test-Time Scaling
-
-**Summary:** Test-time scaling often uses an external verifier, such as compilers and test cases in coding or trained value functions in robotics applications, to obtain high-quality rollouts.
-
-**Why it matters:** Verifier-free test-time scaling (or VF-TTS) is gaining extensive attention as a mechanism to enhance Large Language Model (LLM) reasoning, primarily because we do not have access to such high-quality 
-
-**Link:** [http://arxiv.org/abs/2608.09898v1](http://arxiv.org/abs/2608.09898v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Robotics`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
 
 
-### 4. V-Simba: Unleashing the Architectural Potential of RL in Visual Continuous Control
+### 4. Position Encoding in Transformers: From Absolute and Relative Methods to Rotary Position Embeddings and Long-Context Scaling
 
-**Summary:** arXiv:2608.07870v1 Announce Type: new Abstract: Improving sample efficiency remains a core challenge in reinforcement learning (RL), especially in real-world settings like robotics, where data collection is costly.
+**Summary:** arXiv:2608.10021v1 Announce Type: new Abstract: Self-attention models content-dependent interactions between tokens but does not by itself encode token order.
 
-**Why it matters:** This challenge is pronounced in visual RL, where high-dimensional inputs often obscure learning signals.
+**Why it matters:** Position encoding addresses this limitation by introducing absolute coordinates, relative distances, or position-dependent rotations into Transformer representations and attention scores.
 
-**Link:** [https://arxiv.org/abs/2608.07870](https://arxiv.org/abs/2608.07870) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 5. Agentic Harnesses: LLM-Driven Verification Layers for Robot Autonomy
-
-**Summary:** Advances in advanced artificial intelligence tools have sparked research in robot autonomy, but the development of such systems has largely focused on execution rather than verifying the feasibility actions planning models propose.
-
-**Why it matters:** Like general-purpose LLMs, robotics planning models carry risks: biased toward user-specified goals, they may suggest actions misaligned with scientific ethics, they may be unsafe due to an inability 
-
-**Link:** [http://arxiv.org/abs/2608.09857v1](http://arxiv.org/abs/2608.09857v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-## Crypto / Web3
-
-### 1. The Sample Complexity of Policy Learning with Mu-Resets
-
-**Summary:** arXiv:2608.07772v1 Announce Type: new Abstract: We study policy-based reinforcement learning under the $$-resets interaction protocol of Kakade and Langford [KL02].
-
-**Why it matters:** This interaction protocol enables the learner to sample trajectories from a given exploratory reset distribution $$, in addition to the starting distribution.
-
-**Link:** [https://arxiv.org/abs/2608.07772](https://arxiv.org/abs/2608.07772) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Mismatch Matters: On-Policy Distillation Beyond Token Agreement
-
-**Summary:** On-policy distillation (OPD) has emerged as a core component of modern LLM post-training pipelines, yet we reveal a failure mode: degenerate agreement, where students exploit repetitive loops to achieve near-perfect token agreement with the teacher d
-
-**Why it matters:** We therefore shift our focus from agreement to teacher-student mismatch, and find that mismatch tokens can be mainly categorized into two types: student-excess tokens and student-deficit tokens.
-
-**Link:** [http://arxiv.org/abs/2608.09836v1](http://arxiv.org/abs/2608.09836v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
-
-
-### 3. Finite Constant Frontiers and Auditable Regret Certificates for Average-Reward Reinforcement Learning
-
-**Summary:** arXiv:2608.07725v1 Announce Type: new Abstract: Average-reward reinforcement-learning regret is known up to logarithmic factors, but the numerical content of published guarantees is difficult to compare because probability mode, structural parameter,
-
-**Why it matters:** We introduce a constant-aware comparison protocol and derive an explicit finite lower certificate for communicating MDPs.
-
-**Link:** [https://arxiv.org/abs/2608.07725](https://arxiv.org/abs/2608.07725) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Track me if you can: Ephemeral coin tracing
-
-**Summary:** Privacy-preserving payment systems are well understood, yet their adoption in regulated settings, such as central bank digital currencies (CBDCs), institutional stablecoins, and other compliant payment infrastructures, has been limited by concerns ov
-
-**Why it matters:** Regulators counter financial crime with a toolbox of complementary measures to identify, trace, and stop criminal actors.
-
-**Link:** [http://arxiv.org/abs/2608.09249v1](http://arxiv.org/abs/2608.09249v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.10021](https://arxiv.org/abs/2608.10021) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. A Bird's-Eye View on Security Considerations in RFCs
+### 5. TAF-MED: Multi-Turn Safety Refusal Collapse in LLMs Under Declared Self-Treatment Intent
 
-**Summary:** Request for comments (RFCs) are Internet standards, memorandums, and related technical documents about core Internet protocols made via and released by the Internet Engineering Task Force (IETF).
+**Summary:** arXiv:2608.10258v1 Announce Type: new Abstract: Large language models (LLMs) increasingly provide conversational health information that may influence treatment decisions, yet existing benchmarks do not isolate whether medication-safety boundaries pe
 
-**Why it matters:** In the early 1990s each RFC was required to have a section for security considerations.
+**Why it matters:** We introduce TAF-MED, a physician-reviewed benchmark of 500 fixed three-turn scenarios, and evaluate eight LLMs across 4,000 conversations.
 
-**Link:** [http://arxiv.org/abs/2608.09865v1](http://arxiv.org/abs/2608.09865v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.10258](https://arxiv.org/abs/2608.10258) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+## Crypto / Web3
+
+### 1. Boundary-Seeking Policy Gradient for Safe Reinforcement Learning
+
+**Summary:** arXiv:2608.10204v1 Announce Type: new Abstract: Safe reinforcement learning maximizes reward subject to safety constraints.
+
+**Why it matters:** For Constrained Markov Decision Processes, the linear-programming view over occupancy measures implies that whenever the constraint is active at optimality, the optimal policy lies exactly on the cons
+
+**Link:** [https://arxiv.org/abs/2608.10204](https://arxiv.org/abs/2608.10204) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 2. Statistically-Secure Bit Commitment and Coin Flipping Protocols Based on Quantum Hardware Assumptions
+
+**Summary:** Bit commitment is impossible to achieve with unconditional security, even in quantum cryptogra- phy.
+
+**Why it matters:** We show that statistically secure bit commitment, satisfying both hiding and binding, can be constructed from hybrid locked physical unclonable functions (HLPUFs), a hardware primitive that combines c
+
+**Link:** [http://arxiv.org/abs/2608.11187v1](http://arxiv.org/abs/2608.11187v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
+### 3. Strategy’s $4.6 billion cash buffer gives it almost 3 years before Bitcoin sales create real stress
+
+**Summary:** The company now treats BTC as a managed reserve for dollar obligations, testing whether sales can remain voluntary.
+
+**Why it matters:** The post Strategy’s $4.6 billion cash buffer gives it almost 3 years before Bitcoin sales create real stress appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/strategys-4-6-billion-cash-buffer-gives-it-almost-3-years-before-bitcoin-sales-become-a-bigger-test/](https://cryptoslate.com/strategys-4-6-billion-cash-buffer-gives-it-almost-3-years-before-bitcoin-sales-become-a-bigger-test/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Quoting OpenClaw (running Opus 4.6)
+
+**Summary:** The API has zero authorisations checks on cancelling other people's reservations … I tested this with the person in waitlist position #1 — and it actually went through.
+
+**Why it matters:** So you've moved from #4 to #3 already.
+
+**Link:** [https://simonwillison.net/2026/Aug/10/openclaw/#atom-everything](https://simonwillison.net/2026/Aug/10/openclaw/#atom-everything) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. Bitcoin slips toward $64,000 as traders await Wednesday’s inflation test
+
+**Summary:** Bitcoin eased toward $64,000 before Wednesday's US CPI report, with analysts split on whether the stall breaks higher or reverses.
+
+**Why it matters:** New development in bitcoin slips toward $64,000 as traders await wednesday’s inflation test.
+
+**Link:** [https://www.theblock.co/news/markets/2026-08-11-bitcoin-slips-toward-64000-as-traders-await-wednesdays-inflation-test-411418](https://www.theblock.co/news/markets/2026-08-11-bitcoin-slips-toward-64000-as-traders-await-wednesdays-inflation-test-411418) | Source: The Block
+
+**Confidence:** MED
+
+
 ## Markets / Tech / Finance
 
-### 1. Real-Time Climate Risk Assessment for Supply Chain Resilience: A Data-Driven Nowcasting Framework for Colombian Agriculture
+### 1. Self-evolving Agentic Customer Support System at LinkedIn
 
-**Summary:** This paper presents a methodological framework for real-time climate risk assessment using data-driven nowcasting techniques to enhance supply chain resilience in Colombian agricultural contexts.
+**Summary:** arXiv:2608.10224v1 Announce Type: new Abstract: Enterprise support agents operate in rapidly changing environments where policies, product capabilities, and knowledge bases evolve continuously, making static assistants brittle and costly to maintain.
 
-**Why it matters:** Climate variability in Colombia, characterized by irregular rainfall, temperature fluctuations, and recurrent extreme events, has a direct impact on agricultural production and logistics, particularly
+**Why it matters:** We present LinkedIn's self-evolving agentic support system, which integrates retrieval-augmented generation with evolutionary auto-prompting and a modular, production-aligned evaluation framework to e
 
-**Link:** [http://arxiv.org/abs/2608.09846v1](http://arxiv.org/abs/2608.09846v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Neural Operators for Immersed-Boundary Soft Swimmers Locomotion
-
-**Summary:** arXiv:2608.07722v1 Announce Type: new Abstract: High-fidelity immersed-boundary simulation resolves the coupled motion of a deforming swimmer and its surrounding flow, but the resulting cost limits repeated evaluations for engineering design, paramet
-
-**Why it matters:** We develop neural-operator surrogates for temporal prediction of the hydrodynamic fields generated by planar and volumetric eel swimmers.
-
-**Link:** [https://arxiv.org/abs/2608.07722](https://arxiv.org/abs/2608.07722) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 3. When Does Trace-Driven Evaluation Mislead MoE Expert Caching? Replay Semantics, Workload Contamination, and Operating Regimes
-
-**Summary:** arXiv:2608.07911v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models have outgrown accelerator memory, and offloading expert weights to host memory is now standard.
-
-**Why it matters:** This makes expert cache management an attractive lever: a policy that raised the hit rate would cut expert traffic per token.
-
-**Link:** [https://arxiv.org/abs/2608.07911](https://arxiv.org/abs/2608.07911) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.10224](https://arxiv.org/abs/2608.10224) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Generative AI for Encrypted Traffic Analysis: Synthetic Dataset Generation and Classifier Evaluation
+### 2. Seeds Before Objectives: Rethinking Evaluation for Low-Resource Garhwali ASR
 
-**Summary:** Network traffic analysis faces significant challenges with encrypted communications, primarily due to limited visibility into packet contents and the inherent imbalance in available datasets, particularly for anomalous traffic patterns.
+**Summary:** arXiv:2608.10670v1 Announce Type: new Abstract: At corpus sizes typical of low-resource dialects, single-run comparisons can yield gains that do not replicate.
 
-**Why it matters:** This paper addresses these challenges by exploring Generative AI (GAI) techniques to create realistic and balanced synthetic encrypted traffic datasets.
+**Why it matters:** We show this for Garhwali, an under-resourced Indo-Aryan language of the central Himalaya, building the first reproducible multi-seed ASR benchmark on the official VAANI splits, with per-seed outputs 
 
-**Link:** [http://arxiv.org/abs/2608.09852v1](http://arxiv.org/abs/2608.09852v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.10670](https://arxiv.org/abs/2608.10670) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. R4DSG: Relative 4D Scene Graph Memory for Object-Centric Question Answering in Long Egocentric Video
+
+**Summary:** Long-horizon egocentric video is a rich substrate for wearable AI assistants, but object-centric questions such as where an item was moved, when it last changed state, or why it was relocated remain difficult because caption- and transcript-based mem
+
+**Why it matters:** Existing long-video QA methods mainly emphasize temporal grounding and clip retrieval, while prior 3D scene-graph methods typically assume stronger geometry than free-moti
+
+**Link:** [http://arxiv.org/abs/2608.11017v1](http://arxiv.org/abs/2608.11017v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Adaptive Two-Level Allocation of a Conserved Capacity Budget Across Locations and Service Classes
+### 4. From Prediction to Incrementality: Causal Optimization for Large-Scale Targeting and Recommendation
 
-**Summary:** arXiv:2608.07747v1 Announce Type: new Abstract: We study how to share a single conserved capacity budget across many locations and two service classes when demand is uneven, time-varying, and can exceed supply.
+**Summary:** arXiv:2608.10182v1 Announce Type: new Abstract: Large-scale targeting and recommendation systems are typically built around predictive scores fed into heuristic or local allocation.
 
-**Why it matters:** The shape recurs: an origin's request-rate cap split across its edge locations, a licensed throughput cap across premium and standard tenants, or an egress budget between latency-critical and batch wo
+**Why it matters:** When the business goal is incremental impact, as in marketing campaigns, incentives, and notifications, this paradigm systematically misallocates resources toward users who would have acted anyway.
 
-**Link:** [https://arxiv.org/abs/2608.07747](https://arxiv.org/abs/2608.07747) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.10182](https://arxiv.org/abs/2608.10182) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. A matched-integrator evaluation of Hamiltonian neural networks on pendulum and Kepler dynamics
+
+**Summary:** arXiv:2608.10235v1 Announce Type: new Abstract: Hamiltonian Neural Networks (HNNs) parameterize conservative dynamics through a learned scalar Hamiltonian, providing an architectural prior that is absent from generic vector-field neural networks.
+
+**Why it matters:** We evaluate this prior under a controlled protocol in which an HNN and a parameter-matched feedforward baseline are trained on the same RK4-generated trajectories, use the same central-difference deri
+
+**Link:** [https://arxiv.org/abs/2608.10235](https://arxiv.org/abs/2608.10235) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Contextual Value Alignment via Multilayer Combinatorial Fusion
+### 1. MUSE: A Full-Text Cross-Domain Knowledge Base of Scientific Problems, Solutions, and Rationales
 
-**Summary:** arXiv:2608.07642v1 Announce Type: new Abstract: Aligning large language models (LLMs) with human values remains a major challenge, especially for trustworthy AI.
+**Summary:** Scientific papers contain fine-grained records of problem solving: authors mention technical obstacles and methods that were used to address them, often along with reasoning on why those methods were chosen.
 
-**Why it matters:** While existing approaches such as RLHF, CAI, and their variants have achieved promising results, they often rely on a single-agent framework and a unified reward system.
+**Why it matters:** We introduce MUSE (Mining Underlying Scientific Explanations), a full-text, multi-domain resource of scientific Problem-Solution-Rationale (P-S-R) triplets.
 
-**Link:** [https://arxiv.org/abs/2608.07642](https://arxiv.org/abs/2608.07642) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Beyond Naturalness: Probing Automated Text-To-Speech Evaluators on Linguistically Grounded Dimensions
-
-**Summary:** Automated Text-to-Speech (TTS) evaluation methods (Mean Opinion Score (MOS) predictors and Audio Large Language Models (Audio-LLM) judges) are expected to reflect human perception, yet it is unclear how well they capture the distinct aspects of speec
-
-**Why it matters:** We deconstruct "naturalness" into a linguistically grounded annotation schema spanning 10 distinct perceptual dimensions, and use it to construct the first dimension-level meta-evaluation benchmark fo
-
-**Link:** [http://arxiv.org/abs/2608.09930v1](http://arxiv.org/abs/2608.09930v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Agent-MD: Selective LLM Intervention with Event-Driven Escalation for Stateful GCMC--MD Campaigns
-
-**Summary:** arXiv:2608.07637v1 Announce Type: new Abstract: Long-running molecular simulation campaigns require repeated continuation from saved states, provenance-aware progression, adaptive assessment, and occasional interpretation of workflow conditions that 
-
-**Why it matters:** Here, we present Agent-MD, a framework that places large language model (LLM) reasoning selectively at campaign construction and event-triggered review, while routine simulation, analysis, continuatio
-
-**Link:** [https://arxiv.org/abs/2608.07637](https://arxiv.org/abs/2608.07637) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. CommitKV: Lifecycle-Aware KV Cache Compression via Commit Transitions for Multi-Turn Agents
-
-**Summary:** arXiv:2608.07855v1 Announce Type: new Abstract: Multi-turn Reasoning-and-Acting (ReAct) agents accumulate growing trajectories of reasoning, tool calls, and observations.
-
-**Why it matters:** Their key-value (KV) caches grow accordingly, increasing memory use and attention cost during model inference.
-
-**Link:** [https://arxiv.org/abs/2608.07855](https://arxiv.org/abs/2608.07855) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.10974v1](http://arxiv.org/abs/2608.10974v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. WuYuEval: A Multi-Level Benchmark for Large Language Models in Solid Waste Management
+### 2. Toward Human Rights Benchmarking for LLMs: A Pilot Methodology
 
-**Summary:** arXiv:2608.07529v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as technical assistants, but their competence in solid waste management (SWM) remains difficult to assess because existing benchmarks emphasize general
+**Summary:** arXiv:2608.10268v1 Announce Type: new Abstract: Large language models (LLMs) increasingly mediate legal determinations over what human rights are realized, and how.
 
-**Why it matters:** We introduce WuYuEval, a multi-level benchmark for evaluating LLMs in SWM across foundational knowledge, domain reasoning, and expert decision-ma
+**Why it matters:** Yet, no evaluation benchmark exists to assess whether they can reason correctly about human rights law.
 
-**Link:** [https://arxiv.org/abs/2608.07529](https://arxiv.org/abs/2608.07529) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.10268](https://arxiv.org/abs/2608.10268) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 3. Every Token Counts: Exact Likert-Scale Distributions for Measuring LLM Attitudes and Biases
+
+**Summary:** arXiv:2608.10503v1 Announce Type: new Abstract: As Large Language Models (LLMs) are increasingly deployed as autonomous agents, accurately evaluating their latent values and biases is critical.
+
+**Why it matters:** The NLP community typically evaluates models using large, unstructured benchmarks.
+
+**Link:** [https://arxiv.org/abs/2608.10503](https://arxiv.org/abs/2608.10503) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Simplex Relaxation for Discrete Diffusion
+
+**Summary:** arXiv:2608.10615v1 Announce Type: new Abstract: Discrete diffusion models for categorical generation are defined by a corruption kernel, which determines the intermediate state space and the associated reverse prediction problem.
+
+**Why it matters:** We study uniform discrete diffusion and ask whether its training objective and reverse transitions can be enriched without changing the underlying categorical corruption process.
+
+**Link:** [https://arxiv.org/abs/2608.10615](https://arxiv.org/abs/2608.10615) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Test-Time Self-Evolving GUI Visual Grounding via Reflection-Guided On-Policy Self-Distillation
+
+**Summary:** GUI Visual Grounding is a fundamental capability for GUI agents.
+
+**Why it matters:** Existing models typically freeze their parameters after deployment, limiting their ability to adapt to unseen interfaces.
+
+**Link:** [http://arxiv.org/abs/2608.11191v1](http://arxiv.org/abs/2608.11191v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-12. Items are ranked by automated relevance scoring; verify before acting.*
