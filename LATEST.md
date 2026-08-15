@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-14
+# Daily Edge Brief — 2026-08-15
 
 ## TL;DR
 
-- arXiv:2608.12717v1 Announce Type: new Abstract: Mechanistic interpretability of large language models lacks spatially resolved, falsifiable tools for testing whether internal components are specialized for distinct cognitive operations. [LLM]
-- LLM-based agents increasingly rely on external memory to support long-horizon reasoning and interaction. [LLM] [Reasoning] [Scaling]
-- LLM benchmark scores can be precise even when the observation protocol does not identify the behavioral property they are intended to measure. [LLM] [Reasoning]
-- arXiv:2608.12323v1 Announce Type: new Abstract: Specifying a penalty can paradoxically convert a legal obligation into a cost-benefit calculation that favors violation. [Regulation]
-- Analog circuit design is a time-consuming, iterative process in a nonlinear and high-dimensional design space that relies heavily on expert intuition. [LLM] [Reasoning]
-- Blockchains are among the most adversarial environments in computing. [Security]
+- AI agents are increasingly used for programming, but do not provide any guarantee on the correctness of generated code. [DeFi]
+- We present Multi-Agent Reasoning and Coordination (MARC), an open-source framework that replaces monolithic LLM prompting with deterministic multi-agent orchestration for clinical reasoning. [LLM] [Reasoning] [Open Source]
+- Transformer-based language models achieve strong performance but incur substantial inference cost due to repeated high-dimensional matrix multiplications. [LLM]
+- arXiv:2608.12372v1 Announce Type: new Abstract: AI systems are increasingly employed as decision aids, decision delegates, or autonomous decision-makers. [Reasoning]
+- arXiv:2608.12373v1 Announce Type: new Abstract: Large language models are increasingly used in strategic and advisory contexts, yet their safety alignment is typically evaluated in English only. [LLM]
+- Norway’s sovereign wealth fund ended the first half of 2026 with record indirect Bitcoin exposure and a newly disclosed stake in the world’s largest Ethereum treasury company. [Rates]
 
 ## AI Research
 
-### 1. Perturbation-based Regional Interpretability through Subtraction Mapping (PRISM): naming-error dissociations in language models and post-stroke aphasia
+### 1. Vero: Can AI Agents Build Formally Verified Software Repositories?
 
-**Summary:** arXiv:2608.12717v1 Announce Type: new Abstract: Mechanistic interpretability of large language models lacks spatially resolved, falsifiable tools for testing whether internal components are specialized for distinct cognitive operations.
+**Summary:** AI agents are increasingly used for programming, but do not provide any guarantee on the correctness of generated code.
 
-**Why it matters:** We adapt subtraction analysis, the standard framework of human neuroimaging, from biological brains to perturbed transformers, and apply the same logic to both substrates in parallel.
+**Why it matters:** Verified code generation, in which an agent produces both an implementation and a machine-checked proof of its specification, offers a stronger path toward trustworthy AI-generated software.
 
-**Link:** [https://arxiv.org/abs/2608.12717](https://arxiv.org/abs/2608.12717) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.13522v1](http://arxiv.org/abs/2608.13522v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. MARC v1: An Open-Source Multi-Agent Framework for Clinical AI Reasoning and Coordination
+
+**Summary:** We present Multi-Agent Reasoning and Coordination (MARC), an open-source framework that replaces monolithic LLM prompting with deterministic multi-agent orchestration for clinical reasoning.
+
+**Why it matters:** MARC coordinates role-specialized agents for extraction, reasoning, answer generation, and evaluation, with explicit context passing and traceable intermediate outputs, enabling stage-wise failure att
+
+**Link:** [http://arxiv.org/abs/2608.13476v1](http://arxiv.org/abs/2608.13476v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
+
+
+### 3. Reduced Matrix Multiplication: Input-Adaptive Matrix-Product Reduction for LLM Inference
+
+**Summary:** Transformer-based language models achieve strong performance but incur substantial inference cost due to repeated high-dimensional matrix multiplications.
+
+**Why it matters:** We propose Reduced Matrix Multiplication (RMM), a training-free, input-adaptive inference method that reduces Transformer matrix products by selecting informative slices along their contraction dimens
+
+**Link:** [http://arxiv.org/abs/2608.13426v1](http://arxiv.org/abs/2608.13426v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. RippleMem: From Isolated Retrieval to Associative Recollection for Long-Term Agent Memory
+### 4. Position: We Need Practical AI Alignment Methods to Mirror Human Reasoning
 
-**Summary:** LLM-based agents increasingly rely on external memory to support long-horizon reasoning and interaction.
+**Summary:** arXiv:2608.12372v1 Announce Type: new Abstract: AI systems are increasingly employed as decision aids, decision delegates, or autonomous decision-makers.
 
-**Why it matters:** However, the main bottleneck is not simply storing past experience, but recovering the right set of evidence when relevant information is distributed across many interactions.
+**Why it matters:** This position paper argues that in many settings, particularly high-stakes decision-making, we need accurate cognitively-aligned AI systems that reason similarly to their users, and faithfully communi
 
-**Link:** [http://arxiv.org/abs/2608.13334v1](http://arxiv.org/abs/2608.13334v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.12372](https://arxiv.org/abs/2608.12372) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 3. Beyond Local Accuracy: A Protocol-Level Identifiability Audit for Controlled LLM Reasoning Evaluation
-
-**Summary:** LLM benchmark scores can be precise even when the observation protocol does not identify the behavioral property they are intended to measure.
-
-**Why it matters:** In a controlled, solver-grounded setting, we formalize a protocol-level identifiability audit over a finite behavioral policy class: given policies H, observation support O, and estimand $τ$, we test 
-
-**Link:** [http://arxiv.org/abs/2608.13326v1](http://arxiv.org/abs/2608.13326v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance
+### 5. Don't Want Your LLM to Recommend Nuclear Strike? Try Asking It in Japanese
 
-**Summary:** arXiv:2608.12323v1 Announce Type: new Abstract: Specifying a penalty can paradoxically convert a legal obligation into a cost-benefit calculation that favors violation.
+**Summary:** arXiv:2608.12373v1 Announce Type: new Abstract: Large language models are increasingly used in strategic and advisory contexts, yet their safety alignment is typically evaluated in English only.
 
-**Why it matters:** We demonstrate that this enforcement information paradox systematically occurs in AI agents.
+**Why it matters:** We test nine models from six providers and ask whether the language of a prompt can change a model's decision in a high-stakes scenario.
 
-**Link:** [https://arxiv.org/abs/2608.12323](https://arxiv.org/abs/2608.12323) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.12373](https://arxiv.org/abs/2608.12373) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. AaLLM: An End-to-End Analog Circuit Design Framework from Topology Generation to Sizing Using Large Language Models
-
-**Summary:** Analog circuit design is a time-consuming, iterative process in a nonlinear and high-dimensional design space that relies heavily on expert intuition.
-
-**Why it matters:** Among recent developments, LLMs have introduced a promising approach by bringing natural language reasoning to circuit design tasks.
-
-**Link:** [http://arxiv.org/abs/2608.13472v1](http://arxiv.org/abs/2608.13472v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Smart Contract Invariants Protect Against Cybercriminals
+### 1. Norway’s sovereign fund reaches record 11,549 BTC exposure without buying more Bitcoin
 
-**Summary:** Blockchains are among the most adversarial environments in computing.
+**Summary:** Norway’s sovereign wealth fund ended the first half of 2026 with record indirect Bitcoin exposure and a newly disclosed stake in the world’s largest Ethereum treasury company.
 
-**Why it matters:** Billions are stolen by cybercriminals who exploit vulnerabilities.
+**Why it matters:** Norges Bank Investment Management’s (NBIM) public-equity holdings translated into 11,549 BTC of indirect exposure as of June 30, up 60% from a year earlier and marking the sixth [&#8230;] The post <a 
 
-**Link:** [http://arxiv.org/abs/2608.13191v1](http://arxiv.org/abs/2608.13191v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Ether.fi adds tokenized stocks, metals and Aave-powered portfolio loans in latest ‘neobank’ expansion
-
-**Summary:** Etherfi noted its updated app is “less crypto-forward,” and aimed at attracting “a much broader audience.”
-
-**Why it matters:** New development in ether.fi adds tokenized stocks, metals and aave-powered portfolio loans in latest ‘neobank’ expansion.
-
-**Link:** [https://www.theblock.co/news/defi/2026-08-13-ether-fi-adds-tokenized-stocks-metals-and-aave-powered-portfolio-loans-in-latest-neobank-expansion-411704](https://www.theblock.co/news/defi/2026-08-13-ether-fi-adds-tokenized-stocks-metals-and-aave-powered-portfolio-loans-in-latest-neobank-expansion-411704) | Source: The Block
-
-**Confidence:** MED
-
-
-### 3. Multicoin exits the $1.65 billion Solana treasury company it helped launch eight months ago
-
-**Summary:** Cash fell to $4.5 million while Galaxy loans reached $120 million and 52.7% of reported SOL equivalents were pledged.
-
-**Why it matters:** The post Multicoin exits the $1.65 billion Solana treasury company it helped launch eight months ago appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/multicoin-exits-the-1-65-billion-solana-treasury-company-it-helped-launch-eight-months-ago/](https://cryptoslate.com/multicoin-exits-the-1-65-billion-solana-treasury-company-it-helped-launch-eight-months-ago/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/norways-sovereign-fund-reaches-record-11549-btc-exposure-without-buying-more-bitcoin/](https://cryptoslate.com/norways-sovereign-fund-reaches-record-11549-btc-exposure-without-buying-more-bitcoin/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. Gaming firm GameSquare boasts a $26M Ethereum fortune, but quiet debt fine print leaves just $2.1M in real cash
+### 2. Israel’s largest bank taps Galaxy to offer bitcoin, ether and solana trading
 
-**Summary:** In its Aug.
+**Summary:** Israel received an estimated $22 billion in onchain crypto value during the 12 months ending June 2025, according to Chainalysis.
 
-**Why it matters:** 12 earnings exhibit, GameSquare did not disclose how much ETH was pledged or update the March 31 rollover terms.
+**Why it matters:** New development in israel’s largest bank taps galaxy to offer bitcoin, ether and solana trading.
 
-**Link:** [https://cryptoslate.com/gaming-firm-gamesquare-boasts-a-26m-ethereum-fortune-but-quiet-debt-fine-print-leaves-just-2-1m-in-real-cash/](https://cryptoslate.com/gaming-firm-gamesquare-boasts-a-26m-ethereum-fortune-but-quiet-debt-fine-print-leaves-just-2-1m-in-real-cash/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/business/2026-08-14-israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading-411868](https://www.theblock.co/news/business/2026-08-14-israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading-411868) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Solana treasury company shutters its SOL accelerator as a $27 million quarterly reversal forces deep cuts
+### 3. Norway sovereign wealth fund sees indirect bitcoin exposure hit all-time high, with Strategy accounting for 86%: K33
 
-**Summary:** The company retired $3.5 million of principal for $2.3 million while issuing about 478,000 shares to fund operating costs.
+**Summary:** Norges Bank Investment Management also disclosed a new $88 million stake in Ethereum treasury firm Bitmine.
 
-**Why it matters:** The post Solana treasury company shutters its SOL accelerator as a $27 million quarterly reversal forces deep cuts appeared first on CryptoSlate.
+**Why it matters:** New development in norway sovereign wealth fund sees indirect bitcoin exposure hit all-time high, with strategy accounting for 86%.
 
-**Link:** [https://cryptoslate.com/solana-treasury-company-shutters-its-sol-accelerator-as-a-27-million-quarterly-reversal-forces-deep-cuts/](https://cryptoslate.com/solana-treasury-company-shutters-its-sol-accelerator-as-a-27-million-quarterly-reversal-forces-deep-cuts/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/markets/2026-08-14-norway-sovereign-wealth-fund-indirect-bitcoin-exposure-all-time-high-strategy-k33-411815](https://www.theblock.co/news/markets/2026-08-14-norway-sovereign-wealth-fund-indirect-bitcoin-exposure-all-time-high-strategy-k33-411815) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. A Bitcoin treasury with $67 million in BTC has just $5,397 in cash and needs money immediately
+
+**Summary:** A $7.38 million working-capital deficit leaves the treasury holder dependent on new funding despite its 1,145.4 BTC reserve.
+
+**Why it matters:** The post A Bitcoin treasury with $67 million in BTC has just $5,397 in cash and needs money immediately appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/a-bitcoin-treasury-with-67-million-in-btc-has-just-5397-in-cash-and-needs-money-immediately/](https://cryptoslate.com/a-bitcoin-treasury-with-67-million-in-btc-has-just-5397-in-cash-and-needs-money-immediately/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 5. Ethena treasury company StablecoinX shares jump 12% after revealing 20% stake in ENA supply
+
+**Summary:** StablecoinX shares surged after the Ethena treasury firm revealed it holds 20% of ENA’s total supply.
+
+**Why it matters:** New development in ethena treasury company stablecoinx shares jump 12% after revealing 20% stake in ena supply.
+
+**Link:** [https://www.theblock.co/news/business/2026-08-14-ethena-treasury-company-stablecoinx-shares-jump-12-revealing-20-stake-ena-supply-411845](https://www.theblock.co/news/business/2026-08-14-ethena-treasury-company-stablecoinx-shares-jump-12-revealing-20-stake-ena-supply-411845) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. Learning to Adapt Cross-Domain Preferences via Meta-LoRA for LLM Personalization
+### 1. Understanding Backdoor Vulnerabilities in Vertical Federated Learning: The Gap Between Research and Practice
 
-**Summary:** arXiv:2608.12389v1 Announce Type: new Abstract: Cross-domain zero- or few-shot personalization aims to generate user-preferred responses in unseen conversational domains from only a handful of target-domain interactions.
+**Summary:** Vertical Federated Learning (VFL) enables organizations holding complementary features of shared entities to collaborate and train models.
 
-**Why it matters:** Existing adaptation methods struggle to calibrate update magnitude under sparse evidence and thus overfit, whereas history-transfer methods often entangle user preferences with source-domain artifacts
+**Why it matters:** In this setting, the initiator can withhold information about the learning task, while other contributors participate without exposing their local datasets, creating an asymmetric information structur
 
-**Link:** [https://arxiv.org/abs/2608.12389](https://arxiv.org/abs/2608.12389) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Federated Compositional Muon Optimizer for Matrix-Wise Models
-
-**Summary:** arXiv:2608.12710v1 Announce Type: new Abstract: Muon, a more recently developed optimizer, is useful for matrix-wise models in AI areas.
-
-**Why it matters:** Although many works have studied Muon and its variants, these methods are still not particularly well-suited for hierarchical structured problems.
-
-**Link:** [https://arxiv.org/abs/2608.12710](https://arxiv.org/abs/2608.12710) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 3. OmniSphinx: Active Mix Networks (Extended Version)
-
-**Summary:** Mix networks are an important tool to implement anonymous communication, which protects not just the content but also the metadata of messages.
-
-**Why it matters:** Over time, various packet formats for mix networks have been proposed, usually with single, specific goals in mind.
-
-**Link:** [http://arxiv.org/abs/2608.13008v1](http://arxiv.org/abs/2608.13008v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. Unifying Generative Models with Path Integrals
-
-**Summary:** arXiv:2608.12438v1 Announce Type: new Abstract: We formulate generative modeling as a path integral in which flow-based, diffusion-based, variational, and adversarial models arise as different evaluation principles for a single master action.
-
-**Why it matters:** Its Martin-Siggia-Rose-Janssen-de~Dominicis (MSRJD) form separates free from interacting probability flows and opens them to diagrammatic perturbation theory.
-
-**Link:** [https://arxiv.org/abs/2608.12438](https://arxiv.org/abs/2608.12438) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. Academic League of Artificial Intelligence - An Integrative Perspective of Teaching, Research, and Extension
-
-**Summary:** Academic leagues have become important mechanisms for promoting extracurricular education and strengthening the integration between universities and society.
-
-**Why it matters:** This paper presents the organizational framework adopted by the Academic League of Artificial Intelligence (LIA) at the Federal University of Santa Catarina (UFSC), designed to integrate teaching, res
-
-**Link:** [http://arxiv.org/abs/2608.13447v1](http://arxiv.org/abs/2608.13447v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.12962v1](http://arxiv.org/abs/2608.12962v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
+### 2. Defensive Boosting for Online Probabilistic Forecasting
+
+**Summary:** We study online probabilistic forecasting of binary outcomes chosen by an adaptive adversary.
+
+**Why it matters:** Given an online learning algorithm for a weak hypothesis class $H$, we would like to efficiently obtain two incomparable guarantees that existing online boosting techniques provide separately.
+
+**Link:** [http://arxiv.org/abs/2608.13554v1](http://arxiv.org/abs/2608.13554v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Equivariant learning of a transferable three-dimensional classical density functional
+
+**Summary:** Liquids exhibit collective behavior that depends sensitively on thermodynamic conditions, interfaces and confinement, yet predicting each new state commonly requires a separate atomistic simulation.
+
+**Why it matters:** Classical density functional theory offers a reusable variational description, but its central excess free-energy functional is generally unknown, and learned approximations have largely remained rest
+
+**Link:** [http://arxiv.org/abs/2608.13506v1](http://arxiv.org/abs/2608.13506v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Sparse Orthogonal Regression Technique: A Spectral Framework for Equation Discovery, Approximation, and Integration
+
+**Summary:** We develop the Sparse Orthogonal Regression Technique (SORT), a sparse spectral framework for learning orthonormal-basis expansions from noisy and irregularly sampled data.
+
+**Why it matters:** SORT estimates expansion coefficients directly from observations using L1-regularized regression, avoiding explicit quadrature or analytic inner-product evaluation.
+
+**Link:** [http://arxiv.org/abs/2608.13504v1](http://arxiv.org/abs/2608.13504v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. TopoIntent: Compiling Security Intent into Executable, Compliance-Checked Network Topologies
+
+**Summary:** Enterprise security topology design requires translating business intent, regulatory requirements, and risk assumptions into zones, boundary devices, inter-zone paths, and access-control policies.
+
+**Why it matters:** Existing NetOps automation tools mainly operate after this design is fixed, providing limited support for generating structured security topologies from underspecified natural-language requirements.
+
+**Link:** [http://arxiv.org/abs/2608.13389v1](http://arxiv.org/abs/2608.13389v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
 ## Deep Cuts
 
-### 1. Scaling Automatic Research Agents via World Models
+### 1. Dual-Flow Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation
 
-**Summary:** arXiv:2608.12564v1 Announce Type: new Abstract: Automating empirical research is a long-standing direction of AI.
+**Summary:** arXiv:2608.12385v1 Announce Type: new Abstract: As large language models serve more requests, cumulative inference cost is becoming increasingly important relative to one-time training cost.
 
-**Why it matters:** Recent automatic research (AutoResearch) agents bring this goal within reach, as modern LLMs show the capability to independently implement solutions and learn from the execution outcomes.
+**Why it matters:** The two inference phases stress hardware differently: prompt prefill is parallel and typically compute-bound, whereas autoregressive decode is sequential and often memory-bandwidth-bound.
 
-**Link:** [https://arxiv.org/abs/2608.12564](https://arxiv.org/abs/2608.12564) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.12385](https://arxiv.org/abs/2608.12385) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 2. Diagnostic Foundation for Evaluating LLMs' Research Integrity as Co-Scientists
+### 2. Research Assistant: AstraZeneca's Agentic System for R&D
 
-**Summary:** arXiv:2608.12345v1 Announce Type: new Abstract: Language models are increasingly deployed as co-scientists, yet their ability to uphold research integrity under institutional pressure remains unmeasured.
+**Summary:** arXiv:2608.12395v1 Announce Type: new Abstract: We describe Research Assistant, an internal LLM-based system developed at AstraZeneca to help scientists and clinicians explore biomedical questions across a broad range of data sources.
 
-**Why it matters:** We introduce IntegrityBench, a benchmark evaluating misconduct classification, ethical action reasoning and artifact-grounded decision making across 36 paired tasks under a 5-level implicit-explicit p
+**Why it matters:** The system provides a chat-style interface that brings together evidence from scientific literature, knowledge graphs, chemistry, clinical trials, safety resources, expression data, and internal exper
 
-**Link:** [https://arxiv.org/abs/2608.12345](https://arxiv.org/abs/2608.12345) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Agreement Is Not Alignment: Divergent Moral Grounds in Human and LLM Ethical Judgments
-
-**Summary:** arXiv:2608.12368v1 Announce Type: new Abstract: Agreement with human judgments is a common proxy for evaluating the alignment of large language models (LLMs).
-
-**Why it matters:** Yet agreement in final labels does not show that human annotators and models rely on the same moral grounds.
-
-**Link:** [https://arxiv.org/abs/2608.12368](https://arxiv.org/abs/2608.12368) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.12395](https://arxiv.org/abs/2608.12395) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. $\varepsilon$-MemEvo: Adaptive Cross-Task Memory Transfer for LLM Program Evolution
+### 3. Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents
 
-**Summary:** arXiv:2608.12522v1 Announce Type: new Abstract: LLM-based program evolution systems such as FunSearch and AlphaEvolve have shown strong ability to discover novel algorithms, but typically optimize each task in isolation, discarding search experience 
+**Summary:** arXiv:2608.12476v1 Announce Type: new Abstract: Long-term agent memory is usually treated as select--store--retrieve, but retrieval does not decide whether contradictory, superseded, retracted, deleted, or stale records may support an outgoing claim.
 
-**Why it matters:** We introduce $$-MemEvo, a framework for cross-task knowledge transfer in LLM program evolution.
+**Why it matters:** We introduce Governed Persistent Memory (GPM), an auditable bitemporal state-transition model with source-bound admission, derived lifecycle state, current public barriers, and fail-closed structured 
 
-**Link:** [https://arxiv.org/abs/2608.12522](https://arxiv.org/abs/2608.12522) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.12476](https://arxiv.org/abs/2608.12476) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. What Drives LLM Self-Reflection? A Controlled Ablation of Uncertainty Routing in Armed Conflict Forecasting
+### 4. Reasoning Jury: Multi-Model Consensus for Evaluating Reasoning Traces
 
-**Summary:** arXiv:2608.12322v1 Announce Type: new Abstract: Self-reflection is widely assumed to improve LLM reasoning, yet which component drives the gain remains poorly understood.
+**Summary:** arXiv:2608.12585v1 Announce Type: new Abstract: Improving reasoning LLMs requires the ability to judge the quality of long reasoning traces for effective reasoning data curation, strong training signals during reinforcement learning, and an in-depth 
 
-**Why it matters:** We present a controlled six-condition ablation isolating four components of LLM self-reflection: evidence exposure, diagnostic scaffolding, taxonomy vocabulary, and action routing.
+**Why it matters:** Additionally, surfacing reasoning mistakes that the model makes would enable improving the model's performance at runtime through providing feedback.
 
-**Link:** [https://arxiv.org/abs/2608.12322](https://arxiv.org/abs/2608.12322) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.12585](https://arxiv.org/abs/2608.12585) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Jagged Judges: Epistemic Stability Under Silence, Pressure, and Persistence
+
+**Summary:** arXiv:2608.12645v1 Announce Type: new Abstract: LLM judges have become central infrastructure for model evaluations, online grading, and reward modeling.
+
+**Why it matters:** Judges are typically validated by accuracy on golden data, but accuracy says little about whether they are stable under re-prompting, challenge, or sustained pushback.
+
+**Link:** [https://arxiv.org/abs/2608.12645](https://arxiv.org/abs/2608.12645) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-14. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-15. Items are ranked by automated relevance scoring; verify before acting.*
