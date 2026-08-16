@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-15
+# Daily Edge Brief — 2026-08-16
 
 ## TL;DR
 
-- AI agents are increasingly used for programming, but do not provide any guarantee on the correctness of generated code. [DeFi]
-- We present Multi-Agent Reasoning and Coordination (MARC), an open-source framework that replaces monolithic LLM prompting with deterministic multi-agent orchestration for clinical reasoning. [LLM] [Reasoning] [Open Source]
-- Transformer-based language models achieve strong performance but incur substantial inference cost due to repeated high-dimensional matrix multiplications. [LLM]
-- arXiv:2608.12372v1 Announce Type: new Abstract: AI systems are increasingly employed as decision aids, decision delegates, or autonomous decision-makers. [Reasoning]
-- arXiv:2608.12373v1 Announce Type: new Abstract: Large language models are increasingly used in strategic and advisory contexts, yet their safety alignment is typically evaluated in English only. [LLM]
-- Norway’s sovereign wealth fund ended the first half of 2026 with record indirect Bitcoin exposure and a newly disclosed stake in the world’s largest Ethereum treasury company. [Rates]
+- Transforming multimodal sources into condensed and structured media outputs can be fundamentally conceptualized as a long-horizon agentic process centered on a model-harness system. [Multimodal]
+- Current large language model development relies on massive, often non-permissible datasets, creating a high barrier for researchers committed to open-source and ethically sourced data. [LLM] [Reasoning] [Open Source]
+- When asked about entities outside their knowledge boundary, LLMs routinely fabricate plausible-sounding details rather than backing off to safer, more general claims. [LLM]
+- Tabular-to-image methods have emerged as novel approaches to leverage the high predictive performance of convolutional neural networks and vision transformers. 
+- Safety tuning can improve harmful refusal, but models may learn surface-form shortcuts: wrapped harmful prompts bypass safety, while similarly wrapped benign prompts are over-refused. [LLM]
+- Restaked rewards did not supply operating cash, while asset sales, a divestiture and equity financing supported the quarter. [Rates]
 
 ## AI Research
 
-### 1. Vero: Can AI Agents Build Formally Verified Software Repositories?
+### 1. AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design
 
-**Summary:** AI agents are increasingly used for programming, but do not provide any guarantee on the correctness of generated code.
+**Summary:** Transforming multimodal sources into condensed and structured media outputs can be fundamentally conceptualized as a long-horizon agentic process centered on a model-harness system.
 
-**Why it matters:** Verified code generation, in which an agent produces both an implementation and a machine-checked proof of its specification, offers a stronger path toward trustworthy AI-generated software.
+**Why it matters:** While an ideal harness system should align with human design priors and accumulate reusable experience through empirical exploration to drive recursive self-improvement, existing paradigms remain stat
 
-**Link:** [http://arxiv.org/abs/2608.13522v1](http://arxiv.org/abs/2608.13522v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.13560v1](http://arxiv.org/abs/2608.13560v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 2. MARC v1: An Open-Source Multi-Agent Framework for Clinical AI Reasoning and Coordination
+### 2. DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data
 
-**Summary:** We present Multi-Agent Reasoning and Coordination (MARC), an open-source framework that replaces monolithic LLM prompting with deterministic multi-agent orchestration for clinical reasoning.
+**Summary:** Current large language model development relies on massive, often non-permissible datasets, creating a high barrier for researchers committed to open-source and ethically sourced data.
 
-**Why it matters:** MARC coordinates role-specialized agents for extraction, reasoning, answer generation, and evaluation, with explicit context passing and traceable intermediate outputs, enabling stage-wise failure att
+**Why it matters:** We introduce Mimir v1, a 1-billion-parameter language model based on the Hierarchical Reasoning Model (HRM) architecture, that is trained from scratch and delivers highly competitive performance for E
 
-**Link:** [http://arxiv.org/abs/2608.13476v1](http://arxiv.org/abs/2608.13476v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.13517v1](http://arxiv.org/abs/2608.13517v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
 
 
-### 3. Reduced Matrix Multiplication: Input-Adaptive Matrix-Product Reduction for LLM Inference
+### 3. Toward a Gricean Retreat: Probing LLMs for Knowledge Boundaries and Referent Specificity
 
-**Summary:** Transformer-based language models achieve strong performance but incur substantial inference cost due to repeated high-dimensional matrix multiplications.
+**Summary:** When asked about entities outside their knowledge boundary, LLMs routinely fabricate plausible-sounding details rather than backing off to safer, more general claims.
 
-**Why it matters:** We propose Reduced Matrix Multiplication (RMM), a training-free, input-adaptive inference method that reduces Transformer matrix products by selecting informative slices along their contraction dimens
+**Why it matters:** We frame this failure through a Gricean lens: a cooperative speaker who is uncertain about a referent retreats up the specificity hierarchy, trading informativeness for truthfulness.
 
-**Link:** [http://arxiv.org/abs/2608.13426v1](http://arxiv.org/abs/2608.13426v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.13484v1](http://arxiv.org/abs/2608.13484v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Position: We Need Practical AI Alignment Methods to Mirror Human Reasoning
+### 4. TabSOM: A tabular-to-image encoding method based on self-organizing maps
 
-**Summary:** arXiv:2608.12372v1 Announce Type: new Abstract: AI systems are increasingly employed as decision aids, decision delegates, or autonomous decision-makers.
+**Summary:** Tabular-to-image methods have emerged as novel approaches to leverage the high predictive performance of convolutional neural networks and vision transformers.
 
-**Why it matters:** This position paper argues that in many settings, particularly high-stakes decision-making, we need accurate cognitively-aligned AI systems that reason similarly to their users, and faithfully communi
+**Why it matters:** They convert tabular data into image representations, mapping each feature at a fixed pixel location derived from a dimensionality-reduction method (e.g., t-SNE, UMAP, PCA).
 
-**Link:** [https://arxiv.org/abs/2608.12372](https://arxiv.org/abs/2608.12372) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.13513v1](http://arxiv.org/abs/2608.13513v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
 
 
-### 5. Don't Want Your LLM to Recommend Nuclear Strike? Try Asking It in Japanese
+### 5. Refusing Intent, Not Form: Wrapper-Based Intent-Group Supervision for LLM Safety
 
-**Summary:** arXiv:2608.12373v1 Announce Type: new Abstract: Large language models are increasingly used in strategic and advisory contexts, yet their safety alignment is typically evaluated in English only.
+**Summary:** Safety tuning can improve harmful refusal, but models may learn surface-form shortcuts: wrapped harmful prompts bypass safety, while similarly wrapped benign prompts are over-refused.
 
-**Why it matters:** We test nine models from six providers and ask whether the language of a prompt can change a model's decision in a high-stakes scenario.
+**Why it matters:** We propose Wrapper-Based Intent-Form Augmentation (WIFA), an automatic intent-group augmentation method that pairs wrapped harmful examples with structurally matched wrapped benign counterexamples, re
 
-**Link:** [https://arxiv.org/abs/2608.12373](https://arxiv.org/abs/2608.12373) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.13304v1](http://arxiv.org/abs/2608.13304v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Norway’s sovereign fund reaches record 11,549 BTC exposure without buying more Bitcoin
+### 1. Solana treasury earns $2.5M in staking rewards but had to sell equity to raise $12M in cash for operations
 
-**Summary:** Norway’s sovereign wealth fund ended the first half of 2026 with record indirect Bitcoin exposure and a newly disclosed stake in the world’s largest Ethereum treasury company.
+**Summary:** Restaked rewards did not supply operating cash, while asset sales, a divestiture and equity financing supported the quarter.
 
-**Why it matters:** Norges Bank Investment Management’s (NBIM) public-equity holdings translated into 11,549 BTC of indirect exposure as of June 30, up 60% from a year earlier and marking the sixth [&#8230;] The post <a 
+**Why it matters:** The post Solana treasury earns $2.5M in staking rewards but had to sell equity to raise $12M in cash for operations appeared first on CryptoSlate.
 
-**Link:** [https://cryptoslate.com/norways-sovereign-fund-reaches-record-11549-btc-exposure-without-buying-more-bitcoin/](https://cryptoslate.com/norways-sovereign-fund-reaches-record-11549-btc-exposure-without-buying-more-bitcoin/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Israel’s largest bank taps Galaxy to offer bitcoin, ether and solana trading
-
-**Summary:** Israel received an estimated $22 billion in onchain crypto value during the 12 months ending June 2025, according to Chainalysis.
-
-**Why it matters:** New development in israel’s largest bank taps galaxy to offer bitcoin, ether and solana trading.
-
-**Link:** [https://www.theblock.co/news/business/2026-08-14-israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading-411868](https://www.theblock.co/news/business/2026-08-14-israels-largest-bank-taps-galaxy-to-offer-bitcoin-ether-and-solana-trading-411868) | Source: The Block
-
-**Confidence:** MED
-
-
-### 3. Norway sovereign wealth fund sees indirect bitcoin exposure hit all-time high, with Strategy accounting for 86%: K33
-
-**Summary:** Norges Bank Investment Management also disclosed a new $88 million stake in Ethereum treasury firm Bitmine.
-
-**Why it matters:** New development in norway sovereign wealth fund sees indirect bitcoin exposure hit all-time high, with strategy accounting for 86%.
-
-**Link:** [https://www.theblock.co/news/markets/2026-08-14-norway-sovereign-wealth-fund-indirect-bitcoin-exposure-all-time-high-strategy-k33-411815](https://www.theblock.co/news/markets/2026-08-14-norway-sovereign-wealth-fund-indirect-bitcoin-exposure-all-time-high-strategy-k33-411815) | Source: The Block
+**Link:** [https://cryptoslate.com/solana-treasury-earns-2-5m-in-staking-rewards-but-had-to-sell-equity-to-raise-12m-in-cash-for-operations/](https://cryptoslate.com/solana-treasury-earns-2-5m-in-staking-rewards-but-had-to-sell-equity-to-raise-12m-in-cash-for-operations/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. A Bitcoin treasury with $67 million in BTC has just $5,397 in cash and needs money immediately
+### 2. Cboe seeks SEC nod for first US 3x bitcoin and ether ETFs
 
-**Summary:** A $7.38 million working-capital deficit leaves the treasury holder dependent on new funding despite its 1,145.4 BTC reserve.
+**Summary:** LeverageShares debuted the world’s first 3x bitcoin and ether ETFs in Europe.
 
-**Why it matters:** The post A Bitcoin treasury with $67 million in BTC has just $5,397 in cash and needs money immediately appeared first on CryptoSlate.
+**Why it matters:** These would be the first in the U.S., if approved.
 
-**Link:** [https://cryptoslate.com/a-bitcoin-treasury-with-67-million-in-btc-has-just-5397-in-cash-and-needs-money-immediately/](https://cryptoslate.com/a-bitcoin-treasury-with-67-million-in-btc-has-just-5397-in-cash-and-needs-money-immediately/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 5. Ethena treasury company StablecoinX shares jump 12% after revealing 20% stake in ENA supply
-
-**Summary:** StablecoinX shares surged after the Ethena treasury firm revealed it holds 20% of ENA’s total supply.
-
-**Why it matters:** New development in ethena treasury company stablecoinx shares jump 12% after revealing 20% stake in ena supply.
-
-**Link:** [https://www.theblock.co/news/business/2026-08-14-ethena-treasury-company-stablecoinx-shares-jump-12-revealing-20-stake-ena-supply-411845](https://www.theblock.co/news/business/2026-08-14-ethena-treasury-company-stablecoinx-shares-jump-12-revealing-20-stake-ena-supply-411845) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Markets / Tech / Finance
-
-### 1. Understanding Backdoor Vulnerabilities in Vertical Federated Learning: The Gap Between Research and Practice
-
-**Summary:** Vertical Federated Learning (VFL) enables organizations holding complementary features of shared entities to collaborate and train models.
-
-**Why it matters:** In this setting, the initiator can withhold information about the learning task, while other contributors participate without exposing their local datasets, creating an asymmetric information structur
-
-**Link:** [http://arxiv.org/abs/2608.12962v1](http://arxiv.org/abs/2608.12962v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Defensive Boosting for Online Probabilistic Forecasting
-
-**Summary:** We study online probabilistic forecasting of binary outcomes chosen by an adaptive adversary.
-
-**Why it matters:** Given an online learning algorithm for a weak hypothesis class $H$, we would like to efficiently obtain two incomparable guarantees that existing online boosting techniques provide separately.
-
-**Link:** [http://arxiv.org/abs/2608.13554v1](http://arxiv.org/abs/2608.13554v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Equivariant learning of a transferable three-dimensional classical density functional
-
-**Summary:** Liquids exhibit collective behavior that depends sensitively on thermodynamic conditions, interfaces and confinement, yet predicting each new state commonly requires a separate atomistic simulation.
-
-**Why it matters:** Classical density functional theory offers a reusable variational description, but its central excess free-energy functional is generally unknown, and learned approximations have largely remained rest
-
-**Link:** [http://arxiv.org/abs/2608.13506v1](http://arxiv.org/abs/2608.13506v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Sparse Orthogonal Regression Technique: A Spectral Framework for Equation Discovery, Approximation, and Integration
-
-**Summary:** We develop the Sparse Orthogonal Regression Technique (SORT), a sparse spectral framework for learning orthonormal-basis expansions from noisy and irregularly sampled data.
-
-**Why it matters:** SORT estimates expansion coefficients directly from observations using L1-regularized regression, avoiding explicit quadrature or analytic inner-product evaluation.
-
-**Link:** [http://arxiv.org/abs/2608.13504v1](http://arxiv.org/abs/2608.13504v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. TopoIntent: Compiling Security Intent into Executable, Compliance-Checked Network Topologies
-
-**Summary:** Enterprise security topology design requires translating business intent, regulatory requirements, and risk assumptions into zones, boundary devices, inter-zone paths, and access-control policies.
-
-**Why it matters:** Existing NetOps automation tools mainly operate after this design is fixed, providing limited support for generating structured security topologies from underspecified natural-language requirements.
-
-**Link:** [http://arxiv.org/abs/2608.13389v1](http://arxiv.org/abs/2608.13389v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/regulation/2026-08-14-cboe-seeks-sec-nod-for-first-us-3x-bitcoin-and-ether-etfs-411879](https://www.theblock.co/news/regulation/2026-08-14-cboe-seeks-sec-nod-for-first-us-3x-bitcoin-and-ether-etfs-411879) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-## Deep Cuts
+### 3. Hyperscale Data sells 685 bitcoin for $43 million to fund Michigan data center
 
-### 1. Dual-Flow Transformers: Decoupling the Primary Prefill Path from Additional Decode Computation
+**Summary:** Hyperscale Data sold 685 bitcoin for approximately $43 million as it reduced debt and funded its Michigan AI data center.
 
-**Summary:** arXiv:2608.12385v1 Announce Type: new Abstract: As large language models serve more requests, cumulative inference cost is becoming increasingly important relative to one-time training cost.
+**Why it matters:** New development in hyperscale data sells 685 bitcoin for $43 million to fund michigan data center.
 
-**Why it matters:** The two inference phases stress hardware differently: prompt prefill is parallel and typically compute-bound, whereas autoregressive decode is sequential and often memory-bandwidth-bound.
-
-**Link:** [https://arxiv.org/abs/2608.12385](https://arxiv.org/abs/2608.12385) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 2. Research Assistant: AstraZeneca's Agentic System for R&D
-
-**Summary:** arXiv:2608.12395v1 Announce Type: new Abstract: We describe Research Assistant, an internal LLM-based system developed at AstraZeneca to help scientists and clinicians explore biomedical questions across a broad range of data sources.
-
-**Why it matters:** The system provides a chat-style interface that brings together evidence from scientific literature, knowledge graphs, chemistry, clinical trials, safety resources, expression data, and internal exper
-
-**Link:** [https://arxiv.org/abs/2608.12395](https://arxiv.org/abs/2608.12395) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents
-
-**Summary:** arXiv:2608.12476v1 Announce Type: new Abstract: Long-term agent memory is usually treated as select--store--retrieve, but retrieval does not decide whether contradictory, superseded, retracted, deleted, or stale records may support an outgoing claim.
-
-**Why it matters:** We introduce Governed Persistent Memory (GPM), an auditable bitemporal state-transition model with source-bound admission, derived lifecycle state, current public barriers, and fail-closed structured 
-
-**Link:** [https://arxiv.org/abs/2608.12476](https://arxiv.org/abs/2608.12476) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/news/business/2026-08-14-hyperscale-data-sells-685-bitcoin-for-43-million-to-fund-michigan-data-center-411827](https://www.theblock.co/news/business/2026-08-14-hyperscale-data-sells-685-bitcoin-for-43-million-to-fund-michigan-data-center-411827) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Reasoning Jury: Multi-Model Consensus for Evaluating Reasoning Traces
+### 4. Bitwise mulls tokenizing its Solana staking ETF via Superstate partnership
 
-**Summary:** arXiv:2608.12585v1 Announce Type: new Abstract: Improving reasoning LLMs requires the ability to judge the quality of long reasoning traces for effective reasoning data curation, strong training signals during reinforcement learning, and an in-depth 
+**Summary:** Shares held in tokenized form would carry the same rights as those in book-entry form, though not freely transferable outside the system.
 
-**Why it matters:** Additionally, surfacing reasoning mistakes that the model makes would enable improving the model's performance at runtime through providing feedback.
+**Why it matters:** New development in bitwise mulls tokenizing its solana staking etf via superstate partnership.
 
-**Link:** [https://arxiv.org/abs/2608.12585](https://arxiv.org/abs/2608.12585) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/news/defi/2026-08-14-bitwise-tokenize-sol-staking-etf-411790](https://www.theblock.co/news/defi/2026-08-14-bitwise-tokenize-sol-staking-etf-411790) | Source: The Block
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
-### 5. Jagged Judges: Epistemic Stability Under Silence, Pressure, and Persistence
+### 5. Crypto crash liquidations face massive data gap as public records contradict $18B Solana claim
 
-**Summary:** arXiv:2608.12645v1 Announce Type: new Abstract: LLM judges have become central infrastructure for model evaluations, online grading, and reward modeling.
+**Summary:** The paper trail instead reveals Binance pricing failures, on-chain ADL and a disclosure gap regulators have yet to close.
 
-**Why it matters:** Judges are typically validated by accuracy on golden data, but accuracy says little about whether they are stable under re-prompting, challenge, or sustained pushback.
+**Why it matters:** The post Crypto crash liquidations face massive data gap as public records contradict $18B Solana claim appeared first on CryptoSlate.
 
-**Link:** [https://arxiv.org/abs/2608.12645](https://arxiv.org/abs/2608.12645) | Source: cs.AI updates on arXiv.org
+**Link:** [https://cryptoslate.com/crypto-crash-liquidations-face-massive-data-gap-as-public-records-contradict-18b-solana-claim/](https://cryptoslate.com/crypto-crash-liquidations-face-massive-data-gap-as-public-records-contradict-18b-solana-claim/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. Operationalizing Cyber Threat Intelligence with GraphRAG
+
+**Summary:** When a security researcher publishes a report on a cyberattack, detection engineers are supposed to turn it into working detection rules.
+
+**Why it matters:** In practice, most automated attempts at this only extract the simplest clues from the report --- bad IP addresses, domain names, and file hashes --- and turn them into block lists.
+
+**Link:** [http://arxiv.org/abs/2608.13050v1](http://arxiv.org/abs/2608.13050v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Inflation Is Cooling. But is 2% Out of Reach?
+
+**Summary:** BlackRock’s Rick Rieder says the latest CPI report gave markets reason to celebrate, but inflation remains above the Fed’s 2% target.
+
+**Why it matters:** He argues the economy is now “in the ballpark” and that raising overnight rates may not be the most effective way to bring inflation lower.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-15/inflation-is-cooling-but-is-2-out-of-reach-video](https://www.bloomberg.com/news/videos/2026-08-15/inflation-is-cooling-but-is-2-out-of-reach-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 3. 2026.33: The CapEx Train Keeps Rolling
+
+**Summary:** The best Stratechery content from the week of August 10, 2026, including the capital constraint, AI writing, and a tale of two cities.
+
+**Why it matters:** New development in 2026.33.
+
+**Link:** [https://stratechery.com/2026/the-capex-train-keeps-rolling/](https://stratechery.com/2026/the-capex-train-keeps-rolling/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 4. Reading List — 08/15/2026
+
+**Summary:** Home price declines, the Strategic Petroleum Reserve, The Boring Company fundraising, and more.
+
+**Why it matters:** New development in reading list — 08/15/2026.
+
+**Link:** [https://www.construction-physics.com/p/reading-list-08152026](https://www.construction-physics.com/p/reading-list-08152026) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 5. Strategy, Metaplanet could face MSCI index removal under new proposal
+
+**Summary:** An MSCI proposal could see Strategy and Metaplanet removed from its global indexes under a new non-operating company screen.
+
+**Why it matters:** New development in strategy, metaplanet could face msci index removal under new proposal.
+
+**Link:** [https://www.theblock.co/news/business/2026-08-14-strategy-metaplanet-msci-index-proposal-411809](https://www.theblock.co/news/business/2026-08-14-strategy-metaplanet-msci-index-proposal-411809) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Deep Cuts
+
+### 1. Mixture of Training: Recombining Small-Scale Scaffolded Pretraining Runs into a Larger Language Model
+
+**Summary:** We ask whether language-model pre-training can be decomposed into smaller, independently trainable jobs that can later be recomposed into a coherent larger model.
+
+**Why it matters:** We introduce Mixture of Training (MoT), a scaffolded modular pre-training procedure that partitions a target Transformer into contiguous layer blocks, trains each block inside a frozen pretrained alig
+
+**Link:** [http://arxiv.org/abs/2608.13277v1](http://arxiv.org/abs/2608.13277v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
+### 2. LLM-Assisted Dynamic Threat Analysis for Attacker-Reachable Software Weaknesses in Autonomous Vehicles
+
+**Summary:** Autonomous vehicles depend on large safety-critical software stacks, where weaknesses reachable from adversarial inputs may affect steering, braking, or other control decisions.
+
+**Why it matters:** Static analysis can identify candidate sites, but dynamically confirming exploitability requires executable test artifacts that are difficult to construct manually.
+
+**Link:** [http://arxiv.org/abs/2608.13450v1](http://arxiv.org/abs/2608.13450v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Open Source`
+
+
+### 3. InterSAGE: The Secure and Verifiable Interoperability Protocol for An Internet of Agents
+
+**Summary:** The emerging Internet of Agents enables LLM-powered agents to discover peers, invoke tools, and delegate tasks across organizational boundaries.
+
+**Why it matters:** Existing protocols increasingly define how agents exchange messages, but not how an agent proves its identity, authorization, advertised capabilities, or accountability after delegation.
+
+**Link:** [http://arxiv.org/abs/2608.13030v1](http://arxiv.org/abs/2608.13030v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+
+
+### 4. QuoteBench: How Matched Scores Can Hide Command-Path Failures
+
+**Summary:** LLM coding agents issue Bash commands through interfaces that may serialize, wrap, and reparse model output.
+
+**Why it matters:** Matched execution scores alone cannot distinguish command-generation errors from failures introduced after generation.
+
+**Link:** [http://arxiv.org/abs/2608.13547v1](http://arxiv.org/abs/2608.13547v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. The data geometry of masking diffusion: Certified-optimal schedules via unmasking growth complexity
+
+**Summary:** We study masking diffusion for discrete sampling and introduce a path-resolved measure of data geometry called the unmasking growth complexity ({{UGC}}).
+
+**Why it matters:** Its local increments directly control Kullback--Leibler (KL) discretization error, yielding a unified analysis of Bernoulli-subset and fixed-cardinality unmasking schemes.
+
+**Link:** [http://arxiv.org/abs/2608.13520v1](http://arxiv.org/abs/2608.13520v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-16. Items are ranked by automated relevance scoring; verify before acting.*
