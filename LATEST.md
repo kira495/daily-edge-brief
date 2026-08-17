@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-16
+# Daily Edge Brief — 2026-08-17
 
 ## TL;DR
 
-- Transforming multimodal sources into condensed and structured media outputs can be fundamentally conceptualized as a long-horizon agentic process centered on a model-harness system. [Multimodal]
-- Current large language model development relies on massive, often non-permissible datasets, creating a high barrier for researchers committed to open-source and ethically sourced data. [LLM] [Reasoning] [Open Source]
-- When asked about entities outside their knowledge boundary, LLMs routinely fabricate plausible-sounding details rather than backing off to safer, more general claims. [LLM]
-- Tabular-to-image methods have emerged as novel approaches to leverage the high predictive performance of convolutional neural networks and vision transformers. 
-- Safety tuning can improve harmful refusal, but models may learn surface-form shortcuts: wrapped harmful prompts bypass safety, while similarly wrapped benign prompts are over-refused. [LLM]
-- Restaked rewards did not supply operating cash, while asset sales, a divestiture and equity financing supported the quarter. [Rates]
+- arXiv:2608.13667v1 Announce Type: new Abstract: LLM agents in the ReAct paradigm alternate between reasoning, acting, and observing, but deliberate reasoning is confined to the Thought phase: while the agent serializes an action and waits for the env [LLM] [Reasoning] [Regulation]
+- A frozen language model on reasoning tasks has two coupled weaknesses: it under-uses evidence its own residual stream already encodes, and it fails to detect when the input is insufficient to answer, so it confabulates. [LLM] [Reasoning]
+- Zahavy [2026] argues that Large Language Models, despite their capabilities in induction and deduction, cannot perform the abductive "Jump" that produced Einstein's equivalence principle, and attributes this limitation to the absence of embodied simu [LLM] [Robotics]
+- arXiv:2608.13606v1 Announce Type: new Abstract: The next generation of AI agents is increasingly moving beyond systems that answer isolated questions toward persistent personal assistants that can understand, remember, and continuously learn from use [Multimodal]
+- arXiv:2608.13844v1 Announce Type: new Abstract: Large language models (LLMs) have become core components of cloud-based intelligent services in academia and industry, yet their training and deployment are hindered by high computational costs, data ce [LLM] [Rates]
+- arXiv:2608.13568v1 Announce Type: new Abstract: Coding agents spend most of their context budget on retrieval. [DeFi]
 
 ## AI Research
 
-### 1. AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design
+### 1. Second Thought: Reasoning in Parallel as LLM Agents Act and Observe
 
-**Summary:** Transforming multimodal sources into condensed and structured media outputs can be fundamentally conceptualized as a long-horizon agentic process centered on a model-harness system.
+**Summary:** arXiv:2608.13667v1 Announce Type: new Abstract: LLM agents in the ReAct paradigm alternate between reasoning, acting, and observing, but deliberate reasoning is confined to the Thought phase: while the agent serializes an action and waits for the env
 
-**Why it matters:** While an ideal harness system should align with human design priors and accumulate reusable experience through empirical exploration to drive recursive self-improvement, existing paradigms remain stat
+**Why it matters:** We identify this recurring interval for Action and Observation as a reasoning idle window and ask whether it can host additional reasoning in parallel that serves future turns.
 
-**Link:** [http://arxiv.org/abs/2608.13560v1](http://arxiv.org/abs/2608.13560v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.13667](https://arxiv.org/abs/2608.13667) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
+
+
+### 2. You Only Pass Once: Answering and Abstaining Together in a Single Forward Pass of a Frozen Language Model
+
+**Summary:** A frozen language model on reasoning tasks has two coupled weaknesses: it under-uses evidence its own residual stream already encodes, and it fails to detect when the input is insufficient to answer, so it confabulates.
+
+**Why it matters:** This paper consolidates two research lines that address these on the same residual stream: a conditional steering probe writes the stream at mid-stack layers and recovers reasoning accuracy from a fro
+
+**Link:** [http://arxiv.org/abs/2608.14465v1](http://arxiv.org/abs/2608.14465v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. LLMs Don't Pay for the Jump
+
+**Summary:** Zahavy [2026] argues that Large Language Models, despite their capabilities in induction and deduction, cannot perform the abductive "Jump" that produced Einstein's equivalence principle, and attributes this limitation to the absence of embodied simu
+
+**Why it matters:** Zheng-Xin [2026] and Farmer [2026] question whether embodiment is necessary for abduction, pointing to alternative routes to General Relativity and forms of abduction that require no sensorimotor grou
+
+**Link:** [http://arxiv.org/abs/2608.14397v1](http://arxiv.org/abs/2608.14397v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
+
+
+### 4. MobileMem: Learning from a Year of Mobile Experiences
+
+**Summary:** arXiv:2608.13606v1 Announce Type: new Abstract: The next generation of AI agents is increasingly moving beyond systems that answer isolated questions toward persistent personal assistants that can understand, remember, and continuously learn from use
+
+**Why it matters:** Such assistants require long-term memory to accumulate and leverage user-specific experiences over time, yet existing benchmarks remain inadequate for realistic mobile settings, where experiences are 
+
+**Link:** [https://arxiv.org/abs/2608.13606](https://arxiv.org/abs/2608.13606) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 2. DFM Mimir v1: An Open HRM Delivering Frontier Performance at 1B Parameters Using Only Permissible Post-Training Data
+### 5. Federated Prompt Learning: A Unified Framework, Empirical Analysis, and Future Directions
 
-**Summary:** Current large language model development relies on massive, often non-permissible datasets, creating a high barrier for researchers committed to open-source and ethically sourced data.
+**Summary:** arXiv:2608.13844v1 Announce Type: new Abstract: Large language models (LLMs) have become core components of cloud-based intelligent services in academia and industry, yet their training and deployment are hindered by high computational costs, data ce
 
-**Why it matters:** We introduce Mimir v1, a 1-billion-parameter language model based on the Hierarchical Reasoning Model (HRM) architecture, that is trained from scratch and delivers highly competitive performance for E
+**Why it matters:** Federated learning (FL) offers a decentralized training paradigm that enables clients to collaboratively train a learning model without sharing raw data, making it a promising solution for privacy-pre
 
-**Link:** [http://arxiv.org/abs/2608.13517v1](http://arxiv.org/abs/2608.13517v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.13844](https://arxiv.org/abs/2608.13844) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
-
-
-### 3. Toward a Gricean Retreat: Probing LLMs for Knowledge Boundaries and Referent Specificity
-
-**Summary:** When asked about entities outside their knowledge boundary, LLMs routinely fabricate plausible-sounding details rather than backing off to safer, more general claims.
-
-**Why it matters:** We frame this failure through a Gricean lens: a cooperative speaker who is uncertain about a referent retreats up the specificity hierarchy, trading informativeness for truthfulness.
-
-**Link:** [http://arxiv.org/abs/2608.13484v1](http://arxiv.org/abs/2608.13484v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. TabSOM: A tabular-to-image encoding method based on self-organizing maps
-
-**Summary:** Tabular-to-image methods have emerged as novel approaches to leverage the high predictive performance of convolutional neural networks and vision transformers.
-
-**Why it matters:** They convert tabular data into image representations, mapping each feature at a fixed pixel location derived from a dimensionality-reduction method (e.g., t-SNE, UMAP, PCA).
-
-**Link:** [http://arxiv.org/abs/2608.13513v1](http://arxiv.org/abs/2608.13513v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Refusing Intent, Not Form: Wrapper-Based Intent-Group Supervision for LLM Safety
-
-**Summary:** Safety tuning can improve harmful refusal, but models may learn surface-form shortcuts: wrapped harmful prompts bypass safety, while similarly wrapped benign prompts are over-refused.
-
-**Why it matters:** We propose Wrapper-Based Intent-Form Augmentation (WIFA), an automatic intent-group augmentation method that pairs wrapped harmful examples with structurally matched wrapped benign counterexamples, re
-
-**Link:** [http://arxiv.org/abs/2608.13304v1](http://arxiv.org/abs/2608.13304v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Rates`
 
 
 ## Crypto / Web3
 
-### 1. Solana treasury earns $2.5M in staking rewards but had to sell equity to raise $12M in cash for operations
+### 1. Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study
 
-**Summary:** Restaked rewards did not supply operating cash, while asset sales, a divestiture and equity financing supported the quarter.
+**Summary:** arXiv:2608.13568v1 Announce Type: new Abstract: Coding agents spend most of their context budget on retrieval.
 
-**Why it matters:** The post Solana treasury earns $2.5M in staking rewards but had to sell equity to raise $12M in cash for operations appeared first on CryptoSlate.
+**Why it matters:** Lexical retrieval (grep) is universal, instant, and zero-setup, but noisy: it cannot tell a definition from a call from a comment.
 
-**Link:** [https://cryptoslate.com/solana-treasury-earns-2-5m-in-staking-rewards-but-had-to-sell-equity-to-raise-12m-in-cash-for-operations/](https://cryptoslate.com/solana-treasury-earns-2-5m-in-staking-rewards-but-had-to-sell-equity-to-raise-12m-in-cash-for-operations/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2608.13568](https://arxiv.org/abs/2608.13568) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. Extracting and Verifying Illicit Bitcoin Addresses from Underground Forum Discussions
+
+**Summary:** Existing labeled Bitcoin datasets are largely derived from community-reported abuse, blockchain heuristics, incident-specific collections, or proprietary labeling processes.
+
+**Why it matters:** Their construction methods are rarely publicly reproducible and often provide limited evidence that an address was directly involved in illicit activity.
+
+**Link:** [http://arxiv.org/abs/2608.13930v1](http://arxiv.org/abs/2608.13930v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 3. Designing Inclusive Crypto-Asset Dispute Resolution A Hybrid AI and Smart Contract Online Dispute Resolution Framework for Vulnerable Users
+
+**Summary:** The growing use of crypto-assets has generated disputes that sit uneasily within existing legal redress mechanisms.
+
+**Why it matters:** Their resolution is complicated by the technical features of blockchain transactions, the cross-border nature of many relationships, and fragmented legal rules.
+
+**Link:** [http://arxiv.org/abs/2608.14356v1](http://arxiv.org/abs/2608.14356v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. How a Bitcoin Treasury company sold 600 BTC to cut debt but still ended up with $60 million due in December
+
+**Summary:** Its June 30 snapshot showed $19.1 million cash and about 662 unencumbered BTC against the upcoming principal.
+
+**Why it matters:** The post How a Bitcoin Treasury company sold 600 BTC to cut debt but still ended up with $60 million due in December appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/how-a-bitcoin-treasury-company-sold-600-btc-to-cut-debt-but-still-ended-up-with-60-million-due-in-december/](https://cryptoslate.com/how-a-bitcoin-treasury-company-sold-600-btc-to-cut-debt-but-still-ended-up-with-60-million-due-in-december/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 2. Cboe seeks SEC nod for first US 3x bitcoin and ether ETFs
+### 5. Cboe pushes for 3x Bitcoin and Ethereum ETFs after 2x crypto funds suffer losses of up to 96%
 
-**Summary:** LeverageShares debuted the world’s first 3x bitcoin and ether ETFs in Europe.
+**Summary:** The proposal remains pending, while ETHU's sponsor-reported -96.15% average annualized NAV figure through June 30 shows the stakes.
 
-**Why it matters:** These would be the first in the U.S., if approved.
+**Why it matters:** The post Cboe pushes for 3x Bitcoin and Ethereum ETFs after 2x crypto funds suffer losses of up to 96% appeared first on CryptoSlate.
 
-**Link:** [https://www.theblock.co/news/regulation/2026-08-14-cboe-seeks-sec-nod-for-first-us-3x-bitcoin-and-ether-etfs-411879](https://www.theblock.co/news/regulation/2026-08-14-cboe-seeks-sec-nod-for-first-us-3x-bitcoin-and-ether-etfs-411879) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Hyperscale Data sells 685 bitcoin for $43 million to fund Michigan data center
-
-**Summary:** Hyperscale Data sold 685 bitcoin for approximately $43 million as it reduced debt and funded its Michigan AI data center.
-
-**Why it matters:** New development in hyperscale data sells 685 bitcoin for $43 million to fund michigan data center.
-
-**Link:** [https://www.theblock.co/news/business/2026-08-14-hyperscale-data-sells-685-bitcoin-for-43-million-to-fund-michigan-data-center-411827](https://www.theblock.co/news/business/2026-08-14-hyperscale-data-sells-685-bitcoin-for-43-million-to-fund-michigan-data-center-411827) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Bitwise mulls tokenizing its Solana staking ETF via Superstate partnership
-
-**Summary:** Shares held in tokenized form would carry the same rights as those in book-entry form, though not freely transferable outside the system.
-
-**Why it matters:** New development in bitwise mulls tokenizing its solana staking etf via superstate partnership.
-
-**Link:** [https://www.theblock.co/news/defi/2026-08-14-bitwise-tokenize-sol-staking-etf-411790](https://www.theblock.co/news/defi/2026-08-14-bitwise-tokenize-sol-staking-etf-411790) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Crypto crash liquidations face massive data gap as public records contradict $18B Solana claim
-
-**Summary:** The paper trail instead reveals Binance pricing failures, on-chain ADL and a disclosure gap regulators have yet to close.
-
-**Why it matters:** The post Crypto crash liquidations face massive data gap as public records contradict $18B Solana claim appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/crypto-crash-liquidations-face-massive-data-gap-as-public-records-contradict-18b-solana-claim/](https://cryptoslate.com/crypto-crash-liquidations-face-massive-data-gap-as-public-records-contradict-18b-solana-claim/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/cboe-pushes-for-3x-bitcoin-etf-after-2x-crypto-funds-suffer-losses-of-up-to-96/](https://cryptoslate.com/cboe-pushes-for-3x-bitcoin-etf-after-2x-crypto-funds-suffer-losses-of-up-to-96/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Operationalizing Cyber Threat Intelligence with GraphRAG
+### 1. Stochastic Control Policies for Robust Molecular Transition Path Sampling
 
-**Summary:** When a security researcher publishes a report on a cyberattack, detection engineers are supposed to turn it into working detection rules.
+**Summary:** arXiv:2608.13800v1 Announce Type: new Abstract: Transition path sampling (TPS) aims to efficiently generate rare molecular transition trajectories between metastable states and is essential for understanding biomolecular mechanisms.
 
-**Why it matters:** In practice, most automated attempts at this only extract the simplest clues from the report --- bad IP addresses, domain names, and file hashes --- and turn them into block lists.
+**Why it matters:** Beyond traditional molecular dynamics (MD)-based sampling, machine learning has become central to state-of-the-art TPS.
 
-**Link:** [http://arxiv.org/abs/2608.13050v1](http://arxiv.org/abs/2608.13050v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Inflation Is Cooling. But is 2% Out of Reach?
-
-**Summary:** BlackRock’s Rick Rieder says the latest CPI report gave markets reason to celebrate, but inflation remains above the Fed’s 2% target.
-
-**Why it matters:** He argues the economy is now “in the ballpark” and that raising overnight rates may not be the most effective way to bring inflation lower.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-15/inflation-is-cooling-but-is-2-out-of-reach-video](https://www.bloomberg.com/news/videos/2026-08-15/inflation-is-cooling-but-is-2-out-of-reach-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 3. 2026.33: The CapEx Train Keeps Rolling
-
-**Summary:** The best Stratechery content from the week of August 10, 2026, including the capital constraint, AI writing, and a tale of two cities.
-
-**Why it matters:** New development in 2026.33.
-
-**Link:** [https://stratechery.com/2026/the-capex-train-keeps-rolling/](https://stratechery.com/2026/the-capex-train-keeps-rolling/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2608.13800](https://arxiv.org/abs/2608.13800) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Reading List — 08/15/2026
+### 2. A Calibrated Test of Internal Action Maps: State Signals Without Global Affine Closure
 
-**Summary:** Home price declines, the Strategic Petroleum Reserve, The Boring Company fundraising, and more.
+**Summary:** arXiv:2608.13626v1 Announce Type: new Abstract: A hidden state signal can be decodable or causally usable without supporting a reusable action map.
 
-**Why it matters:** New development in reading list — 08/15/2026.
+**Why it matters:** We test whether action maps fitted without a source reach its natural post-action activation and compose.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-08152026](https://www.construction-physics.com/p/reading-list-08152026) | Source: Construction Physics
+**Link:** [https://arxiv.org/abs/2608.13626](https://arxiv.org/abs/2608.13626) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Strategy, Metaplanet could face MSCI index removal under new proposal
+### 3. Hard Cases, Bad Labels: Testing Error Exposure and Error Location in Uncertainty Sampling Under Bounded Label Noise
 
-**Summary:** An MSCI proposal could see Strategy and Metaplanet removed from its global indexes under a new non-operating company screen.
+**Summary:** arXiv:2608.13601v1 Announce Type: new Abstract: Active learning can reduce labeling cost by selecting informative examples, but the most uncertain examples may also be the hardest to label correctly.
 
-**Why it matters:** New development in strategy, metaplanet could face msci index removal under new proposal.
+**Why it matters:** This study tests whether uncertainty sampling fails because it acquires more corrupted labels or because errors concentrated in difficult regions are especially harmful.
 
-**Link:** [https://www.theblock.co/news/business/2026-08-14-strategy-metaplanet-msci-index-proposal-411809](https://www.theblock.co/news/business/2026-08-14-strategy-metaplanet-msci-index-proposal-411809) | Source: The Block
+**Link:** [https://arxiv.org/abs/2608.13601](https://arxiv.org/abs/2608.13601) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
+
+
+### 4. Recent Advances in Deep Learning-Based Drug-Target Binding Affinity Prediction
+
+**Summary:** arXiv:2608.13797v1 Announce Type: new Abstract: Computational approaches to drug discovery involve multiple sub-problems, and among them, drug-target binding affinity prediction plays an important role.
+
+**Why it matters:** Despite recent advances, accurately predicting binding affinity remains an open research area.
+
+**Link:** [https://arxiv.org/abs/2608.13797](https://arxiv.org/abs/2608.13797) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. MedMix: Specialization-Consistent Federated Sparse MoEs under Modality Heterogeneity
+
+**Summary:** arXiv:2608.13911v1 Announce Type: new Abstract: Federated multimodal medical AI faces modality heterogeneity at both the client and sample levels: clients may systematically lack access to specific modality types, while individual records within the 
+
+**Why it matters:** Sparse Mixture-of-Experts (MoE) architectures are a promising remedy for modality-adaptive computation, but their use in federated learning is fragile under cross-client modality heterogene
+
+**Link:** [https://arxiv.org/abs/2608.13911](https://arxiv.org/abs/2608.13911) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Multimodal`
 
 
 ## Deep Cuts
 
-### 1. Mixture of Training: Recombining Small-Scale Scaffolded Pretraining Runs into a Larger Language Model
+### 1. SheetCompass: Hierarchical Relation Graphs for Agentic Spreadsheet Reasoning
 
-**Summary:** We ask whether language-model pre-training can be decomposed into smaller, independently trainable jobs that can later be recomposed into a coherent larger model.
+**Summary:** Spreadsheets are widely used to organize, analyze, and manipulate semi-structured data, yet automated spreadsheet reasoning remains challenging for large language models (LLMs).
 
-**Why it matters:** We introduce Mixture of Training (MoT), a scaffolded modular pre-training procedure that partitions a target Transformer into contiguous layer blocks, trains each block inside a frozen pretrained alig
+**Why it matters:** Real-world workbooks often contain implicit cross-table associations, fine-grained column dependencies, and complex spatial layouts.
 
-**Link:** [http://arxiv.org/abs/2608.13277v1](http://arxiv.org/abs/2608.13277v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.14452v1](http://arxiv.org/abs/2608.14452v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 2. LLM-Assisted Dynamic Threat Analysis for Attacker-Reachable Software Weaknesses in Autonomous Vehicles
-
-**Summary:** Autonomous vehicles depend on large safety-critical software stacks, where weaknesses reachable from adversarial inputs may affect steering, braking, or other control decisions.
-
-**Why it matters:** Static analysis can identify candidate sites, but dynamically confirming exploitability requires executable test artifacts that are difficult to construct manually.
-
-**Link:** [http://arxiv.org/abs/2608.13450v1](http://arxiv.org/abs/2608.13450v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. InterSAGE: The Secure and Verifiable Interoperability Protocol for An Internet of Agents
+### 2. Approximate Muon with low-rank adapters
 
-**Summary:** The emerging Internet of Agents enables LLM-powered agents to discover peers, invoke tools, and delegate tasks across organizational boundaries.
+**Summary:** The Muon optimizer shows clear benefits versus alternatives when pretraining neural networks.
 
-**Why it matters:** Existing protocols increasingly define how agents exchange messages, but not how an agent proves its identity, authorization, advertised capabilities, or accountability after delegation.
+**Why it matters:** However, it is used less frequently for parameter-efficient fine-tuning (PEFT).
 
-**Link:** [http://arxiv.org/abs/2608.13030v1](http://arxiv.org/abs/2608.13030v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.14492v1](http://arxiv.org/abs/2608.14492v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
+**Confidence:** MED
 
 
-### 4. QuoteBench: How Matched Scores Can Hide Command-Path Failures
+### 3. Designing Reinforcement Learning for Diffusion Models: A Unified Path-Space View
 
-**Summary:** LLM coding agents issue Bash commands through interfaces that may serialize, wrap, and reparse model output.
+**Summary:** Reinforcement learning (RL) post-training provides a direct way to align diffusion models with human preferences and task-specific rewards.
 
-**Why it matters:** Matched execution scores alone cannot distinguish command-generation errors from failures introduced after generation.
+**Why it matters:** However, current RL algorithms for diffusion models remain fragmented: reverse-trajectory methods rely on discretized likelihood ratios, whereas forward-matching methods train on reward-labeled noisin
 
-**Link:** [http://arxiv.org/abs/2608.13547v1](http://arxiv.org/abs/2608.13547v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.14430v1](http://arxiv.org/abs/2608.14430v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Offline Deep Q* Estimation with Diffusion Models
+
+**Summary:** In offline RL, estimating the optimal action-value function $Q^*$ can be formulated as solving the optimal Bellman equation based solely on offline observations.
+
+**Why it matters:** A fundamental challenge is that the reward function and transition kernel are unknown, so the optimal Bellman operator is not directly observable from data.
+
+**Link:** [http://arxiv.org/abs/2608.14401v1](http://arxiv.org/abs/2608.14401v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. The data geometry of masking diffusion: Certified-optimal schedules via unmasking growth complexity
+### 5. Boosting Data Augmentation with Stochastic Weight Averaging
 
-**Summary:** We study masking diffusion for discrete sampling and introduce a path-resolved measure of data geometry called the unmasking growth complexity ({{UGC}}).
+**Summary:** The symmetries of a learning task have become an important factor in designing modern deep learning solutions.
 
-**Why it matters:** Its local increments directly control Kullback--Leibler (KL) discretization error, yielding a unified analysis of Bernoulli-subset and fixed-cardinality unmasking schemes.
+**Why it matters:** Data augmentation is a straightforward and effective way of incorporating symmetries into a generic neural network.
 
-**Link:** [http://arxiv.org/abs/2608.13520v1](http://arxiv.org/abs/2608.13520v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.14373v1](http://arxiv.org/abs/2608.14373v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-16. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-17. Items are ranked by automated relevance scoring; verify before acting.*
