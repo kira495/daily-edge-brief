@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-19
+# Daily Edge Brief — 2026-08-20
 
 ## TL;DR
 
-- arXiv:2608.17341v1 Announce Type: new Abstract: AI planning is concerned with finding a sequence of actions that achieves a specified goal. [LLM] [DeFi]
-- arXiv:2608.17247v1 Announce Type: new Abstract: Personalized agents must decide whether retrieved user memory should be used, ignored, updated, or queried before it affects a current task. 
-- In the Code World Model paradigm an LLM synthesizes an executable world model that a classical planner searches, and the model is accepted when it reproduces sampled transitions. [LLM] [DeFi]
-- arXiv:2608.16932v1 Announce Type: new Abstract: Multi-layer locate-then-edit methods for knowledge editing first optimize target residual-stream activations (anchors) at selected layers, then realize them layer by layer as weight updates. 
-- arXiv:2608.17091v1 Announce Type: new Abstract: While publicly available electricity market data presents a valuable resource for forecasting research, the field lacks established benchmark datasets for standardized comparison. 
-- arXiv:2608.16930v1 Announce Type: new Abstract: Existing multi-task learning methods rely on hard sharing, multiple paths or experts, adaptive sharing, and dynamic expansion. [DeFi]
+- arXiv:2608.18080v1 Announce Type: new Abstract: We present a review on the applications of large language models (LLMs) in health, e.g., social media analysis, clinical conversational agents, therapy support tools, prompt engineering, multimodal lear [LLM] [Multimodal]
+- arXiv:2608.18099v1 Announce Type: new Abstract: Investment management is a high-stakes domain in which agentic AI systems must do more than generate plausible text. [LLM]
+- arXiv:2608.18133v1 Announce Type: new Abstract: Reliable transformer fault diagnosis is essential for maintaining power system stability. 
+- arXiv:2608.18379v1 Announce Type: new Abstract: When every candidate is wrong, correct-candidate selection is unavailable, yet the aggregation call can still solve the problem afresh. [Reasoning]
+- arXiv:2608.18419v1 Announce Type: new Abstract: Recent work has shown that large language models (LLMs) exhibit strong numerical sequence modeling capabilities and show promise in time-series prediction. [LLM] [Reasoning]
+- High-risk automated systems distribute control across services, credentials, protected components, and lifecycle mechanisms. [DeFi]
 
 ## AI Research
 
-### 1. LLM-Only PDDL Domain Repair with Open-Weight Models
+### 1. Large Language Models in Mental Health: A Systematic Review of Applications, Innovations, and Ethical Challenges
 
-**Summary:** arXiv:2608.17341v1 Announce Type: new Abstract: AI planning is concerned with finding a sequence of actions that achieves a specified goal.
+**Summary:** arXiv:2608.18080v1 Announce Type: new Abstract: We present a review on the applications of large language models (LLMs) in health, e.g., social media analysis, clinical conversational agents, therapy support tools, prompt engineering, multimodal lear
 
-**Why it matters:** It relies on explicit models of the world, commonly represented in the Planning Domain Definition Language (PDDL).
+**Why it matters:** We integrate findings from interdisciplinary studies utilizing diverse data sources such as social media posts, electronic medical records, and multimodal inputs to enable early detection of depressio
 
-**Link:** [https://arxiv.org/abs/2608.17341](https://arxiv.org/abs/2608.17341) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18080](https://arxiv.org/abs/2608.18080) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Explicit State Elicitation Is Not Enough: A Controlled Audit of Memory-Policy Classification
-
-**Summary:** arXiv:2608.17247v1 Announce Type: new Abstract: Personalized agents must decide whether retrieved user memory should be used, ignored, updated, or queried before it affects a current task.
-
-**Why it matters:** We use this setting to develop an empirical audit protocol for structured intermediate outputs: first audit dataset shortcuts, then isolate bundled prompt changes, check whether intermediate labels ar
-
-**Link:** [https://arxiv.org/abs/2608.17247](https://arxiv.org/abs/2608.17247) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. An Omitted Mode Is a Rare Rule: The Sampling-Verification Danger Law in Continuous Code World Models
+### 2. FinSkillBench: Evaluating AI Agents and Domain Skills for Investment Management
 
-**Summary:** In the Code World Model paradigm an LLM synthesizes an executable world model that a classical planner searches, and the model is accepted when it reproduces sampled transitions.
+**Summary:** arXiv:2608.18099v1 Announce Type: new Abstract: Investment management is a high-stakes domain in which agentic AI systems must do more than generate plausible text.
 
-**Why it matters:** We ask what that acceptance certifies in continuous control.
+**Why it matters:** They must retrieve point-in-time data, assemble correct computational inputs, invoke specialized methods, and produce auditable structured outputs.
 
-**Link:** [http://arxiv.org/abs/2608.17956v1](http://arxiv.org/abs/2608.17956v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.18099](https://arxiv.org/abs/2608.18099) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. DOW-KE: Anchor-Free Multi-Layer Knowledge Editing via Direct End-to-End Weight Optimization
+### 3. Optimized Fuzzy Logic Approach with the IEEE Key Gas Method for Diagnosing Power Transformer Faults Using Dissolved Gas Analysis
 
-**Summary:** arXiv:2608.16932v1 Announce Type: new Abstract: Multi-layer locate-then-edit methods for knowledge editing first optimize target residual-stream activations (anchors) at selected layers, then realize them layer by layer as weight updates.
+**Summary:** arXiv:2608.18133v1 Announce Type: new Abstract: Reliable transformer fault diagnosis is essential for maintaining power system stability.
 
-**Why it matters:** This pipeline optimizes an intermediate representation but deploys multi-layer weight updates whose joint effect through the true forward pass is never itself optimized: regardless of how anchors are 
+**Why it matters:** The IEEE Key Gas Method (KGM), a widely utilized approach in Dissolved Gas Analysis (DGA), exhibits limitations in addressing ambiguous data and ensuring high diagnostic accuracy.
 
-**Link:** [https://arxiv.org/abs/2608.16932](https://arxiv.org/abs/2608.16932) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18133](https://arxiv.org/abs/2608.18133) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Deep Learning for Cross-Border Electricity Price Forecasting: A Comparative Study
+### 4. Selection, Recombination, or a Fresh Solve? A Candidate-Free Control for Single-Pass Test-Time Aggregation
 
-**Summary:** arXiv:2608.17091v1 Announce Type: new Abstract: While publicly available electricity market data presents a valuable resource for forecasting research, the field lacks established benchmark datasets for standardized comparison.
+**Summary:** arXiv:2608.18379v1 Announce Type: new Abstract: When every candidate is wrong, correct-candidate selection is unavailable, yet the aggregation call can still solve the problem afresh.
 
-**Why it matters:** As a result, many studies have relied on different datasets and metrics to evaluate methods in isolated settings, making it difficult to assess progress and compare state-of-the-art approaches consist
+**Why it matters:** A correct aggregate answer may therefore reflect recombination, fresh solving, or both.
 
-**Link:** [https://arxiv.org/abs/2608.17091](https://arxiv.org/abs/2608.17091) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18379](https://arxiv.org/abs/2608.18379) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Mechanistic Interpretability of Structure-Aware Numerical Reasoning in LLaMA 3.1 8B
+
+**Summary:** arXiv:2608.18419v1 Announce Type: new Abstract: Recent work has shown that large language models (LLMs) exhibit strong numerical sequence modeling capabilities and show promise in time-series prediction.
+
+**Why it matters:** While LLMs display in-context learning capabilities, the mechanisms with which they accomplish time-series prediction remain unclear.
+
+**Link:** [https://arxiv.org/abs/2608.18419](https://arxiv.org/abs/2608.18419) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. EMAN: Optimization-Driven Capacity Growth through Path Emergence in Multi-Task Learning
+### 1. Who Can Make the Action Happen? An Authority-Decomposition Framework for High-Risk Automated Systems
 
-**Summary:** arXiv:2608.16930v1 Announce Type: new Abstract: Existing multi-task learning methods rely on hard sharing, multiple paths or experts, adaptive sharing, and dynamic expansion.
+**Summary:** High-risk automated systems distribute control across services, credentials, protected components, and lifecycle mechanisms.
 
-**Why it matters:** However, their capacity changes are usually constrained by predefined structures or triggered by task boundaries and conflict signals.
+**Why it matters:** Labels such as authorized, approved, privileged, or protected therefore do not answer a basic causal question: which actors can actually make a consequential action occur?
 
-**Link:** [https://arxiv.org/abs/2608.16930](https://arxiv.org/abs/2608.16930) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. How smoothing the affinity matrix affects neighborhood preservation in t-SNE
-
-**Summary:** arXiv:2608.17190v1 Announce Type: new Abstract: Dimensionality reduction methods are instrumental to visualize high-dimensional data, and t-SNE stands as one of the most widely used methods due to its emphasis on local neighborhood preservation.
-
-**Why it matters:** A central component of t-SNE is the affinity matrix, which expresses pairwise similarities in the form of symmetrized probabilities, over which the optimization problem of t-SNE is defined.
-
-**Link:** [https://arxiv.org/abs/2608.17190](https://arxiv.org/abs/2608.17190) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.18965v1](http://arxiv.org/abs/2608.18965v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. SpecTrum: Specification-Guided Differential Fuzzing for Ethereum Consensus Clients
+### 2. SuTRA : Structurally-Unified Tokenization with Root Awareness
 
-**Summary:** Ethereum's consensus safety relies on independent consensus client implementations agreeing on every state transition.
+**Summary:** arXiv:2608.18087v1 Announce Type: new Abstract: Existing subword tokenizers optimize statistical compression but ignore morphological structure, particularly the relationship between roots and affixes.
 
-**Why it matters:** When they diverge due to implementation errors, the network can fork, finality can stall, and severe attacks are possible.
+**Why it matters:** This is harmful for morphologically rich Indic languages, where basic units are complex orthographic syllables (aksharas) rather than letters.
 
-**Link:** [http://arxiv.org/abs/2608.17738v1](http://arxiv.org/abs/2608.17738v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.18087](https://arxiv.org/abs/2608.18087) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. BullsEye: Directed Firmware Fuzzing
+### 3. Institutional Books - Enriched Text: A customizable multilingual open-source pipeline for denoising, deduplicating, and annotating OCR text at scale
 
-**Summary:** The widespread adoption of Internet of Things (IoT) devices has expanded the digital attack surface, making firmware analysis critical for modern software security.
+**Summary:** Released in 2025, Institutional Books: Harvard Library (IB-HL) is a collection of 983,004 volumes (242B o200k_base tokens), originally digitized through Harvard Library's participation in the Google Books Library project.
 
-**Why it matters:** A key security concern stems from the frequent reuse of third-party software components, a practice that often introduces known vulnerabilities into firmware images.
+**Why it matters:** As researchers and developers have begun to use IB-HL, a tension has emerged between standard large-scale preprocessing practices and the goals of careful information stewardship.
 
-**Link:** [http://arxiv.org/abs/2608.17729v1](http://arxiv.org/abs/2608.17729v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.19026v1](http://arxiv.org/abs/2608.19026v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `Open Source`
 
 
-### 5. Software Defined Networks Key Relay for Large-Scale Quantum Key Distribution Networks
+### 4. Operationalizing Narrative Entropy (Sn): A Two-Scene Registered Pilot Report and Pre-Validation Protocol
 
-**Summary:** This work addresses the orchestration of large-scale Quantum Key Distribution Networks (QKDNs) using Software Defined Networking (SDN).
+**Summary:** arXiv:2608.18109v1 Announce Type: new Abstract: Narrative Entropy ($S_n$) is a proposed quantitative descriptor within the Bulut Doctrine, intended to capture the rate at which a narrative text imposes processing load on a reader.
 
-**Why it matters:** Building on ETSI and ITU specifications, common best practices and architectures are outlined.
+**Why it matters:** To date the construct has been defined theoretically but not operationalized against real texts.
 
-**Link:** [http://arxiv.org/abs/2608.17539v1](http://arxiv.org/abs/2608.17539v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.18109](https://arxiv.org/abs/2608.18109) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. The Structured Totient Preimage Problem: Reconstruction, Collisions, and Cryptographic Implications
+
+**Summary:** We define and study the Structured Totient Preimage (STP) problem as a restricted reconstruction relation with a direct cryptographic motivation.
+
+**Why it matters:** Let $p_1,,p_k$ be distinct primes of the same bit length and reveal only $x=_{i=1}^k(p_i-1)$.
+
+**Link:** [http://arxiv.org/abs/2608.19191v1](http://arxiv.org/abs/2608.19191v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. Detecting and Discriminating Operator Misspecification in Hybrid PDE-Parameter Learning: a Reference-Free Instrument, with Discrimination Bounded In Sample
+### 1. Enhancing EBSD throughput of battery electrode materials using super-resolution generative adversarial networks
 
-**Summary:** arXiv:2608.16925v1 Announce Type: new Abstract: We build an instrument that reads, from a single fit and with no oracle, whether the operator a hybrid PDE-parameter estimator postulates is wrong-and separates that from a merely unidentifiable paramet
+**Summary:** Quantitative microstructural characterization of Li-ion battery electrode materials using electron backscatter diffraction (EBSD) has been proven as a critical method for optimizing cell performance.
 
-**Why it matters:** On one self-adjoint parabolic inverse problem, an information-matrix statistic with plug-in scale and per-seed parameter has median 0.19 under correct specification, rejection rate $0.033$ against a p
+**Why it matters:** However, the inherently slow nature of EBSD can hinder the throughput of analyses needed for statistical representation of a material microstructure being developed.
 
-**Link:** [https://arxiv.org/abs/2608.16925](https://arxiv.org/abs/2608.16925) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.19117v1](http://arxiv.org/abs/2608.19117v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. From Corpora to Co-Evolving Capabilities: Capability-Centric Data Design for Generalist Image Generation
-
-**Summary:** Large-scale image generation has benefited from advances in data scale, quality, rebalancing, and recaptioning, yet conventional pipelines typically optimize task-specific datasets in isolation.
-
-**Why it matters:** A central challenge is not only how to curate each task-specific corpus, but also how to organize heterogeneous supervision according to the dependencies among generative capabilities.
-
-**Link:** [http://arxiv.org/abs/2608.18076v1](http://arxiv.org/abs/2608.18076v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Multimodal`
+**Confidence:** MED | **Tags:** `Microstructure`
 
 
-### 3. Advancing Inclusivity in Cybersecurity Education: Integrating Intersectionality to Enhance Student Engagement in Australian Higher Education Curriculums Strategies, Barriers, and Future Directions
+### 2. MAVEN: A Macro-Societal Value Evaluation Framework of Multimodal Content with Compact Aligned Evaluators
 
-**Summary:** Australian women, gender-diverse individuals, and culturally and linguistically diverse (CALD) communities are often more susceptible to phishing and other forms of cybercrimes due to factors such as language barriers, limited access to cybersecurity
+**Summary:** arXiv:2608.18096v1 Announce Type: new Abstract: Assessing whether multimodal content aligns with macro-societal values, such as peace, justice, and freedom, has become an increasingly urgent challenge.
 
-**Why it matters:** These communities encounter substantial obstacles both entering and progressing in the cybersecurity field.
+**Why it matters:** Existing frameworks are largely confined to safety-oriented taxonomies, text-only psychometric probes, or single-label classification.
 
-**Link:** [http://arxiv.org/abs/2608.17758v1](http://arxiv.org/abs/2608.17758v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. An Emulation Anchored Digital Twin Testbed for Cyberattack and Defense Analysis in Hospital IT OT Environments
-
-**Summary:** Modern hospitals increasingly rely on integrated Information Technology (IT) and Operational Technology (OT) infrastructures to support critical healthcare services.
-
-**Why it matters:** However, this convergence expands the cybersecurity attack surface and makes safe validation of defensive mechanisms difficult on live systems.
-
-**Link:** [http://arxiv.org/abs/2608.17650v1](http://arxiv.org/abs/2608.17650v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 5. FedPref: Federated Preference Learning for Structured Radiology Report Extraction
-
-**Summary:** arXiv:2608.16971v1 Announce Type: new Abstract: Radiology reports describe findings and locations in free text, but downstream search and analysis require these relations in a fixed schema.
-
-**Why it matters:** Learning this extraction requires labels that are unevenly distributed across institutions: smaller hospitals have less local evidence, and pooling data may be infeasible.
-
-**Link:** [https://arxiv.org/abs/2608.16971](https://arxiv.org/abs/2608.16971) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Rates` `Scaling`
-
-
-## Deep Cuts
-
-### 1. Q-Learning With World Models
-
-**Summary:** arXiv:2608.17163v1 Announce Type: new Abstract: Off-policy reinforcement learning (RL) has become increasingly sample-efficient, enabling applications such as RL fine-tuning of Vision-Language-Action models into reliable, high-performing policies.
-
-**Why it matters:** World models offer a further lever for sample efficiency, as they predict state changes rather than actions alone, but their success has largely been confined to supervised policy learning.
-
-**Link:** [https://arxiv.org/abs/2608.17163](https://arxiv.org/abs/2608.17163) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18096](https://arxiv.org/abs/2608.18096) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 2. SCENARIODIFF: A Scenario-level Guidance Framework for Multimodal Time Series Forecasting--Extended Version
+### 3. Position: Behavioral Systems Require Behavioral Tests
 
-**Summary:** arXiv:2608.17164v1 Announce Type: new Abstract: Textual context such as news, reports, and logs can provide valuable signals for time series forecasting, especially when future dynamics are driven by external events that are not yet visible in histor
+**Summary:** arXiv:2608.18081v1 Announce Type: new Abstract: Artificial agentic systems increasingly operate as behavioral systems by interacting with dynamic environments, pursuing goals, and adapting over time.
 
-**Why it matters:** Existing multimodal forecasting methods often either ask large language models (LLMs) to predict numerical values directly or fuse text and time series implicitly, making contextual influence difficul
+**Why it matters:** Yet, current evaluation methods largely focus on performance outcomes, not the underlying behavioral processes that produce them.
 
-**Link:** [https://arxiv.org/abs/2608.17164](https://arxiv.org/abs/2608.17164) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18081](https://arxiv.org/abs/2608.18081) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED
 
 
-### 3. Temporal Leakage in Financial News NLP: A Multi-Architecture Audit with a Regime-Specific M&A Signal
+### 4. The Road Taken: The Role of Optimizers at the Edge of Stability
 
-**Summary:** arXiv:2608.17223v1 Announce Type: new Abstract: Financial-news direction prediction has become a popular NLP benchmark, yet reported gains depend critically on whether the train-test split is chronological or random, i.e., on temporal leakage.
+**Summary:** arXiv:2608.18415v1 Announce Type: new Abstract: The edge of stability refers to a phenomenon in deep learning with gradient-based optimizers where the Hessian eigenvalues of the loss remain stable above a threshold that the classical descent lemma pr
 
-**Why it matters:** We audit this dependence on a 49,799-article corpus across 16 feature-model combinations spanning TF-IDF, MiniLM, FinBERT, and fine-tuned RoBERTa-large / DeBERTa-v3-large, plus separate zero/few-shot 
+**Why it matters:** Previous works formulate the edge of stability with respect to the maximum Hessian eigenvalue and the learning rate.
 
-**Link:** [https://arxiv.org/abs/2608.17223](https://arxiv.org/abs/2608.17223) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.18415](https://arxiv.org/abs/2608.18415) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Self- and Other-Labels Induce Bidirectional Bias in LLM Judges
+
+**Summary:** arXiv:2608.18091v1 Announce Type: new Abstract: As LLM-as-a-judge systems become increasingly widespread, self-preference in LLMs -- the tendency to favor one's own outputs -- raises growing concerns about evaluation reliability.
+
+**Why it matters:** However, it has been studied predominantly on generated text, where stylistic features and response quality are inevitably conflated.
+
+**Link:** [https://arxiv.org/abs/2608.18091](https://arxiv.org/abs/2608.18091) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. PTXBench: Benchmark and Adapt LLMs for GPU Kernel Optimization with Architecture-specific PTX
+## Deep Cuts
 
-**Summary:** arXiv:2608.17379v1 Announce Type: new Abstract: We introduce PTXBench, a benchmark for evaluating and adapting large language models (LLMs) to use architecture-specific PTX for GPU kernel optimization.
+### 1. SMTrap: Cost-Effective DoS Attacks Against Large Reasoning Models via SMT Conflict Guidance
 
-**Why it matters:** PTXBench measures functional correctness, whether selected target instructions execute at runtime, and speedup over frontier libraries across GEMM and attention workloads on H100 and B200 GPUs.
+**Summary:** Existing LRM-DoS methods rely heavily on model feedback to synthesize attack queries, requiring either repeated queries to the target model or training a dedicated attack model.
 
-**Link:** [https://arxiv.org/abs/2608.17379](https://arxiv.org/abs/2608.17379) | Source: cs.CL updates on arXiv.org
+**Why it matters:** These expensive operations severely weaken attack leverage.
+
+**Link:** [http://arxiv.org/abs/2608.18921v1](http://arxiv.org/abs/2608.18921v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 2. Adversarial Review: Structured Disagreement for Grounded Agentic Code Review
+
+**Summary:** arXiv:2608.18167v1 Announce Type: new Abstract: Early multi-agent LLM systems often used role-separated teams, yet scaling agent count yields diminishing returns on repository-level coding tasks.
+
+**Why it matters:** Recent alternatives treat agents as passive tools (subagents), yet this removes the benefits of agent interaction entirely.
+
+**Link:** [https://arxiv.org/abs/2608.18167](https://arxiv.org/abs/2608.18167) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
+
+
+### 3. Governance Records as Supervision: Verifier-Selected Self-Training for Structured Workflow Repair
+
+**Summary:** arXiv:2608.18324v1 Announce Type: new Abstract: Machine-verifiable workflows produce governance records linking a task contract, model attempt, verifier decision, accepted output, and target origin.
+
+**Why it matters:** We test whether these records can supervise bounded models, consolidating occasional or expensive capability into reliable one-shot execution.
+
+**Link:** [https://arxiv.org/abs/2608.18324](https://arxiv.org/abs/2608.18324) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Towards Reversible Forgetting: Managing Obsolete Knowledge in Continual Enterprise AI Agents
+
+**Summary:** arXiv:2608.18177v1 Announce Type: new Abstract: Continual learning has traditionally treated forgetting as a failure, emphasizing preservation of previously acquired knowledge as environments evolve.
+
+**Why it matters:** We argue that this objective is incomplete for enterprise AI agents operating in non-stationary environments, where customers, policies, tools, workflows, regulations, and market conditions change ove
+
+**Link:** [https://arxiv.org/abs/2608.18177](https://arxiv.org/abs/2608.18177) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Persona-Guided LLM Agents for Task-Oriented Dialogue
+
+**Summary:** arXiv:2608.18085v1 Announce Type: new Abstract: Prior work has shown that large language models (LLMs) can express diverse personality traits in open-ended text generation.
+
+**Why it matters:** However, it remains unclear whether they can do so in a goal-directed dialogue without compromising task completion, and whether adapting to the user's personality improves the interaction quality.
+
+**Link:** [https://arxiv.org/abs/2608.18085](https://arxiv.org/abs/2608.18085) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Can Large Language Models Explain Flight Safety Events? A Prior-Guided Semantic LLM-based Approach
-
-**Summary:** Improving flight safety with flight data requires not only accurate detection of risk events, but more importantly, clear interpretation of their underlying causes at the level of pilot control behavior.
-
-**Why it matters:** Existing explainable AI techniques, such as feature importance maps, often require considerable domain knowledge to translate them into operationally meaningful explanations.
-
-**Link:** [http://arxiv.org/abs/2608.18017v1](http://arxiv.org/abs/2608.18017v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-20. Items are ranked by automated relevance scoring; verify before acting.*
