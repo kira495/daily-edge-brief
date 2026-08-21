@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-20
+# Daily Edge Brief — 2026-08-21
 
 ## TL;DR
 
-- arXiv:2608.18080v1 Announce Type: new Abstract: We present a review on the applications of large language models (LLMs) in health, e.g., social media analysis, clinical conversational agents, therapy support tools, prompt engineering, multimodal lear [LLM] [Multimodal]
-- arXiv:2608.18099v1 Announce Type: new Abstract: Investment management is a high-stakes domain in which agentic AI systems must do more than generate plausible text. [LLM]
-- arXiv:2608.18133v1 Announce Type: new Abstract: Reliable transformer fault diagnosis is essential for maintaining power system stability. 
-- arXiv:2608.18379v1 Announce Type: new Abstract: When every candidate is wrong, correct-candidate selection is unavailable, yet the aggregation call can still solve the problem afresh. [Reasoning]
-- arXiv:2608.18419v1 Announce Type: new Abstract: Recent work has shown that large language models (LLMs) exhibit strong numerical sequence modeling capabilities and show promise in time-series prediction. [LLM] [Reasoning]
-- High-risk automated systems distribute control across services, credentials, protected components, and lifecycle mechanisms. [DeFi]
+- Recursive self-improvement (RSI) asks whether an AI system can improve the process that produces AI systems, so that the next system inherits the improvement. [LLM]
+- Autonomous vehicles require robust perception and decision-making capabilities to operate in diverse and unseen scenarios. [LLM] [Reasoning] [Multimodal]
+- arXiv:2608.19794v1 Announce Type: new Abstract: The convergence of large language models (LLMs), structured knowledge bases (KBs), and reasoning ability (RA) presents a promising trajectory toward general embodied intelligence (GEI). [LLM] [Reasoning] [Robotics]
+- Gradient inversion attacks recover private training text from gradients shared in federated learning, posing a serious threat to collaborative model training. [LLM] [Rates]
+- arXiv:2608.19701v1 Announce Type: new Abstract: Long-term multi-agent systems continuously accumulate the memories produced by different agents. [Reasoning]
+- The rapid proliferation of memecoins on blockchain platforms has increased the risk of fraudulent activities, particularly rug pulls. [Security] [Robotics]
 
 ## AI Research
 
-### 1. Large Language Models in Mental Health: A Systematic Review of Applications, Innovations, and Ethical Challenges
+### 1. AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement
 
-**Summary:** arXiv:2608.18080v1 Announce Type: new Abstract: We present a review on the applications of large language models (LLMs) in health, e.g., social media analysis, clinical conversational agents, therapy support tools, prompt engineering, multimodal lear
+**Summary:** Recursive self-improvement (RSI) asks whether an AI system can improve the process that produces AI systems, so that the next system inherits the improvement.
 
-**Why it matters:** We integrate findings from interdisciplinary studies utilizing diverse data sources such as social media posts, electronic medical records, and multimodal inputs to enable early detection of depressio
+**Why it matters:** That process is the training algorithm: a better objective or update rule improves the compute{-}capability exchange rate for every subsequent run, including the one that produces the next agent.
 
-**Link:** [https://arxiv.org/abs/2608.18080](https://arxiv.org/abs/2608.18080) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 2. FinSkillBench: Evaluating AI Agents and Domain Skills for Investment Management
-
-**Summary:** arXiv:2608.18099v1 Announce Type: new Abstract: Investment management is a high-stakes domain in which agentic AI systems must do more than generate plausible text.
-
-**Why it matters:** They must retrieve point-in-time data, assemble correct computational inputs, invoke specialized methods, and produce auditable structured outputs.
-
-**Link:** [https://arxiv.org/abs/2608.18099](https://arxiv.org/abs/2608.18099) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.20318v1](http://arxiv.org/abs/2608.20318v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Optimized Fuzzy Logic Approach with the IEEE Key Gas Method for Diagnosing Power Transformer Faults Using Dissolved Gas Analysis
+### 2. Multi-Agent Orchestration with the Common-Sense Reasoning Capabilities of LLMs for Autonomous Driving
 
-**Summary:** arXiv:2608.18133v1 Announce Type: new Abstract: Reliable transformer fault diagnosis is essential for maintaining power system stability.
+**Summary:** Autonomous vehicles require robust perception and decision-making capabilities to operate in diverse and unseen scenarios.
 
-**Why it matters:** The IEEE Key Gas Method (KGM), a widely utilized approach in Dissolved Gas Analysis (DGA), exhibits limitations in addressing ambiguous data and ensuring high diagnostic accuracy.
+**Why it matters:** While reinforcement learning and rule-based methods can provide effective control and safety mechanisms, their performance may degrade in situations requiring contextual reasoning.
 
-**Link:** [https://arxiv.org/abs/2608.18133](https://arxiv.org/abs/2608.18133) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.20129v1](http://arxiv.org/abs/2608.20129v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 4. Selection, Recombination, or a Fresh Solve? A Candidate-Free Control for Single-Pass Test-Time Aggregation
+### 3. Towards general embodied intelligence: integrating large language models, knowledge bases, and reasoning capabilities to build the next generation of AI agents
 
-**Summary:** arXiv:2608.18379v1 Announce Type: new Abstract: When every candidate is wrong, correct-candidate selection is unavailable, yet the aggregation call can still solve the problem afresh.
+**Summary:** arXiv:2608.19794v1 Announce Type: new Abstract: The convergence of large language models (LLMs), structured knowledge bases (KBs), and reasoning ability (RA) presents a promising trajectory toward general embodied intelligence (GEI).
 
-**Why it matters:** A correct aggregate answer may therefore reflect recombination, fresh solving, or both.
+**Why it matters:** This paper reviews the evolution of LLM-centered intelligent systems, emphasising their integration with knowledge representation, logical reasoning, and physical embodiment.
 
-**Link:** [https://arxiv.org/abs/2608.18379](https://arxiv.org/abs/2608.18379) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.19794](https://arxiv.org/abs/2608.19794) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+
+
+### 4. AEGIS: Attention-Embedding Gradient Isolation Shield - Triple-Channel Gradient Masking for Privacy-Preserving Federated LLM Fine-Tuning
+
+**Summary:** Gradient inversion attacks recover private training text from gradients shared in federated learning, posing a serious threat to collaborative model training.
+
+**Why it matters:** Through our analysis of transformer gradient structure, we identify three channels through which private token information leaks: the attention output projection gradient exposes a low-rank subspace t
+
+**Link:** [http://arxiv.org/abs/2608.19534v1](http://arxiv.org/abs/2608.19534v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Rates`
+
+
+### 5. Beyond Memory Majority: Latent-Source Reasoning for Multi-Agent Memory Arbitration
+
+**Summary:** arXiv:2608.19701v1 Announce Type: new Abstract: Long-term multi-agent systems continuously accumulate the memories produced by different agents.
+
+**Why it matters:** Existing memory methods typically treat retrieved memories as independent evidence and combine them through voting or weighting.
+
+**Link:** [https://arxiv.org/abs/2608.19701](https://arxiv.org/abs/2608.19701) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. Mechanistic Interpretability of Structure-Aware Numerical Reasoning in LLaMA 3.1 8B
-
-**Summary:** arXiv:2608.18419v1 Announce Type: new Abstract: Recent work has shown that large language models (LLMs) exhibit strong numerical sequence modeling capabilities and show promise in time-series prediction.
-
-**Why it matters:** While LLMs display in-context learning capabilities, the mechanisms with which they accomplish time-series prediction remain unclear.
-
-**Link:** [https://arxiv.org/abs/2608.18419](https://arxiv.org/abs/2608.18419) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Who Can Make the Action Happen? An Authority-Decomposition Framework for High-Risk Automated Systems
+### 1. Catching the Rug: Early Prediction of Fraudulent Memecoins on Solana via Machine Learning
 
-**Summary:** High-risk automated systems distribute control across services, credentials, protected components, and lifecycle mechanisms.
+**Summary:** The rapid proliferation of memecoins on blockchain platforms has increased the risk of fraudulent activities, particularly rug pulls.
 
-**Why it matters:** Labels such as authorized, approved, privileged, or protected therefore do not answer a basic causal question: which actors can actually make a consequential action occur?
+**Why it matters:** While previous studies have focused on Ethereum-based tokens, this paper shifts the spotlight to Solana, the leading blockchain for memecoins by trading volume and token count.
 
-**Link:** [http://arxiv.org/abs/2608.18965v1](http://arxiv.org/abs/2608.18965v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20271v1](http://arxiv.org/abs/2608.20271v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Robotics`
+
+
+### 2. A Standardized Framework for Machine Learning in Power System Protection
+
+**Summary:** Studies of machine-learning-based power-system protection increasingly report near-perfect scores, yet the meaning of those scores depends strongly on the evaluation setting.
+
+**Why it matters:** Protection task, physical scope, measurements, timing, targets, preprocessing, and validation often vary jointly and remain incompletely specified.
+
+**Link:** [http://arxiv.org/abs/2608.20181v1](http://arxiv.org/abs/2608.20181v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. SuTRA : Structurally-Unified Tokenization with Root Awareness
+### 3. Trustworthy mobile edge caching: a blockchain approach to mitigate malicious nodes and incentivize cache sharing
 
-**Summary:** arXiv:2608.18087v1 Announce Type: new Abstract: Existing subword tokenizers optimize statistical compression but ignore morphological structure, particularly the relationship between roots and affixes.
+**Summary:** As mobile network traffic continues to grow, content caching on edge servers is critical for reducing latency.
 
-**Why it matters:** This is harmful for morphologically rich Indic languages, where basic units are complex orthographic syllables (aksharas) rather than letters.
+**Why it matters:** However, challenges such as malicious edge servers that may delete or manipulate cached content, along with the limited capacity of these servers, need to be addressed.
 
-**Link:** [https://arxiv.org/abs/2608.18087](https://arxiv.org/abs/2608.18087) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.20145v1](http://arxiv.org/abs/2608.20145v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Institutional Books - Enriched Text: A customizable multilingual open-source pipeline for denoising, deduplicating, and annotating OCR text at scale
+### 4. What is DeFi? | Benefits and Use of Decentralised Finance | ethereum.org
 
-**Summary:** Released in 2025, Institutional Books: Harvard Library (IB-HL) is a collection of 983,004 volumes (242B o200k_base tokens), originally digitized through Harvard Library's participation in the Google Books Library project.
+**Summary:** May 15, 2026 · What's DeFi?
 
-**Why it matters:** As researchers and developers have begun to use IB-HL, a tension has emerged between standard large-scale preprocessing practices and the goals of careful information stewardship.
+**Why it matters:** DeFi is a collective term for financial products and services that are accessible to anyone who can use …
 
-**Link:** [http://arxiv.org/abs/2608.19026v1](http://arxiv.org/abs/2608.19026v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Open Source`
-
-
-### 4. Operationalizing Narrative Entropy (Sn): A Two-Scene Registered Pilot Report and Pre-Validation Protocol
-
-**Summary:** arXiv:2608.18109v1 Announce Type: new Abstract: Narrative Entropy ($S_n$) is a proposed quantitative descriptor within the Bulut Doctrine, intended to capture the rate at which a narrative text imposes processing load on a reader.
-
-**Why it matters:** To date the construct has been defined theoretically but not operationalized against real texts.
-
-**Link:** [https://arxiv.org/abs/2608.18109](https://arxiv.org/abs/2608.18109) | Source: cs.CL updates on arXiv.org
+**Link:** [https://ethereum.org/defi/](https://ethereum.org/defi/) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. The Structured Totient Preimage Problem: Reconstruction, Collisions, and Cryptographic Implications
+### 5. Bitcoin’s rally pushes past $72,000 as analysts see demand beyond historic short squeeze
 
-**Summary:** We define and study the Structured Totient Preimage (STP) problem as a restricted reconstruction relation with a direct cryptographic motivation.
+**Summary:** Analysts say the move is supported by spot and ETF demand, though BTC will need to hold above $70k to show the rally can outlast the squeeze.
 
-**Why it matters:** Let $p_1,,p_k$ be distinct primes of the same bit length and reveal only $x=_{i=1}^k(p_i-1)$.
+**Why it matters:** New development in bitcoin’s rally pushes past $72,000 as analysts see demand beyond historic short squeeze.
 
-**Link:** [http://arxiv.org/abs/2608.19191v1](http://arxiv.org/abs/2608.19191v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-08-20-bitcoins-rally-pushes-past-72000-analysts-see-demand-beyond-historic-short-squeeze-412337](https://www.theblock.co/news/markets/2026-08-20-bitcoins-rally-pushes-past-72000-analysts-see-demand-beyond-historic-short-squeeze-412337) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Enhancing EBSD throughput of battery electrode materials using super-resolution generative adversarial networks
+### 1. Learning Hierarchical Skill Policies with Offline Quality-Diversity Reinforcement Learning
 
-**Summary:** Quantitative microstructural characterization of Li-ion battery electrode materials using electron backscatter diffraction (EBSD) has been proven as a critical method for optimizing cell performance.
+**Summary:** arXiv:2608.19684v1 Announce Type: new Abstract: Recent studies investigate how to leverage pre-collected datasets to improve the policy performance and sample efficiency of RL.
 
-**Why it matters:** However, the inherently slow nature of EBSD can hinder the throughput of analyses needed for statistical representation of a material microstructure being developed.
+**Why it matters:** One promising approach to achieve this goal is to employ a two-stage strategy: In the first stage, diverse skills are extracted as a low-level policy from a given dataset, and a high-level policy is t
 
-**Link:** [http://arxiv.org/abs/2608.19117v1](http://arxiv.org/abs/2608.19117v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Microstructure`
-
-
-### 2. MAVEN: A Macro-Societal Value Evaluation Framework of Multimodal Content with Compact Aligned Evaluators
-
-**Summary:** arXiv:2608.18096v1 Announce Type: new Abstract: Assessing whether multimodal content aligns with macro-societal values, such as peace, justice, and freedom, has become an increasingly urgent challenge.
-
-**Why it matters:** Existing frameworks are largely confined to safety-oriented taxonomies, text-only psychometric probes, or single-label classification.
-
-**Link:** [https://arxiv.org/abs/2608.18096](https://arxiv.org/abs/2608.18096) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
-### 3. Position: Behavioral Systems Require Behavioral Tests
-
-**Summary:** arXiv:2608.18081v1 Announce Type: new Abstract: Artificial agentic systems increasingly operate as behavioral systems by interacting with dynamic environments, pursuing goals, and adapting over time.
-
-**Why it matters:** Yet, current evaluation methods largely focus on performance outcomes, not the underlying behavioral processes that produce them.
-
-**Link:** [https://arxiv.org/abs/2608.18081](https://arxiv.org/abs/2608.18081) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. The Road Taken: The Role of Optimizers at the Edge of Stability
-
-**Summary:** arXiv:2608.18415v1 Announce Type: new Abstract: The edge of stability refers to a phenomenon in deep learning with gradient-based optimizers where the Hessian eigenvalues of the loss remain stable above a threshold that the classical descent lemma pr
-
-**Why it matters:** Previous works formulate the edge of stability with respect to the maximum Hessian eigenvalue and the learning rate.
-
-**Link:** [https://arxiv.org/abs/2608.18415](https://arxiv.org/abs/2608.18415) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Self- and Other-Labels Induce Bidirectional Bias in LLM Judges
-
-**Summary:** arXiv:2608.18091v1 Announce Type: new Abstract: As LLM-as-a-judge systems become increasingly widespread, self-preference in LLMs -- the tendency to favor one's own outputs -- raises growing concerns about evaluation reliability.
-
-**Why it matters:** However, it has been studied predominantly on generated text, where stylistic features and response quality are inevitably conflated.
-
-**Link:** [https://arxiv.org/abs/2608.18091](https://arxiv.org/abs/2608.18091) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-## Deep Cuts
-
-### 1. SMTrap: Cost-Effective DoS Attacks Against Large Reasoning Models via SMT Conflict Guidance
-
-**Summary:** Existing LRM-DoS methods rely heavily on model feedback to synthesize attack queries, requiring either repeated queries to the target model or training a dedicated attack model.
-
-**Why it matters:** These expensive operations severely weaken attack leverage.
-
-**Link:** [http://arxiv.org/abs/2608.18921v1](http://arxiv.org/abs/2608.18921v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 2. Adversarial Review: Structured Disagreement for Grounded Agentic Code Review
-
-**Summary:** arXiv:2608.18167v1 Announce Type: new Abstract: Early multi-agent LLM systems often used role-separated teams, yet scaling agent count yields diminishing returns on repository-level coding tasks.
-
-**Why it matters:** Recent alternatives treat agents as passive tools (subagents), yet this removes the benefits of agent interaction entirely.
-
-**Link:** [https://arxiv.org/abs/2608.18167](https://arxiv.org/abs/2608.18167) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
-
-
-### 3. Governance Records as Supervision: Verifier-Selected Self-Training for Structured Workflow Repair
-
-**Summary:** arXiv:2608.18324v1 Announce Type: new Abstract: Machine-verifiable workflows produce governance records linking a task contract, model attempt, verifier decision, accepted output, and target origin.
-
-**Why it matters:** We test whether these records can supervise bounded models, consolidating occasional or expensive capability into reliable one-shot execution.
-
-**Link:** [https://arxiv.org/abs/2608.18324](https://arxiv.org/abs/2608.18324) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Towards Reversible Forgetting: Managing Obsolete Knowledge in Continual Enterprise AI Agents
-
-**Summary:** arXiv:2608.18177v1 Announce Type: new Abstract: Continual learning has traditionally treated forgetting as a failure, emphasizing preservation of previously acquired knowledge as environments evolve.
-
-**Why it matters:** We argue that this objective is incomplete for enterprise AI agents operating in non-stationary environments, where customers, policies, tools, workflows, regulations, and market conditions change ove
-
-**Link:** [https://arxiv.org/abs/2608.18177](https://arxiv.org/abs/2608.18177) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.19684](https://arxiv.org/abs/2608.19684) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Persona-Guided LLM Agents for Task-Oriented Dialogue
+### 2. Unregularized Convergence of Single-Loop, Entropy-Regularized Natural Actor-Critic
 
-**Summary:** arXiv:2608.18085v1 Announce Type: new Abstract: Prior work has shown that large language models (LLMs) can express diverse personality traits in open-ended text generation.
+**Summary:** arXiv:2608.19587v1 Announce Type: new Abstract: While entropy regularization is widely used to stabilize and accelerate Natural Policy Gradient methods, its ability to yield faster convergence rates for the unregularized objective remains underexplor
 
-**Why it matters:** However, it remains unclear whether they can do so in a goal-directed dialogue without compromising task completion, and whether adapting to the user's personality improves the interaction quality.
+**Why it matters:** Existing analyses often rely on double-loop architectures and invoke a linear entropy penalty.
 
-**Link:** [https://arxiv.org/abs/2608.18085](https://arxiv.org/abs/2608.18085) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.19587](https://arxiv.org/abs/2608.19587) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Information on trajectories: martingales and random times
+
+**Summary:** Accounting for information flow on the path space of trajectories of a nonnegative martingale yields exact variational identities for it, even at arbitrary random times.
+
+**Why it matters:** This recovers the widely used classical concentration inequalities, from Ville to PAC-Bayes, and measures what each one discards.
+
+**Link:** [http://arxiv.org/abs/2608.20337v1](http://arxiv.org/abs/2608.20337v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. A comparison between ceiling-mounted FMCW, IR-UWB and Wi-Fi radar for in-bedroom human activity monitoring and sleep interruption detection
+
+**Summary:** Despite their growing importance for contact-free radio frequency (RF) based healthcare monitoring, different radio technologies such as frequency-modulated continuous wave (FMCW) radar, impulse radio ultra-wideband (IR-UWB), and Wi-Fi sensing are ra
+
+**Why it matters:** In addition, the performance of ceiling-mounted radars, despite their practical deployment and cost advanta
+
+**Link:** [http://arxiv.org/abs/2608.20322v1](http://arxiv.org/abs/2608.20322v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Transfer Learning in Nonparametric Regression with Deep ReLU Networks
+
+**Summary:** This paper develops a general transfer learning framework for nonparametric regression with data consisting of multiple groups.
+
+**Why it matters:** Under the assumption that groups share a common structure along with group-specific deviations in additive form, the proposed method employs a two-stage offset learning procedure: the first stage pool
+
+**Link:** [http://arxiv.org/abs/2608.20255v1](http://arxiv.org/abs/2608.20255v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+## Deep Cuts
+
+### 1. EnvHarness: Awakening Static Worlds for Agent Learning
+
+**Summary:** arXiv:2608.19880v1 Announce Type: new Abstract: LLM agents learn by interacting with environments, yet these environments are hand-built and static: blind to an agent's weaknesses, and quickly left behind as it improves.
+
+**Why it matters:** While recent environment generation methods attempt to address this, they require domain-specific pipelines, rely on expensive or unreliable verifiers, and still produce static environments.
+
+**Link:** [https://arxiv.org/abs/2608.19880](https://arxiv.org/abs/2608.19880) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. Beyond Multimodal Alignment: Certifying Physical Language through Response Substitution and Ordered Execution
+
+**Summary:** arXiv:2608.19492v1 Announce Type: new Abstract: World models increasingly treat compact multimodal representations as interfaces between perception and physical interaction, yet existing probes do not establish whether different sensors carry the sam
+
+**Why it matters:** We introduce an operational capability hierarchy and the Disjoint-Bridge Operator-Substitution Certificate (DBOSC), which asks whether independently trained modality com
+
+**Link:** [https://arxiv.org/abs/2608.19492](https://arxiv.org/abs/2608.19492) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 3. Complementary, Not Cumulative: Interaction Effects in Physics-Informed Neural Networks for Navier-Stokes Vortex Shedding
+
+**Summary:** arXiv:2608.19632v1 Announce Type: new Abstract: Physics-informed neural networks (PINNs) embed governing partial differential equations directly into the training loss, offering a promising alternative to costly CFD solvers for unsteady flows.
+
+**Why it matters:** Yet the growing list of techniques proposed to improve PINN training is typically validated one at a time, leaving open whether these techniques actually compose.
+
+**Link:** [https://arxiv.org/abs/2608.19632](https://arxiv.org/abs/2608.19632) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Compliance, Capability, and Conflict: Benchmarking Multimodal LLMs under System Messages
+
+**Summary:** arXiv:2608.19207v1 Announce Type: new Abstract: Production deployments of Multimodal Large Language Models (MLLMs) increasingly rely on system messages to govern model behavior.
+
+**Why it matters:** Yet existing benchmarks either evaluate constraints in text only or embed them into the user turn, leaving system-message adherence in multimodal contexts largely unmeasured; they also leave open whet
+
+**Link:** [https://arxiv.org/abs/2608.19207](https://arxiv.org/abs/2608.19207) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation` `Multimodal`
+
+
+### 5. Time-Series Retrieval for Grounding Multimodal Language Models in Remaining Useful Life
+
+**Summary:** arXiv:2608.19218v1 Announce Type: new Abstract: Large language models (LLMs) and agentic AI systems are increasingly being explored for domain-specific maintenance and prognostics tasks, raising the question of whether they can effectively support pr
+
+**Why it matters:** In this paper, we investigate remaining useful life (RUL) estimation with multimodal large language models (MLLMs) grounded through time-series retrieval.
+
+**Link:** [https://arxiv.org/abs/2608.19218](https://arxiv.org/abs/2608.19218) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-20. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-21. Items are ranked by automated relevance scoring; verify before acting.*
