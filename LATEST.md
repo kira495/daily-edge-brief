@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-22
+# Daily Edge Brief — 2026-08-23
 
 ## TL;DR
 
-- Reasoning language models trained with reinforcement learning typically operate under a fixed token budget rather than an explicitly adaptive one, which can lead to over-computation on easy problems and insufficient computation on difficult ones. [LLM] [Reasoning]
-- Memory has become a key component of large language models, enabling them to retain information and learn from long-term interactions. [LLM] [Reasoning]
-- The field of usable security and privacy research is a young and expanding field, which is still developing standards for its research, e.g. [Regulation]
-- Verifiable credentials let holders present digitally signed claims without requiring the issuer to participate in every presentation. 
-- Multimodal large language models (MLLMs) combine linguistic reasoning with visual perception, yet their ability to perform visual spatial planning under explicit or previously unseen rule constraints remains underexplored. [LLM] [Reasoning] [Multimodal]
-- The agreement covers a proof-of-concept for the issuance and distribution of a Korean won-denominated tokenized fund. 
+- Retrieval-Augmented Generation (RAG) lets Large Language Models (LLMs) pull in up-to-date, domain-specific information instead of relying only on what they were trained on. [LLM]
+- Hidden chain-of-thought (CoT) traces, especially those from frontier proprietary large reasoning models (LRMs), are valuable model assets. [Reasoning]
+- LLMs remain vulnerable to prompt injection attacks, where adversarial instructions embedded in user inputs or external content manipulate model behavior and bypass safeguards. [LLM]
+- For AI agents to be useful beyond simple chat, they must hold sensitive user context such as calendars, credentials, health records, and financial data. [LLM] [Regulation]
+- Federated learning enables collaborative model training while keeping data locally at each client; however, recent studies have shown that training data can be reconstructed from shared model updates. [Rates]
+- Combined ETF weekly trading volume more than tripled to $29 billion as bitcoin and ether prices rallied, though both categories are negative on the year. 
 
 ## AI Research
 
-### 1. Learning When to Think: Adaptive Reasoning for Test-Time Compute Allocation
+### 1. TrustRAG: Blockchain-Enhanced RAG via Committee-Based Credibility Scoring
 
-**Summary:** Reasoning language models trained with reinforcement learning typically operate under a fixed token budget rather than an explicitly adaptive one, which can lead to over-computation on easy problems and insufficient computation on difficult ones.
+**Summary:** Retrieval-Augmented Generation (RAG) lets Large Language Models (LLMs) pull in up-to-date, domain-specific information instead of relying only on what they were trained on.
 
-**Why it matters:** We study whether a model can learn to allocate its own reasoning effort by choosing, as the first token of its response, one of three modes: {NoThink} (answer as quickly as possible), {Short} (brief r
+**Why it matters:** Yet most RAG systems still draw from centralized databases with limited oversight, making it difficult to verify where a document came from, whether it has been tampered with, or whether it should be 
 
-**Link:** [http://arxiv.org/abs/2608.20256v1](http://arxiv.org/abs/2608.20256v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. MemTrapBench: Benchmarking Cognitive Traps in LLM Memory Use
-
-**Summary:** Memory has become a key component of large language models, enabling them to retain information and learn from long-term interactions.
-
-**Why it matters:** However, existing memory benchmarks mainly evaluate whether information is correctly extracted, stored, and retrieved, while largely overlooking how retrieved memories reshape model reasoning and affe
-
-**Link:** [http://arxiv.org/abs/2608.20202v1](http://arxiv.org/abs/2608.20202v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. A Meta-Study on Replication Papers in Usable Security & Privacy
-
-**Summary:** The field of usable security and privacy research is a young and expanding field, which is still developing standards for its research, e.g.
-
-**Why it matters:** regarding replications.
-
-**Link:** [http://arxiv.org/abs/2608.20108v1](http://arxiv.org/abs/2608.20108v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. ShadowPath: Lookup-Private Credential Status Verification over Authenticated State
-
-**Summary:** Verifiable credentials let holders present digitally signed claims without requiring the issuer to participate in every presentation.
-
-**Why it matters:** Revocation complicates this privacy model because a verifier must determine whether a credential remains valid.
-
-**Link:** [http://arxiv.org/abs/2608.19937v1](http://arxiv.org/abs/2608.19937v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Rule-Compliant Visual Spatial Planning for Multimodal Large Language Models
-
-**Summary:** Multimodal large language models (MLLMs) combine linguistic reasoning with visual perception, yet their ability to perform visual spatial planning under explicit or previously unseen rule constraints remains underexplored.
-
-**Why it matters:** This setting requires models to jointly understand spatial layouts, interpret natural-language rules, and plan valid actions accordingly.
-
-**Link:** [http://arxiv.org/abs/2608.20237v1](http://arxiv.org/abs/2608.20237v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-## Crypto / Web3
-
-### 1. South Korea’s Shinhan partners with Solana Foundation, Etherfuse, Orca for tokenized fund issuance
-
-**Summary:** The agreement covers a proof-of-concept for the issuance and distribution of a Korean won-denominated tokenized fund.
-
-**Why it matters:** New development in south korea’s shinhan partners with solana foundation, etherfuse, orca for tokenized fund issuance.
-
-**Link:** [https://www.theblock.co/news/regulation/2026-08-21-south-korea-shinhan-partners-solana-412420](https://www.theblock.co/news/regulation/2026-08-21-south-korea-shinhan-partners-solana-412420) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Unresolved $11 million liquidity crash leaves pools exposed as attacker still holds 20.83 BTC on Maya Protocol
-
-**Summary:** The suspected address has spent nothing, while Maya has not detailed who absorbs the wider repricing and arbitrage damage.
-
-**Why it matters:** The post Unresolved $11 million liquidity crash leaves pools exposed as attacker still holds 20.83 BTC on Maya Protocol appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/maya-protocol-exploit-wallet-still-holds-20-83-btc-as-11-million-pool-impact-remains-unresolved/](https://cryptoslate.com/maya-protocol-exploit-wallet-still-holds-20-83-btc-as-11-million-pool-impact-remains-unresolved/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. Semiconductor | Definition, Examples, Types, Uses, Materials ...
-
-**Summary:** Jul 24, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an …
-
-**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials ....
-
-**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Strategy shares hit two-month high as STRC rebounds toward $100 alongside bitcoin
-
-**Summary:** Amid a two-month puase on BTC buys, Strategy shares (MSTR) rallied alongside bitcoin as STRC continued its recovery toward its $100 target.
-
-**Why it matters:** New development in strategy shares hit two-month high as strc rebounds toward $100 alongside bitcoin.
-
-**Link:** [https://www.theblock.co/news/markets/2026-08-21-strategy-shares-hit-two-month-high-strc-rebounds-toward-100-alongside-bitcoin-412467](https://www.theblock.co/news/markets/2026-08-21-strategy-shares-hit-two-month-high-strc-rebounds-toward-100-alongside-bitcoin-412467) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Ethereum researchers are racing to close a zkEVM security gap before December
-
-**Summary:** The better.codes contest puts Ethereum’s abstract security target against live certificates, but its score covers only koalaIRS12.
-
-**Why it matters:** The post Ethereum researchers are racing to close a zkEVM security gap before December appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/ethereum-researchers-are-racing-to-close-a-zkevm-security-gap-before-december/](https://cryptoslate.com/ethereum-researchers-are-racing-to-close-a-zkevm-security-gap-before-december/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. A Federated Learning Framework for Privacy-Preserving Oral Cancer Screening on Smartphones
-
-**Summary:** Data are the cornerstone of robust AI models.
-
-**Why it matters:** However, in the medical domain, access to reliable data is constrained by regulatory requirements and patient privacy, and clinical oral images are particularly difficult to obtain.
-
-**Link:** [http://arxiv.org/abs/2608.19462v1](http://arxiv.org/abs/2608.19462v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 2. Gravitational-wave parameter estimation with machine-learning generated surrogate waveforms
-
-**Summary:** The worldwide network of gravitational-wave detectors have detected more than 350 binary coalescence events till date.
-
-**Why it matters:** Future third-generation detectors, like Einstein telescope, are expected to detect orders-of-magnitude more signals from sources with more complicated characteristics, including eccentric orbits and h
-
-**Link:** [http://arxiv.org/abs/2608.20222v1](http://arxiv.org/abs/2608.20222v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Auditing Cross-Lingual Fairness in Language Model Watermarking
-
-**Summary:** Watermarking schemes for large language model output are evaluated almost exclusively on English text using each scheme's detection threshold and a narrow set of quality measurements.
-
-**Why it matters:** Multilingual deployment exposes evaluation-design choices that are inconsequential on English but determine conclusions cross-lingually.
-
-**Link:** [http://arxiv.org/abs/2608.20047v1](http://arxiv.org/abs/2608.20047v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20097v1](http://arxiv.org/abs/2608.20097v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. 2026.34: App Snore
+### 2. EchoCoT: Extracting Hidden Chain-of-Thought from Large Reasoning Models
 
-**Summary:** The best Stratechery content from the week of August 17, 2026, including Apple making compromises in the EU, Truth (Social) and reconciliation, and August fun with the Clippers and Lakers.
+**Summary:** Hidden chain-of-thought (CoT) traces, especially those from frontier proprietary large reasoning models (LRMs), are valuable model assets.
 
-**Why it matters:** New development in 2026.34.
+**Why it matters:** Yet whether these hidden CoTs can be directly extracted from black-box models remains largely unexplored.
 
-**Link:** [https://stratechery.com/2026/app-snore/](https://stratechery.com/2026/app-snore/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2608.20055v1](http://arxiv.org/abs/2608.20055v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. COPA: Continual Preference Optimization for Adaptive Prompt Injection Defense
+
+**Summary:** LLMs remain vulnerable to prompt injection attacks, where adversarial instructions embedded in user inputs or external content manipulate model behavior and bypass safeguards.
+
+**Why it matters:** Existing defenses are predominantly static, relying on fixed alignment objectives or attack-specific filtering mechanisms that require redesign as new attack strategies emerge.
+
+**Link:** [http://arxiv.org/abs/2608.19982v1](http://arxiv.org/abs/2608.19982v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Inadvertent Context Leakage in Language Models
+
+**Summary:** For AI agents to be useful beyond simple chat, they must hold sensitive user context such as calendars, credentials, health records, and financial data.
+
+**Why it matters:** We study whether the mere presence of such secrets in a model's context window introduces hidden correlations into the model's benign outputs, allowing reconstruction even when the model correctly ref
+
+**Link:** [http://arxiv.org/abs/2608.19857v1](http://arxiv.org/abs/2608.19857v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Enhancing Privacy in Federated Learning via Dual Obfuscation of Gradients and Training Images
+
+**Summary:** Federated learning enables collaborative model training while keeping data locally at each client; however, recent studies have shown that training data can be reconstructed from shared model updates.
+
+**Why it matters:** To address this issue, this paper proposes a dual obfuscation method that enhances robustness against image restoration attacks by jointly obfuscating updated information and training images.
+
+**Link:** [http://arxiv.org/abs/2608.19650v1](http://arxiv.org/abs/2608.19650v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+## Crypto / Web3
+
+### 1. Bitcoin and ether ETFs draw $2.6 billion in strongest inflow week since October, tripling volume
+
+**Summary:** Combined ETF weekly trading volume more than tripled to $29 billion as bitcoin and ether prices rallied, though both categories are negative on the year.
+
+**Why it matters:** New development in bitcoin and ether etfs draw $2.6 billion in strongest inflow week since october, tripling volume.
+
+**Link:** [https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531](https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Apple Settles With E.U., U.S. App Store Fees, ATT Rules in Germany
+### 2. Solana cuts mainnet slot time to 350 milliseconds in first step toward 200ms goal
 
-**Summary:** Apple's App Store is finally facing the reality of lower fees, and the EU should be satisfied with its work; it's ok it's late.
+**Summary:** The change should lead to faster transaction confirmations but is not designed to increase the overall throughput of the network.
 
-**Why it matters:** New development in apple settles with e.u., u.s. app store fees, att rules in germany.
+**Why it matters:** New development in solana cuts mainnet slot time to 350 milliseconds in first step toward 200ms goal.
 
-**Link:** [https://stratechery.com/2026/apple-settles-with-e-u-u-s-app-store-fees-att-rules-in-germany/](https://stratechery.com/2026/apple-settles-with-e-u-u-s-app-store-fees-att-rules-in-germany/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.theblock.co/news/ecosystems/2026-08-22-solana-cuts-mainnet-slot-time-to-350-milliseconds-in-first-step-toward-200ms-goal-412521](https://www.theblock.co/news/ecosystems/2026-08-22-solana-cuts-mainnet-slot-time-to-350-milliseconds-in-first-step-toward-200ms-goal-412521) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Solana’s first governance vote nears with a live 60% quorum display error
+
+**Summary:** An unmerged frontend fix must replace live-stake math with the constitution’s one-third snapshot test before epoch 1021.
+
+**Why it matters:** The post Solana’s first governance vote nears with a live 60% quorum display error appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/solanas-first-governance-vote-nears-with-a-live-60-quorum-display-error/](https://cryptoslate.com/solanas-first-governance-vote-nears-with-a-live-60-quorum-display-error/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Crypto is still in ‘winter’ price-wise but it’s an ‘institutional summer,’ STS Digital CEO says
+
+**Summary:** STS Digital CEO Maxime Seiler says token prices have lagged institutional adoption as bitcoin futures basis converges toward risk-free rates.
+
+**Why it matters:** New development in crypto is still in ‘winter’ price-wise but it’s an ‘institutional summer,’ sts digital ceo says.
+
+**Link:** [https://www.theblock.co/news/markets/2026-08-21-crypto-is-still-in-winter-price-wise-but-an-institutional-summer-sts-digital-ceo-says-412454](https://www.theblock.co/news/markets/2026-08-21-crypto-is-still-in-winter-price-wise-but-an-institutional-summer-sts-digital-ceo-says-412454) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Bitcoin breaks through $75,500 while analyst calls current rally ‘premature’
+
+**Summary:** Shawn Young, chief analyst at MEXC Research, said that the crypto market is giving Treasury's intervention 'more credit than it deserves.'
+
+**Why it matters:** New development in bitcoin breaks through $75,500 while analyst calls current rally ‘premature’.
+
+**Link:** [https://www.theblock.co/news/markets/2026-08-20-bitcoin-breaks-through-75500-412404](https://www.theblock.co/news/markets/2026-08-20-bitcoin-breaks-through-75500-412404) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+## Markets / Tech / Finance
+
+### 1. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History
+
+**Summary:** Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading …
+
+**Why it matters:** New development in nvidia corporation (nvda) stock price, news, quote & history.
+
+**Link:** [https://finance.yahoo.com/quote/NVDA/](https://finance.yahoo.com/quote/NVDA/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 2. NV Access | Download NVDA
+
+**Summary:** NVDA Productivity Bundle While downloading NVDA, take your skills to the next level with the “NVDA Productivity Bundle”.
+
+**Why it matters:** We’ve …
+
+**Link:** [https://www.nvaccess.org/download/](https://www.nvaccess.org/download/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 3. Bloomberg Previews Jackson Hole Symposium
+
+**Summary:** Bloomberg's Joe Weisenthal, Lisa Abramowicz, Tracy Alloway and Tom Keene preview the Jackson Hole Symposium as all eyes will be on Fed Chairman Kevin Marsh and his first annual symposium address.
+
+**Why it matters:** (Source: Bloomberg)
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-22/bloomberg-previews-jackson-hole-symposium-video](https://www.bloomberg.com/news/videos/2026-08-22/bloomberg-previews-jackson-hole-symposium-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Bond Market Tests Limits of Treasury Intervention
+
+**Summary:** Joining Bloomberg This Weekend is Bloomberg Radio host of "Masters in Business" Barry Ritholtz and he tells hosts David Gura and Christina Ruffini that Treasury Secretary Scott Bessent’s bond-market moves may provide short-term relief but cannot over
+
+**Why it matters:** (Source: Bloomberg)
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-22/bond-market-tests-limits-of-treasury-intervention-video](https://www.bloomberg.com/news/videos/2026-08-22/bond-market-tests-limits-of-treasury-intervention-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Rates` `Regulation`
+
+
+### 5. Inside transfer wipes out $1M executive debt as crypto firm offloads payments business without independent valuation
+
+**Summary:** The Aug.
+
+**Why it matters:** 21 filing lists $1 million of liability relief and a 160,000-share warrant as consideration, while pro forma financials remain outstanding.
+
+**Link:** [https://cryptoslate.com/inside-transfer-wipes-out-1m-executive-debt-as-crypto-firm-offloads-payments-business-without-independent-valuation/](https://cryptoslate.com/inside-transfer-wipes-out-1m-executive-debt-as-crypto-firm-offloads-payments-business-without-independent-valuation/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. InsufficiencyBench: Evaluating LLM legal advice on underspecified user queries
+### 1. Phantom Gains: Auditing Self-Improvement Against a Measured Null
 
-**Summary:** Legal AI systems are increasingly used to answer legal questions, yet existing benchmarks assume queries arrive fully specified.
+**Summary:** Whether a language model has improved itself is increasingly judged not by mean accuracy but by which individual problems it gains and loses.
 
-**Why it matters:** In practice, users omit facts that materially determine the legal outcome.
+**Why it matters:** Tracking these transitions means differencing two noisy estimates, leaving them vulnerable to measurement artifacts.
 
-**Link:** [http://arxiv.org/abs/2608.20220v1](http://arxiv.org/abs/2608.20220v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. ConceptGuard: Benchmarking Context-Sensitive Unlearning in Large Language Models
-
-**Summary:** Large Language Models (LLMs) increasingly require selective removal of harmful or sensitive knowledge, called unlearning, yet existing methods and benchmarks fail to evaluate this capability completely.
-
-**Why it matters:** Current approaches rely on disjoint forget and retain sets composed of independent facts, and measure success using simple and direct factual recall.
-
-**Link:** [http://arxiv.org/abs/2608.20338v1](http://arxiv.org/abs/2608.20338v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20290v1](http://arxiv.org/abs/2608.20290v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. OenoBench: A Wine-Domain Benchmark for Knowledge-Grounded Evaluation of Large Language Models
+### 2. Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents
 
-**Summary:** We introduce OenoBench, a wine-domain knowledge benchmark of 3,266 multiple-choice questions across six pillars (regions, grape varieties, viticulture, winemaking, producers, business) and four difficulty tiers.
+**Summary:** Large language model (LLM) agents can induce skills from completed tasks and reuse them later to grow more capable with experience.
 
-**Why it matters:** The corpus is built from 38,104 atomic, source-anchored facts extracted by 35 provenance-verified scrapers from government registries (INAO, TTB, OIV), peer-reviewed journals, and Wikipedia/Wikidata.
+**Why it matters:** In practice, induced skills may transfer unreliably and can even harm the agent that retrieves them.
 
-**Link:** [http://arxiv.org/abs/2608.20106v1](http://arxiv.org/abs/2608.20106v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20274v1](http://arxiv.org/abs/2608.20274v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Reward-Guided Autoregressive Graph Generation for Efficient Multi-Agent Communication Topology Design
+### 3. QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication
 
-**Summary:** LLM-based Multi-Agent Systems (MAS) achieve strong performance on complex reasoning tasks by coordinating multiple agents, but at the cost of substantial token consumption.
+**Summary:** X-band SAR satellites (8-12 GHz) play a critical role in disaster response, environmental monitoring, and military intelligence.
 
-**Why it matters:** Recent work on automatic topology design, ARG-Designer, has reframed this problem as autoregressive graph generation.
+**Why it matters:** Yet, they lack robust physical-layer authentication (PLA), a security layer orthogonal to cryptographic solutions.
 
-**Link:** [http://arxiv.org/abs/2608.20099v1](http://arxiv.org/abs/2608.20099v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20240v1](http://arxiv.org/abs/2608.20240v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. SABET-QA: Temporal Knowledge Graph Question Answering
+### 4. Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation
 
-**Summary:** Question Answering over Temporal Knowledge Graphs (TKGQA) requires reasoning over time-sensitive facts, yet existing embedding-based methods struggle with multi-step queries due to single-pass reasoning pipelines.
+**Summary:** Anatomically plausible segmentation remains challenging because of low contrast, ambiguous boundaries, and modality-specific artifacts.
 
-**Why it matters:** We propose SABET-QA, a framework that iteratively refines reasoning states across multiple hops via a bidirectional entity-temporal scoring mechanism and a slot-aware contextualization module that ali
+**Why it matters:** Interactive segmentation has emerged as a promising strategy to guide feature extraction and improve localization, particularly in structurally ambiguous regions.
 
-**Link:** [http://arxiv.org/abs/2608.20083v1](http://arxiv.org/abs/2608.20083v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.20229v1](http://arxiv.org/abs/2608.20229v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
+
+
+### 5. Electronic Navigational Chart Change Classification
+
+**Summary:** Electronic Navigational Charts (ENCs) are geospatial vector datasets used in maritime navigation systems that represent hydrographic and navigational information such as depths, navigational aids, traffic schemes, and hazards.
+
+**Why it matters:** A major challenge for hydrographic offices is determining whether a given chart change poses a critical or non-critical risk to maritime safety.
+
+**Link:** [http://arxiv.org/abs/2608.20218v1](http://arxiv.org/abs/2608.20218v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-23. Items are ranked by automated relevance scoring; verify before acting.*
