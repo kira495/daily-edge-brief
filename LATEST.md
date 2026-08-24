@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-23
+# Daily Edge Brief — 2026-08-24
 
 ## TL;DR
 
-- Retrieval-Augmented Generation (RAG) lets Large Language Models (LLMs) pull in up-to-date, domain-specific information instead of relying only on what they were trained on. [LLM]
-- Hidden chain-of-thought (CoT) traces, especially those from frontier proprietary large reasoning models (LRMs), are valuable model assets. [Reasoning]
-- LLMs remain vulnerable to prompt injection attacks, where adversarial instructions embedded in user inputs or external content manipulate model behavior and bypass safeguards. [LLM]
-- For AI agents to be useful beyond simple chat, they must hold sensitive user context such as calendars, credentials, health records, and financial data. [LLM] [Regulation]
-- Federated learning enables collaborative model training while keeping data locally at each client; however, recent studies have shown that training data can be reconstructed from shared model updates. [Rates]
-- Combined ETF weekly trading volume more than tripled to $29 billion as bitcoin and ether prices rallied, though both categories are negative on the year. 
+- arXiv:2608.20364v1 Announce Type: new Abstract: We examine how hadith computational science is being reshaped by transformer models, retrieval-grounded pipelines, and large language models (LLMs). [LLM]
+- arXiv:2608.20342v1 Announce Type: new Abstract: Large language model (LLM) coding agents start each session with an empty context window, discarding accumulated knowledge from prior work. [LLM] [Scaling]
+- arXiv:2608.20631v1 Announce Type: new Abstract: Large language model (LLM) agents have demonstrated the ability to solve multi-step tasks requiring planning, tool use, and external information access, yet growing execution histories increase inferenc [LLM] [Reasoning]
+- arXiv:2608.20359v1 Announce Type: new Abstract: Large language models (LLMs) are deployed for increasingly complex tasks involving planning and multi-step decision making, but high-quality performance on these tasks often requires generating long rea [LLM] [Reasoning]
+- arXiv:2608.20414v1 Announce Type: new Abstract: Vision-language models are increasingly used for multimodal question answering, yet their ability to reconstruct latent spatial structure from a single image remains difficult to isolate. [LLM] [Reasoning] [Multimodal]
+- arXiv:2608.20710v1 Announce Type: new Abstract: Real-world semi-supervised learning (SSL) often encounters significant challenges with long-tailed label distributions and noisy pseudo-labels, which hinder generalization and amplify confirmation bias. 
 
 ## AI Research
 
-### 1. TrustRAG: Blockchain-Enhanced RAG via Committee-Based Credibility Scoring
+### 1. Hadith computational science in the age of large language models: a critical narrative review
 
-**Summary:** Retrieval-Augmented Generation (RAG) lets Large Language Models (LLMs) pull in up-to-date, domain-specific information instead of relying only on what they were trained on.
+**Summary:** arXiv:2608.20364v1 Announce Type: new Abstract: We examine how hadith computational science is being reshaped by transformer models, retrieval-grounded pipelines, and large language models (LLMs).
 
-**Why it matters:** Yet most RAG systems still draw from centralized databases with limited oversight, making it difficult to verify where a document came from, whether it has been tampered with, or whether it should be 
+**Why it matters:** Recent reviews document growth in the literature, but they do not yet provide a critical account of which advances are methodologically robust, which remain benchmark-bound, and which unresolved probl
 
-**Link:** [http://arxiv.org/abs/2608.20097v1](http://arxiv.org/abs/2608.20097v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. EchoCoT: Extracting Hidden Chain-of-Thought from Large Reasoning Models
-
-**Summary:** Hidden chain-of-thought (CoT) traces, especially those from frontier proprietary large reasoning models (LRMs), are valuable model assets.
-
-**Why it matters:** Yet whether these hidden CoTs can be directly extracted from black-box models remains largely unexplored.
-
-**Link:** [http://arxiv.org/abs/2608.20055v1](http://arxiv.org/abs/2608.20055v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 3. COPA: Continual Preference Optimization for Adaptive Prompt Injection Defense
-
-**Summary:** LLMs remain vulnerable to prompt injection attacks, where adversarial instructions embedded in user inputs or external content manipulate model behavior and bypass safeguards.
-
-**Why it matters:** Existing defenses are predominantly static, relying on fixed alignment objectives or attack-specific filtering mechanisms that require redesign as new attack strategies emerge.
-
-**Link:** [http://arxiv.org/abs/2608.19982v1](http://arxiv.org/abs/2608.19982v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.20364](https://arxiv.org/abs/2608.20364) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Inadvertent Context Leakage in Language Models
+### 2. PrimeAgentOrchestrator: Memory-Primed Agent Spawning for Personal AI Infrastructure
 
-**Summary:** For AI agents to be useful beyond simple chat, they must hold sensitive user context such as calendars, credentials, health records, and financial data.
+**Summary:** arXiv:2608.20342v1 Announce Type: new Abstract: Large language model (LLM) coding agents start each session with an empty context window, discarding accumulated knowledge from prior work.
 
-**Why it matters:** We study whether the mere presence of such secrets in a model's context window introduces hidden correlations into the model's benign outputs, allowing reconstruction even when the model correctly ref
+**Why it matters:** We present PrimeAgentOrchestrator (PAO), a system that spawns new instances of Claude Code -- Anthropic's terminal-based coding agent -- pre-loaded with relevant memories compiled from the user's exis
 
-**Link:** [http://arxiv.org/abs/2608.19857v1](http://arxiv.org/abs/2608.19857v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.20342](https://arxiv.org/abs/2608.20342) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 5. Enhancing Privacy in Federated Learning via Dual Obfuscation of Gradients and Training Images
+### 3. Weighted Memory Tree: Remembering What Matters for Long-Horizon LLM Agents
 
-**Summary:** Federated learning enables collaborative model training while keeping data locally at each client; however, recent studies have shown that training data can be reconstructed from shared model updates.
+**Summary:** arXiv:2608.20631v1 Announce Type: new Abstract: Large language model (LLM) agents have demonstrated the ability to solve multi-step tasks requiring planning, tool use, and external information access, yet growing execution histories increase inferenc
 
-**Why it matters:** To address this issue, this paper proposes a dual obfuscation method that enhances robustness against image restoration attacks by jointly obfuscating updated information and training images.
+**Why it matters:** Existing memory approaches organize or compress execution histories but provide limited mechanisms for deciding which memories r
 
-**Link:** [http://arxiv.org/abs/2608.19650v1](http://arxiv.org/abs/2608.19650v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.20631](https://arxiv.org/abs/2608.20631) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Self-Speculation for Faster Reasoning Models
+
+**Summary:** arXiv:2608.20359v1 Announce Type: new Abstract: Large language models (LLMs) are deployed for increasingly complex tasks involving planning and multi-step decision making, but high-quality performance on these tasks often requires generating long rea
+
+**Why it matters:** This is a poor fit for latency-sensitive and interactive applications like voice assistants or coding agents, where generation latency can strongly affect user experience.
+
+**Link:** [https://arxiv.org/abs/2608.20359](https://arxiv.org/abs/2608.20359) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. StateSight: Benchmarking Latent Spatial-State Reconstruction in Vision-Language Models
+
+**Summary:** arXiv:2608.20414v1 Announce Type: new Abstract: Vision-language models are increasingly used for multimodal question answering, yet their ability to reconstruct latent spatial structure from a single image remains difficult to isolate.
+
+**Why it matters:** Broad benchmarks often combine perception, optical character recognition, domain knowledge, linguistic priors, and reasoning in the same evaluation.
+
+**Link:** [https://arxiv.org/abs/2608.20414](https://arxiv.org/abs/2608.20414) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Bitcoin and ether ETFs draw $2.6 billion in strongest inflow week since October, tripling volume
+### 1. Geometric Regularization for Long-Tailed Semi-Supervised Learning via Gaussian Feature Bridges
 
-**Summary:** Combined ETF weekly trading volume more than tripled to $29 billion as bitcoin and ether prices rallied, though both categories are negative on the year.
+**Summary:** arXiv:2608.20710v1 Announce Type: new Abstract: Real-world semi-supervised learning (SSL) often encounters significant challenges with long-tailed label distributions and noisy pseudo-labels, which hinder generalization and amplify confirmation bias.
 
-**Why it matters:** New development in bitcoin and ether etfs draw $2.6 billion in strongest inflow week since october, tripling volume.
+**Why it matters:** In this work, we introduce a novel framework, Gaussian Bridge Consistency (GBC), to address these challenges by constructing semantic interpolation paths between unlabeled samples and high-quality cla
 
-**Link:** [https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531](https://www.theblock.co/news/markets/2026-08-22-bitcoin-and-ether-etfs-draw-2-6-billion-in-strongest-inflow-week-since-october-tripling-volume-412531) | Source: The Block
-
-**Confidence:** MED
-
-
-### 2. Solana cuts mainnet slot time to 350 milliseconds in first step toward 200ms goal
-
-**Summary:** The change should lead to faster transaction confirmations but is not designed to increase the overall throughput of the network.
-
-**Why it matters:** New development in solana cuts mainnet slot time to 350 milliseconds in first step toward 200ms goal.
-
-**Link:** [https://www.theblock.co/news/ecosystems/2026-08-22-solana-cuts-mainnet-slot-time-to-350-milliseconds-in-first-step-toward-200ms-goal-412521](https://www.theblock.co/news/ecosystems/2026-08-22-solana-cuts-mainnet-slot-time-to-350-milliseconds-in-first-step-toward-200ms-goal-412521) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Solana’s first governance vote nears with a live 60% quorum display error
-
-**Summary:** An unmerged frontend fix must replace live-stake math with the constitution’s one-third snapshot test before epoch 1021.
-
-**Why it matters:** The post Solana’s first governance vote nears with a live 60% quorum display error appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/solanas-first-governance-vote-nears-with-a-live-60-quorum-display-error/](https://cryptoslate.com/solanas-first-governance-vote-nears-with-a-live-60-quorum-display-error/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2608.20710](https://arxiv.org/abs/2608.20710) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Crypto is still in ‘winter’ price-wise but it’s an ‘institutional summer,’ STS Digital CEO says
+### 2. Building and Evaluating a Synthetic Bengali Speech Resource for Telecom Customer Care
 
-**Summary:** STS Digital CEO Maxime Seiler says token prices have lagged institutional adoption as bitcoin futures basis converges toward risk-free rates.
+**Summary:** arXiv:2608.20346v1 Announce Type: new Abstract: Speech systems used in customer-facing applications often require domain-specific language coverage.
 
-**Why it matters:** New development in crypto is still in ‘winter’ price-wise but it’s an ‘institutional summer,’ sts digital ceo says.
+**Why it matters:** We present a synthetic Bengali speech dataset for telecom customer-care scenarios.
 
-**Link:** [https://www.theblock.co/news/markets/2026-08-21-crypto-is-still-in-winter-price-wise-but-an-institutional-summer-sts-digital-ceo-says-412454](https://www.theblock.co/news/markets/2026-08-21-crypto-is-still-in-winter-price-wise-but-an-institutional-summer-sts-digital-ceo-says-412454) | Source: The Block
+**Link:** [https://arxiv.org/abs/2608.20346](https://arxiv.org/abs/2608.20346) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Wall Street just poured nearly $90 million into altcoins as XRP, SOL and HYPE rip higher
+
+**Summary:** US-listed crypto exchange-traded funds outside Bitcoin and Ethereum drew nearly $90 million last week.
+
+**Why it matters:** Investors followed a sharp market rally into XRP, Solana, Chainlink and Hyperliquid.
+
+**Link:** [https://cryptoslate.com/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-rip-higher/](https://cryptoslate.com/wall-street-just-poured-nearly-90-million-into-altcoins-as-xrp-sol-and-hype-rip-higher/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Bitcoin breaks through $75,500 while analyst calls current rally ‘premature’
+### 4. Eavesdropper-Blind Remote State Preparation and Applications to Quantum Public-Key Encryption
 
-**Summary:** Shawn Young, chief analyst at MEXC Research, said that the crypto market is giving Treasury's intervention 'more credit than it deserves.'
+**Summary:** Remote state preparation (RSP) is a central primitive in quantum cryptography, enabling classical parties to remotely construct quantum states using only classical communication.
 
-**Why it matters:** New development in bitcoin breaks through $75,500 while analyst calls current rally ‘premature’.
+**Why it matters:** As a result, RSP serves as a key building block in numerous protocols involving classical clients and quantum servers, allowing classical parties to leverage the advantages offered by powerful quantum
 
-**Link:** [https://www.theblock.co/news/markets/2026-08-20-bitcoin-breaks-through-75500-412404](https://www.theblock.co/news/markets/2026-08-20-bitcoin-breaks-through-75500-412404) | Source: The Block
+**Link:** [http://arxiv.org/abs/2608.21241v1](http://arxiv.org/abs/2608.21241v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
+
+
+### 5. Bitcoin and Ethereum ETFs just had their biggest week of 2026 as crypto exploded higher
+
+**Summary:** US spot Bitcoin and Ethereum ETFs recorded their strongest inflow week of 2026 as a sharp crypto rally pulled investors back into funds that had struggled to attract sustained demand for much of the year.
+
+**Why it matters:** Bitcoin ETFs drew $1.918 billion in the five trading sessions through Aug.
+
+**Link:** [https://cryptoslate.com/bitcoin-and-ethereum-etfs-just-had-their-biggest-week-of-2026-as-crypto-exploded-higher/](https://cryptoslate.com/bitcoin-and-ethereum-etfs-just-had-their-biggest-week-of-2026-as-crypto-exploded-higher/) | Source: CryptoSlate
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. NVIDIA Corporation (NVDA) Stock Price, News, Quote & History
+### 1. Primal Acceleration of Newton's Method
 
-**Summary:** Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading …
+**Summary:** We develop a new direct accelerated Newton method for minimizing convex functions with Lipschitz continuous Hessian.
 
-**Why it matters:** New development in nvidia corporation (nvda) stock price, news, quote & history.
+**Why it matters:** The algorithm uses only primal variables and performs just one linear solve per iteration.
 
-**Link:** [https://finance.yahoo.com/quote/NVDA/](https://finance.yahoo.com/quote/NVDA/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2608.21359v1](http://arxiv.org/abs/2608.21359v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Unified Branch-and-Bound Search for the Steiner Traveling Salesman Problem on Graphs of Convex Sets
+
+**Summary:** We formalize the Steiner Traveling Salesman Problem (Steiner-TSP) on Graphs of Convex Sets (GCS), which seeks a minimum-cost closed trajectory through required convex sets while allowing optional transit vertices and revisits.
+
+**Why it matters:** To explore the resulting infinite solution space, we propose a unified branch-and-bound search over rooted walk prefixes.
+
+**Link:** [http://arxiv.org/abs/2608.21319v1](http://arxiv.org/abs/2608.21319v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. NV Access | Download NVDA
+### 3. From Regulation to Implementation: A Critical Evaluation of LLM-Assisted Regulatory Compliance in Industry
 
-**Summary:** NVDA Productivity Bundle While downloading NVDA, take your skills to the next level with the “NVDA Productivity Bundle”.
+**Summary:** The European Union (EU) has emerged as a leading regulatory body in the development of sustainability and privacy regulations.
 
-**Why it matters:** We’ve …
+**Why it matters:** While new regulation requirements vary, many include a documentation artifact to ensure compliance.
 
-**Link:** [https://www.nvaccess.org/download/](https://www.nvaccess.org/download/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2608.21317v1](http://arxiv.org/abs/2608.21317v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. Bankruptcy Prediction via Hybrid Resampling and Stacking Ensemble Techniques with Explainable Artificial Intelligence (XAI)-Driven Analysis
+
+**Summary:** arXiv:2608.20343v1 Announce Type: new Abstract: This study develops and evaluates a bankruptcy prediction framework that integrates consensus-based feature selection, hybrid resampling, stacking ensembles, and explainable artificial intelligence to i
+
+**Why it matters:** Using the Taiwanese Bankruptcy Prediction dataset from the UCI Machine Learning Repository, five feature-selection algorithms were first applied, and a consensus retention rule r
+
+**Link:** [https://arxiv.org/abs/2608.20343](https://arxiv.org/abs/2608.20343) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Bloomberg Previews Jackson Hole Symposium
+### 5. Environmental Slow AI: Design Principles for Generative Systems
 
-**Summary:** Bloomberg's Joe Weisenthal, Lisa Abramowicz, Tracy Alloway and Tom Keene preview the Jackson Hole Symposium as all eyes will be on Fed Chairman Kevin Marsh and his first annual symposium address.
+**Summary:** arXiv:2608.20398v1 Announce Type: new Abstract: Generative AI (genAI) systems produce cultural artefacts at scale, but they also reflect embedded cultural values through their design.
 
-**Why it matters:** (Source: Bloomberg)
+**Why it matters:** Once identified, these values become open to deliberate reshaping.
 
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-22/bloomberg-previews-jackson-hole-symposium-video](https://www.bloomberg.com/news/videos/2026-08-22/bloomberg-previews-jackson-hole-symposium-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Bond Market Tests Limits of Treasury Intervention
-
-**Summary:** Joining Bloomberg This Weekend is Bloomberg Radio host of "Masters in Business" Barry Ritholtz and he tells hosts David Gura and Christina Ruffini that Treasury Secretary Scott Bessent’s bond-market moves may provide short-term relief but cannot over
-
-**Why it matters:** (Source: Bloomberg)
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-22/bond-market-tests-limits-of-treasury-intervention-video](https://www.bloomberg.com/news/videos/2026-08-22/bond-market-tests-limits-of-treasury-intervention-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Rates` `Regulation`
-
-
-### 5. Inside transfer wipes out $1M executive debt as crypto firm offloads payments business without independent valuation
-
-**Summary:** The Aug.
-
-**Why it matters:** 21 filing lists $1 million of liability relief and a 160,000-share warrant as consideration, while pro forma financials remain outstanding.
-
-**Link:** [https://cryptoslate.com/inside-transfer-wipes-out-1m-executive-debt-as-crypto-firm-offloads-payments-business-without-independent-valuation/](https://cryptoslate.com/inside-transfer-wipes-out-1m-executive-debt-as-crypto-firm-offloads-payments-business-without-independent-valuation/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2608.20398](https://arxiv.org/abs/2608.20398) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Phantom Gains: Auditing Self-Improvement Against a Measured Null
+### 1. Applying Anthropic Primitives at Large Enterprises: Harness Paradigm for Knowledge Work
 
-**Summary:** Whether a language model has improved itself is increasingly judged not by mean accuracy but by which individual problems it gains and loses.
+**Summary:** arXiv:2608.20622v1 Announce Type: new Abstract: Frontier models have collapsed the cost of writing custom code: a niche problem a specialist sees in their own domain now costs an afternoon.
 
-**Why it matters:** Tracking these transitions means differencing two noisy estimates, leaving them vulnerable to measurement artifacts.
+**Why it matters:** The cost of reviewing and maintaining that code hasn't collapsed.
 
-**Link:** [http://arxiv.org/abs/2608.20290v1](http://arxiv.org/abs/2608.20290v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Break It Down, Pass It On: Cross-Task Skill Transfer in LLM Agents
-
-**Summary:** Large language model (LLM) agents can induce skills from completed tasks and reuse them later to grow more capable with experience.
-
-**Why it matters:** In practice, induced skills may transfer unreliably and can even harm the agent that retrieves them.
-
-**Link:** [http://arxiv.org/abs/2608.20274v1](http://arxiv.org/abs/2608.20274v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication
-
-**Summary:** X-band SAR satellites (8-12 GHz) play a critical role in disaster response, environmental monitoring, and military intelligence.
-
-**Why it matters:** Yet, they lack robust physical-layer authentication (PLA), a security layer orthogonal to cryptographic solutions.
-
-**Link:** [http://arxiv.org/abs/2608.20240v1](http://arxiv.org/abs/2608.20240v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Prompt-Conditioned Channel Attention for Hierarchical Feature Modulation toward Anatomy-Agnostic Segmentation
-
-**Summary:** Anatomically plausible segmentation remains challenging because of low contrast, ambiguous boundaries, and modality-specific artifacts.
-
-**Why it matters:** Interactive segmentation has emerged as a promising strategy to guide feature extraction and improve localization, particularly in structurally ambiguous regions.
-
-**Link:** [http://arxiv.org/abs/2608.20229v1](http://arxiv.org/abs/2608.20229v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.20622](https://arxiv.org/abs/2608.20622) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Electronic Navigational Chart Change Classification
+### 2. Meta-clustering of milk mid-infrared spectra identifies dairy cow groups associated with negative energy balance in early lactation
 
-**Summary:** Electronic Navigational Charts (ENCs) are geospatial vector datasets used in maritime navigation systems that represent hydrographic and navigational information such as depths, navigational aids, traffic schemes, and hazards.
+**Summary:** arXiv:2608.20653v1 Announce Type: new Abstract: Clustering methods have been used to identify distinct groups of milk samples, cows, or herds.
 
-**Why it matters:** A major challenge for hydrographic offices is determining whether a given chart change poses a critical or non-critical risk to maritime safety.
+**Why it matters:** Fourier-transform infrared (FTIR) spectroscopy, particularly mid-infrared (MIR) spectroscopy, has been applied to individual cow milk samples to predict various milk traits.
 
-**Link:** [http://arxiv.org/abs/2608.20218v1](http://arxiv.org/abs/2608.20218v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.20653](https://arxiv.org/abs/2608.20653) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 3. ExpertIVS: Sociological Expert Driven Individual Value Simulation in Large Language Models
+
+**Summary:** arXiv:2608.20355v1 Announce Type: new Abstract: Large Language Model (LLM) agents have demonstrated considerable potential for social simulation, yet struggle to accurately model individual value systems.
+
+**Why it matters:** Most existing methods mechanically stitch survey responses into prompts, which suffer from semantic fragmentation, failing to capture the internal coherence of human value systems.
+
+**Link:** [https://arxiv.org/abs/2608.20355](https://arxiv.org/abs/2608.20355) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Toward Auto-Research: Mining Falsifiable Research Ideas from Paper Knowledge Graphs with Categorical Structure
+
+**Summary:** arXiv:2608.20361v1 Announce Type: new Abstract: Automated research-idea generation systems built on large language models (LLMs) share a structural weakness: they reduce ideation to free-text recombination, random paper pairing, or embedding-similari
+
+**Why it matters:** The three approaches fail in the same way: each treats a paper as a flat object, a string or a vector, and so quotients away the typed problem-method-metric-claim arrows a researcher actually uses whe
+
+**Link:** [https://arxiv.org/abs/2608.20361](https://arxiv.org/abs/2608.20361) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Enhancing LLMs in Predictive Political QA with Semi-Structured Data
+
+**Summary:** Predictive political question answering (QA), such as predicting how a political actor will vote, goes beyond factual lookup.
+
+**Why it matters:** External political resources offer rich historical evidence, but rarely contain the answer itself.
+
+**Link:** [http://arxiv.org/abs/2608.21218v1](http://arxiv.org/abs/2608.21218v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-23. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-24. Items are ranked by automated relevance scoring; verify before acting.*
