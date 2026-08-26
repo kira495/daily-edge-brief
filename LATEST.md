@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-25
+# Daily Edge Brief — 2026-08-26
 
 ## TL;DR
 
-- arXiv:2608.21871v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the dominant recipe for improving large language model reasoning, yet it presumes large human-curated task collections. [LLM] [Reasoning]
-- arXiv:2608.21808v1 Announce Type: new Abstract: Multimodal Retrieval-Augmented Generation (RAG) with visual citation is crucial for ensuring the traceability and verifiability of MLLMs. [LLM] [Reasoning] [Multimodal]
-- arXiv:2608.21832v1 Announce Type: new Abstract: Computer-use agents ground natural-language instructions in screenshots to locate interface elements, yet existing benchmarks do not isolate whether models bind relational language to the correct elemen [Reasoning] [Multimodal]
-- arXiv:2608.21863v1 Announce Type: new Abstract: Tool-Integrated Reasoning (TIR) is a fundamental capability for LLM agents to solve complex tasks by interacting with external tools iteratively. [LLM] [Reasoning]
-- We present Team Semiintelligencn's solution for the ACM RecSys 2026 TalkPlayData Challenge, addressing conversational music recommendation through a multi-modal and personalized conversational recommender system. [LLM]
-- Quantum computers pose a fundamental threat to blockchain systems that rely on elliptic-curve cryptography. [Regulation]
+- arXiv:2608.23809v1 Announce Type: new Abstract: Multilingual language models can solve the same mathematical problem in different languages, but it remains unclear whether they rely on shared features or on language-specific computations that only pr [LLM] [Reasoning]
+- Self-improving LLM agents refine answers, not the process that produces those answers. [LLM]
+- Discovering stable neuron behavior across entire domains remains a challenge in mechanistic interpretability. [LLM]
+- Existing linear program (LP) and semidefinite program (SDP) relaxations for rectified linear unit (ReLU) neural network (NN) verification yield overly-conservative safety guarantees due to significant relaxation gaps. [DeFi]
+- Large language model (LLM) agents are trained with reinforcement learning (RL) for complex decision-making tasks. [LLM]
+- arXiv:2608.23893v1 Announce Type: new Abstract: Learning systems deployed over long periods must adapt not only to statistical changes in incoming data, but also to revisions of the definitions that generate their prediction targets. [DeFi]
 
 ## AI Research
 
-### 1. The Chase Is the Curriculum, the Capture Anchors the Credit: Pursuit-Evasion Self-Play for Zero-Data LLM Reasoning
+### 1. Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders
 
-**Summary:** arXiv:2608.21871v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the dominant recipe for improving large language model reasoning, yet it presumes large human-curated task collections.
+**Summary:** arXiv:2608.23809v1 Announce Type: new Abstract: Multilingual language models can solve the same mathematical problem in different languages, but it remains unclear whether they rely on shared features or on language-specific computations that only pr
 
-**Why it matters:** Zero-data self-play removes this dependency, but existing methods vet learnability only by probing candidates and rejecting post hoc, never learning where along an environment's difficulty axis to pla
+**Why it matters:** We study this question in five models from four families using the Multilingual Grade School Math (MGSM) dataset, with problems solved in English, German, French, Spanish, Russian, and Chinese, retain
 
-**Link:** [https://arxiv.org/abs/2608.21871](https://arxiv.org/abs/2608.21871) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. MCite-RL: Towards Reliable Multimodal RAG via Citation-enhanced Agentic Reinforcement Learning
-
-**Summary:** arXiv:2608.21808v1 Announce Type: new Abstract: Multimodal Retrieval-Augmented Generation (RAG) with visual citation is crucial for ensuring the traceability and verifiability of MLLMs.
-
-**Why it matters:** However, current RAG and SFT-based methods struggle to achieve robust cross-modal reasoning, causing imprecise visual citations or decoupling between the citation and the generated answers.
-
-**Link:** [https://arxiv.org/abs/2608.21808](https://arxiv.org/abs/2608.21808) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. GUI-Primitives: Diagnosing Spatial Reasoning Failures in Vision-Language GUI Grounding
-
-**Summary:** arXiv:2608.21832v1 Announce Type: new Abstract: Computer-use agents ground natural-language instructions in screenshots to locate interface elements, yet existing benchmarks do not isolate whether models bind relational language to the correct elemen
-
-**Why it matters:** We introduce GUI-Primitives, a 994-item benchmark of contrastive instruction pairs over seven spatial relations in graphical user interfaces (left/right, above/below, containment, alignment, proximity
-
-**Link:** [https://arxiv.org/abs/2608.21832](https://arxiv.org/abs/2608.21832) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 4. HiDiffTIR: Hierarchical Difficulty-Aware Policy Optimization for Multi-Turn Tool-Integrated Reasoning
-
-**Summary:** arXiv:2608.21863v1 Announce Type: new Abstract: Tool-Integrated Reasoning (TIR) is a fundamental capability for LLM agents to solve complex tasks by interacting with external tools iteratively.
-
-**Why it matters:** Reinforcement Learning (RL) has become the dominant paradigm for enabling this capability.
-
-**Link:** [https://arxiv.org/abs/2608.21863](https://arxiv.org/abs/2608.21863) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.23809](https://arxiv.org/abs/2608.23809) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Multi-Modal Semantic Expansion with Constrained LLM Reranking for Conversational Music Recommendation
+### 2. Meta$^n$: Recursive Self-Improvement through Emergent Depth
 
-**Summary:** We present Team Semiintelligencn's solution for the ACM RecSys 2026 TalkPlayData Challenge, addressing conversational music recommendation through a multi-modal and personalized conversational recommender system.
+**Summary:** Self-improving LLM agents refine answers, not the process that produces those answers.
 
-**Why it matters:** Our submitted system employs a three-stage pipeline: (1) multi-modal retrieval constructing decay-weighted centroids across seven dense embedding spaces - track- and user-level CF-BPR, Qwen3 (metadata
+**Why it matters:** Systems that add a meta-level hold that level fixed, and those that edit themselves must leave part of their own editing machinery untouched to stay stable, capping the meta-depth they realize at roug
 
-**Link:** [http://arxiv.org/abs/2608.23484v1](http://arxiv.org/abs/2608.23484v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.24735v1](http://arxiv.org/abs/2608.24735v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. RACE: Scalable Statistical Estimation of Functional Consistency in LLM Neurons
+
+**Summary:** Discovering stable neuron behavior across entire domains remains a challenge in mechanistic interpretability.
+
+**Why it matters:** Existing methods often rely on instance-level point estimates or computationally expensive procedures, which either obscure population-level variability or limit scalable domain-wide analysis.
+
+**Link:** [http://arxiv.org/abs/2608.24758v1](http://arxiv.org/abs/2608.24758v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. $(\text{DNN})^2$: Doubly Non-Negative Relaxations for Deep Neural Networks
+
+**Summary:** Existing linear program (LP) and semidefinite program (SDP) relaxations for rectified linear unit (ReLU) neural network (NN) verification yield overly-conservative safety guarantees due to significant relaxation gaps.
+
+**Why it matters:** While the completely positive program (CPP) formulation closes this gap, it is NP-hard to solve.
+
+**Link:** [http://arxiv.org/abs/2608.24743v1](http://arxiv.org/abs/2608.24743v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents
+
+**Summary:** Large language model (LLM) agents are trained with reinforcement learning (RL) for complex decision-making tasks.
+
+**Why it matters:** However, most RL-trained agents remain episodic and cannot accumulate reusable knowledge across episodes.
+
+**Link:** [http://arxiv.org/abs/2608.24747v1](http://arxiv.org/abs/2608.24747v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Cryptocurrencies in the Quantum Age: Migration Paths to PQC
+### 1. Provenance Guided Incremental Learning Under Evolving Concept Definitions
 
-**Summary:** Quantum computers pose a fundamental threat to blockchain systems that rely on elliptic-curve cryptography.
+**Summary:** arXiv:2608.23893v1 Announce Type: new Abstract: Learning systems deployed over long periods must adapt not only to statistical changes in incoming data, but also to revisions of the definitions that generate their prediction targets.
 
-**Why it matters:** This work reviews the quantum vulnerabilities and associated economic risks of major blockchain platforms, with a focus on Bitcoin, Ethereum, and Solana.
+**Why it matters:** Conventional concept-drift methods typically infer such changes from observations or prediction errors, even when the underlying policy, rule, or query has been explicitly modified.
 
-**Link:** [http://arxiv.org/abs/2608.22924v1](http://arxiv.org/abs/2608.22924v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. SxSSD: A Secure and Extensible Software-defined Solid State Drive
-
-**Summary:** Solid-state drives (SSDs) are built on NAND flash memory and expose it to the operating system through a block-based storage interface.
-
-**Why it matters:** As NAND flash has special read/write constraints due to its hardware nature, a translation between OS-level I/Os and raw flash memory I/Os is needed.
-
-**Link:** [http://arxiv.org/abs/2608.23365v1](http://arxiv.org/abs/2608.23365v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 3. The Anonymity Gap: Understanding Real Privacy in Shielded UTXO-based Protocols for DeFi
-
-**Summary:** Shielded UTXO-based protocols are becoming a core form of privacy infrastructure for DeFi.
-
-**Why it matters:** Unlike mixers that organize privacy mainly around deposits and withdrawals, these protocols allow assets, once inside the shielded pool, to continue moving and being re-spent within the hidden state, 
-
-**Link:** [http://arxiv.org/abs/2608.22987v1](http://arxiv.org/abs/2608.22987v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 4. AIREP: A Protocol for Per-Decision Evidence in AI Runtime Governance
-
-**Summary:** arXiv:2608.21363v1 Announce Type: new Abstract: A protocol is presented for recording the governance decisions of automated AI runtimes.
-
-**Why it matters:** When a runtime releases, blocks, defers, redacts, or escalates an individual output, AIREP records that decision as a single signed object that any party can check offline, independent of the runtime 
-
-**Link:** [https://arxiv.org/abs/2608.21363](https://arxiv.org/abs/2608.21363) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. A Threshold Homomorphic Blockchain Architecture for Secure and Scalable IoT Sensor Data Aggregation
-
-**Summary:** Homomorphic-encryption blockchain frameworks for IoT sensor aggregation generally rely on classical cryptographic hardness assumptions and seldom account for network topology in liveness and performance analysis.
-
-**Why it matters:** This work introduces Phi-PHE-BC, a topology-aware homomorphic blockchain architecture for secure and privacy-preserving IoT sensor data aggregation.
-
-**Link:** [http://arxiv.org/abs/2608.23396v1](http://arxiv.org/abs/2608.23396v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. RAD: Rule-Augmented Relational Anomaly Detection
-
-**Summary:** Anomaly detection is often applied to data stored in relational databases, yet most existing methods require flattening multiple tables into a single feature matrix.
-
-**Why it matters:** This flattening can obscure entity identity, schema structure, and multi-hop dependencies, limiting the detection of anomalies that depend on relational context rather than isolated feature values.
-
-**Link:** [http://arxiv.org/abs/2608.23468v1](http://arxiv.org/abs/2608.23468v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Evidence-State Reliability Under Controlled Degradation: Parser-Validity Divergence in a Multi-Stage LLM Pipeline
-
-**Summary:** arXiv:2608.21559v1 Announce Type: new Abstract: Multi-stage LLM pipelines can remain structurally valid even when evidence available to downstream stages becomes incomplete, compressed, or conflicting.
-
-**Why it matters:** This paper introduces and operationalizes Evidence-State Reliability (ESR), an evaluation layer concerned with whether intermediate evidence remains sufficiently complete, grounded, internally consist
-
-**Link:** [https://arxiv.org/abs/2608.21559](https://arxiv.org/abs/2608.21559) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. A Social Media Analysis of Discourse on the Israel--Palestine Conflict on Telegram
-
-**Summary:** arXiv:2608.21385v1 Announce Type: new Abstract: Social media has become a central arena in which armed conflicts are contested, yet the pro-Israel and pro-Palestine communities on Telegram, whose broadcast architecture yields an unusually direct reco
-
-**Why it matters:** This study presents a multi-method computational analysis of 87,617 messages from sixteen Telegram channels, eight pro-Israel and eight pro-Palestine, spanning
-
-**Link:** [https://arxiv.org/abs/2608.21385](https://arxiv.org/abs/2608.21385) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.23893](https://arxiv.org/abs/2608.23893) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. What's Your NIC Whispering? Network Threat Behavior Recognition via NIC Electromagnetic Side-Channel Leakage
+### 2. A Formal Methodological Framework for Auditing Robustness and Fidelity in Explainable AI: From Application to Trust Certification
 
-**Summary:** Conventional network threat detection primarily relies on packet-level, flow-level, or host-level telemetry.
+**Summary:** arXiv:2608.23817v1 Announce Type: new Abstract: SHAP and LIME are now standard tools for interpreting black-box predictions, yet their outputs can vary substantially when the input is perturbed by small amounts of noise--a problem we observed firstha
 
-**Why it matters:** This paper investigates a different observation surface: unintended electromagnetic(EM) emissions generated by network interface card(NIC) activity, and asks whether such physical leakage contains suf
+**Why it matters:** This variability raises the question of whether such explanations can be trusted at all.
 
-**Link:** [http://arxiv.org/abs/2608.22941v1](http://arxiv.org/abs/2608.22941v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.23817](https://arxiv.org/abs/2608.23817) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. AI Finds A Way
+
+**Summary:** arXiv:2608.23875v1 Announce Type: new Abstract: Artificial Intelligence (AI) algorithms frequently learn creative and unexpected solutions, surprising even expert researchers who develop and study them.
+
+**Why it matters:** They often astonish practitioners by discovering unanticipated behavior, exploiting loopholes in reward signals, or spontaneously uncovering previously unknown scientific phenomena.
+
+**Link:** [https://arxiv.org/abs/2608.23875](https://arxiv.org/abs/2608.23875) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 4. Arbitrary Polygon Oscillator: Generalizing Polygonal Synthesis to Arbitrary Shapes, Morphing, and Three-Dimensional Polyhedra
+
+**Summary:** Polygonal synthesis generates audio by traversing the perimeter of a polygon with a phasor; prior work uses a constant angular velocity, whereas the proposed system adopts constant arc-length (perimeter) velocity.
+
+**Why it matters:** Existing formulations operate on regular, parametrically defined polygons, producing smooth timbral transitions within a single family of shapes.
+
+**Link:** [http://arxiv.org/abs/2608.24726v1](http://arxiv.org/abs/2608.24726v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Semantic Overlays: Mitigating Prompt Injection with Annotations Beyond Tokens and Steering Vectors
+
+**Summary:** arXiv:2608.23873v1 Announce Type: new Abstract: Everything a language model sees is tokens.
+
+**Why it matters:** The serving stack knows what each span is -- user input, tool output, instructions -- but the model must keep track of that itself, and it can lose track or be confused: text can be written to read li
+
+**Link:** [https://arxiv.org/abs/2608.23873](https://arxiv.org/abs/2608.23873) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. ICS Cybersecurity Datasets: A Systematic Meta-Review of Coverage, Evaluation Practice, and Structural Gaps
+
+**Summary:** Intrusion detection research in Industrial Control Systems (ICS) heavily depends on public datasets, yet no prior work has systematically assessed whether the collective dataset corpus supports current evaluation claims.
+
+**Why it matters:** This paper addresses this gap through a meta-review of 18 studies between 2019 and 2026, from which 83 ICS, or ICS directly related, cybersecurity datasets are identified, harmonised, and characterise
+
+**Link:** [http://arxiv.org/abs/2608.24757v1](http://arxiv.org/abs/2608.24757v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Tight Majorizations and Convergence Rates of Nuclear Norm Minimization IRLS
+
+**Summary:** arXiv:2608.23765v1 Announce Type: new Abstract: Iteratively reweighted least squares (IRLS) methods constitute a natural approach to nuclear norm minimization, but their convergence rates and the role of the weight operator have remained poorly under
+
+**Why it matters:** This paper establishes sharp convergence rates for IRLS methods for constrained nuclear norm minimization in low-rank recovery.
+
+**Link:** [https://arxiv.org/abs/2608.23765](https://arxiv.org/abs/2608.23765) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. LitReview Arena: Evaluating Literature Review Agents with Battle-Style Peer Review Platform
+### 3. ExpConCAD: Experience-Guided Text-to-CAD Generation from Shape Descriptions with Implicit Spatial Constraints
 
-**Summary:** arXiv:2608.21374v1 Announce Type: new Abstract: Literature reviews are essential to scientific progress, but rigorously evaluating automatically generated reviews remains difficult because many aspects of research utility depend on expert judgment ra
+**Summary:** Text-to-CAD aims to generate executable CAD programs from natural-language descriptions.
 
-**Why it matters:** We introduce LitReview Arena, a battle-style evaluation platform with a structured protocol tailored to literature review quality: domain experts with AI paper-writing experience compare anonymized dr
+**Why it matters:** However, real-world descriptions are often underspecified and omit critical spatial constraints required for valid CAD construction, a challenge that has been largely overlooked by existing methods.
 
-**Link:** [https://arxiv.org/abs/2608.21374](https://arxiv.org/abs/2608.21374) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.24760v1](http://arxiv.org/abs/2608.24760v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. CoDrift: Compositional Drifting for Offline Reinforcement Learning
+
+**Summary:** arXiv:2608.23939v1 Announce Type: new Abstract: Offline reinforcement learning is intrinsically multi-objective: a policy must remain compatible with the behavioral support of a fixed dataset while preferentially selecting high-value actions.
+
+**Why it matters:** We recast these objectives in a common form by viewing each as an action-space motion field that specifies how generated actions should move.
+
+**Link:** [https://arxiv.org/abs/2608.23939](https://arxiv.org/abs/2608.23939) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Quantifying System-Level Harms from AI Adoption in Complex Sociotechnical Systems
+
+**Summary:** arXiv:2608.23906v1 Announce Type: new Abstract: Artificial Intelligence (AI) is increasingly integrated into complex sociotechnical systems, including Critical National Infrastructure (CNI), where harms emerge from interactions between technical, hum
+
+**Why it matters:** Yet current AI evaluation remains model-centric, offering little insight into how observed behaviours might translate into system-level risk.
+
+**Link:** [https://arxiv.org/abs/2608.23906](https://arxiv.org/abs/2608.23906) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Deep Cuts
 
-### 1. Composable Trust Infrastructure for Manufacturing Knowledge Graphs: Cross-System Provenance, Temporal Reasoning, and Decision Traceability
+### 1. Prompt Structure Redistributes, Not Reduces: An Empirical Analysis of Security-Weaknesses in LLM-Generated Python Code
 
-**Summary:** arXiv:2608.21418v1 Announce Type: new Abstract: Manufacturing knowledge graphs that integrate data from heterogeneous industrial systems face a trust deficit: consumers cannot determine whether queried data is valid, whether it was valid when a decis
+**Summary:** Large Language Models (LLMs) increasingly generate code from natural-language prompts, making prompt engineering a key mechanism for shaping the security of generated software.
 
-**Why it matters:** We argue that four trust capabilities -- SHACL validation, PROV-O provenance, domain-aware bi-temporal versioning, and graph-native decision objects -- compose through shared correlation i
+**Why it matters:** Structured and security-oriented prompts are widely used to encourage safer code, yet their effects extend beyond whether detected weaknesses are simply present or absent.
 
-**Link:** [https://arxiv.org/abs/2608.21418](https://arxiv.org/abs/2608.21418) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.24857v1](http://arxiv.org/abs/2608.24857v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Scaling`
-
-
-### 2. Forgotten in Weights, Recovered by Tools: Agentic Tool Unlearning for LLM Agents
-
-**Summary:** arXiv:2608.21544v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as tool-augmented agents, where responses can depend on tool calls and external observations rather than model parameters alone.
-
-**Why it matters:** This creates an evaluation mismatch for LLM unlearning: previous unlearning methods may suppress direct parametric recall, but an agent can still recover the same forget target through tools such as w
-
-**Link:** [https://arxiv.org/abs/2608.21544](https://arxiv.org/abs/2608.21544) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. Lexical Coupling in GUI Element Grounding: Sentence Embeddings Track Labels across Mobile and Web
+### 2. LLM Agents Perform Controlled Experiments Using Simulation Models
 
-**Summary:** arXiv:2608.21794v1 Announce Type: new Abstract: GUI grounding evaluations that expose UI elements as text metadata often treat high instruction-element embedding similarity as evidence of semantic grounding.
+**Summary:** arXiv:2608.23622v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong capabilities in reasoning, planning, and tool use, but many scientific and engineering tasks require more than plausible text and code generation.
 
-**Why it matters:** Across three mobile and web benchmarks, we show that this interpretation is frequently confounded by visible-label recovery.
+**Why it matters:** They require understanding how a system responds to intervention, which in practice depends on controlled experimentation.
 
-**Link:** [https://arxiv.org/abs/2608.21794](https://arxiv.org/abs/2608.21794) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Mitigating Reasoning-Induced Misalignment via Safety-Direction Penalty
-
-**Summary:** Reasoning-Induced Misalignment, where fine-tuning on reasoning data containing no harmful content, including mathematics, code, and problem-solving with chain-of-thought traces can induce harmful behaviors of LLM, posing a serious challenge to the sa
-
-**Why it matters:** Cross-architecture, cross-scale, and cross-dataset checks show that RIM does not always emerge.
-
-**Link:** [http://arxiv.org/abs/2608.23497v1](http://arxiv.org/abs/2608.23497v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.23622](https://arxiv.org/abs/2608.23622) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Diversity-Based Active Learning: An Evaluation of Metric Spaces for Active Learning Selection
+### 3. Ethical LLM-Assisted Research: A Framework for Responsible Delegation, Verification, and Epistemic Value
 
-**Summary:** With rapid advancement over the last few years, many different methods are now widely used for classification.
+**Summary:** arXiv:2608.23644v1 Announce Type: new Abstract: Large language models (LLMs) are becoming routine instruments of scientific research, assisting with literature synthesis, hypothesis development, coding, and formal reasoning.
 
-**Why it matters:** However, training these models requires substantial labeled data.
+**Why it matters:** Their use raises a central epistemic question: when parts of scientific reasoning are delegated to an artificial system, what conditions must remain under human control for the resulting knowledge cla
 
-**Link:** [http://arxiv.org/abs/2608.23461v1](http://arxiv.org/abs/2608.23461v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.23644](https://arxiv.org/abs/2608.23644) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. MolEmb: Multimodal Large Language Models Can Be Strong Molecular Embedding Models
+
+**Summary:** arXiv:2608.23646v1 Announce Type: new Abstract: Molecular embedding models can serve as foundational infrastructure for computational chemistry and drug discovery, where reusable vector representations support property prediction, virtual screening, 
+
+**Why it matters:** Most molecular encoders are specialist models built around a single molecular view, producing unconditional vectors with no language interface for varying the representation.
+
+**Link:** [https://arxiv.org/abs/2608.23646](https://arxiv.org/abs/2608.23646) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling` `Multimodal`
+
+
+### 5. GAP-Prompt: Gated Adaptive Prompting for Efficient Continual Learning
+
+**Summary:** arXiv:2608.23782v1 Announce Type: new Abstract: Continual learning faces the persistent challenge of catastrophic forgetting, where sequential task updates degrade previously acquired knowledge.
+
+**Why it matters:** While prompt-based methods integrated with pre-trained models offer a compelling solution by freezing the backbone, they often rely on static, task-level prompting strategies that overlook fine-graine
+
+**Link:** [https://arxiv.org/abs/2608.23782](https://arxiv.org/abs/2608.23782) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-26. Items are ranked by automated relevance scoring; verify before acting.*
