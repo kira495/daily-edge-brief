@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-27
+# Daily Edge Brief — 2026-08-28
 
 ## TL;DR
 
-- Multi-agent large language model (LLM) workflows have emerged as a powerful paradigm for solving complex, open-ended tasks through collaborative reasoning among specialized LLM agents, but they incur substantial operating costs due to repeated LLM in [LLM] [Reasoning]
-- arXiv:2608.24954v1 Announce Type: new Abstract: Large language models (LLMs) hallucinate numerical values when generating high-stakes meteorological text, posing risks for weather communication. [LLM] [Reasoning]
-- arXiv:2608.25398v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have demonstrated strong abilities in solving diverse visual and textual reasoning tasks. [LLM] [Reasoning] [Multimodal]
-- arXiv:2608.25428v1 Announce Type: new Abstract: Correcting flawed reasoning traces remains a significant challenge for Large Language Models (LLMs), whose autoregressive generation can propagate early mistakes into subsequent reasoning. [LLM] [Reasoning]
-- Collective intelligence can emerge when individuals coordinate through a shared environment, allowing local actions to accumulate into durable social organization. [LLM] [DeFi]
-- arXiv:2608.24937v1 Announce Type: new Abstract: Multi-Modal Anomaly Detection (MMAD) detects rare abnormal events from heterogeneous data sources and is increasingly used in safety- and reliability-critical applications such as industrial inspection  [DeFi] [Regulation]
+- Reinforcement Learning with Verifiable Rewards (RLVR) significantly improves LLM reasoning but often causes a drop in policy entropy, leading to narrowed reasoning coverage and degraded pass@$k$ for large $k$. [LLM] [Reasoning]
+- arXiv:2608.26114v1 Announce Type: new Abstract: Calculation-intensive financial question answering requires exact reasoning over structured rates, temporal conditions, numerical formulas, and rule-based constraints. [LLM] [Reasoning]
+- arXiv:2608.26147v1 Announce Type: new Abstract: Large Language Models (LLMs) have shown strong potential for medical reasoning, yet the scarcity and cost of expert-annotated data constrain their progress. [LLM] [Reasoning]
+- We ask whether large language models (LLMs) can design effective algorithms for well-specified operations research (OR) problems. [LLM]
+- arXiv:2608.26191v1 Announce Type: new Abstract: Incident risk prediction from longitudinal electronic health records (EHRs) is challenging because relevant signals are multimodal, weak in isolation, and distributed across irregular patient histories. [DeFi] [Scaling] [Multimodal]
+- arXiv:2608.26135v1 Announce Type: new Abstract: We present a modular data-science pipeline for estimating public sentiment towards individuals from fragmented, unstructured open-source intelligence (OSINT). [Open Source]
 
 ## AI Research
 
-### 1. ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs
+### 1. Boosting LLM Exploration via Weak-Model Guidance in RLVR
 
-**Summary:** Multi-agent large language model (LLM) workflows have emerged as a powerful paradigm for solving complex, open-ended tasks through collaborative reasoning among specialized LLM agents, but they incur substantial operating costs due to repeated LLM in
+**Summary:** Reinforcement Learning with Verifiable Rewards (RLVR) significantly improves LLM reasoning but often causes a drop in policy entropy, leading to narrowed reasoning coverage and degraded pass@$k$ for large $k$.
 
-**Why it matters:** Existing cascade routing methods make one-shot, query-level decisions and cannot adapt to the dynamic, state-dependent nature of multi-step workflows, in which the right LLM at each step depends on ev
+**Why it matters:** While existing methods mitigate this entropy collapse through algorithmic regularizations, cross-model non-parametric perturbation is also neglected.
 
-**Link:** [http://arxiv.org/abs/2608.25992v1](http://arxiv.org/abs/2608.25992v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. AFDBench: A Reasoning-First AI Scientist for NationalWeather Service Forecast Discussions
-
-**Summary:** arXiv:2608.24954v1 Announce Type: new Abstract: Large language models (LLMs) hallucinate numerical values when generating high-stakes meteorological text, posing risks for weather communication.
-
-**Why it matters:** We present AFDBench, an AI meteorologist that generates professional Area Forecast Discussions (AFDs) by reasoning through structured AI weather forecast data from Google's WeatherNext 2.
-
-**Link:** [https://arxiv.org/abs/2608.24954](https://arxiv.org/abs/2608.24954) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27420v1](http://arxiv.org/abs/2608.27420v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. OmniPhys: A Unified Multimodal Benchmark for Physics Understanding and Generation from Chinese Educational Corpora
+### 2. CIFQA: A Deterministic Tool-Grounded Multi-Agent LLM Framework for Financial Query Answering
 
-**Summary:** arXiv:2608.25398v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have demonstrated strong abilities in solving diverse visual and textual reasoning tasks.
+**Summary:** arXiv:2608.26114v1 Announce Type: new Abstract: Calculation-intensive financial question answering requires exact reasoning over structured rates, temporal conditions, numerical formulas, and rule-based constraints.
 
-**Why it matters:** However, their development in the physics domain is significantly hindered by the lack of a comprehensive benchmark.
+**Why it matters:** Although Large Language Models (LLMs) perform strongly on natural language tasks, they often produce numerically incorrect yet plausible answers when solving multi-step financial calculations.
 
-**Link:** [https://arxiv.org/abs/2608.25398](https://arxiv.org/abs/2608.25398) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. DCGC: Draft-Conditioned Global Correction for Complex Reasoning with Masked Diffusion Models
-
-**Summary:** arXiv:2608.25428v1 Announce Type: new Abstract: Correcting flawed reasoning traces remains a significant challenge for Large Language Models (LLMs), whose autoregressive generation can propagate early mistakes into subsequent reasoning.
-
-**Why it matters:** We introduce DCGC, a Masked Diffusion Model (MDM) framework for global correction that uses an imperfect solution draft from an upstream solver as auxiliary context.
-
-**Link:** [https://arxiv.org/abs/2608.25428](https://arxiv.org/abs/2608.25428) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.26114](https://arxiv.org/abs/2608.26114) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. SwarmWorld: Stigmergic technological evolution in societies of language-model agents
+### 3. CARE: Causally-Aligned Reasoning Exploration for Medical Large Language Models
 
-**Summary:** Collective intelligence can emerge when individuals coordinate through a shared environment, allowing local actions to accumulate into durable social organization.
+**Summary:** arXiv:2608.26147v1 Announce Type: new Abstract: Large Language Models (LLMs) have shown strong potential for medical reasoning, yet the scarcity and cost of expert-annotated data constrain their progress.
 
-**Why it matters:** Language-model agents offer a new substrate for this process, yet most multi-agent systems rely on direct conversation, predefined roles, or centralized workflows.
+**Why it matters:** While reinforcement learning offers a scalable alternative, standard outcome-based methods in medicine often suffer from autoregressive credit assignment failure and gradient variance explosion.
 
-**Link:** [http://arxiv.org/abs/2608.26081v1](http://arxiv.org/abs/2608.26081v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2608.26147](https://arxiv.org/abs/2608.26147) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. LLMs Can Design Near-Optimal OR Algorithms
+
+**Summary:** We ask whether large language models (LLMs) can design effective algorithms for well-specified operations research (OR) problems.
+
+**Why it matters:** We study inventory control, queueing network control, and assortment optimization.
+
+**Link:** [http://arxiv.org/abs/2608.27296v1](http://arxiv.org/abs/2608.27296v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Structured Evidence Routing for Incident Risk Prediction from Multimodal Longitudinal EHRs
+
+**Summary:** arXiv:2608.26191v1 Announce Type: new Abstract: Incident risk prediction from longitudinal electronic health records (EHRs) is challenging because relevant signals are multimodal, weak in isolation, and distributed across irregular patient histories.
+
+**Why it matters:** We propose structured evidence routing, a router-predictor-reviewer workflow that separates full-record access from disease-specific assessment.
+
+**Link:** [https://arxiv.org/abs/2608.26191](https://arxiv.org/abs/2608.26191) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Multi-Modal Anomaly Detection: A Survey
+### 1. Data Science Approaches to Evaluating Honours Candidates
 
-**Summary:** arXiv:2608.24937v1 Announce Type: new Abstract: Multi-Modal Anomaly Detection (MMAD) detects rare abnormal events from heterogeneous data sources and is increasingly used in safety- and reliability-critical applications such as industrial inspection 
+**Summary:** arXiv:2608.26135v1 Announce Type: new Abstract: We present a modular data-science pipeline for estimating public sentiment towards individuals from fragmented, unstructured open-source intelligence (OSINT).
 
-**Why it matters:** Yet the literature is fragmented across domains and modality combinations, and existing surveys usually group methods by architecture rather than by how abnormality is defined and separated in multi-m
+**Why it matters:** The method chains web search, text extraction, relevance filtering, tokenisation, co-reference resolution, and sentiment analysis to convert heterogeneous web material into auditable person-level sent
 
-**Link:** [https://arxiv.org/abs/2608.24937](https://arxiv.org/abs/2608.24937) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Defending the Peg: Real-Time Dynamic Protection and Anomaly Detection in DeFi Stablecoins
-
-**Summary:** With the rapid evolution of the Decentralized Finance (DeFi) ecosystem, stablecoins have emerged as a critical infrastructure bridging the cryptocurrency market with traditional financial paradigms.
-
-**Why it matters:** However, stablecoin systems rely heavily on smart contracts to execute automated operations.
-
-**Link:** [http://arxiv.org/abs/2608.25600v1](http://arxiv.org/abs/2608.25600v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `DeFi` `Scaling` `Regulation`
-
-
-### 3. Charles Schwab to add Solana, Avalanche and Chainlink to crypto trading platform
-
-**Summary:** Schwab Crypto began rolling out to clients in May with direct access to BTC and ETH trading and charges 75 basis points per transaction.
-
-**Why it matters:** New development in charles schwab to add solana, avalanche and chainlink to crypto trading platform.
-
-**Link:** [https://www.theblock.co/news/business/2026-08-27-charles-schwab-add-solana-avalanche-chainlink-to-crypto-trading-platform-412923](https://www.theblock.co/news/business/2026-08-27-charles-schwab-add-solana-avalanche-chainlink-to-crypto-trading-platform-412923) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. GRAPE: Gradient Refinement and Progress-Aware Exploitation for Query-Efficient High-Dimensional Bayesian Optimization
-
-**Summary:** arXiv:2608.25116v1 Announce Type: new Abstract: Optimizing expensive, high-dimensional black-box functions remains a central challenge in modern machine learning and scientific discovery.
-
-**Why it matters:** While local Bayesian optimization mitigates the curse of dimensionality, existing techniques often prioritize the probability of descent over the magnitude of progress.
-
-**Link:** [https://arxiv.org/abs/2608.25116](https://arxiv.org/abs/2608.25116) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 5. SOL treasury firm DeFi Development launches real-time ‘State of Solana’ intelligence platform
-
-**Summary:** The Nasdaq-listed company holds roughly 2.3 million SOL worth about $208 million, while its shares have fallen 16% year to date.
-
-**Why it matters:** New development in sol treasury firm defi development launches real-time ‘state of solana’ intelligence platform.
-
-**Link:** [https://www.theblock.co/news/markets/2026-08-26-sol-treasury-firm-defi-development-launches-real-time-state-of-solana-intelligence-platform-412798](https://www.theblock.co/news/markets/2026-08-26-sol-treasury-firm-defi-development-launches-real-time-state-of-solana-intelligence-platform-412798) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-## Markets / Tech / Finance
-
-### 1. Rethinking the Transferable Adversarial Attacks and Robust Defense in Federated Learning
-
-**Summary:** arXiv:2608.25133v1 Announce Type: new Abstract: The development of federated learning (FL) techniques has helped improve the privacy preservation of users' data and extended the applications of machine learning models.
-
-**Why it matters:** However, the involvement of a large number of users in FL also creates open opportunities for different adversaries, such as poisoning attacks, Byzantine attacks, and adversarial example attacks.
-
-**Link:** [https://arxiv.org/abs/2608.25133](https://arxiv.org/abs/2608.25133) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. When Does Context Routing Help? A Systematic Study of Multi-Modal Fusion in Time Series Forecasting
-
-**Summary:** arXiv:2608.25128v1 Announce Type: new Abstract: Multi-modal time series forecasting methods integrate auxiliary context into temporal predictions through increasingly sophisticated fusion mechanisms.
-
-**Why it matters:** A growing body of work reports substantial gains, yet it is often unclear whether they reflect genuine use of the context or incidental architectural effects.
-
-**Link:** [https://arxiv.org/abs/2608.25128](https://arxiv.org/abs/2608.25128) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Apples to Apples? Towards Comparable Crosslingual Language Model Evaluation
-
-**Summary:** arXiv:2608.25089v1 Announce Type: new Abstract: Crosslingual evaluation of language models that enables fair comparisons remains a fundamental challenge in multilingual NLP.
-
-**Why it matters:** Existing studies adopt a variety of downstream tasks and intrinsic metrics with different theoretical justifications, yet there has been little empirical investigation into whether these approaches yi
-
-**Link:** [https://arxiv.org/abs/2608.25089](https://arxiv.org/abs/2608.25089) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. Closing the Gap: Automated Discovery of Secure Dockerfile Reference Standards via Semantic Clustering in Enterprise Inner Source
-
-**Summary:** Containerization dominates enterprise software delivery, yet Dockerfiles that assemble container images frequently harbor security misconfigurations and structural technical debt.
-
-**Why it matters:** This problem is poorly understood in corporate inner-source environments, where proprietary context and isolated governance prevent direct application of open-source findings.
-
-**Link:** [http://arxiv.org/abs/2608.25793v1](http://arxiv.org/abs/2608.25793v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Open Source` `Regulation`
-
-
-### 5. VietAIDetector: An Open-Source Zero-Shot Detector for Vietnamese AI-Generated Text
-
-**Summary:** arXiv:2608.25478v1 Announce Type: new Abstract: In recent years, distinguishing between AI-generated text and human-written text has remained a challenge.
-
-**Why it matters:** In this paper, we introduce VietAIDetector, an open-source tool designed specifically for detecting Vietnamese AI-generated text.
-
-**Link:** [https://arxiv.org/abs/2608.25478](https://arxiv.org/abs/2608.25478) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2608.26135](https://arxiv.org/abs/2608.26135) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Open Source`
 
 
-## Deep Cuts
+### 2. Physical-Layer Fingerprint-Space Capacity Analysis for 100BASE-TX Devices in IIoT
 
-### 1. Prefix Sliding for efficient test-time scaling
+**Summary:** Industrial Internet of Things (IIoT) networks widely adopt Ethernet technologies, such as 100BASE-TX, for industrial communications.
 
-**Summary:** Test-time scaling uses extra test-time compute to improve performance, such as letting language models reason longer when solving a problem.
+**Why it matters:** As industrial networks continue to scale, reliable device authentication becomes increasingly important for preventing device impersonation and unauthorized access.
 
-**Why it matters:** As models keep the entire reasoning trace in memory via full attention, hard tasks that need long thinking can be prohibitively expensive.
+**Link:** [http://arxiv.org/abs/2608.27164v1](http://arxiv.org/abs/2608.27164v1) | Source: arXiv
 
-**Link:** [http://arxiv.org/abs/2608.26070v1](http://arxiv.org/abs/2608.26070v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 2. Trace Integrity for LLM Data Agents: A Vision for Auditable Structured Reasoning in Real-World Systems
+### 3. Token-Level Advertising
 
-**Summary:** Answer accuracy is an insufficient reliability signal for LLM data agents.
+**Summary:** Generative AI is transforming how people access information, challenging traditional advertising mechanisms built around predefined slots.
 
-**Why it matters:** In structured-data tasks, a benchmark-correct answer can be produced by an invalid trace.
+**Why it matters:** Towards generation-native advertising, we propose the Latent Advertiser Mixture Auction (LAMA), a token-level advertising mechanism that embeds advertiser influence directly into the generation proces
 
-**Link:** [http://arxiv.org/abs/2608.26036v1](http://arxiv.org/abs/2608.26036v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Physics-Informed Error Field Learning: A Post-Training Optimization Framework for Physics-Informed Neural Networks
-
-**Summary:** arXiv:2608.24970v1 Announce Type: new Abstract: Physics-Informed Neural Networks (PINNs) have emerged as an important class of numerical methods for solving partial differential equations (PDEs).
-
-**Why it matters:** However, during the late-stage optimization process, further parameter updates often yield diminishing accuracy improvements while increasing computational costs.
-
-**Link:** [https://arxiv.org/abs/2608.24970](https://arxiv.org/abs/2608.24970) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27382v1](http://arxiv.org/abs/2608.27382v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. The Frame Kernel Method for Multiscale Operator Learning
+### 4. Universality and sharp thresholds for ellipsoid fitting
 
-**Summary:** arXiv:2608.25084v1 Announce Type: new Abstract: We present a natively multiscale operator learning method for the surrogate modeling of (numerical solvers for) multiscale partial differential equations (PDEs).
+**Summary:** We establish a sharp phase transition for fitting random vectors by an ellipsoid.
 
-**Why it matters:** The primary novelty of our method lies in a novel multiscale kernel frame function approximation technique.
+**Why it matters:** The random vectors have independent subgaussian coordinates with mean zero, variance one, and a common fourth moment, and the number of vectors is proportional to the square of the dimension.
 
-**Link:** [https://arxiv.org/abs/2608.25084](https://arxiv.org/abs/2608.25084) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27372v1](http://arxiv.org/abs/2608.27372v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Low-ASR Backdoors: Exploiting Attack Success Rate Reduction and Attacker-Defender Asymmetry
+
+**Summary:** Backdoor attacks are among the most effective and stealthy attacks in deep learning.
+
+**Why it matters:** Existing attacks and defenses are largely designed and evaluated under the assumption that successful backdoors exhibit high Attack Success Rates (ASRs).
+
+**Link:** [http://arxiv.org/abs/2608.27288v1](http://arxiv.org/abs/2608.27288v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. Selection Bias Correction in Retail Intelligence
+
+**Summary:** arXiv:2608.26156v1 Announce Type: new Abstract: Retail intelligence often relies on monitoring popular, high-velocity products, potentially biasing economic indicators by ignoring the "long tail" of niche items.
+
+**Why it matters:** This simulation study investigates selection bias in inflation estimation and compares correction methods across diverse data-generating processes.
+
+**Link:** [https://arxiv.org/abs/2608.26156](https://arxiv.org/abs/2608.26156) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Understanding the Energy Scaling of Large Language Model Inference Across Context Lengths and Attention Architectures
+### 2. Recovering Expert Critic-Sourced Network Adjacency between Musical Artists from Acoustic Distributions: A Construct-Validity Approach
 
-**Summary:** arXiv:2608.25096v1 Announce Type: new Abstract: The growing adoption of large language models (LLMs) has raised increasing concerns about the energy consumption and environmental impact of inference.
+**Summary:** Music recommendation relies primarily on two signals: user-item interactions, which fail in the cold-start regime, and intrinsic musical content, available for any recording.
 
-**Why it matters:** This paper presents a systematic empirical study of decode-phase energy consumption across representative open-source LLMs employing Multi-Head Attention (MHA), Grouped Query Attention (GQA), and Grou
+**Why it matters:** We argue that a third, largely untapped signal is both richer and more principled: critical adjacency, the pairwise relation established when an expert critic explicitly links two artists in long-form
 
-**Link:** [https://arxiv.org/abs/2608.25096](https://arxiv.org/abs/2608.25096) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27291v1](http://arxiv.org/abs/2608.27291v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Open Source`
+**Confidence:** MED
+
+
+### 3. D2C-Routing: Dimension-to-Composition Evidence Routing for Mixed-Origin AI-Generated Text Detection
+
+**Summary:** AI-generated text detection is commonly framed as a binary document-level judgment about whether a text is human-written or machine-generated.
+
+**Why it matters:** This framing breaks down for mixed-origin writing, where content origin and expression origin may differ.
+
+**Link:** [http://arxiv.org/abs/2608.27380v1](http://arxiv.org/abs/2608.27380v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. FedCMAPSS: A Benchmark for Federated Learning in Remaining Useful Life Estimation
+
+**Summary:** arXiv:2608.26433v1 Announce Type: new Abstract: Data-driven prognostics and health management has emerged as a key enabler for Industry 4.0, yet the development of robust remaining useful life (RUL) estimation models is often limited by the scarcity 
+
+**Why it matters:** While federated learning offers a promising paradigm to collaboratively train predictive models without sharing sensor data, research efforts have operated so far in the absence of a common evaluation
+
+**Link:** [https://arxiv.org/abs/2608.26433](https://arxiv.org/abs/2608.26433) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Shared Actors Need Not Share Critics: Effects of Value Mismatch in Parallel Reinforcement Learning
+
+**Summary:** arXiv:2608.26481v1 Announce Type: new Abstract: When a single policy is trained in parallel across multiple environments of the same task, such as procedurally generated levels, randomized dynamics, or curricula, implementations commonly use one crit
+
+**Why it matters:** Yet different environments can assign different expected returns to the same input visible to the critic.
+
+**Link:** [https://arxiv.org/abs/2608.26481](https://arxiv.org/abs/2608.26481) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. AffectOmni: RL-Verifiable People-Centric Grounded Affective Reasoning for Social and Art-Related Scenes
+
+**Summary:** arXiv:2608.26193v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) achieve strong performance on VQA and scene understanding, yet affective reasoning remains vulnerable to shortcut behavior.
+
+**Why it matters:** Models may predict correct answers while neglecting people-centric cues such as micro expressions and body language, which weakens traceability and external verification.
+
+**Link:** [https://arxiv.org/abs/2608.26193](https://arxiv.org/abs/2608.26193) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 2. Benchmarking AI Agents for Hardware Design Automation via MCP Tool Calling
+
+**Summary:** arXiv:2608.26199v1 Announce Type: new Abstract: We ask whether AI agents powered by locally deployed large language models can reliably automate expert-defined hardware design workflows in an industry-realistic tool-calling setting.
+
+**Why it matters:** In these environments, engineers issue repetitive, dependency-ordered operations---such as creating components, adding ports, and wiring connections---through specialised tools.
+
+**Link:** [https://arxiv.org/abs/2608.26199](https://arxiv.org/abs/2608.26199) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. Reward-Informed Sparse Autoencoders and the Solution-Completeness Confound
+
+**Summary:** arXiv:2608.26136v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) decompose language-model activations into sparse, interpretable features, and an appealing way to aim them at reasoning is to curate their data with a signal reinforcement lea
+
+**Why it matters:** We build such a reward-informed SAE (RI-SAE): we split GRPO trajectories into high-reward ("good") and low-reward ("bad") reasoning continuations, train a standard JumpReLU SAE on their activations, a
+
+**Link:** [https://arxiv.org/abs/2608.26136](https://arxiv.org/abs/2608.26136) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. Position Is All You Need: A Free Lunch Token Compression Strategy for MLLM-based Referring Expression Segmentation
+
+**Summary:** arXiv:2608.26142v1 Announce Type: new Abstract: Referring Expression Segmentation (RES) aims to generate pixel-wise segmentation masks from complex and implicit textual queries.
+
+**Why it matters:** While recent advances in Multimodal Large Language Models (MLLMs) have substantially boosted RES performance, their prohibitive computational overhead remains a critical bottleneck, which, however, is
+
+**Link:** [https://arxiv.org/abs/2608.26142](https://arxiv.org/abs/2608.26142) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 5. RedEvoAgent: Automatic Red-Teaming Agent with Experience-Driven Skill Evolution
+
+**Summary:** LLM-based agents are increasingly deployed in product-level execution harnesses, where jailbreaks can trigger harmful tool use and persistent state changes, creating greater risks than unsafe text generation alone.
+
+**Why it matters:** Existing automatic red-teaming methods often rely on fixed attacks, while recent agentic attackers coordinate multiple jailbreak tools and show stronger potential through trajectory-based retrieval.
+
+**Link:** [http://arxiv.org/abs/2608.27439v1](http://arxiv.org/abs/2608.27439v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-28. Items are ranked by automated relevance scoring; verify before acting.*
