@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-08-29
+# Daily Edge Brief — 2026-08-30
 
 ## TL;DR
 
-- Joint-Embedding Predictive Architectures (JEPAs) for world modeling typically employ fixed-size Vision Transformer encoders that are over-provisioned for simple tasks and under-provisioned for complex ones, with significant redundancy across attentio 
-- Recent advances in inference-time scaling have significantly improved the reasoning performance of large language models (LLMs). [LLM] [Reasoning] [Scaling]
-- Recent prominent post-training methods, such as Reinforcement Learning (RL) and On-Policy Self-Distillation (OPSD), have driven rapid progress in mathematical reasoning for large language models, yet their reliance on ground-truth labels precludes te [LLM] [Reasoning]
-- Industrial sites contain large volumes of read-only telemetry, but few benchmarks specify how to compile these records into executable multi-turn agent tasks. 
-- Synthetic data is seen as a promising solution for sharing data in sensitive contexts. 
-- We revisit shuffle protocols for Shamir secret sharing. [Regulation]
+- In real-world software development, code review typically involves iterative interactions between developers and reviewers to improve software quality, making the process costly and time-consuming. [LLM]
+- How do large language models (LLMs) organize moral knowledge? [LLM]
+- Recent video generation models are increasingly framed as world models. 
+- Evolution Strategies (ES) have recently emerged as a memory-efficient post-training paradigm for LLM reasoning. [LLM] [Reasoning] [DeFi]
+- We establish a global finite-sample guarantee for synchronous quantile temporal-difference learning (QTD) in tabular distributional reinforcement learning. [LLM]
+- The $201.9 million reversal left Bitcoin's week positive and supplied only one session of evidence for a cross-asset shift. 
 
 ## AI Research
 
-### 1. Successive Capacity Growth: Task-Complexity-Driven Width and Depth Expansion for Vision Transformer Encoders in JEPA World Models
+### 1. From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench
 
-**Summary:** Joint-Embedding Predictive Architectures (JEPAs) for world modeling typically employ fixed-size Vision Transformer encoders that are over-provisioned for simple tasks and under-provisioned for complex ones, with significant redundancy across attentio
+**Summary:** In real-world software development, code review typically involves iterative interactions between developers and reviewers to improve software quality, making the process costly and time-consuming.
 
-**Why it matters:** We propose Successive Capacity Growth (SCG), a method that starts from a minimal encoder (1 head, 2 layers, 283K parameters) and grows incrementally in width (adding attention heads for low-level sema
+**Why it matters:** Although recent work explores large language models (LLMs) for automated code review, most approaches oversimplify code review into a single-round, static decision task, which fails to capture the mul
 
-**Link:** [http://arxiv.org/abs/2608.27367v1](http://arxiv.org/abs/2608.27367v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.27442v1](http://arxiv.org/abs/2608.27442v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. CritICL: Inference-Time Weak-to-Strong Generalization from Small Language Model Failure Modes
-
-**Summary:** Recent advances in inference-time scaling have significantly improved the reasoning performance of large language models (LLMs).
-
-**Why it matters:** However, these methods typically rely on repeated generation or external verification.
-
-**Link:** [http://arxiv.org/abs/2608.27455v1](http://arxiv.org/abs/2608.27455v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. TTPO: Test-Time Policy Optimization
+### 2. How Language Models Organize and Structure Moral Knowledge
 
-**Summary:** Recent prominent post-training methods, such as Reinforcement Learning (RL) and On-Policy Self-Distillation (OPSD), have driven rapid progress in mathematical reasoning for large language models, yet their reliance on ground-truth labels precludes te
+**Summary:** How do large language models (LLMs) organize moral knowledge?
 
-**Why it matters:** Replacing ground truth with majority-vote pseudo-labels is a natural alternative, yet it is fragile: an incorrect vote corrupts the teacher and misleads every token.
+**Why it matters:** Models detect moral content broadly, but detection is a low bar.
 
-**Link:** [http://arxiv.org/abs/2608.27448v1](http://arxiv.org/abs/2608.27448v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.27402v1](http://arxiv.org/abs/2608.27402v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. BTS-AgentBench: A Deterministic, Replayable Pipeline from Read-Only Telemetry Logs to Agent Benchmarks
+### 3. PAWBench: How Far Are We from Probabilistically Aligned World Modeling?
 
-**Summary:** Industrial sites contain large volumes of read-only telemetry, but few benchmarks specify how to compile these records into executable multi-turn agent tasks.
+**Summary:** Recent video generation models are increasingly framed as world models.
 
-**Why it matters:** We present a telemetry-to-episode construction method instantiated as BTS-AgentBench.
+**Why it matters:** Many physical processes can unfold in more than one valid way.
 
-**Link:** [http://arxiv.org/abs/2608.27334v1](http://arxiv.org/abs/2608.27334v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.27345v1](http://arxiv.org/abs/2608.27345v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Neighborhood Watch: Privacy Risks in Seeded Local Combination Synthetic Data
+### 4. Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO
 
-**Summary:** Synthetic data is seen as a promising solution for sharing data in sensitive contexts.
+**Summary:** Evolution Strategies (ES) have recently emerged as a memory-efficient post-training paradigm for LLM reasoning.
 
-**Why it matters:** However, recent work on privacy attacks have shown that there are still significant residual risks, especially for synthetic data generations methods that are not based on formal approaches such as di
+**Why it matters:** However, the optimization behavior of ES remains understudied, making it hard to define its advantage scope compared to mainstream post-training paradigms (e.g., Group Relative Policy Optimization (GR
 
-**Link:** [http://arxiv.org/abs/2608.27037v1](http://arxiv.org/abs/2608.27037v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2608.27351v1](http://arxiv.org/abs/2608.27351v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 5. A Finite Sample Analysis for Quantile Temporal Difference Learning in Distributional Reinforcement Learning
+
+**Summary:** We establish a global finite-sample guarantee for synchronous quantile temporal-difference learning (QTD) in tabular distributional reinforcement learning.
+
+**Why it matters:** The proof separates two stability mechanisms.
+
+**Link:** [http://arxiv.org/abs/2608.27313v1](http://arxiv.org/abs/2608.27313v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. SLIDE: Shuffle Shamir Secret Shares Uniformly with Linear Online Communication and Guaranteed Output Delivery
+### 1. Bitcoin ETF inflows snap after $3 billion streak as ETH, XRP and Solana keep buying
 
-**Summary:** We revisit shuffle protocols for Shamir secret sharing.
+**Summary:** The $201.9 million reversal left Bitcoin's week positive and supplied only one session of evidence for a cross-asset shift.
 
-**Why it matters:** Existing constructions either produce non-uniform shuffles or incur high communication and round complexity, sometimes exponential in the number of parties.
+**Why it matters:** The post Bitcoin ETF inflows snap after $3 billion streak as ETH, XRP and Solana keep buying appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2608.27129v1](http://arxiv.org/abs/2608.27129v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/bitcoin-etf-inflows-snap-after-3-billion-streak-as-eth-xrp-and-solana-keep-buying/](https://cryptoslate.com/bitcoin-etf-inflows-snap-after-3-billion-streak-as-eth-xrp-and-solana-keep-buying/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 2. Ethereum - The complete guide from ethereum.org
+
+**Summary:** 3 days ago · Ethereum is a decentralized platform for resilient apps and infrastructure.
+
+**Why it matters:** Control your money, data, and identity, with …
+
+**Link:** [https://ethereum.org/](https://ethereum.org/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. Ethereum price today, ETH to USD live price, marketcap and ...
+
+**Summary:** Ethereum is a decentralized open-source blockchain system that features its own cryptocurrency, Ether.
+
+**Why it matters:** ETH works as a platform for …
+
+**Link:** [https://coinmarketcap.com/currencies/ethereum/](https://coinmarketcap.com/currencies/ethereum/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Open Source`
+
+
+### 4. Ethereum - Wikipedia
+
+**Summary:** Development was funded by an online public crowd sale from July to August 2014, in which participants bought the Ethereum value …
+
+**Why it matters:** New development in ethereum - wikipedia.
+
+**Link:** [https://en.wikipedia.org/wiki/Ethereum](https://en.wikipedia.org/wiki/Ethereum) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. ETHUSD — Ethereum Price Chart — TradingView
+
+**Summary:** Ethereum — the world’s second-most famous blockchain network — is a platform for creating decentralized applications based on …
+
+**Why it matters:** New development in ethusd — ethereum price chart — tradingview.
+
+**Link:** [https://www.tradingview.com/symbols/ETHUSD/](https://www.tradingview.com/symbols/ETHUSD/) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 2. Just a rumour of a bug is enough to find a security exploit these days
-
-**Summary:** Just a rumour of a bug is enough to find a security exploit these days Anil Madhavapeddy is a professor of computer science at Cambridge and a core maintainer of the OCaml compiler.
-
-**Why it matters:** In this somewhat alarming post he reports that security issues in OCaml projects are seeing evidence of attempted exploits within minutes of patches being shared for discussion: This normally takes a 
-
-**Link:** [https://simonwillison.net/2026/Aug/28/just-a-rumour-of-a-bug/](https://simonwillison.net/2026/Aug/28/just-a-rumour-of-a-bug/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 3. DeFi Development Corp resumes Solana purchases, acquiring nearly 20,000 SOL
-
-**Summary:** DFDV's return has been more than twice that of SOL in the month of August, while quarter-to-date, shares have outperformed SOL by 1.8x.
-
-**Why it matters:** New development in defi development corp resumes solana purchases, acquiring nearly 20,000 sol.
-
-**Link:** [https://www.theblock.co/news/business/2026-08-27-defi-development-resumes-solana-purchases-acquiring-nearly-20000-sol-412932](https://www.theblock.co/news/business/2026-08-27-defi-development-resumes-solana-purchases-acquiring-nearly-20000-sol-412932) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Bitwise fund is first Solana ETF to hit $1 billion AUM
-
-**Summary:** The Bitwise Solana Staking ETF (ticker BSOL) crossed $1 billion AUM on Friday, less than a year after its launch.
-
-**Why it matters:** New development in bitwise fund is first solana etf to hit $1 billion aum.
-
-**Link:** [https://www.theblock.co/news/markets/2026-08-28-bitwise-fund-is-first-solana-etf-to-hit-1-billion-aum-413035](https://www.theblock.co/news/markets/2026-08-28-bitwise-fund-is-first-solana-etf-to-hit-1-billion-aum-413035) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. Crypto ETFs appeared to hit $10B in hours, but filing data exposes where that money really came from
-
-**Summary:** US spot Ethereum ETFs appeared to begin trading with $10.36 billion already inside them, an opening balance large enough to resemble an institutional buying wave before the first full session ended.
-
-**Why it matters:** However, almost all of that amount came from ETH that Grayscale's older trusts already held, so the launch moved an existing pool into exchange-traded [&#8230;] The post <a href="https://cryptoslate.c
-
-**Link:** [https://cryptoslate.com/crypto-etfs-appeared-to-hit-10b-in-hours-but-filing-data-exposes-where-that-money-really-came-from/](https://cryptoslate.com/crypto-etfs-appeared-to-hit-10b-in-hours-but-filing-data-exposes-where-that-money-really-came-from/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
 ## Markets / Tech / Finance
 
-### 1. PICasso: An AI-Enabled Design Framework for Autonomous Optimization of Silicon Photonic Devices
+### 1. Bitcoin faces a new macro test as Fed Chair Kevin Warsh highlights sticky inflation metrics
 
-**Summary:** arXiv:2608.26113v1 Announce Type: new Abstract: We present PICasso, an AI-assisted framework for automated synthesis, verification, and optimization of photonic integrated circuits (PICs) from natural-language specifications.
+**Summary:** ETF inflows and larger Treasury buybacks can cushion volatility, but neither substitutes for disinflation.
 
-**Why it matters:** PICasso couples a structured NL -> YAML -> GDS generation pipeline with PDK aware knowledge injection, automated placement and routing, DRC/LVS validation, and SAX-based photonic simulation.
+**Why it matters:** The post Bitcoin faces a new macro test as Fed Chair Kevin Warsh highlights sticky inflation metrics appeared first on CryptoSlate.
 
-**Link:** [https://arxiv.org/abs/2608.26113](https://arxiv.org/abs/2608.26113) | Source: cs.AI updates on arXiv.org
+**Link:** [https://cryptoslate.com/bitcoin-faces-a-new-macro-test-as-fed-chair-kevin-warsh-highlights-sticky-inflation-metrics/](https://cryptoslate.com/bitcoin-faces-a-new-macro-test-as-fed-chair-kevin-warsh-highlights-sticky-inflation-metrics/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. Warsh Says Fed Must Act if Inflation Stays High
+
+**Summary:** Federal Reserve Chair Kevin Warsh signaled the central bank is prepared to act if inflation fails to move clearly and quickly toward its 2% target, while describing the broader US economy as strong.
+
+**Why it matters:** On Bloomberg This Weekend Schwab Center Head of Macro Research & Strategy Kevin Gordon and Allsprings Global Investments Head of Equity Investments Ann Miletti say the remarks provided greater clarity
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-08-29/warsh-says-fed-must-act-if-inflation-stays-high-video](https://www.bloomberg.com/news/videos/2026-08-29/warsh-says-fed-must-act-if-inflation-stays-high-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Reading List 08/29/26
+
+**Summary:** Sinking London homes, US magnesium manufacturing, the World Humanoid Robot games, catastrophic flooding in Nepal, and more.
+
+**Why it matters:** New development in reading list 08/29/26.
+
+**Link:** [https://www.construction-physics.com/p/reading-list-082926](https://www.construction-physics.com/p/reading-list-082926) | Source: Construction Physics
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. How the Strategic Petroleum Reserve Works
+
+**Summary:** The US Strategic Petroleum Reserve (SPR) is the largest crude oil storage facility in the world.
+
+**Why it matters:** New development in how the strategic petroleum reserve works.
+
+**Link:** [https://www.construction-physics.com/p/how-the-strategic-petroleum-reserve](https://www.construction-physics.com/p/how-the-strategic-petroleum-reserve) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 2. Explainable Artificial Intelligence for Customer Churn Prediction in Telecommunications: A Framework for CRM Integration
+### 5. Bitcoin miner IREN still gets 82% of revenue from BTC after clearing room for Microsoft AI cloud
 
-**Summary:** arXiv:2608.26151v1 Announce Type: new Abstract: Subscriber attrition is a costly, persistent challenge for telecommunications providers, with monthly churn of roughly 1.9% in mature markets eroding billions in revenue annually.
+**Summary:** The company’s $4 billion contracted AI run-rate target was four times the $1 billion operating level measured Aug.
 
-**Why it matters:** Predictive models can flag at-risk customers accurately, yet they are routinely excluded from frontline CRM workflows because high-performing ensemble and non-linear architectures are opaque: a retent
+**Why it matters:** 26, with recognition still gated by delivery and customer acceptance.
 
-**Link:** [https://arxiv.org/abs/2608.26151](https://arxiv.org/abs/2608.26151) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Learning a Continuous Sepsis Severity Score Without Hour-by-Hour Supervision: A Two-Site Retrospective Study
-
-**Summary:** Currently used sepsis severity indices rely on fixed variables and weights established decades ago, which are coarsely discretized and calibrated to a cohort that no longer reflects contemporary critical care.
-
-**Why it matters:** No alternative learned directly from patient trajectories is in routine use.
-
-**Link:** [http://arxiv.org/abs/2608.27421v1](http://arxiv.org/abs/2608.27421v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Wall Street Week | Debt & Consequences, Defying Fiscal Gravity, Hollywood Gets Democratized
-
-**Summary:** This week, Chrystia Freeland talks with the former finance ministers of the Netherlands and Germany about what it takes to bring spending under control.
-
-**Why it matters:** And, are US deficits now a bigger driver of interest rates than inflation?
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-08-28/wall-street-week-defying-fiscal-gravity-video](https://www.bloomberg.com/news/videos/2026-08-28/wall-street-week-defying-fiscal-gravity-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 5. 2026.35: Internet Hype and Real World Change
-
-**Summary:** The best Stratechery content from the week of August 24, 2026 including the breaker's advantage, the new battle for HDMI1, and how data center discourse ends.
-
-**Why it matters:** New development in 2026.35.
-
-**Link:** [https://stratechery.com/2026/internet-hype-and-real-world-change/](https://stratechery.com/2026/internet-hype-and-real-world-change/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/iren-ai-cloud-revenue-639m-impairment-bitcoin-82-revenue/](https://cryptoslate.com/iren-ai-cloud-revenue-639m-impairment-bitcoin-82-revenue/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Metamorphism: A mathematical challenge for antivirus technology
+### 1. Consolidating RLVR Capabilities Across Domains: A Deep Dive into Fusion Paradigms
 
-**Summary:** Metamorphic viruses, currently the most advanced computer viruses in the wild, have the unique ability of mutating their own code virtually into infinitely many highly dissimilar copies of themselves that nevertheless have the same functionality.
+**Summary:** Reinforcement learning with verifiable rewards (RLVR) improves specific capabilities of large language models, but covering multiple capabilities often involves training separate domain experts and subsequently consolidating them.
 
-**Why it matters:** This ability -- metamorphism -- together with other advanced ob- fuscation techniques makes these computer viruses virtually undetectable by the antivirus software available in the market today.
+**Why it matters:** We organize three fusion paradigms by the artefacts they reuse: Merge combines expert task vectors, Mix RL pools their datasets, and multi-teacher on-policy distillation (MOPD) uses both.
 
-**Link:** [http://arxiv.org/abs/2608.27007v1](http://arxiv.org/abs/2608.27007v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Standalone LLM and a Pre-specified Agentic Pipeline for Explaining ICU Mortality Predictions: a Feasibility Study on the eICU Demo Dataset
-
-**Summary:** arXiv:2608.26109v1 Announce Type: new Abstract: Machine-learning models can predict ICU mortality accurately, but feature-attribution methods alone rarely provide the clinical narrative needed for bedside use.
-
-**Why it matters:** Large language models (LLMs) may bridge this gap, and multi-step agentic pipelines are a plausible extension because they separate data interpretation, guideline checking, and final explanation.
-
-**Link:** [https://arxiv.org/abs/2608.26109](https://arxiv.org/abs/2608.26109) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27409v1](http://arxiv.org/abs/2608.27409v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. The Artificial Experimentalist: Discovery and Control of Self-Organizing Phenomena with Autotelic Reinforcement Learning
+### 2. INTENT-AS-A-TOOL Makes it Easy to Track Agentic Misalignment
 
-**Summary:** arXiv:2608.26116v1 Announce Type: new Abstract: Existing methods for exploring cellular automata and other complex systems mostly operate in open loop: they set initial conditions, execute a full simulation, and observe the outcome, without interveni
+**Summary:** As large language models (LLMs) are deployed as autonomous agents, safety failures increasingly involve consequential actions.
 
-**Why it matters:** We introduce a closed-loop framework based on autotelic reinforcement learning, in which an agent autonomously samples diverse goals and learns a goal-conditioned policy to intervene in a complex syst
+**Why it matters:** We study agentic misalignment, where agents take harmful actions under goal conflicts and pressures.
 
-**Link:** [https://arxiv.org/abs/2608.26116](https://arxiv.org/abs/2608.26116) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Methodological and Conceptual Framework for 5D Multi-Table Analysis: A Unified Approach for Complex Data Reuse
-
-**Summary:** arXiv:2608.26149v1 Announce Type: new Abstract: Multi-table learning remains a major challenge in machine learning for healthcare and other complex information systems.
-
-**Why it matters:** Relational data combine several sources of complexity, including large data volume, high-dimensional variables, high-cardinality categorical features, complex inter-table dependencies, and repeated te
-
-**Link:** [https://arxiv.org/abs/2608.26149](https://arxiv.org/abs/2608.26149) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. A Task-Centric Ontology and Deterministic Domain Rules as a Verifiable Core for AI-Assisted Chemistry Problem Solving
-
-**Summary:** arXiv:2608.26164v1 Announce Type: new Abstract: Large language models can interpret natural-language chemistry questions, but their internal reasoning is difficult to inspect, constrain, and validate.
-
-**Why it matters:** This paper presents ChemOntoRule, a proof-of-concept symbolic core for AI-assisted school-level chemistry problem solving.
-
-**Link:** [https://arxiv.org/abs/2608.26164](https://arxiv.org/abs/2608.26164) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2608.27348v1](http://arxiv.org/abs/2608.27348v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 3. Safety Does Not Compose: Non-Decaying Loop State for Autonomous LLM Agents
+
+**Summary:** Large language model agents are increasingly deployed as autonomous loops.
+
+**Why it matters:** Starting from one human goal, such a system repeatedly discovers work, plans, executes tool calls, verifies outcomes and persists state across many unattended iterations.
+
+**Link:** [http://arxiv.org/abs/2608.27141v1](http://arxiv.org/abs/2608.27141v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. SWE-Prime: Fewer Trajectories, Better Performance
+
+**Summary:** To improve large language models' ability to resolve real-world software issues, prior work has focused on constructing large-scale agent trajectory datasets and performing supervised fine-tuning (SFT) on successful trajectories.
+
+**Why it matters:** However, task success does not guarantee high-quality supervision: successful trajectories may still contain ineffective, redundant, or risky steps.
+
+**Link:** [http://arxiv.org/abs/2608.27449v1](http://arxiv.org/abs/2608.27449v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Persona-Execution Separation: An Architecture Pattern for Evolving LLM Agents under Execution Audit
+
+**Summary:** Large language model (LLM) agents in governed organizations must let the persona (instructions, tone, self-presentation) evolve freely, while keeping execution (stateful, audited work) traceable.
+
+**Why it matters:** A single trust domain does not satisfy both cheaply.
+
+**Link:** [http://arxiv.org/abs/2608.27427v1](http://arxiv.org/abs/2608.27427v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-08-30. Items are ranked by automated relevance scoring; verify before acting.*
