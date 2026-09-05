@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-04
+# Daily Edge Brief — 2026-09-05
 
 ## TL;DR
 
-- arXiv:2609.03494v1 Announce Type: new Abstract: Long-output reasoning has made the key--value (KV) cache a critical memory bottleneck for efficient LLM serving. [LLM] [Reasoning] [DeFi]
-- arXiv:2609.03241v1 Announce Type: new Abstract: A reasoning model can improve from its own on-policy experience, but this inner loop is fragile: terminal verifiers provide reliable yet sparse supervision, while dense same-model guidance can reinforce [Reasoning]
-- arXiv:2609.02899v1 Announce Type: new Abstract: Benchmark contamination, the leakage of test items into training data, is widely described as a threat to the reliability of large language model (LLM) leaderboards. [LLM]
-- Reinforcement learning with verifiable rewards (RLVR) and on-policy distillation (OPD) have emerged as two dominant methods for post-training reasoning LLMs. [LLM] [Reasoning] [Scaling]
-- arXiv:2609.03526v1 Announce Type: new Abstract: Multimodal language models achieve near-ceiling scores on food recognition benchmarks, yet it remains unclear whether this success reflects genuine cultural understanding or mere visual matching. [LLM] [Reasoning] [Multimodal]
-- arXiv:2609.03180v1 Announce Type: new Abstract: When a statistical agency or regulator releases synthetic data in place of sensitive records, it chooses the generator that produces the table, and can shape that generator so unfair pathways are absent [DeFi]
+- Large language model (LLM) agents are increasingly proposed as autonomous SOC analysts, but two limitations make them unreliable at enterprise scale: a finite context window cannot hold a multi-thousand-host authentication graph, and free-form genera [LLM] [Reasoning] [Regulation]
+- MLLM-based embedding models remain limited in compositional retrieval, often failing to distinguish scenes containing the same concepts but different attribute-object bindings. [LLM] [Reasoning]
+- Large language models (LLMs) are vulnerable to jailbreak attacks that bypass safety alignment through carefully crafted prompts. [LLM]
+- Release: llm-gemini 0.34 New model gemini-3.8-flash for Gemini 3.8 Flash, with low, medium and high thinking levels. [LLM]
+- Gaps remain in our understanding of how large language models (LLMs) acquire knowledge during pre-training. [LLM] [Regulation]
+- Glassnode is less convinced by bitcoin's recent divergence from U.S. 
 
 ## AI Research
 
-### 1. GrowPage: On-Demand KV Budgeting for Efficient LLM Reasoning Serving
+### 1. SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center
 
-**Summary:** arXiv:2609.03494v1 Announce Type: new Abstract: Long-output reasoning has made the key--value (KV) cache a critical memory bottleneck for efficient LLM serving.
+**Summary:** Large language model (LLM) agents are increasingly proposed as autonomous SOC analysts, but two limitations make them unreliable at enterprise scale: a finite context window cannot hold a multi-thousand-host authentication graph, and free-form genera
 
-**Why it matters:** Existing KV compression methods usually rely on a predefined per-request budget and adjust only which KV states are retained, leaving the total capacity fixed throughout decoding.
+**Why it matters:** We present Sentinel-RL, an agentic-SOC architecture that decouples topological reasoning from semantic reasoning: a heterogeneous graph att
 
-**Link:** [https://arxiv.org/abs/2609.03494](https://arxiv.org/abs/2609.03494) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04159v1](http://arxiv.org/abs/2609.04159v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. FlowBalance: Verifier-Grounded Self-Improvement from On-Policy Reasoning Experience
-
-**Summary:** arXiv:2609.03241v1 Announce Type: new Abstract: A reasoning model can improve from its own on-policy experience, but this inner loop is fragile: terminal verifiers provide reliable yet sparse supervision, while dense same-model guidance can reinforce
-
-**Why it matters:** We introduce FlowBalance, a verifier-grounded self-improvement method that learns a normalized distribution over complete responses.
-
-**Link:** [https://arxiv.org/abs/2609.03241](https://arxiv.org/abs/2609.03241) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
 
 
-### 3. Contamination Inflates Scores but Rarely Reorders Large Language Model Leaderboards
+### 2. CORE: Improving Compositional Reasoning in MLLM Embedding via Reranker Distillation
 
-**Summary:** arXiv:2609.02899v1 Announce Type: new Abstract: Benchmark contamination, the leakage of test items into training data, is widely described as a threat to the reliability of large language model (LLM) leaderboards.
+**Summary:** MLLM-based embedding models remain limited in compositional retrieval, often failing to distinguish scenes containing the same concepts but different attribute-object bindings.
 
-**Why it matters:** We argue that this concern conflates two distinct questions: whether contamination inflates absolute scores, and whether it reorders the ranking of models.
+**Why it matters:** Yet the same backbone can resolve such distinctions when used as a cross-attentive reranker, motivating us to distill its compositional judgments into the embedding model.
 
-**Link:** [https://arxiv.org/abs/2609.02899](https://arxiv.org/abs/2609.02899) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04083v1](http://arxiv.org/abs/2609.04083v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. AlcaTRAz - Anchored Tree-Rule Defense Against Jailbreaks
+
+**Summary:** Large language models (LLMs) are vulnerable to jailbreak attacks that bypass safety alignment through carefully crafted prompts.
+
+**Why it matters:** Many existing defenses require access to model weights or internals, making them difficult to apply to black-box deployments.
+
+**Link:** [http://arxiv.org/abs/2609.03693v1](http://arxiv.org/abs/2609.03693v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Sequential Beats Joint: On the Interplay between On-Policy Distillation and RLVR
+### 4. llm-gemini 0.34
 
-**Summary:** Reinforcement learning with verifiable rewards (RLVR) and on-policy distillation (OPD) have emerged as two dominant methods for post-training reasoning LLMs.
+**Summary:** Release: llm-gemini 0.34 New model gemini-3.8-flash for Gemini 3.8 Flash, with low, medium and high thinking levels.
 
-**Why it matters:** Prior work uses OPD's dense token-level supervision to complement the sparse RL reward, fusing the two signals within a single step: either as a weighted-additive combination or a teacher-modulated re
+**Why it matters:** #146 Fixed async responses failing to record the resolved m
 
-**Link:** [http://arxiv.org/abs/2609.04108v1](http://arxiv.org/abs/2609.04108v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Sep/2/llm-gemini/](https://simonwillison.net/2026/Sep/2/llm-gemini/) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. CulturalMenuBench: Probing the Knowledge-Application Gap in Multimodal Culinary Reasoning
+### 5. Knowledge Acquisition During Pre-training? Large Language Models Learn Better With Auxiliary Views
 
-**Summary:** arXiv:2609.03526v1 Announce Type: new Abstract: Multimodal language models achieve near-ceiling scores on food recognition benchmarks, yet it remains unclear whether this success reflects genuine cultural understanding or mere visual matching.
+**Summary:** Gaps remain in our understanding of how large language models (LLMs) acquire knowledge during pre-training.
 
-**Why it matters:** To probe this distinction, we introduce CulturalMenuBench, a benchmark of 4,870 items in 10 languages across 18 regions; its 10 tasks pair final-dish and step-by-step cooking images with ingredients, 
+**Why it matters:** We posit that auxiliary views, reformulations of knowledge, are causally helpful for learning.
 
-**Link:** [https://arxiv.org/abs/2609.03526](https://arxiv.org/abs/2609.03526) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04180v1](http://arxiv.org/abs/2609.04180v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. Portable Causal Fairness Across Synthetic Data Generator Families
+### 1. Bitcoin-gold correlation hits six-year high, but analysts question whether equity decoupling will last
 
-**Summary:** arXiv:2609.03180v1 Announce Type: new Abstract: When a statistical agency or regulator releases synthetic data in place of sensitive records, it chooses the generator that produces the table, and can shape that generator so unfair pathways are absent
+**Summary:** Glassnode is less convinced by bitcoin's recent divergence from U.S.
 
-**Why it matters:** DECAF made this concrete on one non-private GAN: three fairness definitions become three sets of edge cuts on the generator's causal graph.
+**Why it matters:** equities, saying similar moves have previously been short-lived.
 
-**Link:** [https://arxiv.org/abs/2609.03180](https://arxiv.org/abs/2609.03180) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.theblock.co/news/markets/2026-09-03-bitcoin-gold-correlation-hits-six-year-high-but-analysts-question-whether-equity-decoupling-will-last-413437](https://www.theblock.co/news/markets/2026-09-03-bitcoin-gold-correlation-hits-six-year-high-but-analysts-question-whether-equity-decoupling-will-last-413437) | Source: The Block
+
+**Confidence:** MED
+
+
+### 2. A major outage and corporate backlash hit Robinhood Chain at the peak of its growth
+
+**Summary:** Robinhood Chain’s rapid growth ran into two problems at once on Sept.
+
+**Why it matters:** 4 as the network briefly stopped producing blocks while AMC challenged its fast-growing Stock Token business.
+
+**Link:** [https://cryptoslate.com/a-major-outage-and-corporate-backlash-hit-robinhood-chain-at-the-peak-of-its-growth/](https://cryptoslate.com/a-major-outage-and-corporate-backlash-hit-robinhood-chain-at-the-peak-of-its-growth/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 3. Hidden Solana upgrade bug can freeze network readers and silently disable fee limits
+
+**Summary:** Mainnet activation is still pending, but incompatible indexers, streams and sponsors must update before the first v1 transaction arrives.
+
+**Why it matters:** The post Hidden Solana upgrade bug can freeze network readers and silently disable fee limits appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/hidden-solana-upgrade-bug-can-freeze-network-readers-and-silently-disable-fee-limits/](https://cryptoslate.com/hidden-solana-upgrade-bug-can-freeze-network-readers-and-silently-disable-fee-limits/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. This Japanese company made money on Ethereum, Solana, and XRP, but sold them anyway to keep its $121 million Bitcoin holdings
+### 4. US bitcoin ETFs report the largest inflow day since January, worth $731 million
 
-**Summary:** The ¥878.8 million exit left its crypto portfolio Bitcoin-only, yet management may deploy the cash beyond crypto.
+**Summary:** Analysts attributed Fed Governor Christopher Waller’s dovish comments to the significant inflow of capital into bitcoin products.
 
-**Why it matters:** The post This Japanese company made money on Ethereum, Solana, and XRP, but sold them anyway to keep its $121 million Bitcoin holdings appeared first on CryptoSlate.
+**Why it matters:** New development in us bitcoin etfs report the largest inflow day since january, worth $731 million.
 
-**Link:** [https://cryptoslate.com/this-japanese-company-made-money-on-ethereum-solana-and-xrp-but-sold-them-anyway-to-keep-its-121-million-bitcoin-holdings/](https://cryptoslate.com/this-japanese-company-made-money-on-ethereum-solana-and-xrp-but-sold-them-anyway-to-keep-its-121-million-bitcoin-holdings/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/markets/2026-09-04-us-bitcoin-etfs-largest-inflow-day-since-january-413515](https://www.theblock.co/news/markets/2026-09-04-us-bitcoin-etfs-largest-inflow-day-since-january-413515) | Source: The Block
 
-**Confidence:** MED
-
-
-### 3. Supersingular Elliptic Curves Without Inseparable Small Degree Endomorphisms
-
-**Summary:** For a fixed characteristic $p$, let $δ(p)$ denote the smallest degree needed to guarantee the existence of an isogeny from any supersingular curve $E$ to its Frobenius conjugate $E^{(p)}$.
-
-**Why it matters:** We translate existence questions concerning $δ(p)$ into questions about positive definite integral ternary quadratic forms and use Voronoi's theory of perfect forms in dimension three to characterize 
-
-**Link:** [http://arxiv.org/abs/2609.03839v1](http://arxiv.org/abs/2609.03839v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 4. What Matters for Aggressive Decoding-Time KV Eviction? Temporal Aggregation and Ranking Preservation
+### 5. Bitcoin dips below $80,000 as a hot August jobs report shifts Fed policy expectations
 
-**Summary:** arXiv:2609.03515v1 Announce Type: new Abstract: Decoding-time KV cache compression research focuses heavily on designing better token scoring functions, while the temporal rule that aggregates scores across decode steps is often treated as an impleme
+**Summary:** August payrolls weakened the case for patience, leaving Sept.
 
-**Why it matters:** Under aggressive KV compression, we find that exponential-moving-average (EMA) aggregation makes approximately order-preserving scorer modifications largely indistinguishable at the eviction-set level
+**Why it matters:** 11 CPI as Bitcoin’s next decisive volatility test.
 
-**Link:** [https://arxiv.org/abs/2609.03515](https://arxiv.org/abs/2609.03515) | Source: cs.AI updates on arXiv.org
+**Link:** [https://cryptoslate.com/bitcoins-80000-rally-just-lost-the-feds-labor-market-escape-hatch/](https://cryptoslate.com/bitcoins-80000-rally-just-lost-the-feds-labor-market-escape-hatch/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 5. Parked Coldcard loot begins moving as attacker routes $1.6M in stolen Bitcoin to Ethereum
-
-**Summary:** Bitquery traced 20.45 BTC through 34 Sept.
-
-**Why it matters:** 2–3 swaps, and the main destination later held roughly 5 ETH less.
-
-**Link:** [https://cryptoslate.com/parked-coldcard-loot-begins-moving-as-attacker-routes-1-6m-in-stolen-bitcoin-to-ethereum/](https://cryptoslate.com/parked-coldcard-loot-begins-moving-as-attacker-routes-1-6m-in-stolen-bitcoin-to-ethereum/) | Source: CryptoSlate
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. PatchBench: Evaluating AI Agents for Vulnerability Patching
+### 1. Privacy, Robustness, and Fairness Trade-offs in Federated Intrusion Detection: Geometric Indistinguishability at the Aggregation Interface
 
-**Summary:** AI agents have recently demonstrated strong performance in automated vulnerability patching.
+**Summary:** Federated learning enables privacy-conscious collaboration for network intrusion detection without centralizing sensitive traffic data, yet its deployment in operational environments must simultaneously satisfy three competing requirements: formal di
 
-**Why it matters:** However, existing evaluations often validate a patch only by testing whether the provided Proof-of-Concept (PoC) input still triggers a crash.
+**Why it matters:** Existing literature treats these properties as independently composable, an assumption that
 
-**Link:** [http://arxiv.org/abs/2609.04075v1](http://arxiv.org/abs/2609.04075v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.03420v1](http://arxiv.org/abs/2609.03420v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Feature Reconfiguration With Visual Prior for Medical Lesion Segmentation
-
-**Summary:** arXiv:2609.03535v1 Announce Type: new Abstract: Lesion segmentation in medical images plays a critical role in clinical diagnosis and treatment planning.
-
-**Why it matters:** Despite significant advances, lesion segmentation remains challenging due to two major factors: (1) complex background interference; (2) diverse lesion morphology.
-
-**Link:** [https://arxiv.org/abs/2609.03535](https://arxiv.org/abs/2609.03535) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Distilling deep optical flow stereo methods to retrieve dense three-dimensional wind fields
+### 2. 2026.36: Friction and Feedback
 
-**Summary:** arXiv:2609.03100v1 Announce Type: new Abstract: Geostationary atmospheric motion vectors (AMVs) provide the dense horizontal wind vectors (u,v) and heights ingested into data assimilation systems.
+**Summary:** The best Stratechery content from the week of August 31, 2026, including the market speaking, Apple finding religion, and society losing friction.
 
-**Why it matters:** Traditional AMVs track features using window-based cross-correlation and estimate heights via infrared brightness temperatures paired with numerical weather prediction (NWP) background states, creatin
+**Why it matters:** New development in 2026.36.
 
-**Link:** [https://arxiv.org/abs/2609.03100](https://arxiv.org/abs/2609.03100) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. PACE: Towards Surfacing Hidden Conflicts in User Requests
-
-**Summary:** arXiv:2609.03293v1 Announce Type: new Abstract: Personalized assistants should not only comply with user requests but also assess whether those requests are appropriate given the user's current circumstances.
-
-**Why it matters:** However, prior work has primarily focused on accurately executing requests, overlooking the need for assistants to account for context and engage in conflict-based refusal.
-
-**Link:** [https://arxiv.org/abs/2609.03293](https://arxiv.org/abs/2609.03293) | Source: cs.CL updates on arXiv.org
+**Link:** [https://stratechery.com/2026/friction-and-feedback/](https://stratechery.com/2026/friction-and-feedback/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 5. NACRE: Rethinking Confidential Containers through Native Architectural Support
+### 3. Fable 5.1, Enterprise Frontier Safeguards
 
-**Summary:** Linux containers achieve high density and fast lifecycle operations by sharing the host kernel, but this design also lets a compromised host inspect or modify container state.
+**Summary:** Fable 5.1 is out, and the hated Fable data retention policy is not just being altered, but entirely removed in the meantime.
 
-**Why it matters:** Existing confidential-computing systems protect an enclave address space or an entire guest operating system, while recent container-granularity systems still add a separate protection context.
+**Why it matters:** Plus, why increased caching is a win-win.
 
-**Link:** [http://arxiv.org/abs/2609.03849v1](http://arxiv.org/abs/2609.03849v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/fable-5-1-enterprise-frontier-safeguards/](https://stratechery.com/2026/fable-5-1-enterprise-frontier-safeguards/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
+
+
+### 4. How Will the 21st Century ROAD to Housing Act Affect Housing Supply? Part III
+
+**Summary:** This is my third and final essay looking at the 21st Century ROAD to Housing Act, and how it&#8217;s likely to affect housing supply.
+
+**Why it matters:** New development in how will the 21st century road to housing act affect housing supply? part iii.
+
+**Link:** [https://www.construction-physics.com/p/how-will-the-21st-century-road-to-21c](https://www.construction-physics.com/p/how-will-the-21st-century-road-to-21c) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 5. Crypto market cap surges to $2.82 trillion as Zcash leads rally alongside stocks
+
+**Summary:** Crypto and related stocks like Strategy rallied as bitcoin topped $80,000 and Fed rate expectations remained split.
+
+**Why it matters:** New development in crypto market cap surges to $2.82 trillion as zcash leads rally alongside stocks.
+
+**Link:** [https://www.theblock.co/news/markets/2026-09-03-crypto-market-cap-surges-2-82-trillion-zcash-leads-rally-alongside-stocks-413478](https://www.theblock.co/news/markets/2026-09-03-crypto-market-cap-surges-2-82-trillion-zcash-leads-rally-alongside-stocks-413478) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. SimSkill: A Lifelong Learning AI Agent for Autonomous Mastery of Traffic Simulation
+### 1. SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents
 
-**Summary:** arXiv:2609.03753v1 Announce Type: new Abstract: As large language models (LLMs) become increasingly capable, the long-term value of AI systems depends not only on solving individual requests, but also on transforming experience and accumulated knowle
+**Summary:** Repository-level software engineering benchmarks have significantly advanced the evaluation of coding agents, but existing benchmarks primarily measure whether generated patches pass functional tests and overlook review-derived acceptance constraints
 
-**Why it matters:** We introduce SimSkill, a self-evolving agent built around the Simulation of Urban MObility (SUMO) traffic simulator.
+**Why it matters:** We introduce SWE-Gate, a repository-level benchmark for software engineering agents that explicitly evaluates review constraint compliance al
 
-**Link:** [https://arxiv.org/abs/2609.03753](https://arxiv.org/abs/2609.03753) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04167v1](http://arxiv.org/abs/2609.04167v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. DE-Venus: A Data-Efficient RLVR Framework for Large Language Models
-
-**Summary:** arXiv:2609.03324v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves large language model reasoning, but its practical scaling is constrained by expensive on-policy rollouts and the cost of obtaining reliable
-
-**Why it matters:** Existing methods address sample selection, incomplete supervision, or noisy labels separately, often entangling supervision logic with distributed training and hindering controlled comparison and reus
-
-**Link:** [https://arxiv.org/abs/2609.03324](https://arxiv.org/abs/2609.03324) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents
+### 2. Environment Evolution for Terminal Agents
 
-**Summary:** arXiv:2609.02889v1 Announce Type: new Abstract: A growing body of work improves frozen large language models (LLMs) as agents by evolving their harness: the textual scaffolding around the model, including persona, strategy, format rules, and control 
+**Summary:** Scaling interactive and verifiable environments is critical for training terminal agents.
 
-**Why it matters:** Existing reflective prompt-evolution methods usually optimize this harness as one flat string.
+**Why it matters:** As frontier models become more capable, environments synthesized from scratch become less challenging and thus provide limited learning signals.
 
-**Link:** [https://arxiv.org/abs/2609.02889](https://arxiv.org/abs/2609.02889) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04128v1](http://arxiv.org/abs/2609.04128v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. Margins, Not Windows: Training-Free Per-Step Lossy Speculative Decoding
+### 3. Epistemic Warrant for LLM Recommendations: Characterizing the Basis for Reliance When Ground Truth Is Unavailable
 
-**Summary:** arXiv:2609.02897v1 Announce Type: new Abstract: Speculative decoding accelerates LLM inference by drafting candidate tokens and verifying them in parallel.
+**Summary:** Large language models are increasingly used to support organizational decisions, yet users often lack a principled basis for assessing whether to rely on a specific recommendation.
 
-**Why it matters:** Tree-attention drafters such as EAGLE-3 are widely adopted, yet typically hold two decisions fixed: (1) a strict token-match verification rule and (2) a static draft-tree shape.
+**Why it matters:** Existing approaches typically evaluate broad model properties, such as reliability, uncertainty, or robustness, or focus on user trust, rather than the underlying basis for relying on an individual re
 
-**Link:** [https://arxiv.org/abs/2609.02897](https://arxiv.org/abs/2609.02897) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04127v1](http://arxiv.org/abs/2609.04127v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval
+### 4. LLM4CKD: Large Language Models for Early Stage Chronic Kidney Disease Screening
 
-**Summary:** arXiv:2609.03201v1 Announce Type: new Abstract: Long-term LLM agents must preserve information across interactions while distinguishing repeated evidence, historical states, updates, and unresolved contradictions.
+**Summary:** Early screening of chronic kidney disease (CKD) is critical for timely intervention, yet most machine learning (ML) and deep learning (DL) approaches require labeled data and model training, limiting their use in real-world screening settings.
 
-**Why it matters:** Existing textual memory systems retrieve semantically relevant memories efficiently but often leave these relationships implicit, whereas richer structured approaches model them through global graphs,
+**Why it matters:** This study evaluates the effectiveness of large language models (LLMs) for CKD screening under zero-shot and few-shot in-context learning settings and compares them with traditional ML and DL methods.
 
-**Link:** [https://arxiv.org/abs/2609.03201](https://arxiv.org/abs/2609.03201) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.04013v1](http://arxiv.org/abs/2609.04013v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. When Models Edit Too Much: On the Fidelity of Minimal Code Edits
+
+**Summary:** Large language models (LLMs) are increasingly used to edit existing code, but correctness alone is not enough: useful repairs should also be minimal, reviewable, and faithful to the original implementation.
+
+**Why it matters:** We study over-editing, the tendency of a model to rewrite code beyond what is required to fix a bug.
+
+**Link:** [http://arxiv.org/abs/2609.04061v1](http://arxiv.org/abs/2609.04061v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-05. Items are ranked by automated relevance scoring; verify before acting.*
