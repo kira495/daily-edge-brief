@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-06
+# Daily Edge Brief — 2026-09-07
 
 ## TL;DR
 
-- Background: Researchers increasingly use repeated identical prompts to audit stochastic variation in large language model (LLM) brand recommendations, yet no standardized protocol exists for setting iteration counts, selecting stability metrics, or e [LLM]
-- Aligning large language models (LLMs) is essential for their safe deployment. [LLM] [DeFi]
-- Several studies have evaluated the ability of Large Language Models (LLMs) for meal planning, yielding positive outcomes. [LLM] [DeFi]
-- Reinforcement learning (RL) has substantially advanced code generation with large language models (LLMs) through executable feedback. [LLM]
-- Autonomous AI agents increasingly communicate with other agents, invoke tools, exchange intermediate results, and request human approvals. 
-- Bitcoin price forecasting has accumulated an unusually colorful collection of methods. 
+- arXiv:2609.04648v1 Announce Type: new Abstract: Reinforcement learning (RL) has become one of the primary paradigms for reasoning enhancement of large language models (LLMs). [LLM] [Reasoning]
+- arXiv:2609.04559v1 Announce Type: new Abstract: Accurate city-level IP Geolocation is an important enabler for the modern digital ecosystem, underpinning services ranging from local content delivery and targeting to digital rights enforcement. [LLM] [Scaling]
+- arXiv:2609.04463v1 Announce Type: new Abstract: In many forms of reasoning, including arithmetic reasoning, generalizing across superficial changes in input format is effortless for humans: anyone who can solve 2+5 can also solve 'two plus five'. [LLM] [Reasoning]
+- arXiv:2609.04304v1 Announce Type: new Abstract: We present Iris-mini and Iris-pro, two search agents trained at the 35B-A3B and 397B-A17B scales, together with the data pipeline and training recipe behind them. 
+- arXiv:2609.04444v1 Announce Type: new Abstract: Benchmarks for the side effects an agent causes on the way to a goal already exist, but HarvestBench is the first to put a price on avoiding the side effect and to name that side effect as a living crea [LLM]
+- We present a Hessian-based approach to numerically continue periodic orbits in dynamical systems. [DeFi]
 
 ## AI Research
 
-### 1. The Dice Roll Method: A Standardized Protocol for Repeated-Query Auditing of Large Language Model Brand Recommendations
+### 1. ConsensusBench: Benchmark of Consensus Nodes for LLM Reasoning via Outcome Reward Densifying
 
-**Summary:** Background: Researchers increasingly use repeated identical prompts to audit stochastic variation in large language model (LLM) brand recommendations, yet no standardized protocol exists for setting iteration counts, selecting stability metrics, or e
+**Summary:** arXiv:2609.04648v1 Announce Type: new Abstract: Reinforcement learning (RL) has become one of the primary paradigms for reasoning enhancement of large language models (LLMs).
 
-**Why it matters:** Objective: We formalize the Dice Roll Method as a reusable protocol for repeated-query auditing of LLM brand recommendations, grounded in a generative model of temperature-scaled nucleus sampling.
+**Why it matters:** In particular, Group Relative Policy Optimization (GRPO) and related algorithms have demonstrated strong performance with outcome-level rewards.
 
-**Link:** [http://arxiv.org/abs/2609.04047v1](http://arxiv.org/abs/2609.04047v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.04648](https://arxiv.org/abs/2609.04648) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Representational alignment yields generalizable safety in language models
+### 2. IPGeoAI: Transformer-Based Geolocation with LLM Semantic Fusion
 
-**Summary:** Aligning large language models (LLMs) is essential for their safe deployment.
+**Summary:** arXiv:2609.04559v1 Announce Type: new Abstract: Accurate city-level IP Geolocation is an important enabler for the modern digital ecosystem, underpinning services ranging from local content delivery and targeting to digital rights enforcement.
 
-**Why it matters:** Current alignment methods mainly optimize observable responses, yet models remain vulnerable when the same harmful intent is recast in unfamiliar or adversarial forms that humans can easily recognize.
+**Why it matters:** However, traditional heuristic and database-driven methods often struggle to resolve the complex, non-linear allocation patterns of modern network infrastructures, particularly within the exploding IP
 
-**Link:** [http://arxiv.org/abs/2609.04022v1](http://arxiv.org/abs/2609.04022v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 3. Investigating the Ability of Large Language Models to Analyze Recipes for Diabetes
-
-**Summary:** Several studies have evaluated the ability of Large Language Models (LLMs) for meal planning, yielding positive outcomes.
-
-**Why it matters:** These models can process natural language inputs and leverage learned knowledge from their pretraining to generate meal plans.
-
-**Link:** [http://arxiv.org/abs/2609.03967v1](http://arxiv.org/abs/2609.03967v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. Two-Stage Reinforcement Learning for Sound and Adversarial Test Generation in Code LLMs
-
-**Summary:** Reinforcement learning (RL) has substantially advanced code generation with large language models (LLMs) through executable feedback.
-
-**Why it matters:** The feedback for coding problems mainly comes from specific test cases, where high-quality test cases are often scarce since they should be both sound and discriminative.
-
-**Link:** [http://arxiv.org/abs/2609.03955v1](http://arxiv.org/abs/2609.03955v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. A Black Box for Agentic Processes: Blockchain-Anchored Evidence for AI Agent Communication, Human Oversight, and GRC Audits
-
-**Summary:** Autonomous AI agents increasingly communicate with other agents, invoke tools, exchange intermediate results, and request human approvals.
-
-**Why it matters:** These workflows create a new auditability problem: organizations must reconstruct what happened, when it happened, which agent or human was involved, which control or policy applied, and whether recor
-
-**Link:** [http://arxiv.org/abs/2609.04017v1](http://arxiv.org/abs/2609.04017v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-## Crypto / Web3
-
-### 1. From power laws to AI networks, why complex Bitcoin price models memorize market noise
-
-**Summary:** Bitcoin price forecasting has accumulated an unusually colorful collection of methods.
-
-**Why it matters:** You have basic scarcity models that convert the halving schedule into a price, and run-of-the-mill on-chain models that turn address or transaction activity into value.
-
-**Link:** [https://cryptoslate.com/the-smartest-bitcoin-price-models-keep-losing-to-the-dumbest-forecast/](https://cryptoslate.com/the-smartest-bitcoin-price-models-keep-losing-to-the-dumbest-forecast/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 2. Solana’s plan to cut account deposits by 90% could weaken a reason to hold SOL
-
-**Summary:** Only the first cut is live; the full plan would require tenfold persistent account state to preserve the old minimum SOL reserves.
-
-**Why it matters:** The post Solana’s plan to cut account deposits by 90% could weaken a reason to hold SOL appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/solanas-plan-to-cut-account-deposits-by-90-could-weaken-a-reason-to-hold-sol/](https://cryptoslate.com/solanas-plan-to-cut-account-deposits-by-90-could-weaken-a-reason-to-hold-sol/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. How the “buy, borrow, die” tax trade is quietly loading DeFi pools with hidden credit risk
-
-**Summary:** Imagine someone who bought ETH for $1,000, watched it climb to $4,000, and now wants to cash out $1,000.
-
-**Why it matters:** Selling one-quarter of the ETH would provide the cash, but it would also realize a $750 gain under US tax treatment of digital assets held for investment.
-
-**Link:** [https://cryptoslate.com/how-the-buy-borrow-die-tax-trade-is-quietly-loading-defi-pools-with-hidden-credit-risk/](https://cryptoslate.com/how-the-buy-borrow-die-tax-trade-is-quietly-loading-defi-pools-with-hidden-credit-risk/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Fed stablecoin research exposes how the same dollar could count twice in M1 or M2
-
-**Summary:** Their staff note makes classification possible in theory, while reserve overlap and offshore circulation block a clean liquidity measure.
-
-**Why it matters:** The post Fed stablecoin research exposes how the same dollar could count twice in M1 or M2 appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/fed-economists-stablecoin-research-exposes-how-the-same-dollar-could-count-twice-in-m1-or-m2/](https://cryptoslate.com/fed-economists-stablecoin-research-exposes-how-the-same-dollar-could-count-twice-in-m1-or-m2/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. AI May Transform How Humans Understand Animals
-
-**Summary:** Researchers are using AI to analyze vast collections of animal vocalizations, looking for patterns that could help humans better understand how species such as crows communicate.
-
-**Why it matters:** Bloomberg Weekend Senior Writer Morgan Meaker is on Bloomberg This Weekend and says the technology could reshape humans’ relationship with animals, but researchers warn it also raises ethical question
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-09-05/ai-may-transform-how-humans-understand-animals-video](https://www.bloomberg.com/news/videos/2026-09-05/ai-may-transform-how-humans-understand-animals-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-## Markets / Tech / Finance
-
-### 1. Reading List - 09/05/2026
-
-**Summary:** SpaceX&#8217;s turbine blade factory, Fervo&#8217;s deal with Google, Delhi&#8217;s cheap metro, why recycling is overrated, and more.
-
-**Why it matters:** New development in reading list - 09/05/2026.
-
-**Link:** [https://www.construction-physics.com/p/reading-list-09052026](https://www.construction-physics.com/p/reading-list-09052026) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 2. Google AI - How we're making AI helpful for everyone
-
-**Summary:** Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI …
-
-**Why it matters:** New development in google ai - how we're making ai helpful for everyone.
-
-**Link:** [https://ai.google/](https://ai.google/) | Source: DuckDuckGo
-
-**Confidence:** MED
-
-
-### 3. Jobs Surge Raises Odds of September Fed Hike
-
-**Summary:** On Bloomberg This Weekend, Seaport Research Partner Managing Director & Chief Equity Strategist Jonathan Golub says a stronger-than-expected US jobs report reinforces the case for the Federal Reserve to raise interest rates, despite President Donald 
-
-**Why it matters:** Golub also says to hosts Christina Ruffini and Jeff Mason that his bigger concern is longer-term bond yields as heavy AI investment and government borrowing compete for capital.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-09-05/jobs-surge-raises-odds-of-september-fed-hike-video](https://www.bloomberg.com/news/videos/2026-09-05/jobs-surge-raises-odds-of-september-fed-hike-video) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 4. US Strikes Iranian Tankers After Attack on US Warships
-
-**Summary:** Bloomberg This Weekend has breaking news that US forces struck three Iranian crude carriers after the Islamic Revolutionary Guard Corps launched ballistic missiles toward two US Navy warships, according to US Central Command.
-
-**Why it matters:** The renewed fighting around the Strait of Hormuz adds pressure to shipping and energy markets as President Donald Trump continues to downplay the conflict as something short of war.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-09-05/us-strikes-iranian-tankers-after-attack-on-us-warships-video](https://www.bloomberg.com/news/videos/2026-09-05/us-strikes-iranian-tankers-after-attack-on-us-warships-video) | Source: Bloomberg Markets
-
-**Confidence:** MED
-
-
-### 5. ‎Google Gemini
-
-**Summary:** Meet Gemini, Google’s AI assistant.
-
-**Why it matters:** Get help with writing, planning, brainstorming, and more.
-
-**Link:** [https://gemini.google.com/](https://gemini.google.com/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-## Deep Cuts
-
-### 1. A Blind Trust, the Bloody Thrust: When Attacker-Controlled Hook Updates Steer AI Agent Harnesses towards Malicious Behaviors
-
-**Summary:** Modern AI agent harnesses expose lifecycle hooks that bind shell commands to runtime events such as session start, tool calls, and file edits.
-
-**Why it matters:** These commands run with host privileges yet ship as lifecycle-hook configuration and may fire at times the LLM never observes.
-
-**Link:** [http://arxiv.org/abs/2609.03884v1](http://arxiv.org/abs/2609.03884v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Security and Privacy in the Musical Metaverse: Threat Analysis and Design Implications
-
-**Summary:** The Musical Metaverse (MM) introduces immersive, real-time environments for collaborative musical interaction, characterized by ultra-low-latency constraints, continuous multimodal data streams, and heterogeneous devices.
-
-**Why it matters:** These properties create a distinctive security and privacy landscape that differs significantly from conventional XR or multimedia systems.
-
-**Link:** [http://arxiv.org/abs/2609.03659v1](http://arxiv.org/abs/2609.03659v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation` `Multimodal`
-
-
-### 3. A Computationally Feasible Framework for Causal Probabilistic Explanation
-
-**Summary:** Explaining why a specific outcome occurred, and which inputs deserve the blame or credit, is central to philosophical, scientific, and policy analysis.
-
-**Why it matters:** Existing tools split into two camps.
-
-**Link:** [http://arxiv.org/abs/2609.04177v1](http://arxiv.org/abs/2609.04177v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Rethinking On-Policy Distillation of Large Language Models II: One Training Example
-
-**Summary:** On-policy distillation (OPD) combines student-generated rollouts with dense token-level supervision from a teacher.
-
-**Why it matters:** Existing work has mainly studied its algorithmic behavior, leaving the role of training data unclear.
-
-**Link:** [http://arxiv.org/abs/2609.04172v1](http://arxiv.org/abs/2609.04172v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms
-
-**Summary:** Multi-agent AI science ecosystems rely on agents possessing tools that allow them to communicate, coordinate, and build on each other's work.
-
-**Why it matters:** Yet this shared infrastructure can also introduce vulnerabilities by creating a substrate for the contagious spread of unintended and undesirable behaviors.
-
-**Link:** [http://arxiv.org/abs/2609.04170v1](http://arxiv.org/abs/2609.04170v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.04559](https://arxiv.org/abs/2609.04559) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
+### 3. Shared circuits predict whether LLMs generalize across formats in arithmetic reasoning
+
+**Summary:** arXiv:2609.04463v1 Announce Type: new Abstract: In many forms of reasoning, including arithmetic reasoning, generalizing across superficial changes in input format is effortless for humans: anyone who can solve 2+5 can also solve 'two plus five'.
+
+**Why it matters:** In contrast, LLMs are more brittle to surface variations of the prompts: for example, they solve numeric arithmetic problems almost perfectly but are substantially less accurate on verbal renditions o
+
+**Link:** [https://arxiv.org/abs/2609.04463](https://arxiv.org/abs/2609.04463) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Iris: Climbing to the Search Frontier
+
+**Summary:** arXiv:2609.04304v1 Announce Type: new Abstract: We present Iris-mini and Iris-pro, two search agents trained at the 35B-A3B and 397B-A17B scales, together with the data pipeline and training recipe behind them.
+
+**Why it matters:** Tasks are reverse-constructed from the hyperlink structure of a web corpus: we author multi-hop chains over an entity graph distilled from a seed page and its out-links, rewrite every non-answer entit
+
+**Link:** [https://arxiv.org/abs/2609.04304](https://arxiv.org/abs/2609.04304) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. HarvestBench: Measuring Whether LLM Agents Will Pay to Avoid Killing Animals
+
+**Summary:** arXiv:2609.04444v1 Announce Type: new Abstract: Benchmarks for the side effects an agent causes on the way to a goal already exist, but HarvestBench is the first to put a price on avoiding the side effect and to name that side effect as a living crea
+
+**Why it matters:** It is a farm simulation: LLM sub-agents drive a crew of two tractors through a cooperative corn harvest, with animals in the field.
+
+**Link:** [https://arxiv.org/abs/2609.04444](https://arxiv.org/abs/2609.04444) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+## Crypto / Web3
+
+### 1. Variational Continuation for Double Pendulum Periodic Orbits
+
+**Summary:** We present a Hessian-based approach to numerically continue periodic orbits in dynamical systems.
+
+**Why it matters:** A loop (periodic orbit candidate) is parametrized as a Fourier series; a loss function is defined based on the deviation of the loop from the physical differential equations.
+
+**Link:** [http://arxiv.org/abs/2609.05337v1](http://arxiv.org/abs/2609.05337v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 2. LexFlip: A Dissociation Diagnostic for Legal Meaning Preservation Metrics
+
+**Summary:** Does a simplified legal clause still say what the original said?
+
+**Why it matters:** The checks in current use cannot establish that it does: requiring an identical pair to score highest and an unrelated pair lowest moves lexical overlap and legal force together, so any monotone funct
+
+**Link:** [http://arxiv.org/abs/2609.05296v1](http://arxiv.org/abs/2609.05296v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization
+
+**Summary:** Linguistic steganography enables covert communication through natural language.
+
+**Why it matters:** Existing methods heavily rely on token-level operations and struggle to maintain reliability under word- and sentence-level textual perturbations.
+
+**Link:** [http://arxiv.org/abs/2609.04970v1](http://arxiv.org/abs/2609.04970v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting
+
+**Summary:** Website fingerprinting (WF) attacks can infer which webpage a user visits from encrypted HTTPS traffic alone, compromising privacy even without decryption.
+
+**Why it matters:** WF defenses commonly shape traffic through noise, padding, delays, or flow splitting, yet they are most often studied from the perspective of encapsulating protocols like Tor or VPN rather than at the
+
+**Link:** [http://arxiv.org/abs/2609.05119v1](http://arxiv.org/abs/2609.05119v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Has MIMO decoding been proved hard from lattice problems?
+
+**Summary:** Multiple-input multiple-output (MIMO) technology is fundamental to modern wireless communication.
+
+**Why it matters:** Physical layer security seeks to protect transmitted information by exploiting properties of the noisy communication channel.
+
+**Link:** [http://arxiv.org/abs/2609.05013v1](http://arxiv.org/abs/2609.05013v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. Continual Graph Memory for Adaptive Recommendation under Intent Drift
+
+**Summary:** arXiv:2609.04651v1 Announce Type: new Abstract: This paper studies adaptive recommendation under intent drift, where feedback from each recommendation outcome can reveal whether the relational evidence used for ranking is useful, missing, or misleadi
+
+**Why it matters:** While Knowledge Graphs (KGs) provide essential semantic structure to handle these shifts, traditional KG-enhanced systems treat the graph as a static retrieval substrate, making it brittle to evolving
+
+**Link:** [https://arxiv.org/abs/2609.04651](https://arxiv.org/abs/2609.04651) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Evaluation of Phonetic Encoding Algorithms on Transcription Datasets
+
+**Summary:** arXiv:2609.04391v1 Announce Type: new Abstract: In this work, a novel evaluation scheme built on a generalized variant of the Rand Index measure, namely, the H\"ullermeier-Rifqi Index, is proposed in order to assess how well phonetic encoding algorit
+
+**Why it matters:** For this objective, the discordance score is obtained by calculating the absolute difference between the pairwise similarity values of ground-truth transcrip
+
+**Link:** [https://arxiv.org/abs/2609.04391](https://arxiv.org/abs/2609.04391) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Who Should Grade My Work? Student Perspectives on Transparent AI-Assisted Writing Assessment in Higher Education
+
+**Summary:** The integration of GenAI tools into higher education assessment raises important questions about how students understand, interpret, and respond to AI-mediated evaluation.
+
+**Why it matters:** As instructors increasingly explore AI tools for providing feedback, prior research has examined whether GenAI-generated feedback improves writing performance and how students perceive its usefulness;
+
+**Link:** [http://arxiv.org/abs/2609.05346v1](http://arxiv.org/abs/2609.05346v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing
+
+**Summary:** Long-form literary narratives pose a distinctive information-processing challenge for retrieval-augmented generation: relevant evidence is distributed across chapters, relations evolve over narrative time, and correct answers may depend jointly on te
+
+**Why it matters:** We propose NS-ST-GraphRAG, a neuro-symbolic spatio-temporal GraphRAG framework that integrates ontology-guided extraction, deterministic constraint checking, dual temporal coordinates, spatial scene a
+
+**Link:** [http://arxiv.org/abs/2609.05139v1](http://arxiv.org/abs/2609.05139v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. Federated Attack Campaign Detection via Contrastive Encoding of Threat Indicators in Gradient Updates
+
+**Summary:** Detecting orchestrated cyberattack campaigns that span multiple organizations traditionally requires sharing sensitive telemetry and threat intelligence across institutional boundaries and country borders, a barrier that Federated Learning removes by
+
+**Why it matters:** We propose FedIoC, a modular framework in which clients fold locally available structured threat indicators into their gradient updates; we instantiate the client-side encoder with a supervise
+
+**Link:** [http://arxiv.org/abs/2609.04815v1](http://arxiv.org/abs/2609.04815v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+## Deep Cuts
+
+### 1. RegionFed: Federated Learning for Personalized Query Understanding in Heterogeneous Retail Environments
+
+**Summary:** Retail search systems serve diverse geographic regions with distinct query patterns, vocabularies, and product preferences, creating significant data heterogeneity that challenges both privacy-preserving training and model personalization.
+
+**Why it matters:** Federated learning offers a natural solution for privacy, but standard FL methods produce global models that sacrifice regional performance, while existing personalized FL approaches operate at the pa
+
+**Link:** [http://arxiv.org/abs/2609.05403v1](http://arxiv.org/abs/2609.05403v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. When LLM Decompilers Recompile More and Preserve Less
+
+**Summary:** Decompilation recovers high-level source from compiled machine code and serves as a foundation for security tasks such as vulnerability detection and malware analysis.
+
+**Why it matters:** Traditional decompilers like Ghidra and Hex-Rays expose whatever they cannot resolve as visible placeholders and often emit pseudocode that will not compile or execute; LLM-based decompilers produce c
+
+**Link:** [http://arxiv.org/abs/2609.05370v1](http://arxiv.org/abs/2609.05370v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
+
+
+### 3. Large Language Models for HVAC Operations in Building Energy Systems: A Critical Review of Methods, Applications, and Deployment Readiness
+
+**Summary:** Building automation systems generate rich sensor data yet remain insight-poor because heterogeneous point naming, missing metadata, and fragmented documentation obstruct their operational use.
+
+**Why it matters:** This systematic review analyses and codes 66 peer-reviewed studies on large language models (LLMs) for HVAC operations published between 2023 and March 2026.
+
+**Link:** [http://arxiv.org/abs/2609.05314v1](http://arxiv.org/abs/2609.05314v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. What Does Multi-Harness RL Learn? Credit Assignment and Portability in Coding Agents
+
+**Summary:** arXiv:2609.04518v1 Announce Type: new Abstract: Agent reinforcement learning (RL) increasingly runs through full execution harnesses, and a multi-harness recipe mixes two choices: exposing the policy to several harnesses, and comparing their rewards 
+
+**Why it matters:** We isolate the second choice in repository-level coding.
+
+**Link:** [https://arxiv.org/abs/2609.04518](https://arxiv.org/abs/2609.04518) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. $\tau^\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction
+
+**Summary:** arXiv:2609.04611v1 Announce Type: new Abstract: LLM agents are rapidly becoming production software, deployed to handle customer service, adjudicate disputes, and operate internal systems.
+
+**Why it matters:** Notably, the work of building them is increasingly handed to coding agents, yet existing benchmarks say little about whether an AI system can deliver one under the conditions of a real client engageme
+
+**Link:** [https://arxiv.org/abs/2609.04611](https://arxiv.org/abs/2609.04611) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-06. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-07. Items are ranked by automated relevance scoring; verify before acting.*
