@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-07
+# Daily Edge Brief — 2026-09-08
 
 ## TL;DR
 
-- arXiv:2609.04648v1 Announce Type: new Abstract: Reinforcement learning (RL) has become one of the primary paradigms for reasoning enhancement of large language models (LLMs). [LLM] [Reasoning]
-- arXiv:2609.04559v1 Announce Type: new Abstract: Accurate city-level IP Geolocation is an important enabler for the modern digital ecosystem, underpinning services ranging from local content delivery and targeting to digital rights enforcement. [LLM] [Scaling]
-- arXiv:2609.04463v1 Announce Type: new Abstract: In many forms of reasoning, including arithmetic reasoning, generalizing across superficial changes in input format is effortless for humans: anyone who can solve 2+5 can also solve 'two plus five'. [LLM] [Reasoning]
-- arXiv:2609.04304v1 Announce Type: new Abstract: We present Iris-mini and Iris-pro, two search agents trained at the 35B-A3B and 397B-A17B scales, together with the data pipeline and training recipe behind them. 
-- arXiv:2609.04444v1 Announce Type: new Abstract: Benchmarks for the side effects an agent causes on the way to a goal already exist, but HarvestBench is the first to put a price on avoiding the side effect and to name that side effect as a living crea [LLM]
-- We present a Hessian-based approach to numerically continue periodic orbits in dynamical systems. [DeFi]
+- LLM agents deployed for software engineering fail expensively: they act confidently wrong, and bad actions are recognized only after costly execution and retry. [LLM]
+- Cryptocurrency markets exhibit extreme volatility and non-stationary dynamics that challenge conventional forecasting methods. [LLM]
+- Vision-Language Models are commonly evaluated through their final predictions, but understanding whether these decisions are grounded in visual evidence requires tracing how visual information contributes to language-based decisions. [LLM] [Reasoning] [Multimodal]
+- AI oversight methods rely on ground truth for validation, but what constitutes appropriate AI behavior is contested. [LLM] [Reasoning]
+- Diffusion TV is an interactive AI art installation that offers a tangible and embodied experience of diffusion models through a modified CRT TV. [Robotics]
+- Bitquery's 30-day sample separates trading proceeds from ETH supply reduction, while builders' onward payments leave final profit shares unresolved. 
 
 ## AI Research
 
-### 1. ConsensusBench: Benchmark of Consensus Nodes for LLM Reasoning via Outcome Reward Densifying
+### 1. How to Speculate about Uncertainty in Agentic Coding? A Draft-Model Gate Method
 
-**Summary:** arXiv:2609.04648v1 Announce Type: new Abstract: Reinforcement learning (RL) has become one of the primary paradigms for reasoning enhancement of large language models (LLMs).
+**Summary:** LLM agents deployed for software engineering fail expensively: they act confidently wrong, and bad actions are recognized only after costly execution and retry.
 
-**Why it matters:** In particular, Group Relative Policy Optimization (GRPO) and related algorithms have demonstrated strong performance with outcome-level rewards.
+**Why it matters:** We present Speculative Uncertainty (SU), a method that recovers a predictive failure signal for a black-box agent from its output tokens alone, with no access to logits, weights, activations, or repea
 
-**Link:** [https://arxiv.org/abs/2609.04648](https://arxiv.org/abs/2609.04648) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. IPGeoAI: Transformer-Based Geolocation with LLM Semantic Fusion
-
-**Summary:** arXiv:2609.04559v1 Announce Type: new Abstract: Accurate city-level IP Geolocation is an important enabler for the modern digital ecosystem, underpinning services ranging from local content delivery and targeting to digital rights enforcement.
-
-**Why it matters:** However, traditional heuristic and database-driven methods often struggle to resolve the complex, non-linear allocation patterns of modern network infrastructures, particularly within the exploding IP
-
-**Link:** [https://arxiv.org/abs/2609.04559](https://arxiv.org/abs/2609.04559) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 3. Shared circuits predict whether LLMs generalize across formats in arithmetic reasoning
-
-**Summary:** arXiv:2609.04463v1 Announce Type: new Abstract: In many forms of reasoning, including arithmetic reasoning, generalizing across superficial changes in input format is effortless for humans: anyone who can solve 2+5 can also solve 'two plus five'.
-
-**Why it matters:** In contrast, LLMs are more brittle to surface variations of the prompts: for example, they solve numeric arithmetic problems almost perfectly but are substantially less accurate on verbal renditions o
-
-**Link:** [https://arxiv.org/abs/2609.04463](https://arxiv.org/abs/2609.04463) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Iris: Climbing to the Search Frontier
-
-**Summary:** arXiv:2609.04304v1 Announce Type: new Abstract: We present Iris-mini and Iris-pro, two search agents trained at the 35B-A3B and 397B-A17B scales, together with the data pipeline and training recipe behind them.
-
-**Why it matters:** Tasks are reverse-constructed from the hyperlink structure of a web corpus: we author multi-hop chains over an entity graph distilled from a seed page and its out-links, rewrite every non-answer entit
-
-**Link:** [https://arxiv.org/abs/2609.04304](https://arxiv.org/abs/2609.04304) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. HarvestBench: Measuring Whether LLM Agents Will Pay to Avoid Killing Animals
-
-**Summary:** arXiv:2609.04444v1 Announce Type: new Abstract: Benchmarks for the side effects an agent causes on the way to a goal already exist, but HarvestBench is the first to put a price on avoiding the side effect and to name that side effect as a living crea
-
-**Why it matters:** It is a farm simulation: LLM sub-agents drive a crew of two tractors through a cooperative corn harvest, with animals in the field.
-
-**Link:** [https://arxiv.org/abs/2609.04444](https://arxiv.org/abs/2609.04444) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.05274v1](http://arxiv.org/abs/2609.05274v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. PRICE: A Systematic Study of LLM Adaptation Choices for Bitcoin Price Forecasting
+
+**Summary:** Cryptocurrency markets exhibit extreme volatility and non-stationary dynamics that challenge conventional forecasting methods.
+
+**Why it matters:** Although Large Language Models (LLMs) have shown promise for time series forecasting, the combined effects of adaptation choices remain largely unexplored in financial settings.
+
+**Link:** [http://arxiv.org/abs/2609.05235v1](http://arxiv.org/abs/2609.05235v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. From Vision to Language: Investigating Causal Information Flow in Multimodal Decision-Making
+
+**Summary:** Vision-Language Models are commonly evaluated through their final predictions, but understanding whether these decisions are grounded in visual evidence requires tracing how visual information contributes to language-based decisions.
+
+**Why it matters:** With this purpose in mind, we investigate cross-modal information flow in a video-based generative multiple-choice-like setting by applying a layer-wise causal intervention on video-text attention pat
+
+**Link:** [http://arxiv.org/abs/2609.05149v1](http://arxiv.org/abs/2609.05149v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 4. Measuring AI Accountability Through Argumentation Analysis: Can Model Reasoning Withstand Scrutiny?
+
+**Summary:** AI oversight methods rely on ground truth for validation, but what constitutes appropriate AI behavior is contested.
+
+**Why it matters:** This leaves evaluation of moral reasoning in LLMs and debate-based oversight implicitly avoiding realistic ambiguity.
+
+**Link:** [http://arxiv.org/abs/2609.05088v1](http://arxiv.org/abs/2609.05088v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction
+
+**Summary:** Diffusion TV is an interactive AI art installation that offers a tangible and embodied experience of diffusion models through a modified CRT TV.
+
+**Why it matters:** By physically manipulating the TV's antenna, audiences control the clarity of AI-generated images and sounds, metaphorically enacting the denoising process that underlies diffusion-based generation.
+
+**Link:** [http://arxiv.org/abs/2609.05404v1](http://arxiv.org/abs/2609.05404v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
 ## Crypto / Web3
 
-### 1. Variational Continuation for Double Pendulum Periodic Orbits
+### 1. Ethereum arbitrage study reveals builders receive $5 for every $1 burned by the network
 
-**Summary:** We present a Hessian-based approach to numerically continue periodic orbits in dynamical systems.
+**Summary:** Bitquery's 30-day sample separates trading proceeds from ETH supply reduction, while builders' onward payments leave final profit shares unresolved.
 
-**Why it matters:** A loop (periodic orbit candidate) is parametrized as a Fourier series; a loss function is defined based on the deviation of the loop from the physical differential equations.
+**Why it matters:** The post Ethereum arbitrage study reveals builders receive $5 for every $1 burned by the network appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2609.05337v1](http://arxiv.org/abs/2609.05337v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/ethereum-arbitrage-study-reveals-builders-receive-5-for-every-1-burned-by-the-network/](https://cryptoslate.com/ethereum-arbitrage-study-reveals-builders-receive-5-for-every-1-burned-by-the-network/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 2. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
+
+**Summary:** Jul 23, 2026 · One method of releasing nuclear energy is by controlled nuclear fissionin devices called reactors, which now operate …
+
+**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
+
+**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. LexFlip: A Dissociation Diagnostic for Legal Meaning Preservation Metrics
+### 3. Solana beats Bitcoin on one key metric, but a single software bug could still take down the network
 
-**Summary:** Does a simplified legal clause still say what the original said?
+**Summary:** A live reading is already 18, showing why institutions need more than one decentralization metric.
 
-**Why it matters:** The checks in current use cannot establish that it does: requiring an identical pair to score highest and an unrelated pair lowest moves lexical overlap and legal force together, so any monotone funct
+**Why it matters:** The post Solana beats Bitcoin on one key metric, but a single software bug could still take down the network appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2609.05296v1](http://arxiv.org/abs/2609.05296v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Robust Coverless Linguistic Steganography via Sentence Embedding Space with Global Resynchronization
-
-**Summary:** Linguistic steganography enables covert communication through natural language.
-
-**Why it matters:** Existing methods heavily rely on token-level operations and struggle to maintain reliability under word- and sentence-level textual perturbations.
-
-**Link:** [http://arxiv.org/abs/2609.04970v1](http://arxiv.org/abs/2609.04970v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/solana-beats-bitcoin-on-one-key-metric-but-a-single-software-bug-could-still-take-down-the-network/](https://cryptoslate.com/solana-beats-bitcoin-on-one-key-metric-but-a-single-software-bug-could-still-take-down-the-network/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 4. Understanding the Privacy-Preserving Potential of HTTP/2 Against Webpage Fingerprinting
+### 4. Vitalik Buterin now confident AI won’t break crypto, betting 90% of his net worth
 
-**Summary:** Website fingerprinting (WF) attacks can infer which webpage a user visits from encrypted HTTPS traffic alone, compromising privacy even without decryption.
+**Summary:** Ethereum co-founder Vitalik Buterin has pushed back against predictions that artificial intelligence could trigger a 50% Bitcoin crash within two years.
 
-**Why it matters:** WF defenses commonly shape traffic through noise, padding, delays, or flow splitting, yet they are most often studied from the perspective of encapsulating protocols like Tor or VPN rather than at the
+**Why it matters:** The debate began after Silicon Valley investor and AI-risk commentator Liron Shapiro said he sees a 50% probability that Bitcoin will fall more than 50% over the next two years because AI undermines w
 
-**Link:** [http://arxiv.org/abs/2609.05119v1](http://arxiv.org/abs/2609.05119v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/vitalik-buterin-now-confident-ai-wont-break-crypto-betting-90-of-his-net-worth/](https://cryptoslate.com/vitalik-buterin-now-confident-ai-wont-break-crypto-betting-90-of-his-net-worth/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Has MIMO decoding been proved hard from lattice problems?
+### 5. Ethereum aims for quantum-safe L1 by 2029 as Hegotá upgrade takes form
 
-**Summary:** Multiple-input multiple-output (MIMO) technology is fundamental to modern wireless communication.
+**Summary:** Ethereum is targeting full post-quantum security by 2029, starting with account abstraction and censorship resistance upgrades for Hegotá.
 
-**Why it matters:** Physical layer security seeks to protect transmitted information by exploiting properties of the noisy communication channel.
+**Why it matters:** New development in ethereum aims for quantum-safe l1 by 2029 as hegotá upgrade takes form.
 
-**Link:** [http://arxiv.org/abs/2609.05013v1](http://arxiv.org/abs/2609.05013v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/ecosystems/2026-09-08-ethereum-foundation-quantum-resistance-2029-413716](https://www.theblock.co/news/ecosystems/2026-09-08-ethereum-foundation-quantum-resistance-2029-413716) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Continual Graph Memory for Adaptive Recommendation under Intent Drift
+### 1. Measuring the Novelty of Biomedical Papers Using the Latent Distances between Knowledge Units
 
-**Summary:** arXiv:2609.04651v1 Announce Type: new Abstract: This paper studies adaptive recommendation under intent drift, where feedback from each recommendation outcome can reveal whether the relational evidence used for ranking is useful, missing, or misleadi
+**Summary:** Measuring the novelty of scientific papers is a central concern in research evaluation and scientometrics.
 
-**Why it matters:** While Knowledge Graphs (KGs) provide essential semantic structure to handle these shifts, traditional KG-enhanced systems treat the graph as a static retrieval substrate, making it brittle to evolving
+**Why it matters:** From a recombination perspective, prior studies have largely focused on the co-occurrence of knowledge units to assess the novelty of scientific papers.
 
-**Link:** [https://arxiv.org/abs/2609.04651](https://arxiv.org/abs/2609.04651) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Evaluation of Phonetic Encoding Algorithms on Transcription Datasets
-
-**Summary:** arXiv:2609.04391v1 Announce Type: new Abstract: In this work, a novel evaluation scheme built on a generalized variant of the Rand Index measure, namely, the H\"ullermeier-Rifqi Index, is proposed in order to assess how well phonetic encoding algorit
-
-**Why it matters:** For this objective, the discordance score is obtained by calculating the absolute difference between the pairwise similarity values of ground-truth transcrip
-
-**Link:** [https://arxiv.org/abs/2609.04391](https://arxiv.org/abs/2609.04391) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Who Should Grade My Work? Student Perspectives on Transparent AI-Assisted Writing Assessment in Higher Education
-
-**Summary:** The integration of GenAI tools into higher education assessment raises important questions about how students understand, interpret, and respond to AI-mediated evaluation.
-
-**Why it matters:** As instructors increasingly explore AI tools for providing feedback, prior research has examined whether GenAI-generated feedback improves writing performance and how students perceive its usefulness;
-
-**Link:** [http://arxiv.org/abs/2609.05346v1](http://arxiv.org/abs/2609.05346v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.05175v1](http://arxiv.org/abs/2609.05175v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. NS-ST-GraphRAG: Neuro-Symbolic Spatio-Temporal GraphRAG for Literary Knowledge Processing
+### 2. The purpose of DNS is to spread scams
 
-**Summary:** Long-form literary narratives pose a distinctive information-processing challenge for retrieval-augmented generation: relevant evidence is distributed across chapters, relations evolve over narrative time, and correct answers may depend jointly on te
+**Summary:** The purpose of DNS is to spread scams Terence Eden shares some daunting statistics in support of his take that "the Domain Name System's purpose seems to be a vector for criminals to run scams on people at a terrifyingly high rate".
 
-**Why it matters:** We propose NS-ST-GraphRAG, a neuro-symbolic spatio-temporal GraphRAG framework that integrates ontology-guided extraction, deterministic constraint checking, dual temporal coordinates, spatial scene a
+**Why it matters:** On this Interisle report (<a href="https://labs.ripe.net/author/andrew_campling
 
-**Link:** [http://arxiv.org/abs/2609.05139v1](http://arxiv.org/abs/2609.05139v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Sep/6/the-purpose-of-dns-is-to-spread-scams/](https://simonwillison.net/2026/Sep/6/the-purpose-of-dns-is-to-spread-scams/) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED
 
 
-### 5. Federated Attack Campaign Detection via Contrastive Encoding of Threat Indicators in Gradient Updates
+### 3. What is Nuclear Energy? The Science of Nuclear Power
 
-**Summary:** Detecting orchestrated cyberattack campaigns that span multiple organizations traditionally requires sharing sensitive telemetry and threat intelligence across institutional boundaries and country borders, a barrier that Federated Learning removes by
+**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and neutrons.
 
-**Why it matters:** We propose FedIoC, a modular framework in which clients fold locally available structured threat indicators into their gradient updates; we instantiate the client-side encoder with a supervise
+**Why it matters:** …
 
-**Link:** [http://arxiv.org/abs/2609.04815v1](http://arxiv.org/abs/2609.04815v1) | Source: arXiv
+**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 4. Bitcoin holds near $80,000 despite renewed Fed rate hike fears as CPI test looms
+
+**Summary:** The odds of a September Fed rate hike returned to around 60% following Friday's jobs report, with U.S.
+
+**Why it matters:** inflation data due later this week.
+
+**Link:** [https://www.theblock.co/news/markets/2026-09-07-bitcoin-holds-near-80000-despite-renewed-fed-rate-hike-fears-as-cpi-test-looms-413692](https://www.theblock.co/news/markets/2026-09-07-bitcoin-holds-near-80000-despite-renewed-fed-rate-hike-fears-as-cpi-test-looms-413692) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Strong jobs just triggered a hawkish UBS reversal that could pressure Bitcoin through December
+
+**Summary:** Strong jobs give the Fed room to focus on inflation, but September data could still change the tightening path.
+
+**Why it matters:** The post Strong jobs just triggered a hawkish UBS reversal that could pressure Bitcoin through December appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/strong-jobs-just-triggered-a-hawkish-ubs-reversal-that-could-pressure-bitcoin-through-december/](https://cryptoslate.com/strong-jobs-just-triggered-a-hawkish-ubs-reversal-that-could-pressure-bitcoin-through-december/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. RegionFed: Federated Learning for Personalized Query Understanding in Heterogeneous Retail Environments
+### 1. Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe
 
-**Summary:** Retail search systems serve diverse geographic regions with distinct query patterns, vocabularies, and product preferences, creating significant data heterogeneity that challenges both privacy-preserving training and model personalization.
+**Summary:** Data-sovereignty regulations increasingly require public institutions to deploy open-source, on-premise LLM agents that chain multiple tool-calls across live government APIs.
 
-**Why it matters:** Federated learning offers a natural solution for privacy, but standard FL methods produce global models that sacrifice regional performance, while existing personalized FL approaches operate at the pa
+**Why it matters:** However, open-source models consistently underperform in this multi-step setting, and no existing benchmark measures the gap.
 
-**Link:** [http://arxiv.org/abs/2609.05403v1](http://arxiv.org/abs/2609.05403v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.05395v1](http://arxiv.org/abs/2609.05395v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. When LLM Decompilers Recompile More and Preserve Less
-
-**Summary:** Decompilation recovers high-level source from compiled machine code and serves as a foundation for security tasks such as vulnerability detection and malware analysis.
-
-**Why it matters:** Traditional decompilers like Ghidra and Hex-Rays expose whatever they cannot resolve as visible placeholders and often emit pseudocode that will not compile or execute; LLM-based decompilers produce c
-
-**Link:** [http://arxiv.org/abs/2609.05370v1](http://arxiv.org/abs/2609.05370v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Open Source` `Regulation`
 
 
-### 3. Large Language Models for HVAC Operations in Building Energy Systems: A Critical Review of Methods, Applications, and Deployment Readiness
+### 2. Necessary or Sufficient? Evaluating LLM Explanations With Behavioural Evidence
 
-**Summary:** Building automation systems generate rich sensor data yet remain insight-poor because heterogeneous point naming, missing metadata, and fragmented documentation obstruct their operational use.
+**Summary:** LLM decision components that can operate within agent workflows often produce action-relevant recommendations or judgements together with explanations.
 
-**Why it matters:** This systematic review analyses and codes 66 peer-reviewed studies on large language models (LLMs) for HVAC operations published between 2023 and March 2026.
+**Why it matters:** Operators may use the named factors to monitor a system, diagnose errors, or decide when to escalate an output.
 
-**Link:** [http://arxiv.org/abs/2609.05314v1](http://arxiv.org/abs/2609.05314v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.05385v1](http://arxiv.org/abs/2609.05385v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. What Does Multi-Harness RL Learn? Credit Assignment and Portability in Coding Agents
+### 3. Reflection-aware Generative Novel View Synthesis
 
-**Summary:** arXiv:2609.04518v1 Announce Type: new Abstract: Agent reinforcement learning (RL) increasingly runs through full execution harnesses, and a multi-harness recipe mixes two choices: exposing the policy to several harnesses, and comparing their rewards 
+**Summary:** We propose Ref-GeNVS, a training-free, reflection-aware method for generative novel view synthesis (NVS) in mirror scenes.
 
-**Why it matters:** We isolate the second choice in repository-level coding.
+**Why it matters:** Existing multi-view diffusion models often fail to recognize the mirror in the scene and cannot exploit reflected content for scene generation.
 
-**Link:** [https://arxiv.org/abs/2609.04518](https://arxiv.org/abs/2609.04518) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.05382v1](http://arxiv.org/abs/2609.05382v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 5. $\tau^\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction
+### 4. Molecular Déjà Vu: Digit-Level Retrieval of Published Values in Frontier Language Models
 
-**Summary:** arXiv:2609.04611v1 Announce Type: new Abstract: LLM agents are rapidly becoming production software, deployed to handle customer service, adjudicate disputes, and operate internal systems.
+**Summary:** Large language models (LLMs) are increasingly evaluated on molecular property benchmarks, but accuracy cannot distinguish a model that predicts a property from one that retrieves a published number.
 
-**Why it matters:** Notably, the work of building them is increasingly handed to coding agents, yet existing benchmarks say little about whether an AI system can deliver one under the conditions of a real client engageme
+**Why it matters:** We audit 22 frontier models on 12 regression benchmarks for verbatim retrieval and find that it is widespread but relatively benchmark-specific: on five datasets more than $50\%$ of the LLMs show verb
 
-**Link:** [https://arxiv.org/abs/2609.04611](https://arxiv.org/abs/2609.04611) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.05381v1](http://arxiv.org/abs/2609.05381v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions
+
+**Summary:** Chilli (Capsicum annuum) is one of India's most economically significant crops, yet its productivity is persistently threatened by diseases that are difficult to identify without expert intervention.
+
+**Why it matters:** While Vision Transformers (ViTs) have achieved high classification accuracy, their large computational footprint makes deployment on resource constrained devices challenging.
+
+**Link:** [http://arxiv.org/abs/2609.05334v1](http://arxiv.org/abs/2609.05334v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-07. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-08. Items are ranked by automated relevance scoring; verify before acting.*
