@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-08
+# Daily Edge Brief — 2026-09-09
 
 ## TL;DR
 
-- LLM agents deployed for software engineering fail expensively: they act confidently wrong, and bad actions are recognized only after costly execution and retry. [LLM]
-- Cryptocurrency markets exhibit extreme volatility and non-stationary dynamics that challenge conventional forecasting methods. [LLM]
-- Vision-Language Models are commonly evaluated through their final predictions, but understanding whether these decisions are grounded in visual evidence requires tracing how visual information contributes to language-based decisions. [LLM] [Reasoning] [Multimodal]
-- AI oversight methods rely on ground truth for validation, but what constitutes appropriate AI behavior is contested. [LLM] [Reasoning]
-- Diffusion TV is an interactive AI art installation that offers a tangible and embodied experience of diffusion models through a modified CRT TV. [Robotics]
-- Bitquery's 30-day sample separates trading proceeds from ETH supply reduction, while builders' onward payments leave final profit shares unresolved. 
+- While research on recursive self-improvement (RSI) has predominantly automated model training pipelines, reliable autonomous development demands a missing pillar: post-hoc monitoring and auditing to understand what models learn and ensure safe alignm 
+- Existing methods for test-time reinforcement learning (TTRL) derive rewards from answer-level self-voting on unlabeled test-time tasks with canonical answers, but this breaks down for code generation because programs cannot be compared by surface for 
+- Reasoning representations are increasingly used as explanations for large language model outputs. [LLM] [Reasoning]
+- Image tokenizers define the ``visual language'' of unified multimodal models, yet are commonly studied through isolated metrics or generation-/understanding-only evaluations. [DeFi] [Multimodal]
+- Automatic fact-checking systems assess the veracity of claims given evidence from relevant documents. [LLM] [Reasoning]
+- The store advertises cards, Apple Pay and Google Pay, while all nine listed shoe sizes are unavailable. 
 
 ## AI Research
 
-### 1. How to Speculate about Uncertainty in Agentic Coding? A Draft-Model Gate Method
+### 1. SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?
 
-**Summary:** LLM agents deployed for software engineering fail expensively: they act confidently wrong, and bad actions are recognized only after costly execution and retry.
+**Summary:** While research on recursive self-improvement (RSI) has predominantly automated model training pipelines, reliable autonomous development demands a missing pillar: post-hoc monitoring and auditing to understand what models learn and ensure safe alignm
 
-**Why it matters:** We present Speculative Uncertainty (SU), a method that recovers a predictive failure signal for a black-box agent from its output tokens alone, with no access to logits, weights, activations, or repea
+**Why it matters:** Mechanistic interpretability tools are essential to bridge this gap, among which Sparse Autoencoders (SAEs) serve as a cornerstone by isolating interpretable features for model inspection and steering
 
-**Link:** [http://arxiv.org/abs/2609.05274v1](http://arxiv.org/abs/2609.05274v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09113v1](http://arxiv.org/abs/2609.09113v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. PRICE: A Systematic Study of LLM Adaptation Choices for Bitcoin Price Forecasting
-
-**Summary:** Cryptocurrency markets exhibit extreme volatility and non-stationary dynamics that challenge conventional forecasting methods.
-
-**Why it matters:** Although Large Language Models (LLMs) have shown promise for time series forecasting, the combined effects of adaptation choices remain largely unexplored in financial settings.
-
-**Link:** [http://arxiv.org/abs/2609.05235v1](http://arxiv.org/abs/2609.05235v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 3. From Vision to Language: Investigating Causal Information Flow in Multimodal Decision-Making
+### 2. Entropy-Regularized Rank-Masked Policy Optimization for Test-Time Reinforcement Learning in Code Generation
 
-**Summary:** Vision-Language Models are commonly evaluated through their final predictions, but understanding whether these decisions are grounded in visual evidence requires tracing how visual information contributes to language-based decisions.
+**Summary:** Existing methods for test-time reinforcement learning (TTRL) derive rewards from answer-level self-voting on unlabeled test-time tasks with canonical answers, but this breaks down for code generation because programs cannot be compared by surface for
 
-**Why it matters:** With this purpose in mind, we investigate cross-modal information flow in a video-based generative multiple-choice-like setting by applying a layer-wise causal intervention on video-text attention pat
+**Why it matters:** To make TTRL applicable to code generation, we propose probe-driven TTRL, which constructs output-free probe inputs from the problem statement, executes candidate programs on these pro
 
-**Link:** [http://arxiv.org/abs/2609.05149v1](http://arxiv.org/abs/2609.05149v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09135v1](http://arxiv.org/abs/2609.09135v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED
 
 
-### 4. Measuring AI Accountability Through Argumentation Analysis: Can Model Reasoning Withstand Scrutiny?
+### 3. Do Reasoning Representations Help Humans Evaluate LLM Outputs?
 
-**Summary:** AI oversight methods rely on ground truth for validation, but what constitutes appropriate AI behavior is contested.
+**Summary:** Reasoning representations are increasingly used as explanations for large language model outputs.
 
-**Why it matters:** This leaves evaluation of moral reasoning in LLMs and debate-based oversight implicitly avoiding realistic ambiguity.
+**Why it matters:** Yet they are typically evaluated with model-centric criteria, such as answer accuracy and faithfulness, leaving it unclear whether they help people evaluate model responses.
 
-**Link:** [http://arxiv.org/abs/2609.05088v1](http://arxiv.org/abs/2609.05088v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09038v1](http://arxiv.org/abs/2609.09038v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Diffusion TV: Experiencing Diffusion Models through Tangible, Embodied Interaction
+### 4. Studying Image Tokenizers as Visual Languages in Unified Multimodal Models
 
-**Summary:** Diffusion TV is an interactive AI art installation that offers a tangible and embodied experience of diffusion models through a modified CRT TV.
+**Summary:** Image tokenizers define the ``visual language'' of unified multimodal models, yet are commonly studied through isolated metrics or generation-/understanding-only evaluations.
 
-**Why it matters:** By physically manipulating the TV's antenna, audiences control the clarity of AI-generated images and sounds, metaphorically enacting the denoising process that underlies diffusion-based generation.
+**Why it matters:** These evaluations do not fully capture how visual tokens behave when modeled jointly with text.
 
-**Link:** [http://arxiv.org/abs/2609.05404v1](http://arxiv.org/abs/2609.05404v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09143v1](http://arxiv.org/abs/2609.09143v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+
+
+### 5. Evaluating and Improving Evidence-Grounded Fact-Checking in LLMs via Multi-Round Evidence Ablation
+
+**Summary:** Automatic fact-checking systems assess the veracity of claims given evidence from relevant documents.
+
+**Why it matters:** Large Language Models (LLMs) have demonstrated strong performance in fact-checking due to their general reasoning capabilities.
+
+**Link:** [http://arxiv.org/abs/2609.08943v1](http://arxiv.org/abs/2609.08943v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Ethereum arbitrage study reveals builders receive $5 for every $1 burned by the network
+### 1. Strategy’s $250 Bitcoin Jordans sold out as Saylor turns 4% of BTC supply into a consumer brand
 
-**Summary:** Bitquery's 30-day sample separates trading proceeds from ETH supply reduction, while builders' onward payments leave final profit shares unresolved.
+**Summary:** The store advertises cards, Apple Pay and Google Pay, while all nine listed shoe sizes are unavailable.
 
-**Why it matters:** The post Ethereum arbitrage study reveals builders receive $5 for every $1 burned by the network appeared first on CryptoSlate.
+**Why it matters:** The post Strategy’s $250 Bitcoin Jordans sold out as Saylor turns 4% of BTC supply into a consumer brand appeared first on CryptoSlate.
 
-**Link:** [https://cryptoslate.com/ethereum-arbitrage-study-reveals-builders-receive-5-for-every-1-burned-by-the-network/](https://cryptoslate.com/ethereum-arbitrage-study-reveals-builders-receive-5-for-every-1-burned-by-the-network/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/strategys-250-bitcoin-jordans-sold-out-as-saylor-turns-4-of-btc-supply-into-a-consumer-brand/](https://cryptoslate.com/strategys-250-bitcoin-jordans-sold-out-as-saylor-turns-4-of-btc-supply-into-a-consumer-brand/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
+### 2. On APN Functions with Boomerang Uniformity One over $\mathbb F_{3^n}$: Differential and Boomerang Spectra and CCZ-Inequivalence
 
-**Summary:** Jul 23, 2026 · One method of releasing nuclear energy is by controlled nuclear fissionin devices called reactors, which now operate …
+**Summary:** Let $q=3^n$, where $n>1$ is odd, and let $g:$ be a perfect nonlinear (PN) function represented by a Dembowski--Ostrom (DO) polynomial.
 
-**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
+**Why it matters:** Put $τ=g(1)$, let $ε$ be the indicator of $^*$, and, for $c$, define $ G_c(x):=g(x+c)+τε(x)$.
 
-**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2609.08968v1](http://arxiv.org/abs/2609.08968v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Solana beats Bitcoin on one key metric, but a single software bug could still take down the network
+### 3. DeFi Development closes Strategy-style $11 million CHAD offering to grow Solana treasury
 
-**Summary:** A live reading is already 18, showing why institutions need more than one decentralization metric.
+**Summary:** DeFi Development Corp's CHAD is a Variable Rate Series C perpetual preferred stock, with an initial annual dividend rate of 13%.
 
-**Why it matters:** The post Solana beats Bitcoin on one key metric, but a single software bug could still take down the network appeared first on CryptoSlate.
+**Why it matters:** New development in defi development closes strategy-style $11 million chad offering to grow solana treasury.
 
-**Link:** [https://cryptoslate.com/solana-beats-bitcoin-on-one-key-metric-but-a-single-software-bug-could-still-take-down-the-network/](https://cryptoslate.com/solana-beats-bitcoin-on-one-key-metric-but-a-single-software-bug-could-still-take-down-the-network/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/markets/2026-09-08-defi-development-closes-strategy-style-11-million-chad-offering-grow-solana-treasury-413892](https://www.theblock.co/news/markets/2026-09-08-defi-development-closes-strategy-style-11-million-chad-offering-grow-solana-treasury-413892) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 4. Bitmine nears 5% of Ethereum supply after buying 28,086 ETH
+
+**Summary:** Bitmine bought 28,086 ETH, boosting its treasury to 5.93 million tokens worth $14.8 billion and representing 4.9% of Ethereum’s total supply.
+
+**Why it matters:** New development in bitmine nears 5% of ethereum supply after buying 28,086 eth.
+
+**Link:** [https://www.theblock.co/news/business/2026-09-08-bitmine-nears-5-of-ethereum-supply-after-buying-28086-eth-413790](https://www.theblock.co/news/business/2026-09-08-bitmine-nears-5-of-ethereum-supply-after-buying-28086-eth-413790) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. ‘The chain is now earnings’: Bernstein sees 31% upside for Robinhood as fees top Solana, BNB Chain
+
+**Summary:** Bernstein sees 31% upside for Robinhood as its new chain tops Solana in fees, generating $33 million over 15 days.
+
+**Why it matters:** New development in ‘the chain is now earnings’.
+
+**Link:** [https://www.theblock.co/news/markets/2026-09-08-bernstein-sees-upside-robinhood-413729](https://www.theblock.co/news/markets/2026-09-08-bernstein-sees-upside-robinhood-413729) | Source: The Block
 
 **Confidence:** MED
-
-
-### 4. Vitalik Buterin now confident AI won’t break crypto, betting 90% of his net worth
-
-**Summary:** Ethereum co-founder Vitalik Buterin has pushed back against predictions that artificial intelligence could trigger a 50% Bitcoin crash within two years.
-
-**Why it matters:** The debate began after Silicon Valley investor and AI-risk commentator Liron Shapiro said he sees a 50% probability that Bitcoin will fall more than 50% over the next two years because AI undermines w
-
-**Link:** [https://cryptoslate.com/vitalik-buterin-now-confident-ai-wont-break-crypto-betting-90-of-his-net-worth/](https://cryptoslate.com/vitalik-buterin-now-confident-ai-wont-break-crypto-betting-90-of-his-net-worth/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Ethereum aims for quantum-safe L1 by 2029 as Hegotá upgrade takes form
-
-**Summary:** Ethereum is targeting full post-quantum security by 2029, starting with account abstraction and censorship resistance upgrades for Hegotá.
-
-**Why it matters:** New development in ethereum aims for quantum-safe l1 by 2029 as hegotá upgrade takes form.
-
-**Link:** [https://www.theblock.co/news/ecosystems/2026-09-08-ethereum-foundation-quantum-resistance-2029-413716](https://www.theblock.co/news/ecosystems/2026-09-08-ethereum-foundation-quantum-resistance-2029-413716) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Measuring the Novelty of Biomedical Papers Using the Latent Distances between Knowledge Units
+### 1. The Surprising Effectiveness of Approximate Value Iteration in Self-Play
 
-**Summary:** Measuring the novelty of scientific papers is a central concern in research evaluation and scientometrics.
+**Summary:** Combining search with function approximation has driven major advances in game-playing programs, making self-play algorithms more competitive than ever.
 
-**Why it matters:** From a recombination perspective, prior studies have largely focused on the co-occurrence of knowledge units to assess the novelty of scientific papers.
+**Why it matters:** Still, the computational overhead of the most popular methods, based on Monte Carlo Tree Search (MCTS), can be substantial.
 
-**Link:** [http://arxiv.org/abs/2609.05175v1](http://arxiv.org/abs/2609.05175v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. The purpose of DNS is to spread scams
-
-**Summary:** The purpose of DNS is to spread scams Terence Eden shares some daunting statistics in support of his take that "the Domain Name System's purpose seems to be a vector for criminals to run scams on people at a terrifyingly high rate".
-
-**Why it matters:** On this Interisle report (<a href="https://labs.ripe.net/author/andrew_campling
-
-**Link:** [https://simonwillison.net/2026/Sep/6/the-purpose-of-dns-is-to-spread-scams/](https://simonwillison.net/2026/Sep/6/the-purpose-of-dns-is-to-spread-scams/) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2609.09094v1](http://arxiv.org/abs/2609.09094v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. What is Nuclear Energy? The Science of Nuclear Power
+### 2. Silver Rate Is (Almost) Optimal for Gradient Descent Acceleration
 
-**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and neutrons.
+**Summary:** We study how far gradient descent (GD) can be accelerated by predetermined nonnegative stepsizes in smooth convex optimization.
 
-**Why it matters:** …
+**Why it matters:** Writing $p_{{sil}}=_2(1+{2})$, we prove an $Ω(n^{-p_{{sil}}-O({ n/ n})})$ non-anytime lower bound.
 
-**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2609.09152v1](http://arxiv.org/abs/2609.09152v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Bitcoin holds near $80,000 despite renewed Fed rate hike fears as CPI test looms
+### 3. A New Backscattering Dual-Polarized Rectenna for Wireless Power Transfer and IoT Applications
 
-**Summary:** The odds of a September Fed rate hike returned to around 60% following Friday's jobs report, with U.S.
+**Summary:** This paper proposes an innovative dual-polarized backscattering rectenna that operates in two distinct modesenergy harvesting and backscattering modulation-driven by two-bit digital control signals.
 
-**Why it matters:** inflation data due later this week.
+**Why it matters:** By utilizing two orthogonal (co-and cross-) polarizations, the design represents a versatile candidate for IoT applications such as battery-free wireless sensing, identification, localization, and com
 
-**Link:** [https://www.theblock.co/news/markets/2026-09-07-bitcoin-holds-near-80000-despite-renewed-fed-rate-hike-fears-as-cpi-test-looms-413692](https://www.theblock.co/news/markets/2026-09-07-bitcoin-holds-near-80000-despite-renewed-fed-rate-hike-fears-as-cpi-test-looms-413692) | Source: The Block
+**Link:** [http://arxiv.org/abs/2609.08833v1](http://arxiv.org/abs/2609.08833v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. ZK-Trace: Certified Collusion Tracing with Zero-Knowledge Credentials for Federated GNSS Interference Monitoring
+
+**Summary:** Federated global navigation satellite system (GNSS) monitoring distributes a proprietary classifier to partly trusted stations, any of which may leak its copy.
+
+**Why it matters:** ZK-Trace combines public identity marks, recipient-specific Tardos fingerprints, and zero-knowledge credential verification.
+
+**Link:** [http://arxiv.org/abs/2609.08763v1](http://arxiv.org/abs/2609.08763v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Strong jobs just triggered a hawkish UBS reversal that could pressure Bitcoin through December
+### 5. When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning
 
-**Summary:** Strong jobs give the Fed room to focus on inflation, but September data could still change the tightening path.
+**Summary:** Secure Aggregation (SA) is widely regarded as a strong defense against model-update leakage in Federated Learning (FL), as it reveals only aggregate results while hiding individual updates.
 
-**Why it matters:** The post Strong jobs just triggered a hawkish UBS reversal that could pressure Bitcoin through December appeared first on CryptoSlate.
+**Why it matters:** In Decentralized Federated Learning (DFL), SA is commonly instantiated as local neighborhood aggregation, where each node obtains a weighted aggregate over its neighbors.
 
-**Link:** [https://cryptoslate.com/strong-jobs-just-triggered-a-hawkish-ubs-reversal-that-could-pressure-bitcoin-through-december/](https://cryptoslate.com/strong-jobs-just-triggered-a-hawkish-ubs-reversal-that-could-pressure-bitcoin-through-december/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2609.08476v1](http://arxiv.org/abs/2609.08476v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
 ## Deep Cuts
 
-### 1. Multi-Step Tool-Calling over Korean Open Public APIs: A Benchmark and a Data-Synthesis Recipe
+### 1. Everything in Moderation: Per-Domain Coverage Optima and Alignment-Resistant Domain Gaps in Multi-Domain Mid-Training
 
-**Summary:** Data-sovereignty regulations increasingly require public institutions to deploy open-source, on-premise LLM agents that chain multiple tool-calls across live government APIs.
+**Summary:** Mid-training, the stage between pre-training and alignment, is where a model's per-domain data composition is typically set by data availability rather than principled design.
 
-**Why it matters:** However, open-source models consistently underperform in this multi-step setting, and no existing benchmark measures the gap.
+**Why it matters:** We ask what that decision buys, and whether a later alignment pass can undo it.
 
-**Link:** [http://arxiv.org/abs/2609.05395v1](http://arxiv.org/abs/2609.05395v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09081v1](http://arxiv.org/abs/2609.09081v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Open Source` `Regulation`
-
-
-### 2. Necessary or Sufficient? Evaluating LLM Explanations With Behavioural Evidence
-
-**Summary:** LLM decision components that can operate within agent workflows often produce action-relevant recommendations or judgements together with explanations.
-
-**Why it matters:** Operators may use the named factors to monitor a system, diagnose errors, or decide when to escalate an output.
-
-**Link:** [http://arxiv.org/abs/2609.05385v1](http://arxiv.org/abs/2609.05385v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. Reflection-aware Generative Novel View Synthesis
+### 2. Training-Free Task Vectors for LLM Behavioral Control
 
-**Summary:** We propose Ref-GeNVS, a training-free, reflection-aware method for generative novel view synthesis (NVS) in mirror scenes.
+**Summary:** Task vectors enable post-training model editing by identifying semantically meaningful directions in weight space, typically computed as the difference between a fine-tuned model and its pretrained initialization.
 
-**Why it matters:** Existing multi-view diffusion models often fail to recognize the mirror in the scene and cannot exploit reflected content for scene generation.
+**Why it matters:** However, this reliance on fine-tuning makes discovering such directions costly and limits the practicality of post-training model editing.
 
-**Link:** [http://arxiv.org/abs/2609.05382v1](http://arxiv.org/abs/2609.05382v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. Molecular Déjà Vu: Digit-Level Retrieval of Published Values in Frontier Language Models
-
-**Summary:** Large language models (LLMs) are increasingly evaluated on molecular property benchmarks, but accuracy cannot distinguish a model that predicts a property from one that retrieves a published number.
-
-**Why it matters:** We audit 22 frontier models on 12 regression benchmarks for verbatim retrieval and find that it is widespread but relatively benchmark-specific: on five datasets more than $50\%$ of the LLMs show verb
-
-**Link:** [http://arxiv.org/abs/2609.05381v1](http://arxiv.org/abs/2609.05381v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09054v1](http://arxiv.org/abs/2609.09054v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions
+### 3. The Audit Decides the Verdict: Instrument Effects Rival Demographic Bias in LLM Decision Audits
 
-**Summary:** Chilli (Capsicum annuum) is one of India's most economically significant crops, yet its productivity is persistently threatened by diseases that are difficult to identify without expert intervention.
+**Summary:** Whether a language model looks demographically biased can depend on how the audit asks its question.
 
-**Why it matters:** While Vision Transformers (ViTs) have achieved high classification accuracy, their large computational footprint makes deployment on resource constrained devices challenging.
+**Why it matters:** A charitable-aid benchmark reports that the same models favor minority applicants when rating requests one at a time and penalize some when ranking side by side.
 
-**Link:** [http://arxiv.org/abs/2609.05334v1](http://arxiv.org/abs/2609.05334v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.09048v1](http://arxiv.org/abs/2609.09048v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. Curriculum Learning as Transport: Understanding Curricula with Wasserstein Geodesics
+
+**Summary:** Curriculum learning is governed by several coupled design choices---how difficulty is defined, how examples are ordered, how much exposure each level receives, and how quickly training moves across levels---making it hard to isolate what actually hel
+
+**Why it matters:** We present Wasserstein curriculum paths, a simple transport-based framework that decouples these factors by representing curricula as trajectories of training distributions over discrete difficulty le
+
+**Link:** [http://arxiv.org/abs/2609.09099v1](http://arxiv.org/abs/2609.09099v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Do Input-Level Defenses Transfer to Observation-Level Attacks on VideoLLMs?
+
+**Summary:** Video Large Language Models (VideoLLMs) are increasingly deployed in safety-critical applications such as content moderation and video analytics.
+
+**Why it matters:** To process long videos efficiently, VideoLLMs rely on frame sampling, token compression, and modality fusion, which together form an observation pipeline that reduces the raw video to a compact intern
+
+**Link:** [http://arxiv.org/abs/2609.08331v1](http://arxiv.org/abs/2609.08331v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-09. Items are ranked by automated relevance scoring; verify before acting.*
