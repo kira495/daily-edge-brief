@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-11
+# Daily Edge Brief — 2026-09-12
 
 ## TL;DR
 
-- arXiv:2609.09815v1 Announce Type: new Abstract: Compound LLM systems often solve a coordination problem by adding a higher-level LLM. [LLM] [DeFi]
-- arXiv:2609.10798v1 Announce Type: new Abstract: Image-metadata prediction requires fusing heterogeneous evidence whose reliability can vary across samples and latent factors. [DeFi] [Multimodal]
-- arXiv:2609.09565v1 Announce Type: new Abstract: Agentic graph learning (AGL) has recently achieved promising results on graph reasoning tasks, where an agent powered by a large language model (LLM) sequentially samples the graph as evidence to suppor [LLM] [Reasoning]
-- arXiv:2609.09707v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) applies a uniform cross-entropy loss to all target tokens, even though different tokens provide unequal learning signals for mathematical reasoning. [Reasoning]
-- arXiv:2609.10810v1 Announce Type: new Abstract: Minimal-edit Grammatical Error Correction (GEC) is a challenging task for zero- and few-shot prompted Large Language Models (LLMs), which systematically overcorrect and degrade $F_{0.5}$ by rewriting we [LLM] [DeFi] [Scaling]
-- Solana is a rapidly growing high-throughput blockchain platform that has attracted substantial liquidity and user activity. 
+- arXiv:2609.11180v1 Announce Type: new Abstract: Large language model (LLM) coding agents constantly decide whether a version satisfies a constraint such as ^1.2.3 or >=2.0,<3, yet their grasp of version-constraint semantics has never been measured di [LLM]
+- arXiv:2609.10654v1 Announce Type: new Abstract: The Abstraction and Reasoning Corpus (ARC) benchmarks cognitive generalization, the ability to infer and apply abstract rules from limited examples. [Reasoning]
+- Agentic AI is moving from bounded task execution toward systems that retain consequential state, continue operating and adapt across task boundaries. 
+- Solving novel view synthesis (NVS) for millimeter-wave (mmWave) radar requires a renderer that is physically faithful, complex-valued, and multi-viewpoint-tractable. 
+- Per-layer differential privacy (DP) clipping improves gradient fidelity in federated learning by allocating per-matrix clipping budgets proportional to parameter count. [LLM] [Rates]
+- A Philadelphia Fed event study found broad same-direction activity among non-whale BTC wallets, while ETH's clearest response was concentrated among larger sellers. [Rates]
 
 ## AI Research
 
-### 1. UnitBoost: Managing Compound LLM Systems with a Merge Operator, Not a Model
+### 1. SemVerBench: Benchmarking LLM Comprehension of Version-Constraint Resolution Semantics
 
-**Summary:** arXiv:2609.09815v1 Announce Type: new Abstract: Compound LLM systems often solve a coordination problem by adding a higher-level LLM.
+**Summary:** arXiv:2609.11180v1 Announce Type: new Abstract: Large language model (LLM) coding agents constantly decide whether a version satisfies a constraint such as ^1.2.3 or >=2.0,<3, yet their grasp of version-constraint semantics has never been measured di
 
-**Why it matters:** The resulting meta-agent reads workers' outputs, writes the final answer, allocates later calls, and decides when to stop.
+**Why it matters:** We introduce SemVerBench, the first benchmark of LLM version-constraint resolution semantics across three ecosystems (npm, PEP 440, Cargo): 240 machine-checkable items with unique answers, built autho
 
-**Link:** [https://arxiv.org/abs/2609.09815](https://arxiv.org/abs/2609.09815) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. RiVaT-Fuse: Reliability-Calibrated Variational Tensor Fusion for Multimodal Prediction under Modality Uncertainty
-
-**Summary:** arXiv:2609.10798v1 Announce Type: new Abstract: Image-metadata prediction requires fusing heterogeneous evidence whose reliability can vary across samples and latent factors.
-
-**Why it matters:** Existing representation-level fusion methods typically choose an aggregation architecture, such as concatenation, gating, conditional modulation, or attention, without explicitly defining what the fus
-
-**Link:** [https://arxiv.org/abs/2609.10798](https://arxiv.org/abs/2609.10798) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
-
-
-### 3. Multi-Agent Agentic Graph Learning via Structural Signatures
-
-**Summary:** arXiv:2609.09565v1 Announce Type: new Abstract: Agentic graph learning (AGL) has recently achieved promising results on graph reasoning tasks, where an agent powered by a large language model (LLM) sequentially samples the graph as evidence to suppor
-
-**Why it matters:** Existing methods either employ a single agent or orchestrate multiple role-based agents to reason and learn over the entire graph, but both essentially rely on a shared reasoning policy across differe
-
-**Link:** [https://arxiv.org/abs/2609.09565](https://arxiv.org/abs/2609.09565) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Which Tokens Should SFT Actually Learn? A Token-Trimming Perspective on Mathematical Reasoning
-
-**Summary:** arXiv:2609.09707v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) applies a uniform cross-entropy loss to all target tokens, even though different tokens provide unequal learning signals for mathematical reasoning.
-
-**Why it matters:** This uniform treatment can over-sharpen already mastered tokens while amplifying learning pressure on uncertain, low-confidence tokens, leading to suboptimal training dynamics.
-
-**Link:** [https://arxiv.org/abs/2609.09707](https://arxiv.org/abs/2609.09707) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. Larger Context Window, Fewer Overcorrections: Optimizing Prompts and Batching for Minimal-Edit Grammatical Error Correction
-
-**Summary:** arXiv:2609.10810v1 Announce Type: new Abstract: Minimal-edit Grammatical Error Correction (GEC) is a challenging task for zero- and few-shot prompted Large Language Models (LLMs), which systematically overcorrect and degrade $F_{0.5}$ by rewriting we
-
-**Why it matters:** While fine-tuning provides an effective solution, it imposes substantial infrastructure demands.
-
-**Link:** [https://arxiv.org/abs/2609.10810](https://arxiv.org/abs/2609.10810) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
-
-
-## Crypto / Web3
-
-### 1. Heterogeneous Cross-Chain Transaction Tracing for Solana Bridges via Candidate-Set Selective Decision
-
-**Summary:** Solana is a rapidly growing high-throughput blockchain platform that has attracted substantial liquidity and user activity.
-
-**Why it matters:** However, this expansion has also drawn the attention of illicit actors, who frequently leverage cross-chain bridges to route illicit funds onto Solana to obfuscate transaction lineage.
-
-**Link:** [http://arxiv.org/abs/2609.11413v1](http://arxiv.org/abs/2609.11413v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. On Identifying Sound Conditions for Frontrunning Resistance
-
-**Summary:** Blockchains enable decentralized applications through smart contracts---interactive programs executed through consensus.
-
-**Why it matters:** However, the inherently asynchronous nature of blockchain transaction ordering introduces a class of vulnerabilities known as frontrunning attacks, which have caused millions of dollars in losses in m
-
-**Link:** [http://arxiv.org/abs/2609.11535v1](http://arxiv.org/abs/2609.11535v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Topological Necessities: Mechanism-Invariant Strategic Subgoals for Cross-Embodiment Goal-Conditioned Control
-
-**Summary:** arXiv:2609.11014v1 Announce Type: new Abstract: Long-horizon goal-conditioned reinforcement learning delegates control to a high-level module that proposes subgoals, but existing subgoals are implicit byproducts of value functions or latent actions, 
-
-**Why it matters:** We study a different object: a route-conditioned order of unavoidable stages that every successful executor must traverse, recoverable from offline trajectories and belonging to none of them.
-
-**Link:** [https://arxiv.org/abs/2609.11014](https://arxiv.org/abs/2609.11014) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. A Unified Per-Token Gating Family for On-Policy Distillation: FKL/RKL Mixing with Multi-Channel and Bias Coefficients
-
-**Summary:** Per-token gating of forward/reverse KL losses has become a standard technique for on-policy knowledge distillation (OPD), but existing methods such as EOPD (Jin et al., 2026) and ToDi (Jung et al., 2025) each fix a single gating signal and a single g
-
-**Why it matters:** We introduce a four-coefficient parameterization lambda_t = sigma(a * h_t + b * u(x) + c + d * gap_t) in which direction-aligned proxies of EOPD and ToDi appear as one-dimensional (1D) r
-
-**Link:** [http://arxiv.org/abs/2609.11768v1](http://arxiv.org/abs/2609.11768v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Seven Sources of Physical AI Capability Formation
-
-**Summary:** arXiv:2609.09627v1 Announce Type: new Abstract: Capabilities relevant to Physical AI can arise from materially different formation histories, yet existing taxonomies organized by morphology, architecture, learning algorithm, task, or domain do not di
-
-**Why it matters:** We define a capability-formation source as a factor materially contributing to capability formation, distinct from components or construction steps.
-
-**Link:** [https://arxiv.org/abs/2609.09627](https://arxiv.org/abs/2609.09627) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Markets / Tech / Finance
-
-### 1. Byzantine-Robust Federated Fire Detection with a Rotating Coordinator
-
-**Summary:** arXiv:2609.10647v1 Announce Type: new Abstract: We study the application of federated learning (FL) to indoor fire detection.
-
-**Why it matters:** Such fire-detection systems use edge cameras that record sensitive footage which cannot easily be collected at a central server.
-
-**Link:** [https://arxiv.org/abs/2609.10647](https://arxiv.org/abs/2609.10647) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Processing and classifying bird songs using wavelet techniques and supervised learning
-
-**Summary:** arXiv:2609.10826v1 Announce Type: new Abstract: This study proposes an integrated framework for the processing and classification of invasive bird species vocalizations within natural soundscapes, characterized by high levels of environmental noise.
-
-**Why it matters:** We address the challenge of signal degradation by employing a Bayesian wavelet shrinkage methodology based on the Epanechnikov kernel prior, which offers a closed form decision rule and high computati
-
-**Link:** [https://arxiv.org/abs/2609.10826](https://arxiv.org/abs/2609.10826) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Can Artificial Intelligence Support Healthcare and Mental Health Through Early Cyberbullying Detection ? The Impact of Emotion-Aware AI on Proactive Online Safety
-
-**Summary:** arXiv:2609.09735v1 Announce Type: new Abstract: Healthcare systems, mental health, and public well-being are increasingly affected by cyberbullying and harmful online interactions.
-
-**Why it matters:** This paper presents CareGuard, an early-warning framework designed to support healthcare-driven mental health protection and proactive online safety through the detection of cyberbullying-related cont
-
-**Link:** [https://arxiv.org/abs/2609.09735](https://arxiv.org/abs/2609.09735) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Counterfactual Marginalisation: Framework for Evaluating Robustness to Nuisance Variables
-
-**Summary:** arXiv:2609.10778v1 Announce Type: new Abstract: Machine learning models can achieve strong test performance while relying on demographic or acquisition-related shortcuts.
-
-**Why it matters:** We propose counterfactual (CF) marginalisation as a test-time evaluation procedure for assessing robustness of classification models to such variables.
-
-**Link:** [https://arxiv.org/abs/2609.10778](https://arxiv.org/abs/2609.10778) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Flow Duality and Source Geometry for Categorical Generation
-
-**Summary:** arXiv:2609.10863v1 Announce Type: new Abstract: Continuous and discrete flow matching are usually treated as separate constructions.
-
-**Why it matters:** This paper identifies a duality between them: projecting continuous convex-interpolant paths with one-hot targets through a position-wise argmax yields discrete convex-interpolant paths.
-
-**Link:** [https://arxiv.org/abs/2609.10863](https://arxiv.org/abs/2609.10863) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Deep Cuts
-
-### 1. M3-Former: Multimodal Transformer with Mixture-of-Experts for Long-Term Vessel Trajectory Prediction
-
-**Summary:** arXiv:2609.10559v1 Announce Type: new Abstract: To address the challenges of behavioral multimodality, limited semantic utilization, and long-term error accumulation in vessel trajectory prediction, this paper proposes M3-Former, a multimodal traject
-
-**Why it matters:** The proposed framework incorporates vessel static attributes and navigational intent as semantic priors for long-term trajectory modeling.
-
-**Link:** [https://arxiv.org/abs/2609.10559](https://arxiv.org/abs/2609.10559) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 2. GEOSTEER: Geodesic Optimization for Activation Steering in Large Language Models
-
-**Summary:** arXiv:2609.10658v1 Announce Type: new Abstract: Activation steering provides a lightweight way to control large language models (LLMs) by modifying their hidden activations at inference time.
-
-**Why it matters:** Among these approaches, norm-preserving steering aims to change model behavior without altering the activation norm, reducing the risk of representation collapse and degradation.
-
-**Link:** [https://arxiv.org/abs/2609.10658](https://arxiv.org/abs/2609.10658) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 3. Certifying Lower Bounds for Risk-Sensitive Reinforcement Learning under Adversarial State Perturbations
-
-**Summary:** arXiv:2609.10866v1 Announce Type: new Abstract: Reinforcement learning (RL) agents deployed in real-world environments are often vulnerable to adversarial perturbations in state observations, creating risks in safety-critical applications.
-
-**Why it matters:** Certification methods can improve robustness against adversarial perturbations by providing lower bounds on expected cumulative rewards.
-
-**Link:** [https://arxiv.org/abs/2609.10866](https://arxiv.org/abs/2609.10866) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Analyzing Traditional and Neural Approaches to Multilingual Readability Assessment
-
-**Summary:** arXiv:2609.10792v1 Announce Type: new Abstract: Transformer-based models excel at Automatic Readability Assessment (ARA), yet feature-based models remain in active use because their predictions tie back to linguistic properties.
-
-**Why it matters:** This matters because readability labels are subjective and rater-dependent, so high accuracy on noisy ground truth may reflect surface patterns rather than the linguistic structure that defines diffic
-
-**Link:** [https://arxiv.org/abs/2609.10792](https://arxiv.org/abs/2609.10792) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. Rethinking Verbalized Confidence for LLM-as-a-Judge: A Compatibility Shift on Post-2025 Proprietary Models
-
-**Summary:** arXiv:2609.10996v1 Announce Type: new Abstract: Verbalized confidence, long dismissed as overconfident, coarse, and prone to round-number clustering, is now the more robust soft-scoring mechanism for LLM-as-a-Judge on top-tier proprietary models.
-
-**Why it matters:** Across SummEval, AggreFact, and HelpSteer2, spanning up to 18 LLMs, we show that the standard advice to prefer log-probabilities no longer holds on post-2025 models, where verbalized confidence is the
-
-**Link:** [https://arxiv.org/abs/2609.10996](https://arxiv.org/abs/2609.10996) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.11180](https://arxiv.org/abs/2609.11180) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. A Multi-Stage Rule-Chaining Framework for Compositional and Interpretable Cognitive Reasoning
+
+**Summary:** arXiv:2609.10654v1 Announce Type: new Abstract: The Abstraction and Reasoning Corpus (ARC) benchmarks cognitive generalization, the ability to infer and apply abstract rules from limited examples.
+
+**Why it matters:** This paper presents a multi-stage rule-chaining framework that performs compositional reasoning across symbolic, structural, and conceptual levels.
+
+**Link:** [https://arxiv.org/abs/2609.10654](https://arxiv.org/abs/2609.10654) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. Artificial Id: Drive and Persistent Alignment in Agentic AI
+
+**Summary:** Agentic AI is moving from bounded task execution toward systems that retain consequential state, continue operating and adapt across task boundaries.
+
+**Why it matters:** That shift creates a control problem that current harnesses largely solve by hand: objectives, retries, verification, stopping rules and other behavioral transitions are specified externally.
+
+**Link:** [http://arxiv.org/abs/2609.11911v1](http://arxiv.org/abs/2609.11911v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. 3D Point Splatting for mmWave Radar Novel View Synthesis
+
+**Summary:** Solving novel view synthesis (NVS) for millimeter-wave (mmWave) radar requires a renderer that is physically faithful, complex-valued, and multi-viewpoint-tractable.
+
+**Why it matters:** No prior method achieves these three properties simultaneously.
+
+**Link:** [http://arxiv.org/abs/2609.11894v1](http://arxiv.org/abs/2609.11894v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Component-Aware Differential Privacy for Federated Multilingual Speech-LLMs
+
+**Summary:** Per-layer differential privacy (DP) clipping improves gradient fidelity in federated learning by allocating per-matrix clipping budgets proportional to parameter count.
+
+**Why it matters:** We show that this recipe breaks for speech large language models (speech-LLMs), when the acoustic encoder and the language decoder differ by an order of magnitude in update norm.
+
+**Link:** [http://arxiv.org/abs/2609.11762v1](http://arxiv.org/abs/2609.11762v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Rates`
+
+
+## Crypto / Web3
+
+### 1. Philadelphia Fed finds Bitcoin traders follow whale signals faster than Ethereum users
+
+**Summary:** A Philadelphia Fed event study found broad same-direction activity among non-whale BTC wallets, while ETH's clearest response was concentrated among larger sellers.
+
+**Why it matters:** The post Philadelphia Fed finds Bitcoin traders follow whale signals faster than Ethereum users appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/philadelphia-fed-finds-bitcoin-traders-follow-whale-signals-faster-than-ethereum-users/](https://cryptoslate.com/philadelphia-fed-finds-bitcoin-traders-follow-whale-signals-faster-than-ethereum-users/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 2. General Quantification of Covariate and Concept Shifts
+
+**Summary:** Generalization under distribution shift remains a core challenge in modern machine learning, yet existing learning bound theory is limited to narrow, idealized settings and is non-estimable from samples.
+
+**Why it matters:** In this paper, we bridge the gap between theory and practical applications.
+
+**Link:** [http://arxiv.org/abs/2609.11918v1](http://arxiv.org/abs/2609.11918v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Researchers halve quantum resource benchmark for key operation in Bitcoin, Ethereum attack
+
+**Summary:** The resulting benchmark is less than half Google's previously reported level, though the two approaches use different accounting methods.
+
+**Why it matters:** New development in researchers halve quantum resource benchmark for key operation in bitcoin, ethereum attack.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-09-10-researchers-halve-quantum-resource-benchmark-for-key-operation-in-bitcoin-ethereum-attack-414121](https://www.theblock.co/news/ecosystems/2026-09-10-researchers-halve-quantum-resource-benchmark-for-key-operation-in-bitcoin-ethereum-attack-414121) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. From Protocols to Evidence: Bounded Claims for AI in Service of the Common Good
+
+**Summary:** Artificial Intelligence does more than create a governance problem.
+
+**Why it matters:** It can also reveal where institutions have already failed to provide responsiveness, belonging, care, and accountability.
+
+**Link:** [http://arxiv.org/abs/2609.11910v1](http://arxiv.org/abs/2609.11910v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Accountability in Certificate Transparency and Variants
+
+**Summary:** Certificate Transparency (CT) aims to reduce the trust required in Certificate Authorities (CAs) within the TLS certificate ecosystem.
+
+**Why it matters:** It is supported by all major browsers.
+
+**Link:** [http://arxiv.org/abs/2609.11552v1](http://arxiv.org/abs/2609.11552v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. Same Day, Same Story; One Day Ahead, a Different Signal: The Dual Validity of Financial Sentiment
+
+**Summary:** arXiv:2609.11144v1 Announce Type: new Abstract: Financial NLP has a standard workflow: validate a sentiment tool against human labels, then trust it to extract market signal.
+
+**Why it matters:** This assumes the two evaluations measure the same thing.
+
+**Link:** [https://arxiv.org/abs/2609.11144](https://arxiv.org/abs/2609.11144) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Deep-Fake CAPTCHA: Mitigating Next-Generation Social Engineering Attacks
+
+**Summary:** This paper presents DF-CAPTCHA, an active defense against real-time deepfake impersonation in voice and video calls.
+
+**Why it matters:** Instead of passively searching for artifacts, DF-CAPTCHA prompts the caller to perform simple challenge-response tasks that are easy for humans but difficult for current real-time deepfake systems to 
+
+**Link:** [http://arxiv.org/abs/2609.11404v1](http://arxiv.org/abs/2609.11404v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Beyond the Turing threshold: Productive grammars generate essentially undecidable languages
+
+**Summary:** Emil Post's productive sets are not even semi-computable, let alone computable, being thus essentially incomputable.
+
+**Why it matters:** Accordingly, formal languages whose set of words is a (completely) productive set are essentially undecidable.
+
+**Link:** [http://arxiv.org/abs/2609.11385v1](http://arxiv.org/abs/2609.11385v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. 2026.37: Duo Threats
+
+**Summary:** The best Stratechery content from the week of September 7, 2026, including the arrival of the Duo, AI that benefits humanity, and closing the book on a catastrophe.
+
+**Why it matters:** New development in 2026.37.
+
+**Link:** [https://stratechery.com/2026/duo-threats/](https://stratechery.com/2026/duo-threats/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. The iPhone Duo, The Intelligent Personal Hub, Apple Watch Audio Intelligence
+
+**Summary:** Apple once again demonstrated the power of integrating hardware and software, but it's biggest AI blindspot might be its belief in the primacy of apps.
+
+**Why it matters:** New development in the iphone duo, the intelligent personal hub, apple watch audio intelligence.
+
+**Link:** [https://stratechery.com/2026/the-iphone-duo-the-intelligent-personal-hub-apple-watch-audio-intelligence/](https://stratechery.com/2026/the-iphone-duo-the-intelligent-personal-hub-apple-watch-audio-intelligence/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. EFI Pairs Without One-Way Puzzles: Oracle Separations from Communication Complexity
+
+**Summary:** EFI pairs (Brakerski, Canetti, and Qian, ITCS 2023) and one-way puzzles (Khurana and Tomer, STOC 2024) are the leading candidates for the minimal assumption of quantum cryptography.
+
+**Why it matters:** The first are efficiently preparable quantum states, statistically far yet computationally indistinguishable; the second are classical puzzles, easy to sample and hard to solve.
+
+**Link:** [http://arxiv.org/abs/2609.11901v1](http://arxiv.org/abs/2609.11901v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Finishing the Task Is Not Enough: Evaluating Agent Resilience and Considerate Participation under Accumulating Challenge
+
+**Summary:** arXiv:2609.10724v1 Announce Type: new Abstract: Sustained deployment of generative AI agents requires more than isolated task success.
+
+**Why it matters:** Agents must remain useful across repeated interactions, changing conditions, and dependencies on people within shared workflows, especially as technical, human, and operational disruptions accumulate 
+
+**Link:** [https://arxiv.org/abs/2609.10724](https://arxiv.org/abs/2609.10724) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Studying Without a Syllabus: Task-Agnostic Environment Preprocessing
+
+**Summary:** arXiv:2609.10824v1 Announce Type: new Abstract: Before an LLM agent tackles tasks in a new environment, it can inspect available corpora and tools and construct reusable resources such as indices, scripts, or procedural guidance.
+
+**Why it matters:** Most automated adaptation methods, however, rely on task examples, trajectories, or evaluation feedback to decide what to build.
+
+**Link:** [https://arxiv.org/abs/2609.10824](https://arxiv.org/abs/2609.10824) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Demystifying the Privacy-Utility Trade-off in LLM Interactions
+
+**Summary:** arXiv:2609.10992v1 Announce Type: new Abstract: The integration of Large Language Models into daily tasks relies on context-rich instructions, inevitably exposing sensitive user information.
+
+**Why it matters:** Current privacy-preserving methods typically employ context-agnostic static rules, causing severe utility degradation.
+
+**Link:** [https://arxiv.org/abs/2609.10992](https://arxiv.org/abs/2609.10992) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. OpenAI Does Math, Reward-Hacking, Meta Launches Personal Agent
+
+**Summary:** OpenAI solving one of the most famous math problems is extremely impressive, and of little impact to most people's lives; Meta's Muse agent launch has the potential to be the exact opposite.
+
+**Why it matters:** New development in openai does math, reward-hacking, meta launches personal agent.
+
+**Link:** [https://stratechery.com/2026/openai-does-math-reward-hacking-meta-launches-personal-agent/](https://stratechery.com/2026/openai-does-math-reward-hacking-meta-launches-personal-agent/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED | **Tags:** `Security`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-11. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-12. Items are ranked by automated relevance scoring; verify before acting.*
