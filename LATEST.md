@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-15
+# Daily Edge Brief — 2026-09-16
 
 ## TL;DR
 
-- Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models (LLMs). [LLM] [Reasoning]
-- arXiv:2609.13457v1 Announce Type: new Abstract: Timeseries multimodal large language models (TS-MLLMs) have recently begun leveraging the reasoning capabilities of large language models (LLMs) for question-answering tasks. [LLM] [Reasoning] [Multimodal]
-- arXiv:2609.13518v1 Announce Type: new Abstract: We present GeoTTER, a novel framework that redefines optimal transport in the realm of zero-shot classification. [DeFi]
-- Per-matrix singular value decomposition (SVD) truncation is Eckart-Young optimal in the whitened Frobenius norm, but errors from independently compressed matrices compound through the block's nonlinear forward pass. [LLM]
-- We introduce loss-conditioned state execution, a model-agnostic method that decides whether to execute a world model's fixed feasible proposal or retain the current state. 
-- arXiv:2609.13466v1 Announce Type: new Abstract: Enterprise AI adoption has reached 78% of organizations globally, yet the infrastructure to govern that adoption has not kept pace. [DeFi] [Scaling]
+- arXiv:2609.16053v1 Announce Type: new Abstract: Long-term memory is essential for LLM-based agents operating over extended interactions. [LLM] [Security] [DeFi]
+- Large language model (LLM) agents exhibit strong language-generation and problem-solving capabilities, yet suffer from three structural limitations: personality drift, non-evolutionary reflection, and the absence of a self-other boundary. [LLM]
+- arXiv:2609.16245v1 Announce Type: new Abstract: Long-horizon scientific discovery requires agents to alternate between exploration, disciplined execution, and critical reassessment as evidence changes. [LLM]
+- Small differences on coding-agent leaderboards are often read as an ordering of systems. 
+- arXiv:2609.16305v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly operate over long-horizon interactions involving tool use, persistent state, evolving authorization, and external environment feedback. [LLM]
+- LLM watermarking helps trace the origin of generated text, but faces stealing attacks that recover watermark information, scrubbing attacks that remove watermark signals, and spoofing attacks that forge text accepted as watermarked. [LLM] [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. Bellman Policy Optimization
+### 1. Retrieval-Driven Memory Reconsolidation for Long-Term LLM Agents
 
-**Summary:** Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models (LLMs).
+**Summary:** arXiv:2609.16053v1 Announce Type: new Abstract: Long-term memory is essential for LLM-based agents operating over extended interactions.
 
-**Why it matters:** We introduce Bellman Policy Optimization (BPO), a critic-free method derived from Policy Mirror Descent (PMD).
+**Why it matters:** Existing memory systems primarily update memory when new information arrives, treating retrieval as the endpoint of memory access rather than a driver of memory evolution.
 
-**Link:** [http://arxiv.org/abs/2609.15987v1](http://arxiv.org/abs/2609.15987v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.16053](https://arxiv.org/abs/2609.16053) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. TimeThink: Eliciting Compositional Reasoning in Timeseries Large Language Models
-
-**Summary:** arXiv:2609.13457v1 Announce Type: new Abstract: Timeseries multimodal large language models (TS-MLLMs) have recently begun leveraging the reasoning capabilities of large language models (LLMs) for question-answering tasks.
-
-**Why it matters:** However, these models often fail to capture dynamic temporal patterns, providing only implicit reasoning that lacks the underlying explanations critical for high-stakes applications like healthcare.
-
-**Link:** [https://arxiv.org/abs/2609.13457](https://arxiv.org/abs/2609.13457) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
 
 
-### 3. GeoTTER: Leveraging Local Geometry of Optimal Transport for Zero-Shot Classification
+### 2. Self-Emergence Agent Architecture:Behavior-Inertia HMM, Reflexive Metacognition,and Social-Contrastive Self-Modeling
 
-**Summary:** arXiv:2609.13518v1 Announce Type: new Abstract: We present GeoTTER, a novel framework that redefines optimal transport in the realm of zero-shot classification.
+**Summary:** Large language model (LLM) agents exhibit strong language-generation and problem-solving capabilities, yet suffer from three structural limitations: personality drift, non-evolutionary reflection, and the absence of a self-other boundary.
 
-**Why it matters:** Conventional methods often suffer from miscalibration and a lack of adaptability, as they rely on fixed cost matrices derived solely from pre-trained model embeddings.
+**Why it matters:** Existing generative-agent simulations rely on static memory and fixed prompts, maintaining neither behavioral inertia nor endogenous self-evolution.
 
-**Link:** [https://arxiv.org/abs/2609.13518](https://arxiv.org/abs/2609.13518) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Per-Matrix Optimality Is Not Enough: Three-Level Optimization for Low-Rank LLM Compression
-
-**Summary:** Per-matrix singular value decomposition (SVD) truncation is Eckart-Young optimal in the whitened Frobenius norm, but errors from independently compressed matrices compound through the block's nonlinear forward pass.
-
-**Why it matters:** Inspired in part by hierarchical variational optimization in quantum many-body methods, we introduce a three-level chain that widens optimization scope from individual matrices to Transformer blocks t
-
-**Link:** [http://arxiv.org/abs/2609.15838v1](http://arxiv.org/abs/2609.15838v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.17331v1](http://arxiv.org/abs/2609.17331v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. When Should a World Model Move? Loss-Conditioned State Execution
+### 3. Metacognitive Steering: Learning the Structure of Scientific Judgment
 
-**Summary:** We introduce loss-conditioned state execution, a model-agnostic method that decides whether to execute a world model's fixed feasible proposal or retain the current state.
+**Summary:** arXiv:2609.16245v1 Announce Type: new Abstract: Long-horizon scientific discovery requires agents to alternate between exploration, disciplined execution, and critical reassessment as evidence changes.
 
-**Why it matters:** Predictive informativeness alone, however, does not establish whether an update will reduce downstream loss.
+**Why it matters:** Current language models are trained primarily on the products of science and optimized using outcome-level signals, providing limited supervision for these process-level shifts in scientific judgment.
 
-**Link:** [http://arxiv.org/abs/2609.15801v1](http://arxiv.org/abs/2609.15801v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.16245](https://arxiv.org/abs/2609.16245) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead
+
+**Summary:** Small differences on coding-agent leaderboards are often read as an ordering of systems.
+
+**Why it matters:** We audit whether the published verdicts support this reading, using 254 SWE-bench submissions across four splits without running models.
+
+**Link:** [http://arxiv.org/abs/2609.17394v1](http://arxiv.org/abs/2609.17394v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 5. BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using Agents
+
+**Summary:** arXiv:2609.16305v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly operate over long-horizon interactions involving tool use, persistent state, evolving authorization, and external environment feedback.
+
+**Why it matters:** In such settings, safety failures may emerge only after multiple turns, yet existing evaluations often reduce agent behavior to task or attack success, obscuring whether an agent acts, refuses, or rem
+
+**Link:** [https://arxiv.org/abs/2609.16305](https://arxiv.org/abs/2609.16305) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Governing at Machine Speed: An Adaptive Intelligence Architecture for Real-Time AI Policy Enforcement
+### 1. MarkSec: Capability-Aware Evaluation of Adversarial Attacks Against LLM Watermarks
 
-**Summary:** arXiv:2609.13466v1 Announce Type: new Abstract: Enterprise AI adoption has reached 78% of organizations globally, yet the infrastructure to govern that adoption has not kept pace.
+**Summary:** LLM watermarking helps trace the origin of generated text, but faces stealing attacks that recover watermark information, scrubbing attacks that remove watermark signals, and spoofing attacks that forge text accepted as watermarked.
 
-**Why it matters:** This paper identifies and characterizes the attestation deficit, a structural condition in which organizations maintain governance policies but cannot produce auditable, tamper-evident evidence of enf
+**Why it matters:** These attacks are often studied in isolation, leaving their connections unclear.
 
-**Link:** [https://arxiv.org/abs/2609.13466](https://arxiv.org/abs/2609.13466) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.16681v1](http://arxiv.org/abs/2609.16681v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
 
 
-### 2. Bitcoin production rebounds in August for BitFuFu, edges higher at CleanSpark as Canaan slips
+### 2. Type-IV Code Clone Detection via Layer-Wise Non-Contrastive Representation Learning
 
-**Summary:** Canaan sold its entire ETH position and 54 BTC, using part of the proceeds to repurchase 13.6 million shares.
+**Summary:** Software clones are fragments of code that are similar or functionally equivalent to each other.
 
-**Why it matters:** New development in bitcoin production rebounds in august for bitfufu, edges higher at cleanspark as canaan slips.
+**Why it matters:** They pose significant challenges for maintenance, refactoring, and bug detection.
 
-**Link:** [https://www.theblock.co/news/markets/2026-09-14-bitcoin-production-rebounds-august-bitfufu-edges-higher-cleanspark-canaan-slips-414660](https://www.theblock.co/news/markets/2026-09-14-bitcoin-production-rebounds-august-bitfufu-edges-higher-cleanspark-canaan-slips-414660) | Source: The Block
+**Link:** [http://arxiv.org/abs/2609.17338v1](http://arxiv.org/abs/2609.17338v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Quoting Laurie Voss
+### 3. Differentially Private Semantic Plans for Aggregate Insight Generation
 
-**Summary:** The cost of writing code collapsed, and the cost of reviewing, fixing and operating it is following, and I'm assuming it gets there.
+**Summary:** arXiv:2609.16283v1 Announce Type: new Abstract: {URANIA} provides end-to-end differential privacy (DP) for summaries of data-dependent clusters.
 
-**Why it matters:** What's left of making software is finding out what people actually want, defining it precisely, and making it pleasant to use.
+**Why it matters:** However, its cluster--keyword release does not directly provide collection-wide aggregates for semantic concepts defined independently of the protected corpus.
 
-**Link:** [https://simonwillison.net/2026/Sep/14/laurie-voss/](https://simonwillison.net/2026/Sep/14/laurie-voss/) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2609.16283](https://arxiv.org/abs/2609.16283) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. DeFi Development Corp expands Solana treasury to 2.39 million SOL, sets up $300 million CHAD ATM
+### 4. Closing the Loop: Bidirectional Fully Encrypted Protocols
 
-**Summary:** The Solana treasury company established a $300 million at-the-market offering for its CHAD perpetual preferred stock.
+**Summary:** Fully encrypted protocols (FEPs) provide encrypted channels that make all protocol-generated bytes computationally indistinguishable from uniform random strings.
 
-**Why it matters:** New development in defi development corp expands solana treasury to 2.39 million sol, sets up $300 million chad atm.
+**Why it matters:** Several previous works have explored security definitions and constructions of unidirectional FEPs: protocols in which one party acts only as a sender, and the other acts only as a receiver.
 
-**Link:** [https://www.theblock.co/news/markets/2026-09-14-defi-development-corp-expands-solana-treasury-2-39-million-sol-sets-300-million-chad-atm-414633](https://www.theblock.co/news/markets/2026-09-14-defi-development-corp-expands-solana-treasury-2-39-million-sol-sets-300-million-chad-atm-414633) | Source: The Block
+**Link:** [http://arxiv.org/abs/2609.17397v1](http://arxiv.org/abs/2609.17397v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 5. Symbiosis says it recovered 15 BTC after Bitcoin bridge exploit, offers attacker 20% bounty
+### 5. The Functionalizer: Lossless Functional Decomposition for Subword Tokenization
 
-**Summary:** Blockchain security firm Blockaid said roughly 46.1 billion syBTC were minted but the attacker realized only about $336,000 in proceeds.
+**Summary:** arXiv:2609.15991v1 Announce Type: new Abstract: Standard subword tokenizers either treat every orthographic variation of a word (such as hello, Hello, HELLO, and H\'ello) as unrelated vocabulary entries, which fragments the embedding space, or discar
 
-**Why it matters:** New development in symbiosis says it recovered 15 btc after bitcoin bridge exploit, offers attacker 20% bounty.
+**Why it matters:** We present the Functionalizer, a lossless pre-tokenizer framework that factors orthographic and structural variations into a compositional opcode/operand prefix stream before tokenization: a canonical
 
-**Link:** [https://www.theblock.co/news/defi/2026-09-13-symbiosis-says-it-recovered-15-btc-after-bitcoin-bridge-exploit-offers-attacker-20-bounty-414568](https://www.theblock.co/news/defi/2026-09-13-symbiosis-says-it-recovered-15-btc-after-bitcoin-bridge-exploit-offers-attacker-20-bounty-414568) | Source: The Block
+**Link:** [https://arxiv.org/abs/2609.15991](https://arxiv.org/abs/2609.15991) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. A Machine Learning API for Earth Observation Data Cubes Based on openEO
+### 1. SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation
 
-**Summary:** arXiv:2609.13453v1 Announce Type: new Abstract: Earth Observation (EO) data are increasingly organized as spatio-temporal data cubes, while machine learning (ML) methods operate on tabular feature matrices or structured tensor inputs.
+**Summary:** arXiv:2609.16099v1 Announce Type: new Abstract: Robust aggregation methods for federated learning quietly rest on a fragile assumption: that whoever shows up in a given round is a fair sample of the full population.
 
-**Why it matters:** This mismatch forces platform-specific transformations that are difficult to reproduce or transfer across cloud infrastructures.
+**Why it matters:** In practice, they rarely are.
 
-**Link:** [https://arxiv.org/abs/2609.13453](https://arxiv.org/abs/2609.13453) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.16099](https://arxiv.org/abs/2609.16099) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. Cost Characterization of Vertically Partitioned Federated Knowledge Graphs
-
-**Summary:** arXiv:2609.13664v1 Announce Type: new Abstract: Knowledge graphs are increasingly distributed across autonomous organizations that share an entity space but own disjoint subsets of relations, forming a vertical partition.
-
-**Why it matters:** Answering a multi-hop query may require combining facts from several silos, making the partitioning strategy a key data management decision that affects communication, indexing, load balance, and quer
-
-**Link:** [https://arxiv.org/abs/2609.13664](https://arxiv.org/abs/2609.13664) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates` `Scaling`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Efficient Online Inverse Optimization with $O(d)$ Regret
+### 2. Psychological Effects of Cultural Upheavals from Millions of Song Lyrics Over 100 Years
 
-**Summary:** arXiv:2609.13440v1 Announce Type: new Abstract: We give a deterministic algorithm for online inverse linear optimization with regret $O(d)$, uniform in the horizon and $O(d^{2})$ time per round.
+**Summary:** Cultural upheavals impact many aspects of social life, and many studies have investigated their impact on language patterns.
 
-**Why it matters:** A bound of this order was obtained recently by Dewasurendra, settling a question of Gollapudi et al.\ and of Oki and Sakaue, but by an improper rule that enumerates covers at every scale and costs $T^
+**Why it matters:** However, few investigations have isolated the impact of upheavals on individuals at scale in popular media.
 
-**Link:** [https://arxiv.org/abs/2609.13440](https://arxiv.org/abs/2609.13440) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.17225v1](http://arxiv.org/abs/2609.17225v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. CiteGuard-RAG: A Validation-Centered AI System for Evidence-Grounded Question Answering
+### 3. A Dynamic Aggregation Strategy Enhanced Efficient Global Optimization Algorithm for Solving High-Dimensional Turbomachinery Design Problems
 
-**Summary:** Retrieval-augmented generation (RAG) can improve access to complex information; however, retrieving evidence alone does not ensure that answers are grounded, citation-valid, or appropriately refused.
+**Summary:** arXiv:2609.16067v1 Announce Type: new Abstract: In order to solve the high-dimensional ($d 30$) expensive black-box problems within budget, an efficient global optimization (EGO) algorithm with a dynamic aggregation strategy is proposed, labeled as D
 
-**Why it matters:** This paper introduces CiteGuard-RAG, a validation-centered AI system for evidence-grounded question answering.
+**Why it matters:** Specifically, the DA-EGO decomposes the original high-dimensional design space into a set of low-dimensional subspaces for efficient surrogate-based optimization search, and the optimal solutions of s
 
-**Link:** [http://arxiv.org/abs/2609.15830v1](http://arxiv.org/abs/2609.15830v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.16067](https://arxiv.org/abs/2609.16067) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Single Document Extractive Summarization using Domination in Hypergraph
+
+**Summary:** arXiv:2609.15993v1 Announce Type: new Abstract: Automatic Text Summarization (ATS) in Natural Language Processing has been an important task in Information Retrieval.
+
+**Why it matters:** It compresses a document to create a summary that captures all the relevant and important information conveyed in the document.
+
+**Link:** [https://arxiv.org/abs/2609.15993](https://arxiv.org/abs/2609.15993) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Fraglingo: Molecular Design via Attachment-Aware Autoregressive Fragment Generation
+### 5. Bridging the Confidence Gap: Temperature Scaling for Calibrating Test-Time Prompt Tuning
 
-**Summary:** arXiv:2609.13519v1 Announce Type: new Abstract: Molecular design is most effective when generation mirrors the edits chemists actually make: extending a scaffold, replacing a substituent, or decorating a scaffold at a specified attachment site while 
+**Summary:** Test-time prompt tuning (TPT) enables adaptation on a single test instance, achieving improved accuracy but often sacrificing calibration performance.
 
-**Why it matters:** Fragment-based molecular design naturally supports this workflow, yet existing approaches often separate fragment selection from attachment prediction, first choosing a fragment from a fixed vocabular
+**Why it matters:** Most existing calibration methods introduce additional regularization terms to promote dispersion across text embeddings and reduce calibration error, yet these methods often suffer from a drop in acc
 
-**Link:** [https://arxiv.org/abs/2609.13519](https://arxiv.org/abs/2609.13519) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.17386v1](http://arxiv.org/abs/2609.17386v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning` `Scaling`
 
 
 ## Deep Cuts
 
-### 1. Converge Then Diversify: Decoupling Convergence and Diversity in Multi-Objective Bayesian Optimisation
+### 1. ReDraft, Don't Just Distill: Reference-Driven Revision for Continual VLLM Post-Training
 
-**Summary:** arXiv:2609.13396v1 Announce Type: new Abstract: Multi-objective Bayesian optimisation (MOBO) is a sample-efficient approach for optimising expensive black-box functions with multiple objectives.
+**Summary:** arXiv:2609.16639v1 Announce Type: new Abstract: Continual post-training of large multimodal models should add new capabilities while preserving those from pre-training, and the two goals pull in opposite directions.
 
-**Why it matters:** In MOBO, the goal is to adequately approximate the Pareto front; that is, to obtain a high-quality solution set with 1) good convergence (closeness to the Pareto front) and 2) good diversity (spread a
+**Why it matters:** SFT gives explicit target supervision that learns a task from near-zero accuracy, but its off-policy targets move the model far enough to cause forgetting; on-policy methods such as RLVR and self-dist
 
-**Link:** [https://arxiv.org/abs/2609.13396](https://arxiv.org/abs/2609.13396) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.16639](https://arxiv.org/abs/2609.16639) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Root-Cause Attribution Is a Search Problem: Continual Search for Long-Horizon Agent Failures
-
-**Summary:** arXiv:2609.13463v1 Announce Type: new Abstract: The increasing deployment of AI agents in long-horizon tasks yields massive execution logs.
-
-**Why it matters:** Diagnosing failures within these records is crucial for reliability, as it transforms outcome-level signals into actionable interventions.
-
-**Link:** [https://arxiv.org/abs/2609.13463](https://arxiv.org/abs/2609.13463) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 3. Lexical Prompt Compression for Large Language Models: A Training-Free, Deterministic Pipeline with Empirical Pareto Analysis Across Eleven Task Categories
+### 2. OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning
 
-**Summary:** arXiv:2609.13154v1 Announce Type: new Abstract: Recent advances in large language models (LLMs) have made prompts increasingly large and complex.
+**Summary:** arXiv:2609.16057v1 Announce Type: new Abstract: Unified multimodal large language models (MLLMs) and multi-agent systems have advanced visual generation.
 
-**Why it matters:** Techniques such as chain-of-thought reasoning (Wei et al., 2022) and in-context learning (Brown et al., 2020) frequently push real-world prompts past several thousand tokens, increasing inference cost
+**Why it matters:** However, three limitations remain.
 
-**Link:** [https://arxiv.org/abs/2609.13154](https://arxiv.org/abs/2609.13154) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.16057](https://arxiv.org/abs/2609.16057) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 3. Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act
+
+**Summary:** arXiv:2609.16268v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly interleave natural language reasoning with external tools such as web search and code execution.
+
+**Why it matters:** These tool-use policies are often optimized via reinforcement learning (RL), which can amplify spurious correlations in the training data.
+
+**Link:** [https://arxiv.org/abs/2609.16268](https://arxiv.org/abs/2609.16268) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Same Patient, Different Order: Action-Level Reliability of Clinical LLM Agents Under Repeated Runs
+### 4. How Humans and LLMs Read Gender into Gender-Neutral Physical Descriptions
 
-**Summary:** arXiv:2609.13582v1 Announce Type: new Abstract: A clinical agent benchmark can report the same verdict on identical inputs while the agent files a materially different order on each run.
+**Summary:** arXiv:2609.16366v1 Announce Type: new Abstract: When foundation models describe people, recent work in AI fairness, accessibility, and ethics recommends avoiding inferred identity labels (e.g., "she", "his") in favor of seemingly "objective" physical
 
-**Why it matters:** Such agents order tests, request medications and place referrals, yet benchmarks typically score one run per task and rarely ask whether identical inputs produce identical actions; MedAgentBench, the 
+**Why it matters:** Yet whether such descriptive language achieves gender-neutral communication remains an open empirical question.
 
-**Link:** [https://arxiv.org/abs/2609.13582](https://arxiv.org/abs/2609.13582) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.16366](https://arxiv.org/abs/2609.16366) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 5. LayerRoute: Adaptive Layer-Skipping with LoRA-Preserved Quality for Efficient LLM Inference
+### 5. Register Tokens for Bounded-State Reasoning in Diffusion Language Models
 
-**Summary:** arXiv:2609.13682v1 Announce Type: new Abstract: We introduce LayerRoute, a parameter-efficient method for adaptive transformer layer-skipping that combines per-layer hard-gated routing (trained via a straight-through estimator) with joint LoRA fine-t
+**Summary:** arXiv:2609.16372v1 Announce Type: new Abstract: Masked diffusion language models (dLLMs) generate text by iteratively denoising masked tokens with bidirectional attention.
 
-**Why it matters:** LayerRoute augments each of the 24 transformer blocks in Qwen2.5-0.5B-Instruct with a lightweight per-layer router (~21.5K parameters) and LoRA adapters (rank 8, ~1.08M parameters), training both join
+**Why it matters:** Extending reasoning across generation chunks normally requires keeping earlier generated text in context.
 
-**Link:** [https://arxiv.org/abs/2609.13682](https://arxiv.org/abs/2609.13682) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.16372](https://arxiv.org/abs/2609.16372) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-16. Items are ranked by automated relevance scoring; verify before acting.*
