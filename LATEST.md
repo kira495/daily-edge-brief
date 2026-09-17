@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-16
+# Daily Edge Brief — 2026-09-17
 
 ## TL;DR
 
-- arXiv:2609.16053v1 Announce Type: new Abstract: Long-term memory is essential for LLM-based agents operating over extended interactions. [LLM] [Security] [DeFi]
-- Large language model (LLM) agents exhibit strong language-generation and problem-solving capabilities, yet suffer from three structural limitations: personality drift, non-evolutionary reflection, and the absence of a self-other boundary. [LLM]
-- arXiv:2609.16245v1 Announce Type: new Abstract: Long-horizon scientific discovery requires agents to alternate between exploration, disciplined execution, and critical reassessment as evidence changes. [LLM]
-- Small differences on coding-agent leaderboards are often read as an ordering of systems. 
-- arXiv:2609.16305v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly operate over long-horizon interactions involving tool use, persistent state, evolving authorization, and external environment feedback. [LLM]
-- LLM watermarking helps trace the origin of generated text, but faces stealing attacks that recover watermark information, scrubbing attacks that remove watermark signals, and spoofing attacks that forge text accepted as watermarked. [LLM] [DeFi] [Regulation]
+- Multimodal coding agents are expected to turn visual inputs into usable artifacts, and they act through a harness, the layer of tools, context management, and execution environment around the model. [Multimodal]
+- arXiv:2609.17816v1 Announce Type: new Abstract: Solomonoff induction frames prediction as a mixture over computable hypotheses, typically leading to identification of the true environment. 
+- arXiv:2609.17837v1 Announce Type: new Abstract: Hybrid domain decomposition methods provide a flexible framework for coupling full order models (FOMs) and reduced order models (ROMs), but typically assume the model assigned to each subdomain is fixed 
+- Agent benchmarks are substantially more costly to evaluate than conventional LLM benchmarks. [LLM]
+- arXiv:2609.17695v1 Announce Type: new Abstract: A large language model (LLM) agent can follow more graph paths without acquiring more independent evidence. [LLM]
+- arXiv:2609.18004v1 Announce Type: new Abstract: Active imitation learning reduces expert effort by allowing a learner to request the demonstrations it needs. 
 
 ## AI Research
 
-### 1. Retrieval-Driven Memory Reconsolidation for Long-Term LLM Agents
+### 1. ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts
 
-**Summary:** arXiv:2609.16053v1 Announce Type: new Abstract: Long-term memory is essential for LLM-based agents operating over extended interactions.
+**Summary:** Multimodal coding agents are expected to turn visual inputs into usable artifacts, and they act through a harness, the layer of tools, context management, and execution environment around the model.
 
-**Why it matters:** Existing memory systems primarily update memory when new information arrives, treating retrieval as the endpoint of memory access rather than a driver of memory evolution.
+**Why it matters:** Existing evaluations often isolate short tool calls, API traces, or screenshot resemblance, and a low score under these proxies cannot say whether the model saw poorly, planned poorly, or was failed b
 
-**Link:** [https://arxiv.org/abs/2609.16053](https://arxiv.org/abs/2609.16053) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.18844v1](http://arxiv.org/abs/2609.18844v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
-
-
-### 2. Self-Emergence Agent Architecture:Behavior-Inertia HMM, Reflexive Metacognition,and Social-Contrastive Self-Modeling
-
-**Summary:** Large language model (LLM) agents exhibit strong language-generation and problem-solving capabilities, yet suffer from three structural limitations: personality drift, non-evolutionary reflection, and the absence of a self-other boundary.
-
-**Why it matters:** Existing generative-agent simulations rely on static memory and fixed prompts, maintaining neither behavioral inertia nor endogenous self-evolution.
-
-**Link:** [http://arxiv.org/abs/2609.17331v1](http://arxiv.org/abs/2609.17331v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 3. Metacognitive Steering: Learning the Structure of Scientific Judgment
+### 2. The Free Inference Dimension: Complexity Measure for Zero-Collision Navigation under Hypothesis Mixtures
 
-**Summary:** arXiv:2609.16245v1 Announce Type: new Abstract: Long-horizon scientific discovery requires agents to alternate between exploration, disciplined execution, and critical reassessment as evidence changes.
+**Summary:** arXiv:2609.17816v1 Announce Type: new Abstract: Solomonoff induction frames prediction as a mixture over computable hypotheses, typically leading to identification of the true environment.
 
-**Why it matters:** Current language models are trained primarily on the products of science and optimized using outcome-level signals, providing limited supervision for these process-level shifts in scientific judgment.
+**Why it matters:** In a finite meta-reinforcement learning setting with nested constraint families, in our previous work, we observe a different regime: a value-mixture (VM) agent achieves near-optimal, zero-collision n
 
-**Link:** [https://arxiv.org/abs/2609.16245](https://arxiv.org/abs/2609.16245) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead
-
-**Summary:** Small differences on coding-agent leaderboards are often read as an ordering of systems.
-
-**Why it matters:** We audit whether the published verdicts support this reading, using 254 SWE-bench submissions across four splits without running models.
-
-**Link:** [http://arxiv.org/abs/2609.17394v1](http://arxiv.org/abs/2609.17394v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.17816](https://arxiv.org/abs/2609.17816) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. BLINDSPOT: A Benchmark for Safety and Refusal Calibration in Long-Horizon Tool-Using Agents
+### 3. Adaptive hybrid coupling with operator inference, the overlapping Schwarz alternating method and reinforcement learning
 
-**Summary:** arXiv:2609.16305v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly operate over long-horizon interactions involving tool use, persistent state, evolving authorization, and external environment feedback.
+**Summary:** arXiv:2609.17837v1 Announce Type: new Abstract: Hybrid domain decomposition methods provide a flexible framework for coupling full order models (FOMs) and reduced order models (ROMs), but typically assume the model assigned to each subdomain is fixed
 
-**Why it matters:** In such settings, safety failures may emerge only after multiple turns, yet existing evaluations often reduce agent behavior to task or attack success, obscuring whether an agent acts, refuses, or rem
+**Why it matters:** This is limiting for transient problems in which localized features propagate through the domain and the regions requiring high-fidelity resolution change over time.
 
-**Link:** [https://arxiv.org/abs/2609.16305](https://arxiv.org/abs/2609.16305) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17837](https://arxiv.org/abs/2609.17837) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Beyond Outcomes: Dual-View Relational Learning for Efficient Agent Benchmarking
+
+**Summary:** Agent benchmarks are substantially more costly to evaluate than conventional LLM benchmarks.
+
+**Why it matters:** Benchmark compression is therefore a natural solution, yet existing methods primarily model redundancy in task--model final-score distributions, which is important in agentic evaluation.
+
+**Link:** [http://arxiv.org/abs/2609.18909v1](http://arxiv.org/abs/2609.18909v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. GraphEcho: Structural Redundancy and Evidence Provenance in LLM Graph Agents
+
+**Summary:** arXiv:2609.17695v1 Announce Type: new Abstract: A large language model (LLM) agent can follow more graph paths without acquiring more independent evidence.
+
+**Why it matters:** GraphEcho tests whether agents mistake these repeated encounters for additional corroboration.
+
+**Link:** [https://arxiv.org/abs/2609.17695](https://arxiv.org/abs/2609.17695) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. MarkSec: Capability-Aware Evaluation of Adversarial Attacks Against LLM Watermarks
+### 1. Missing Bridges: Composition-Aware Active Imitation Learning
 
-**Summary:** LLM watermarking helps trace the origin of generated text, but faces stealing attacks that recover watermark information, scrubbing attacks that remove watermark signals, and spoofing attacks that forge text accepted as watermarked.
+**Summary:** arXiv:2609.18004v1 Announce Type: new Abstract: Active imitation learning reduces expert effort by allowing a learner to request the demonstrations it needs.
 
-**Why it matters:** These attacks are often studied in isolation, leaving their connections unclear.
+**Why it matters:** Existing methods typically select these requests for their expected information gain about the expert policy.
 
-**Link:** [http://arxiv.org/abs/2609.16681v1](http://arxiv.org/abs/2609.16681v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Regulation`
-
-
-### 2. Type-IV Code Clone Detection via Layer-Wise Non-Contrastive Representation Learning
-
-**Summary:** Software clones are fragments of code that are similar or functionally equivalent to each other.
-
-**Why it matters:** They pose significant challenges for maintenance, refactoring, and bug detection.
-
-**Link:** [http://arxiv.org/abs/2609.17338v1](http://arxiv.org/abs/2609.17338v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.18004](https://arxiv.org/abs/2609.18004) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Differentially Private Semantic Plans for Aggregate Insight Generation
+### 2. Learning Lyapunov Operators for Nonlinear Systems
 
-**Summary:** arXiv:2609.16283v1 Announce Type: new Abstract: {URANIA} provides end-to-end differential privacy (DP) for summaries of data-dependent clusters.
+**Summary:** Constructing Lyapunov functions for nonlinear dynamical systems is a central problem in stability analysis, yet remains challenging.
 
-**Why it matters:** However, its cluster--keyword release does not directly provide collection-wide aggregates for semantic concepts defined independently of the protected corpus.
+**Why it matters:** Lyapunov functions are commonly characterized as solutions to first-order partial differential equations (PDEs), but these solutions are typically obtained for single systems, limiting their reuse acr
 
-**Link:** [https://arxiv.org/abs/2609.16283](https://arxiv.org/abs/2609.16283) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.18894v1](http://arxiv.org/abs/2609.18894v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Closing the Loop: Bidirectional Fully Encrypted Protocols
+### 3. Hamming Ideals and Grobner Bases for ISD-like Syndrome Decoding
 
-**Summary:** Fully encrypted protocols (FEPs) provide encrypted channels that make all protocol-generated bytes computationally indistinguishable from uniform random strings.
+**Summary:** We investigate an algebraic approach to the Syndrome Decoding Problem, based on a reformulation of the Hamming weight constraint and its integration with the Information Set Decoding paradigm.
 
-**Why it matters:** Several previous works have explored security definitions and constructions of unidirectional FEPs: protocols in which one party acts only as a sender, and the other acts only as a receiver.
+**Why it matters:** We begin with a systematic analysis of the Hamming variety, deriving its defining equations in terms of elementary symmetric functions.
 
-**Link:** [http://arxiv.org/abs/2609.17397v1](http://arxiv.org/abs/2609.17397v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.18866v1](http://arxiv.org/abs/2609.18866v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Security` `DeFi`
 
 
-### 5. The Functionalizer: Lossless Functional Decomposition for Subword Tokenization
+### 4. One Color Preprocessing Improves DSATUR
 
-**Summary:** arXiv:2609.15991v1 Announce Type: new Abstract: Standard subword tokenizers either treat every orthographic variation of a word (such as hello, Hello, HELLO, and H\'ello) as unrelated vocabulary entries, which fragments the embedding space, or discar
+**Summary:** arXiv:2609.17633v1 Announce Type: new Abstract: The Graph Coloring Problem (GCP) is NP-hard and DSATUR stands as one of the fastest heuristics for it despite producing colorings that typically use more colors than state-of-the-art coloring algorithms
 
-**Why it matters:** We present the Functionalizer, a lossless pre-tokenizer framework that factors orthographic and structural variations into a compositional opcode/operand prefix stream before tokenization: a canonical
+**Why it matters:** We propose SSLD (Semidefinite Spectral Learning with DSATUR), which improves DSATUR by preprocessing a first good color class before letting DSATUR complete coloring the rest of the given graph.
 
-**Link:** [https://arxiv.org/abs/2609.15991](https://arxiv.org/abs/2609.15991) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17633](https://arxiv.org/abs/2609.17633) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Physics-Constrained Digital Twins for Sensor Integrity in Urban Pedestrian Flow: Detecting Stealthy False Data Injection with Conformal Guarantees
+
+**Summary:** arXiv:2609.17635v1 Announce Type: new Abstract: City pedestrian counting systems now feed economic indicators, planning decisions and safety operations, yet the twins built on top of them treat the incoming stream as ground truth.
+
+**Why it matters:** We study what happens when it is not.
+
+**Link:** [https://arxiv.org/abs/2609.17635](https://arxiv.org/abs/2609.17635) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. SWB-DM: A Calibrated Sliced-Wasserstein-Barycenter Aggregator with Delayed-Momentum Caching for Byzantine-Robust Federated Learning under Partial Participation
+### 1. A Systematic Evaluation of the COTQ Provincial Land Cover Product: Structural Consistency, Spectral Separability, and Relative Positioning Against ESA, ESRI, and Google Products
 
-**Summary:** arXiv:2609.16099v1 Announce Type: new Abstract: Robust aggregation methods for federated learning quietly rest on a fragile assumption: that whoever shows up in a given round is a fair sample of the full population.
+**Summary:** arXiv:2609.17731v1 Announce Type: new Abstract: High-resolution land use and land cover (LULC) products derived from Sentinel-2 imagery are widely used for environmental monitoring and land management, yet their performance can vary across regions wi
 
-**Why it matters:** In practice, they rarely are.
+**Why it matters:** In Quebec, these limitations motivated the development of a provincial 10-m land-cover product, the COTQ, designed to support annual monitoring of land occupation and soil artific
 
-**Link:** [https://arxiv.org/abs/2609.16099](https://arxiv.org/abs/2609.16099) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17731](https://arxiv.org/abs/2609.17731) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Psychological Effects of Cultural Upheavals from Millions of Song Lyrics Over 100 Years
-
-**Summary:** Cultural upheavals impact many aspects of social life, and many studies have investigated their impact on language patterns.
-
-**Why it matters:** However, few investigations have isolated the impact of upheavals on individuals at scale in popular media.
-
-**Link:** [http://arxiv.org/abs/2609.17225v1](http://arxiv.org/abs/2609.17225v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. A Dynamic Aggregation Strategy Enhanced Efficient Global Optimization Algorithm for Solving High-Dimensional Turbomachinery Design Problems
+### 2. Fast Learning Rates for Physics-Informed Kernel Methods
 
-**Summary:** arXiv:2609.16067v1 Announce Type: new Abstract: In order to solve the high-dimensional ($d 30$) expensive black-box problems within budget, an efficient global optimization (EGO) algorithm with a dynamic aggregation strategy is proposed, labeled as D
+**Summary:** In physics-informed machine learning, a target function $u^*$ is learned from noisy value observations $y_i=u^*(x_i)+ _i$, together with differential information, given either by noisy observations $d_j=(Du^*)(z_j)+ξ_j$ or by a known physical constra
 
-**Why it matters:** Specifically, the DA-EGO decomposes the original high-dimensional design space into a set of low-dimensional subspaces for efficient surrogate-based optimization search, and the optimal solutions of s
+**Why it matters:** We consider the setting where $D$ is a linear differential operator and analyze a physics-informed kernel estimator $ u$ combining $n$ value observations and $m$ differential observations.
 
-**Link:** [https://arxiv.org/abs/2609.16067](https://arxiv.org/abs/2609.16067) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.18901v1](http://arxiv.org/abs/2609.18901v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Single Document Extractive Summarization using Domination in Hypergraph
+### 3. Myovox: Reading Speech from the Muscles of the Face
 
-**Summary:** arXiv:2609.15993v1 Announce Type: new Abstract: Automatic Text Summarization (ATS) in Natural Language Processing has been an important task in Information Retrieval.
+**Summary:** arXiv:2609.17548v1 Announce Type: new Abstract: Myovox, from myo (muscle) and vox (voice), decodes open-vocabulary English text from 31-channel surface electromyography (sEMG) recorded from the muscles of the face during vocalized speech.
 
-**Why it matters:** It compresses a document to create a summary that captures all the relevant and important information conveyed in the document.
+**Why it matters:** It takes the single-subject emg2speech General Corpus from a published 51.17% word error rate to 18.53%, in three separable moves, each measured in isolation.
 
-**Link:** [https://arxiv.org/abs/2609.15993](https://arxiv.org/abs/2609.15993) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17548](https://arxiv.org/abs/2609.17548) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Bridging the Confidence Gap: Temperature Scaling for Calibrating Test-Time Prompt Tuning
+### 4. ERPBench: A State-Grounded Evaluation Paradigm for Computer-Use Agents in Enterprise Software
 
-**Summary:** Test-time prompt tuning (TPT) enables adaptation on a single test instance, achieving improved accuracy but often sacrificing calibration performance.
+**Summary:** arXiv:2609.17885v1 Announce Type: new Abstract: Computer-use agents that operate through screenshots and simulated actions are advancing rapidly, yet their evaluation remains anchored to general desktop and web tasks.
 
-**Why it matters:** Most existing calibration methods introduce additional regularization terms to promote dispersion across text embeddings and reduce calibration error, yet these methods often suffer from a drop in acc
+**Why it matters:** Enterprise Resource Planning (ERP) systems run the finance, procurement, inventory, and customer operations of organizations worldwide, and pose distinct challenges for computer-use agents: dense inte
 
-**Link:** [http://arxiv.org/abs/2609.17386v1](http://arxiv.org/abs/2609.17386v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.17885](https://arxiv.org/abs/2609.17885) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Scaling`
+**Confidence:** MED
+
+
+### 5. How AI Assistants Respond to Repeated Abuse
+
+**Summary:** arXiv:2609.17547v1 Announce Type: new Abstract: AI assistants are expected to remain useful during difficult interactions, but little is known about how repeated verbal abuse changes their engagement with an otherwise benign task.
+
+**Why it matters:** We contribute a bilingual, multi-turn framework that separates hard disengagement, an unconditional statement of noncontinuation with no stated route to resume, from soft withdrawal, continued availab
+
+**Link:** [https://arxiv.org/abs/2609.17547](https://arxiv.org/abs/2609.17547) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. ReDraft, Don't Just Distill: Reference-Driven Revision for Continual VLLM Post-Training
+### 1. A Four-Stage Decomposition of Word-Problem Solving and Mechanistic Fragility in LLM Math Reasoning
 
-**Summary:** arXiv:2609.16639v1 Announce Type: new Abstract: Continual post-training of large multimodal models should add new capabilities while preserving those from pre-training, and the two goals pull in opposite directions.
+**Summary:** arXiv:2609.17804v1 Announce Type: new Abstract: Large language models solve grade-school math word problems with high accuracy, yet a single irrelevant clause inserted into the problem can collapse it.
 
-**Why it matters:** SFT gives explicit target supervision that learns a task from near-zero accuracy, but its off-policy targets move the model far enough to cause forgetting; on-policy methods such as RLVR and self-dist
+**Why it matters:** We reconcile these observations with a mechanistic account.
 
-**Link:** [https://arxiv.org/abs/2609.16639](https://arxiv.org/abs/2609.16639) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 2. OmniHarness: Harnessing Generalizable Visual Generation via Symbolic Policy Learning
-
-**Summary:** arXiv:2609.16057v1 Announce Type: new Abstract: Unified multimodal large language models (MLLMs) and multi-agent systems have advanced visual generation.
-
-**Why it matters:** However, three limitations remain.
-
-**Link:** [https://arxiv.org/abs/2609.16057](https://arxiv.org/abs/2609.16057) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. Spurious Tool Use: When RL Agents Learn the Wrong Reason to Act
-
-**Summary:** arXiv:2609.16268v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly interleave natural language reasoning with external tools such as web search and code execution.
-
-**Why it matters:** These tool-use policies are often optimized via reinforcement learning (RL), which can amplify spurious correlations in the training data.
-
-**Link:** [https://arxiv.org/abs/2609.16268](https://arxiv.org/abs/2609.16268) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17804](https://arxiv.org/abs/2609.17804) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. How Humans and LLMs Read Gender into Gender-Neutral Physical Descriptions
+### 2. OBC-Prune: Outcome-Based Calibration for Large Reasoning Model Pruning
 
-**Summary:** arXiv:2609.16366v1 Announce Type: new Abstract: When foundation models describe people, recent work in AI fairness, accessibility, and ethics recommends avoiding inferred identity labels (e.g., "she", "his") in favor of seemingly "objective" physical
+**Summary:** arXiv:2609.17890v1 Announce Type: new Abstract: Large reasoning models (LRMs) generate long chain-of-thought traces before answering, creating significant inference overhead.
 
-**Why it matters:** Yet whether such descriptive language achieves gender-neutral communication remains an open empirical question.
+**Why it matters:** Pruning can reduce this cost, but its effectiveness depends on the calibration data used to estimate parameter importance.
 
-**Link:** [https://arxiv.org/abs/2609.16366](https://arxiv.org/abs/2609.16366) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17890](https://arxiv.org/abs/2609.17890) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Register Tokens for Bounded-State Reasoning in Diffusion Language Models
+### 3. Multimodal Conditioning of Fine-Tuned Stable Diffusion XL for Controllable and Culturally Faithful Ulos Motif Generation
 
-**Summary:** arXiv:2609.16372v1 Announce Type: new Abstract: Masked diffusion language models (dLLMs) generate text by iteratively denoising masked tokens with bidirectional attention.
+**Summary:** arXiv:2609.17987v1 Announce Type: new Abstract: The traditional Batak Ulos weaving industry faces growing challenges in producing diverse, innovative motifs due to limitations in conventional, manually driven design methods.
 
-**Why it matters:** Extending reasoning across generation chunks normally requires keeping earlier generated text in context.
+**Why it matters:** This study proposes a multimodal generative framework integrating a fine-tuned Latent Diffusion Model (Stable Diffusion XL v1.0 via LoRA) with a Multimodal Large Language Model (LLaMA 1.5-7B) to enabl
 
-**Link:** [https://arxiv.org/abs/2609.16372](https://arxiv.org/abs/2609.16372) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.17987](https://arxiv.org/abs/2609.17987) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Regularized Least Squares Training of Quadratic Neural Networks with Applications to System Identification
+
+**Summary:** arXiv:2609.17654v1 Announce Type: new Abstract: This paper proposes a least squares approach for the training of quadratic neural networks with regularization.
+
+**Why it matters:** The proposed methodology yields a lower bound on the solution of the training optimization problem for the case where the regularization coefficient is positive.
+
+**Link:** [https://arxiv.org/abs/2609.17654](https://arxiv.org/abs/2609.17654) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Does Moral Reasoning Training Help or Hurt? Red-Teaming RL-Trained Ethical Agents with Persona Attacks
+
+**Summary:** arXiv:2609.17552v1 Announce Type: new Abstract: Moral-reward RL can make language-model agents more cooperative, but whether that alignment survives adversarial persona pressure is unknown.
+
+**Why it matters:** Such attacks are realistic: retrieved context, tool outputs, or multi-turn framing can all inject role instructions that compete with the agent's moral objective.
+
+**Link:** [https://arxiv.org/abs/2609.17552](https://arxiv.org/abs/2609.17552) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-16. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-17. Items are ranked by automated relevance scoring; verify before acting.*
