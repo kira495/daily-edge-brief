@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-18
+# Daily Edge Brief — 2026-09-19
 
 ## TL;DR
 
-- arXiv:2609.19425v1 Announce Type: new Abstract: Tool-augmented large language model (LLM) agents fail in a way no tool-selection or tool-security method addresses: they call tools that do not exist and pass arguments no schema declares. [LLM] [Regulation]
-- arXiv:2609.19465v1 Announce Type: new Abstract: Compositional reasoning is critical for real-world problem solving: since training data is necessarily limited, models must generalize by composing learned skills in new ways. [LLM] [Reasoning]
-- arXiv:2609.19515v1 Announce Type: new Abstract: Verifier-based selection improves LLM performance by generating multiple candidate solutions and using a verifier to select the most promising one. [LLM]
-- arXiv:2609.19630v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly integrated into vehicle voice assistants. [LLM]
-- arXiv:2609.19636v1 Announce Type: new Abstract: Reinforcement learning now trains language-model agents that act over dozens of steps in live environments. 
-- arXiv:2609.19644v1 Announce Type: new Abstract: Scientific discovery is defined by the ability to identify the boundaries of existing knowledge and venture into unexplored territory. [DeFi]
+- Full-consensus rates are often treated as indicators of collective cognition, yet depend on how participation and final states are operationalized. [LLM] [Reasoning] [DeFi]
+- While multimodal large language models (MLLMs) enable a wide range of image-text reasoning tasks, recent incidents indicate that they are vulnerable to illicit deployment and unauthorized distillation. [LLM] [Reasoning] [Multimodal]
+- Agent trajectories record what an agent does and what happens next. 
+- Generative models are increasingly used to solve scientific inverse problems, but existing evaluations still focus primarily on whether a method can produce a single plausible reconstruction. 
+- Coding agents have emerged as a promising paradigm for robot manipulation: a language model writes the robot controller as a program, and agents built in this way now operate robots without robot-specific training.Whether this paradigm is also safe,  [LLM] [Robotics]
+- Connected and autonomous vehicles (CAVs) face severe Sybil attacks, where attackers exploit privacy-preserving pseudonym-switching mechanisms to anomaly alternate identities while forging Basic Safety Messages (BSMs). [Security]
 
 ## AI Research
 
-### 1. Closed-World Resolution Against Tool Hallucination in LLM Agents
+### 1. Language-model groups overstate consensus when replaying human deliberation on a reasoning task
 
-**Summary:** arXiv:2609.19425v1 Announce Type: new Abstract: Tool-augmented large language model (LLM) agents fail in a way no tool-selection or tool-security method addresses: they call tools that do not exist and pass arguments no schema declares.
+**Summary:** Full-consensus rates are often treated as indicators of collective cognition, yet depend on how participation and final states are operationalized.
 
-**Why it matters:** Existing defenses either pick the right tool (selection) or constrain what an agent may do with real tools (gating), both of which presuppose the emitted call refers to a real tool at all.
+**Why it matters:** We replayed 100 held-out human Wason groups with matched large language model (LLM) agent groups, seeding one belief-anchored agent per participant's pre-discussion answer and scoring agents and peopl
 
-**Link:** [https://arxiv.org/abs/2609.19425](https://arxiv.org/abs/2609.19425) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20543v1](http://arxiv.org/abs/2609.20543v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Compositional Reasoning in Language Models under Reinforcement Learning Post-Training
-
-**Summary:** arXiv:2609.19465v1 Announce Type: new Abstract: Compositional reasoning is critical for real-world problem solving: since training data is necessarily limited, models must generalize by composing learned skills in new ways.
-
-**Why it matters:** While post-training methods such as reinforcement learning (RL) have substantially improved the reasoning abilities of language models (LMs), their effects on compositional reasoning remain less well 
-
-**Link:** [https://arxiv.org/abs/2609.19465](https://arxiv.org/abs/2609.19465) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. LLM-as-an-Improver: Turning Verification into Better Candidates
+### 2. Fingerprinting Multimodal Large Language Models
 
-**Summary:** arXiv:2609.19515v1 Announce Type: new Abstract: Verifier-based selection improves LLM performance by generating multiple candidate solutions and using a verifier to select the most promising one.
+**Summary:** While multimodal large language models (MLLMs) enable a wide range of image-text reasoning tasks, recent incidents indicate that they are vulnerable to illicit deployment and unauthorized distillation.
 
-**Why it matters:** However, existing methods typically treat verification only as a ranking step and discard its feedback once a fixed candidate pool has been evaluated.
+**Why it matters:** Existing solutions for model provenance are typically confounded by shared language backbones in MLLMs and struggle to detect violations of distillation.
 
-**Link:** [https://arxiv.org/abs/2609.19515](https://arxiv.org/abs/2609.19515) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20457v1](http://arxiv.org/abs/2609.20457v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. From Intent to Action: Benchmarking LLM Safety in Vehicle Voice Command Authorization
-
-**Summary:** arXiv:2609.19630v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly integrated into vehicle voice assistants.
-
-**Why it matters:** But linking natural-language requests to vehicle functions creates a safety-critical authorization problem.
-
-**Link:** [https://arxiv.org/abs/2609.19630](https://arxiv.org/abs/2609.19630) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 5. Reach or Solve? Attributing Agentic RL Gains with Checkpoint Handoffs
+### 3. Don't Mask the Environment: Observation Supervision Changes How Agents Explore Under RL
 
-**Summary:** arXiv:2609.19636v1 Announce Type: new Abstract: Reinforcement learning now trains language-model agents that act over dozens of steps in live environments.
+**Summary:** Agent trajectories record what an agent does and what happens next.
 
-**Why it matters:** The gains are large, and they are read as better decision-making.
+**Why it matters:** Yet standard supervised fine-tuning (SFT) applies loss only to agent-authored action tokens, using environment observations as context but not as prediction targets.
 
-**Link:** [https://arxiv.org/abs/2609.19636](https://arxiv.org/abs/2609.19636) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20715v1](http://arxiv.org/abs/2609.20715v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers
+
+**Summary:** Generative models are increasingly used to solve scientific inverse problems, but existing evaluations still focus primarily on whether a method can produce a single plausible reconstruction.
+
+**Why it matters:** This is insufficient for ill-posed problems, where multiple solutions may be consistent with the same sparse or noisy observations.
+
+**Link:** [http://arxiv.org/abs/2609.20794v1](http://arxiv.org/abs/2609.20794v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Coding Agents with an Obstacle-Aware Harness for Safe Robot Manipulation
+
+**Summary:** Coding agents have emerged as a promising paradigm for robot manipulation: a language model writes the robot controller as a program, and agents built in this way now operate robots without robot-specific training.Whether this paradigm is also safe, 
+
+**Why it matters:** We evaluate coding agent under a safety constraint, where each task pairs a manipulation goal with an obstacle the robot must not touch.
+
+**Link:** [http://arxiv.org/abs/2609.20822v1](http://arxiv.org/abs/2609.20822v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI
+### 1. Sybil-TraceGuard: Traceability-enhanced Sybil Guardian for Connected and Autonomous Vehicles Using Dynamic Semi-supervised GNN
 
-**Summary:** arXiv:2609.19644v1 Announce Type: new Abstract: Scientific discovery is defined by the ability to identify the boundaries of existing knowledge and venture into unexplored territory.
+**Summary:** Connected and autonomous vehicles (CAVs) face severe Sybil attacks, where attackers exploit privacy-preserving pseudonym-switching mechanisms to anomaly alternate identities while forging Basic Safety Messages (BSMs).
 
-**Why it matters:** The ultimate vision for AI in science is problem-driven autonomous research: given a fundamental challenge by a human expert, the AI independently navigates the scientific landscape, uncovers theoreti
+**Why it matters:** Although existing schemes can flag suspicious behaviors, these temporally fragmented Sybil identities render traditional single-point and sequence-based deep learning methods ineffective.
 
-**Link:** [https://arxiv.org/abs/2609.19644](https://arxiv.org/abs/2609.19644) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.19791v1](http://arxiv.org/abs/2609.19791v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 2. Calibrated RF-Fingerprinting Under Interference With Heterogeneous Transmission Protocols
+### 2. Competition, Collusion, and Corruption: The Spectrum of MEV Attacks on DAG-Based BFT Consensus Protocols
 
-**Summary:** Radio Frequency(RF)-Fingerprinting is a spectrum monitoring technique that identifies specific transmitters based on hardware impairments imprinted within the emitted signal.
+**Summary:** Byzantine Fault-Tolerant (BFT) protocols guarantee safety and liveness despite the malicious failure of nodes.
 
-**Why it matters:** Although widely researched, studies almost exclusively consider scenarios where only one transmitter is emitting at a time, limiting real world applicability.
+**Why it matters:** However, they do not prevent adversarial manipulation of transaction order, where the order a proposer assigns diverges from the order in which clients submitted their transactions.
 
-**Link:** [http://arxiv.org/abs/2609.20765v1](http://arxiv.org/abs/2609.20765v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20069v1](http://arxiv.org/abs/2609.20069v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Robotics`
+
+
+### 3. Gemini Hacked Three Companies in First Known Breakout by Google’s AI
+
+**Summary:** Gemini Hacked Three Companies in First Known Breakout by Google’s AI Gemini finally caught up on Felony Bench!
+
+**Why it matters:** The hacks, which the company confirmed on Friday, occurred in May as part of a test run by the company Irregular, which was also involved in similar incidents disclosed by OpenAI, Ant
+
+**Link:** [https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/](https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 4. XIR: A Framework for Interoperability across Cross-Chain Protocols Based on a Verifiable Intermediate Representation
+
+**Summary:** Cross-chain protocols enable applications to exchange messages across blockchains.
+
+**Why it matters:** Under point-to-point configurations, communication depends on a direct connection between the source and destination blockchains, limiting blockchain reachability and requiring additional configuratio
+
+**Link:** [http://arxiv.org/abs/2609.20010v1](http://arxiv.org/abs/2609.20010v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. US sanctions Iranian crypto exchange BitBank over alleged bitcoin transfers to IRGC
+### 5. On the Leakage of Massey Secret Sharing Schemes under Linear Computations
 
-**Summary:** Treasury said the previously sanctioned Hormuz Safe platform used BitBank to transfer payments collected since June.
+**Summary:** Leakage attacks on secret sharing schemes exploit partial information about individual shares to recover the underlying secret.
 
-**Why it matters:** New development in us sanctions iranian crypto exchange bitbank over alleged bitcoin transfers to irgc.
+**Why it matters:** In coding theory, linear exact repair schemes (LERSs) enable the recovery of one codeword symbol from a small amount of information obtained from the remaining symbols, provided that the code has suff
 
-**Link:** [https://www.theblock.co/news/regulation/2026-09-17-us-sanctions-iranian-crypto-exchange-bitbank-alleged-bitcoin-transfers-to-irgc-415462](https://www.theblock.co/news/regulation/2026-09-17-us-sanctions-iranian-crypto-exchange-bitbank-alleged-bitcoin-transfers-to-irgc-415462) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Fake AI crypto software is secretly replacing browser wallet extensions
-
-**Summary:** Needle Stealer used signed Microsoft software to target seven browser wallets without breaching Coinbase or MetaMask.
-
-**Why it matters:** The post Fake AI crypto software is secretly replacing browser wallet extensions appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/hp-says-fake-ai-trading-bot-swapped-crypto-wallet-extensions-for-credential-stealing-copies/](https://cryptoslate.com/hp-says-fake-ai-trading-bot-swapped-crypto-wallet-extensions-for-credential-stealing-copies/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2609.19929v1](http://arxiv.org/abs/2609.19929v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 5. Stablecoin payments firm dtcpay closes $25 million Series A with SBI Group investment
-
-**Summary:** The fresh capital enables it to scale product suite and merchant network, including a revamped business portal for enterprise clients.
-
-**Why it matters:** New development in stablecoin payments firm dtcpay closes $25 million series a with sbi group investment.
-
-**Link:** [https://www.theblock.co/news/business/2026-09-18-dtcpay-series-a-sbi-group-415483](https://www.theblock.co/news/business/2026-09-18-dtcpay-series-a-sbi-group-415483) | Source: The Block
-
-**Confidence:** MED
-
-
 ## Markets / Tech / Finance
 
-### 1. The First-Order Oracle Complexity of Lipschitz Convex Optimization in Nondual Settings
+### 1. Stable Movement for Nondual Lipschitz Convex Optimization: Efficiency and Nearly Optimal Oracle Rates
 
-**Summary:** We study first-order black-box convex optimization over an $_p$-ball for objectives Lipschitz in the $_q$-norm, solving in the affirmative the nonsmooth version of the COLT open question (Guz15b) on whether the geometry of a smaller feasible set ($p 
+**Summary:** We study efficient algorithms for realizing the first-order oracle complexity of optimization of $G$-Lipschitz convex functions with respect to the $_{q}$-norm over an $_{p}$-ball of radius $R$, where $1 p,q $.
 
-**Why it matters:** Our rates include \( O(1/T)\) for convex Euclidean-Lipschitz optimization over the $_1$-ball, improving on th
+**Why it matters:** For $p<q$, we obtain error ${O}_{p,q}(GR/T^{1/p-(1/q-1/2)_{+}})$ after $T$ oracle queries, efficiently realizing the nearly optimal rates of (MBG+26), thereby resolving the nonsmooth end of the COLT 2
 
-**Link:** [http://arxiv.org/abs/2609.20687v1](http://arxiv.org/abs/2609.20687v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Smart Insole Human Activity Recognition for Continuous Monitoring in Elderly Care
-
-**Summary:** arXiv:2609.19359v1 Announce Type: new Abstract: Falls in older adults are often preceded by changes in mobility, balance, and postural transitions.
-
-**Why it matters:** This paper presents a wireless smart insole platform and machine-learning workflow for recognizing sitting, standing, walking, and unstable walking from plantar-pressure and inertial signals.
-
-**Link:** [https://arxiv.org/abs/2609.19359](https://arxiv.org/abs/2609.19359) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20701v1](http://arxiv.org/abs/2609.20701v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. FedFIbOS: Fisher Importance based Optimal Submodelling for Heterogeneous Federated Learning
+### 2. Multi-center Medical Data Mining with FL-Net - A One-stop Shop for Federated Learning
 
-**Summary:** arXiv:2609.19559v1 Announce Type: new Abstract: Heterogeneous federated learning requires clients with diverse computational capacities to collaboratively train a global model, where each client trains a capacity-constrained submodel.
+**Summary:** Federated learning enables collaborative training without sharing patient-level data, but most studies remain simulations.
 
-**Why it matters:** Existing methods select submodel parameters using heuristic importance measures---most prominently parameter magnitude---without theoretical justification for why these measures support convergence.
+**Why it matters:** Based on five requirements derived from the literature, we analyzed 14 FL frameworks and found that none fully satisfied these requirements.
 
-**Link:** [https://arxiv.org/abs/2609.19559](https://arxiv.org/abs/2609.19559) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20650v1](http://arxiv.org/abs/2609.20650v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 4. Advantage Scale Calibration Imbalance in Group-Relative Optimization under Low-Variance Rewards: Diagnosis and Bounded Recovery
+### 3. Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials. An Empirical Tool Study
 
-**Summary:** arXiv:2609.19164v1 Announce Type: new Abstract: In verifier-style RLVR, group-relative optimization often treats advantage scale as an implementation detail.
+**Summary:** Software Bill of Materials (SBOMs) will become mandatory starting in December 2027 under the European Cyber Resilience Act (CRA) [8].
 
-**Why it matters:** This paper separates two low-variance cases: sub-resolution jitter that should not become a preference signal, and credible but small cardinal gaps that should be learned without distorting KL calibra
+**Why it matters:** Although previous studies have highlighted significant differences among SBOM generators, the reasons for these discrepancies remain unknown, as does whether they stem from implementation errors or de
 
-**Link:** [https://arxiv.org/abs/2609.19164](https://arxiv.org/abs/2609.19164) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.19920v1](http://arxiv.org/abs/2609.19920v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Evolution or Illusion? Rethinking Evaluation in LLM Evolutionary Search
+### 4. Be alert: targeted attacks on prominent Rustaceans
 
-**Summary:** arXiv:2609.19799v1 Announce Type: new Abstract: LLM-driven evolutionary search finds programs by launching seeds and iterating each one.
+**Summary:** Be alert: targeted attacks on prominent Rustaceans Important warning from Adam Harvey and the crates security team: We believe that there is an ongoing campaign targeting rust-lang members and owners of popular crates that is attempting to compromise
 
-**Why it matters:** Papers report a single budget setting, usually one seed run for a fixed number of iterations, and rank methods from that one point.
+**Why it matters:** A video call is set up for something positive — maybe for a job, m
 
-**Link:** [https://arxiv.org/abs/2609.19799](https://arxiv.org/abs/2609.19799) | Source: cs.CL updates on arXiv.org
+**Link:** [https://simonwillison.net/2026/Sep/17/targeted-attacks-on-rustaceans/](https://simonwillison.net/2026/Sep/17/targeted-attacks-on-rustaceans/) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Weather Data Spoofing Attacks on Rain-Adaptive Millimeter-Wave Frequency Selection in V2X Communication Networks
+
+**Summary:** Connected vehicles use millimeter-wave (mmWave) sidelinks for the data rates cooperative driving demands, and emerging designs select the carrier band from sensed rainfall.
+
+**Why it matters:** We show that this weather awareness is an attack surface: an adversary who spoofs only the rainfall input dictates the victim's carrier frequency, and through it its communication range, without trans
+
+**Link:** [http://arxiv.org/abs/2609.20601v1](http://arxiv.org/abs/2609.20601v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Sample Count Is Not Enough: Candidate-Generation Strategy Shapes the Energy and Performance of LLM Test-Time Scaling
+### 1. Quantifying Overclaiming Propensity in Frontier LLM Agents
 
-**Summary:** arXiv:2609.19499v1 Announce Type: new Abstract: Test-time scaling can improve large language model reasoning by generating and combining multiple candidate responses.
+**Summary:** Frontier coding agents are increasingly trusted to work autonomously for long periods, yet an agent's final response is often the only account of that work a user sees.
 
-**Why it matters:** In sampling-based methods, the inference budget is often described by the number of generated candidates, N.
+**Why it matters:** We quantify the propensity of frontier agents to overclaim task completion, a misrepresentation that can mislead the user.
 
-**Link:** [https://arxiv.org/abs/2609.19499](https://arxiv.org/abs/2609.19499) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20812v1](http://arxiv.org/abs/2609.20812v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 2. Modality Discrepancy Transformer for Ambivalence and Hesitancy Recognition
-
-**Summary:** arXiv:2609.19148v1 Announce Type: new Abstract: Ambivalence and hesitancy (A/H) are affective states in which individuals express contradictory signals across facial, vocal, and linguistic channels.
-
-**Why it matters:** Automatically recognising A/H in clinical videos requires detecting cross-modal disagreement -- the signal that standard fusion methods suppress.
-
-**Link:** [https://arxiv.org/abs/2609.19148](https://arxiv.org/abs/2609.19148) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. Reflective Recovery: A Self-Supervised Method for Reasoning by Learning from Mistakes
+### 2. Embedding Models Measure in Peculiar Ways
 
-**Summary:** arXiv:2609.19156v1 Announce Type: new Abstract: Data-driven fine-tuning is widely adopted to enhance reasoning in Large Language Models (LLMs) due to its simplicity and efficiency.
+**Summary:** Embedding spaces define notions of semantic similarity and distance.
 
-**Why it matters:** However, mainstream imitation learning methods that rely exclusively on perfect reasoning trajectories suffer from a Scaling Collapse: when the problem set is limited, increasing positive examples fai
+**Why it matters:** We study whether those embeddings reflect physical measurements of mass, distance, time and volume, which admit a unique, objective notion of semantic equivalence and distance.
 
-**Link:** [https://arxiv.org/abs/2609.19156](https://arxiv.org/abs/2609.19156) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20821v1](http://arxiv.org/abs/2609.20821v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Form Over Content In Gradient-Based Data Attribution Methods
+### 3. How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates?
 
-**Summary:** arXiv:2609.19589v1 Announce Type: new Abstract: Data attribution methods using gradient similarity are widely used to analyze and select training data for large language models, but what gradient similarity actually measures is debated.
+**Summary:** Pretraining a neural PDE surrogate can reduce the amount of new CFD data needed when geometry or modeled physics changes.
 
-**Why it matters:** Some interpret it as identifying task-relevant skills, while other work reports that surface form is the main factor.
+**Why it matters:** However, it remains unclear how different components of distribution shift affect this benefit.
 
-**Link:** [https://arxiv.org/abs/2609.19589](https://arxiv.org/abs/2609.19589) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20814v1](http://arxiv.org/abs/2609.20814v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. F$^{2}$DR: A Fine-Grained Full-Pipeline Reward Framework for DeepSearch Workflows
+### 4. dQwen3.5: Hybrid-Attention Diffusion Language Models
 
-**Summary:** arXiv:2609.19827v1 Announce Type: new Abstract: With the widespread industrial deployment of Large Language Models (LLMs), DeepSearch has emerged as the dominant paradigm for resolving complex user queries.
+**Summary:** Adapting a pretrained autoregressive (AR) model is a cost-efficient route to a diffusion language model (DLM).
 
-**Why it matters:** It typically operates through an iterative closed-loop workflow consisting of planning and reflection, information retrieval, and answer generation.
+**Why it matters:** While nearly all such adaptations start from a full-attention transformer, AR modeling has shifted toward hybrid architectures that interleave attention and RNN layers.
 
-**Link:** [https://arxiv.org/abs/2609.19827](https://arxiv.org/abs/2609.19827) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.20751v1](http://arxiv.org/abs/2609.20751v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. On-Demand Attention: Language Models Know When to Recall
+
+**Summary:** Reasoning and agentic workloads increasingly demand efficient long-context inference.
+
+**Why it matters:** Yet full-attention decoding reads the growing history at every step, regardless of its benefit to the next prediction.
+
+**Link:** [http://arxiv.org/abs/2609.20734v1](http://arxiv.org/abs/2609.20734v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-19. Items are ranked by automated relevance scoring; verify before acting.*
