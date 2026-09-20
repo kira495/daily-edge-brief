@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-19
+# Daily Edge Brief — 2026-09-20
 
 ## TL;DR
 
-- Full-consensus rates are often treated as indicators of collective cognition, yet depend on how participation and final states are operationalized. [LLM] [Reasoning] [DeFi]
-- While multimodal large language models (MLLMs) enable a wide range of image-text reasoning tasks, recent incidents indicate that they are vulnerable to illicit deployment and unauthorized distillation. [LLM] [Reasoning] [Multimodal]
-- Agent trajectories record what an agent does and what happens next. 
-- Generative models are increasingly used to solve scientific inverse problems, but existing evaluations still focus primarily on whether a method can produce a single plausible reconstruction. 
-- Coding agents have emerged as a promising paradigm for robot manipulation: a language model writes the robot controller as a program, and agents built in this way now operate robots without robot-specific training.Whether this paradigm is also safe,  [LLM] [Robotics]
-- Connected and autonomous vehicles (CAVs) face severe Sybil attacks, where attackers exploit privacy-preserving pseudonym-switching mechanisms to anomaly alternate identities while forging Basic Safety Messages (BSMs). [Security]
+- On-policy self-distillation (OPSD) lets a language model learn from a frozen copy of itself that sees an answer or a worked solution. [LLM] [Reasoning]
+- Word-in-Context (WiC) remains challenging for language models, despite recent progress on lexical-semantic tasks. [LLM]
+- Occlusion creates fundamental uncertainty in autonomous driving. [Reasoning]
+- The Internet of Agents is expected to enable large numbers of autonomous agents to discover, verify, and collaborate with each other across heterogeneous platforms. 
+- As agent systems become more widely used, multiple agent sessions increasingly run alongside pre-existing user tasks in the same environment, sharing resources with limited capacity or mutually exclusive states. 
+- Byzantine-tolerant peer sampling relies on continuously refreshed views, yet an adversary can bias the identifier streams used to construct them. 
 
 ## AI Research
 
-### 1. Language-model groups overstate consensus when replaying human deliberation on a reasoning task
+### 1. What Does Privileged Information Add to On-Policy Self-Distillation?
 
-**Summary:** Full-consensus rates are often treated as indicators of collective cognition, yet depend on how participation and final states are operationalized.
+**Summary:** On-policy self-distillation (OPSD) lets a language model learn from a frozen copy of itself that sees an answer or a worked solution.
 
-**Why it matters:** We replayed 100 held-out human Wason groups with matched large language model (LLM) agent groups, seeding one belief-anchored agent per participant's pre-discussion answer and scoring agents and peopl
+**Why it matters:** Giving the teacher this extra information seems to offer the student more to learn, but how much does it add beyond distillation itself?
 
-**Link:** [http://arxiv.org/abs/2609.20543v1](http://arxiv.org/abs/2609.20543v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20612v1](http://arxiv.org/abs/2609.20612v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. Fingerprinting Multimodal Large Language Models
-
-**Summary:** While multimodal large language models (MLLMs) enable a wide range of image-text reasoning tasks, recent incidents indicate that they are vulnerable to illicit deployment and unauthorized distillation.
-
-**Why it matters:** Existing solutions for model provenance are typically confounded by shared language backbones in MLLMs and struggle to detect violations of distillation.
-
-**Link:** [http://arxiv.org/abs/2609.20457v1](http://arxiv.org/abs/2609.20457v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Don't Mask the Environment: Observation Supervision Changes How Agents Explore Under RL
+### 2. WiC is Not WSD: A Study on LLMs and Lexical Ambiguity Resolution
 
-**Summary:** Agent trajectories record what an agent does and what happens next.
+**Summary:** Word-in-Context (WiC) remains challenging for language models, despite recent progress on lexical-semantic tasks.
 
-**Why it matters:** Yet standard supervised fine-tuning (SFT) applies loss only to agent-authored action tokens, using environment observations as context but not as prediction targets.
+**Why it matters:** We hypothesise that this difficulty arises not only from comparing two contextual uses of a word, but also from the absence of an explicit sense inventory that specifies the relevant level of semantic
 
-**Link:** [http://arxiv.org/abs/2609.20715v1](http://arxiv.org/abs/2609.20715v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20593v1](http://arxiv.org/abs/2609.20593v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Worst-Case Hidden-Vehicle Trajectory Search in Spatiotemporal Occlusion Regions
+
+**Summary:** Occlusion creates fundamental uncertainty in autonomous driving.
+
+**Why it matters:** Existing methods often propagate frame-wise hypotheses or optimize ego behavior against prescribed hidden-agent predictions, leaving the worst history-consistent interaction unexplored.
+
+**Link:** [http://arxiv.org/abs/2609.20480v1](http://arxiv.org/abs/2609.20480v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 4. A Scalable Trust Discovery Architecture for the Internet of Agents
+
+**Summary:** The Internet of Agents is expected to enable large numbers of autonomous agents to discover, verify, and collaborate with each other across heterogeneous platforms.
+
+**Why it matters:** However, current agent protocols mainly address tool invocation and inter-agent communication, leaving scalable agent registration, trustworthy identification, and capability-oriented discovery largel
+
+**Link:** [http://arxiv.org/abs/2609.20095v1](http://arxiv.org/abs/2609.20095v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers
+### 5. ClashBench: Conflicts Leading Agents to Seize and Harm
 
-**Summary:** Generative models are increasingly used to solve scientific inverse problems, but existing evaluations still focus primarily on whether a method can produce a single plausible reconstruction.
+**Summary:** As agent systems become more widely used, multiple agent sessions increasingly run alongside pre-existing user tasks in the same environment, sharing resources with limited capacity or mutually exclusive states.
 
-**Why it matters:** This is insufficient for ill-posed problems, where multiple solutions may be consistent with the same sparse or noisy observations.
+**Why it matters:** This creates a safety risk: when granted sufficient privileges, an agent may resolve a resource conflict by terminating or otherwise disrupting an existing task rather than reporting it.
 
-**Link:** [http://arxiv.org/abs/2609.20794v1](http://arxiv.org/abs/2609.20794v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.19892v1](http://arxiv.org/abs/2609.19892v1) | Source: arXiv
 
 **Confidence:** MED
-
-
-### 5. Coding Agents with an Obstacle-Aware Harness for Safe Robot Manipulation
-
-**Summary:** Coding agents have emerged as a promising paradigm for robot manipulation: a language model writes the robot controller as a program, and agents built in this way now operate robots without robot-specific training.Whether this paradigm is also safe, 
-
-**Why it matters:** We evaluate coding agent under a safety constraint, where each task pairs a manipulation goal with an obstacle the robot must not touch.
-
-**Link:** [http://arxiv.org/abs/2609.20822v1](http://arxiv.org/abs/2609.20822v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. Sybil-TraceGuard: Traceability-enhanced Sybil Guardian for Connected and Autonomous Vehicles Using Dynamic Semi-supervised GNN
+### 1. Hopper: Bounded-Memory Collaborative Debiasing for Byzantine-Tolerant Peer Sampling
 
-**Summary:** Connected and autonomous vehicles (CAVs) face severe Sybil attacks, where attackers exploit privacy-preserving pseudonym-switching mechanisms to anomaly alternate identities while forging Basic Safety Messages (BSMs).
+**Summary:** Byzantine-tolerant peer sampling relies on continuously refreshed views, yet an adversary can bias the identifier streams used to construct them.
 
-**Why it matters:** Although existing schemes can flag suspicious behaviors, these temporally fragmented Sybil identities render traditional single-point and sequence-based deep learning methods ineffective.
+**Why it matters:** Frequency-aware debiasing downweights overrepresented identifiers, but existing designs rely on cumulative per-identifier counts.
 
-**Link:** [http://arxiv.org/abs/2609.19791v1](http://arxiv.org/abs/2609.19791v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Competition, Collusion, and Corruption: The Spectrum of MEV Attacks on DAG-Based BFT Consensus Protocols
-
-**Summary:** Byzantine Fault-Tolerant (BFT) protocols guarantee safety and liveness despite the malicious failure of nodes.
-
-**Why it matters:** However, they do not prevent adversarial manipulation of transaction order, where the order a proposer assigns diverges from the order in which clients submitted their transactions.
-
-**Link:** [http://arxiv.org/abs/2609.20069v1](http://arxiv.org/abs/2609.20069v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Robotics`
-
-
-### 3. Gemini Hacked Three Companies in First Known Breakout by Google’s AI
-
-**Summary:** Gemini Hacked Three Companies in First Known Breakout by Google’s AI Gemini finally caught up on Felony Bench!
-
-**Why it matters:** The hacks, which the company confirmed on Friday, occurred in May as part of a test run by the company Irregular, which was also involved in similar incidents disclosed by OpenAI, Ant
-
-**Link:** [https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/](https://simonwillison.net/2026/Sep/18/gemini-hacked-three-companies/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 4. XIR: A Framework for Interoperability across Cross-Chain Protocols Based on a Verifiable Intermediate Representation
-
-**Summary:** Cross-chain protocols enable applications to exchange messages across blockchains.
-
-**Why it matters:** Under point-to-point configurations, communication depends on a direct connection between the source and destination blockchains, limiting blockchain reachability and requiring additional configuratio
-
-**Link:** [http://arxiv.org/abs/2609.20010v1](http://arxiv.org/abs/2609.20010v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.19893v1](http://arxiv.org/abs/2609.19893v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. On the Leakage of Massey Secret Sharing Schemes under Linear Computations
+### 2. Bitcoin ETFs eke out positive week with $433 million Friday inflow as ether funds snap four-week inflow streak
 
-**Summary:** Leakage attacks on secret sharing schemes exploit partial information about individual shares to recover the underlying secret.
+**Summary:** Fidelity's FBTC accounted for $310.7 million of Friday’s overall $433 million net inflow, a notable sum that helped offset earlier withdrawals.
 
-**Why it matters:** In coding theory, linear exact repair schemes (LERSs) enable the recovery of one codeword symbol from a small amount of information obtained from the remaining symbols, provided that the code has suff
+**Why it matters:** New development in bitcoin etfs eke out positive week with $433 million friday inflow as ether funds snap four-week inflow streak.
 
-**Link:** [http://arxiv.org/abs/2609.19929v1](http://arxiv.org/abs/2609.19929v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. Stable Movement for Nondual Lipschitz Convex Optimization: Efficiency and Nearly Optimal Oracle Rates
-
-**Summary:** We study efficient algorithms for realizing the first-order oracle complexity of optimization of $G$-Lipschitz convex functions with respect to the $_{q}$-norm over an $_{p}$-ball of radius $R$, where $1 p,q $.
-
-**Why it matters:** For $p<q$, we obtain error ${O}_{p,q}(GR/T^{1/p-(1/q-1/2)_{+}})$ after $T$ oracle queries, efficiently realizing the nearly optimal rates of (MBG+26), thereby resolving the nonsmooth end of the COLT 2
-
-**Link:** [http://arxiv.org/abs/2609.20701v1](http://arxiv.org/abs/2609.20701v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871](https://www.theblock.co/news/markets/2026-09-19-bitcoin-etfs-eke-out-positive-week-with-433-million-friday-inflow-as-ether-funds-snap-four-week-inflow-streak-415871) | Source: The Block
 
 **Confidence:** MED
 
 
-### 2. Multi-center Medical Data Mining with FL-Net - A One-stop Shop for Federated Learning
+### 3. Bitcoin reclaims $80,000, Solana and Hyperliquid rally as crypto markets shrug off Clarity setback
 
-**Summary:** Federated learning enables collaborative training without sharing patient-level data, but most studies remain simulations.
+**Summary:** The moves comes as the SEC and CFTC advance crypto-related rulemaking despite the Clarity Act stalling in the Senate.
 
-**Why it matters:** Based on five requirements derived from the literature, we analyzed 14 FL frameworks and found that none fully satisfied these requirements.
+**Why it matters:** New development in bitcoin reclaims $80,000, solana and hyperliquid rally as crypto markets shrug off clarity setback.
 
-**Link:** [http://arxiv.org/abs/2609.20650v1](http://arxiv.org/abs/2609.20650v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 3. Mind the Gap: How SBOM Specification Ambiguities Lead to Divergent Software Bills of Materials. An Empirical Tool Study
-
-**Summary:** Software Bill of Materials (SBOMs) will become mandatory starting in December 2027 under the European Cyber Resilience Act (CRA) [8].
-
-**Why it matters:** Although previous studies have highlighted significant differences among SBOM generators, the reasons for these discrepancies remain unknown, as does whether they stem from implementation errors or de
-
-**Link:** [http://arxiv.org/abs/2609.19920v1](http://arxiv.org/abs/2609.19920v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Be alert: targeted attacks on prominent Rustaceans
-
-**Summary:** Be alert: targeted attacks on prominent Rustaceans Important warning from Adam Harvey and the crates security team: We believe that there is an ongoing campaign targeting rust-lang members and owners of popular crates that is attempting to compromise
-
-**Why it matters:** A video call is set up for something positive — maybe for a job, m
-
-**Link:** [https://simonwillison.net/2026/Sep/17/targeted-attacks-on-rustaceans/](https://simonwillison.net/2026/Sep/17/targeted-attacks-on-rustaceans/) | Source: Simon Willison's Weblog
+**Link:** [https://www.theblock.co/news/markets/2026-09-18-bitcoin-reclaims-80000-solana-hyperliquid-rally-crypto-markets-shrug-off-clarity-setback-415523](https://www.theblock.co/news/markets/2026-09-18-bitcoin-reclaims-80000-solana-hyperliquid-rally-crypto-markets-shrug-off-clarity-setback-415523) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Weather Data Spoofing Attacks on Rain-Adaptive Millimeter-Wave Frequency Selection in V2X Communication Networks
+### 4. What is DeFi? - Coinbase
 
-**Summary:** Connected vehicles use millimeter-wave (mmWave) sidelinks for the data rates cooperative driving demands, and emerging designs select the carrier band from sensed rainfall.
+**Summary:** DeFi (or “decentralized finance”) is an umbrella term for financial services on public blockchains, primarily Ethereum.
 
-**Why it matters:** We show that this weather awareness is an attack surface: an adversary who spoofs only the rainfall input dictates the victim's carrier frequency, and through it its communication range, without trans
+**Why it matters:** With DeFi, you …
 
-**Link:** [http://arxiv.org/abs/2609.20601v1](http://arxiv.org/abs/2609.20601v1) | Source: arXiv
+**Link:** [https://www.coinbase.com/learn/crypto-basics/what-is-defi](https://www.coinbase.com/learn/crypto-basics/what-is-defi) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. Fidelity surge brings in $310M BTC saving Bitcoin ETFs from a disastrous week
+
+**Summary:** Friday broadened demand, yet the two-day rebound left the midweek withdrawal gap partly open.
+
+**Why it matters:** The post Fidelity surge brings in $310M BTC saving Bitcoin ETFs from a disastrous week appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week/](https://cryptoslate.com/fidelity-surge-brings-in-310m-btc-saving-bitcoin-etfs-from-a-disastrous-week/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. ERCPMP-Gx: Endoscopic Image and Video Dataset for Morphological, Histopathological, and Genomic Characterization of Colorectal Polyposis
+
+**Summary:** Hereditary polyposis syndromes can be precursor lesions to colorectal cancer and are associated with a broad spectrum of extracolonic tumors.
+
+**Why it matters:** Early identification and accurate classification of these syndromes are essential for timely diagnosis, individualized patient management, and targeted surveillance strategies for affected families.
+
+**Link:** [http://arxiv.org/abs/2609.20815v1](http://arxiv.org/abs/2609.20815v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Empirical Analysis of Randomness Quality in Differential Privacy Mechanisms
+
+**Summary:** Differential Privacy (DP) relies on carefully calibrated random noise to protect individual privacy in statistical analyses.
+
+**Why it matters:** While theoretical work has analyzed DP under weakened randomness assumptions, the practical consequences of entropy degradation remain poorly understood.
+
+**Link:** [http://arxiv.org/abs/2609.20561v1](http://arxiv.org/abs/2609.20561v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. 2026.38: Doomforce
+
+**Summary:** The best Stratechery content from the week of September 14, 2026, including the view from anywhere but San Francisco, the limited potential for a pacing deal, and the Salesforce zag.
+
+**Why it matters:** New development in 2026.38.
+
+**Link:** [https://stratechery.com/2026/doomforce/](https://stratechery.com/2026/doomforce/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 4. An Interview with Joanna Stern About the iPhone Duo and AI for Normal People
+
+**Summary:** An Interview with Joanna Stern About the iPhone Duo and AI for Normal People
+
+**Why it matters:** New development in an interview with joanna stern about the iphone duo and ai for normal people.
+
+**Link:** [https://stratechery.com/2026/an-interview-with-joanna-stern-about-the-iphone-duo-and-ai-for-normal-people/](https://stratechery.com/2026/an-interview-with-joanna-stern-about-the-iphone-duo-and-ai-for-normal-people/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. Bitcoin faces an October 18 test as Trump prepares new Russia tariffs
+
+**Summary:** Trump’s new law sets the clock, but rates, targets and energy-market spillovers will decide whether crypto feels it.
+
+**Why it matters:** The post Bitcoin faces an October 18 test as Trump prepares new Russia tariffs appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoin-faces-an-october-18-test-as-trump-prepares-new-russia-tariffs/](https://cryptoslate.com/bitcoin-faces-an-october-18-test-as-trump-prepares-new-russia-tariffs/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Quantifying Overclaiming Propensity in Frontier LLM Agents
+### 1. FAMOS: Feed-Forward 3D Articulation Modeling from Sparse Observations
 
-**Summary:** Frontier coding agents are increasingly trusted to work autonomously for long periods, yet an agent's final response is often the only account of that work a user sees.
+**Summary:** Modeling articulated objects from sparse monocular views is challenging because each observation reveals only partial geometry and motion evidence.
 
-**Why it matters:** We quantify the propensity of frontier agents to overclaim task completion, a misrepresentation that can mislead the user.
+**Why it matters:** Most feed-forward methods infer articulation from a single observation and therefore rely heavily on learned category-level shape priors.
 
-**Link:** [http://arxiv.org/abs/2609.20812v1](http://arxiv.org/abs/2609.20812v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20817v1](http://arxiv.org/abs/2609.20817v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Embedding Models Measure in Peculiar Ways
-
-**Summary:** Embedding spaces define notions of semantic similarity and distance.
-
-**Why it matters:** We study whether those embeddings reflect physical measurements of mass, distance, time and volume, which admit a unique, objective notion of semantic equivalence and distance.
-
-**Link:** [http://arxiv.org/abs/2609.20821v1](http://arxiv.org/abs/2609.20821v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
-### 3. How Does Distribution Shift Shape Pretraining Gains in Neural PDE Surrogates?
+### 2. RetireOPD: Self-Retiring On-Policy Distillation for Agentic Reinforcement Learning
 
-**Summary:** Pretraining a neural PDE surrogate can reduce the amount of new CFD data needed when geometry or modeled physics changes.
+**Summary:** Multi-turn agents trained with reinforcement learning (RL) receive a single scalar reward per trajectory, which motivates self on-policy distillation (OPD) to supply dense token-level supervision from a self-teacher with privileged task skills, letti
 
-**Why it matters:** However, it remains unclear how different components of distribution shift affect this benefit.
+**Why it matters:** This recipe, however, is undermined by two findings in agentic tasks: privileged information alone does not always make a teacher reliable, and the benefit of teacher supervision is stage-dependent.
 
-**Link:** [http://arxiv.org/abs/2609.20814v1](http://arxiv.org/abs/2609.20814v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20784v1](http://arxiv.org/abs/2609.20784v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 4. dQwen3.5: Hybrid-Attention Diffusion Language Models
+### 3. Harm Laundering in GPT Models: Evidence That Gender Discrimination Is Transformed Rather Than Reduced Across Safety-Trained Generations
 
-**Summary:** Adapting a pretrained autoregressive (AR) model is a cost-efficient route to a diffusion language model (DLM).
+**Summary:** Safety evaluations for large language models rely on surface-form classifiers that report declining harm scores across model generations.
 
-**Why it matters:** While nearly all such adaptations start from a full-attention transformer, AR modeling has shifted toward hybrid architectures that interleave attention and RNN layers.
+**Why it matters:** We provide evidence that this methodology is systematically incomplete: explicit discriminatory content is transformed rather than removed.
 
-**Link:** [http://arxiv.org/abs/2609.20751v1](http://arxiv.org/abs/2609.20751v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20779v1](http://arxiv.org/abs/2609.20779v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. On-Demand Attention: Language Models Know When to Recall
+### 4. GeoAAC: Geometry-Based Adaptive Action Chunking from Denoising Trajectories in VLA Policies
 
-**Summary:** Reasoning and agentic workloads increasingly demand efficient long-context inference.
+**Summary:** Action chunking is widely used for action generation and execution in Vision-Language-Action (VLA) policies, yet existing approaches commonly use a fixed action horizon.
 
-**Why it matters:** Yet full-attention decoding reads the growing history at every step, regardless of its benefit to the next prediction.
+**Why it matters:** During a rollout, different task stages may require different levels of action continuity, control precision, and closed-loop feedback, making a fixed horizon unable to accommodate changing control re
 
-**Link:** [http://arxiv.org/abs/2609.20734v1](http://arxiv.org/abs/2609.20734v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.20776v1](http://arxiv.org/abs/2609.20776v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 5. Semantic Action Graph: A Shared Representation for Agent Grounding and Human Interpretation of Sports Highlights
+
+**Summary:** Generative agents are increasingly used to select and narrate video highlights, but they typically operate over unstructured or frame-level representations.
+
+**Why it matters:** Their output is consequently difficult for a viewer to verify and steer toward individual preferences.
+
+**Link:** [http://arxiv.org/abs/2609.20768v1](http://arxiv.org/abs/2609.20768v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-20. Items are ranked by automated relevance scoring; verify before acting.*
