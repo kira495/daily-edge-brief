@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-21
+# Daily Edge Brief — 2026-09-22
 
 ## TL;DR
 
-- arXiv:2609.21492v1 Announce Type: new Abstract: Chain-of-Thought (CoT) reasoning has been shown to improve the performance of large language models (LLMs), yet existing optimization methods largely rely on outcome-based feedback, leaving the logical  [LLM] [Reasoning]
-- Speculative decoding accelerates LLM inference by drafting multiple tokens in parallel, with tree-based methods further improving efficiency through hierarchical structures. [LLM]
-- arXiv:2609.21181v1 Announce Type: new Abstract: The Abstraction and Reasoning Corpus and related benchmarks evaluate whether AI models can solve novel reasoning tasks, but often leave unclear whether success reflects inference of the intended underly [Reasoning]
-- arXiv:2609.21493v1 Announce Type: new Abstract: Multimodal large language models, or MLLMs, perform well at visual understanding and structured generation, yet these capabilities do not establish whether an engineering design will work when executed. [LLM] [Reasoning] [Multimodal]
-- arXiv:2609.21032v1 Announce Type: new Abstract: Science advances not in isolation but through collaboration, yet existing agentic systems capture little of this. [Scaling]
-- arXiv:2609.21108v1 Announce Type: new Abstract: Deep reinforcement learning (DRL) has achieved strong performance across a wide range of continuous-control problems. [DeFi]
+- arXiv:2609.22110v1 Announce Type: new Abstract: Background: Large language models (LLMs) can improve healthcare information delivery in low-resource settings but may produce inaccurate or culturally inappropriate advice. [LLM]
+- arXiv:2609.22131v1 Announce Type: new Abstract: Structured pruning is a promising approach for reducing the substantial inference costs of Large Language Models (LLMs) while maintaining hardware efficiency. [LLM]
+- Large language model (LLM) agents increasingly execute long-horizon workflows through external tools, allowing untrusted outputs to influence subsequent actions and exceed user authorization. [LLM] [DeFi]
+- arXiv:2609.22107v1 Announce Type: new Abstract: Making prediction with multimodal data is widely used in diverse scenarios. [DeFi] [Multimodal]
+- arXiv:2609.22165v1 Announce Type: new Abstract: Automatic synthesis of analog and Radio Frequency (RF) circuits is an emerging area that requires an efficient circuit modeling method. 
+- Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges and robust manufact [DeFi]
 
 ## AI Research
 
-### 1. LogicTrack: Auditing Reasoning Trajectories of Large Language Models with Formal Logic Solvers
+### 1. Evaluating Fine-Tuned and Base Language Models in Maternal and Vaccination Healthcare for African Settings
 
-**Summary:** arXiv:2609.21492v1 Announce Type: new Abstract: Chain-of-Thought (CoT) reasoning has been shown to improve the performance of large language models (LLMs), yet existing optimization methods largely rely on outcome-based feedback, leaving the logical 
+**Summary:** arXiv:2609.22110v1 Announce Type: new Abstract: Background: Large language models (LLMs) can improve healthcare information delivery in low-resource settings but may produce inaccurate or culturally inappropriate advice.
 
-**Why it matters:** To address the gap whereby LLMs arrive at correct final answers through logically flawed intermediate reasoning chains, we propose LogicTrack, a neuro-symbolic framework that audits reason
+**Why it matters:** This study evaluated domain-specific fine-tuning for maternal health and vaccination in Nigeria.
 
-**Link:** [https://arxiv.org/abs/2609.21492](https://arxiv.org/abs/2609.21492) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. RheoSampling: Resolving the One-Hot Dilemma in Stochastic Dynamic-Tree Speculative Decoding
-
-**Summary:** Speculative decoding accelerates LLM inference by drafting multiple tokens in parallel, with tree-based methods further improving efficiency through hierarchical structures.
-
-**Why it matters:** Dynamic-tree methods such as EAGLE-3 perform well under greedy decoding via deterministic top-K expansion and global pruning.
-
-**Link:** [http://arxiv.org/abs/2609.21827v1](http://arxiv.org/abs/2609.21827v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.22110](https://arxiv.org/abs/2609.22110) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Implicit Rule Induction with Test-Time Task Embeddings in ARC-like Tasks
+### 2. Correlation-Aware Structured Pruning for Large Language Models
 
-**Summary:** arXiv:2609.21181v1 Announce Type: new Abstract: The Abstraction and Reasoning Corpus and related benchmarks evaluate whether AI models can solve novel reasoning tasks, but often leave unclear whether success reflects inference of the intended underly
+**Summary:** arXiv:2609.22131v1 Announce Type: new Abstract: Structured pruning is a promising approach for reducing the substantial inference costs of Large Language Models (LLMs) while maintaining hardware efficiency.
 
-**Why it matters:** We address this gap by studying test-time task embeddings in Vision ARC (VARC), a model in which a pre-trained backbone is complemented by a trainable embedding representing the transformation rule.
+**Why it matters:** Many existing methods assess the importance of prunable units (e.g., channels or heads) in isolation, implicitly assuming that pruning errors are additive.
 
-**Link:** [https://arxiv.org/abs/2609.21181](https://arxiv.org/abs/2609.21181) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.22131](https://arxiv.org/abs/2609.22131) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. PolyBridgeBench: Benchmarking Multimodal LLMs for Physics-Grounded Bridge Design
-
-**Summary:** arXiv:2609.21493v1 Announce Type: new Abstract: Multimodal large language models, or MLLMs, perform well at visual understanding and structured generation, yet these capabilities do not establish whether an engineering design will work when executed.
-
-**Why it matters:** Existing benchmarks assess spatial reasoning, structural validity, or physics-grounded construction, but they do not determine whether MLLMs can synthesize complete load-bearing structures and repair 
-
-**Link:** [https://arxiv.org/abs/2609.21493](https://arxiv.org/abs/2609.21493) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Scaling Discovery through Test-Time Communication
+### 3. ActGov: Governing LLM Agent Actions via Policy-Constrained Validation
 
-**Summary:** arXiv:2609.21032v1 Announce Type: new Abstract: Science advances not in isolation but through collaboration, yet existing agentic systems capture little of this.
+**Summary:** Large language model (LLM) agents increasingly execute long-horizon workflows through external tools, allowing untrusted outputs to influence subsequent actions and exceed user authorization.
 
-**Why it matters:** Whether communicating agents help remains an open question with mixed prior results.
+**Why it matters:** Existing defenses isolate injected content or constrain execution with predefined plans and static policies, but these approaches are brittle under dynamic workflows and scale poorly across extensible
 
-**Link:** [https://arxiv.org/abs/2609.21032](https://arxiv.org/abs/2609.21032) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.24446v1](http://arxiv.org/abs/2609.24446v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 4. Generalized Multimodal Foundation Model
+
+**Summary:** arXiv:2609.22107v1 Announce Type: new Abstract: Making prediction with multimodal data is widely used in diverse scenarios.
+
+**Why it matters:** Existing multimodal fusion models, once deployed, can only handle predefined modalities (e.g., vision, text and audio) and single tasks, making it difficult to quickly adapt to new downstream applicat
+
+**Link:** [https://arxiv.org/abs/2609.22107](https://arxiv.org/abs/2609.22107) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+
+
+### 5. TARGet: Topology-Aware Fusion-based Radio Frequency Circuit Functional Modeling using Graph Neural Networks
+
+**Summary:** arXiv:2609.22165v1 Announce Type: new Abstract: Automatic synthesis of analog and Radio Frequency (RF) circuits is an emerging area that requires an efficient circuit modeling method.
+
+**Why it matters:** In recent years, Machine Learning (ML) solutions have played a promising role in this regard.
+
+**Link:** [https://arxiv.org/abs/2609.22165](https://arxiv.org/abs/2609.22165) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. REFINEPPO: Learning Continuous Control Policies by Iterative Action Refinement
+### 1. JAREX: An Acquisition Function for Multi-Objective Algorithmic Process Characterization
 
-**Summary:** arXiv:2609.21108v1 Announce Type: new Abstract: Deep reinforcement learning (DRL) has achieved strong performance across a wide range of continuous-control problems.
+**Summary:** Pharmaceutical process characterization is central to Quality by Design because it defines how variations in process parameters affect the ability to meet product quality specifications, thereby supporting proven acceptable ranges and robust manufact
 
-**Why it matters:** These continuous-control policies, however, are often defined as direct mappings from an observed state to an action or action distribution, requiring a single feed-forward network to construct an opt
+**Why it matters:** In practice, however, characterization still relies largely on factorial design of experiments (DOE) approaches, which are inefficient for resolving multivariate pass/fail boundaries in higher-dimensi
 
-**Link:** [https://arxiv.org/abs/2609.21108](https://arxiv.org/abs/2609.21108) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Critical sets of Latin squares based on autoparatopisms
-
-**Summary:** In cryptography, critical sets of Latin squares have particularly been implemented to design secret sharing schemes.
-
-**Why it matters:** A main problem in these cryptographic protocols arises from absent holders of pieces of information that are common to different critical sets, because they become indispensable to recover the secret.
-
-**Link:** [http://arxiv.org/abs/2609.21532v1](http://arxiv.org/abs/2609.21532v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Reusing Latent Speech Representations for Query-Conditioned Topic Localization in Transcripts
-
-**Summary:** Long transcripts are costly inputs for downstream NLP systems and often contain irrelevant context.
-
-**Why it matters:** We study query-conditioned topic localization: predicting the sentence span in a transcript that best addresses a topic-title query.
-
-**Link:** [http://arxiv.org/abs/2609.21844v1](http://arxiv.org/abs/2609.21844v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 4. Verifiable Computation with Trusted Execution Environments and On-Chain Digital Rights Tokens
-
-**Summary:** We present an architecture that enables data owners to combine private data into data pools using Trusted Execution Environments (TEEs) and manage these pools by issuing narrowly scoped computational rights, encoded as Digital Rights Tokens (DRTs), t
-
-**Why it matters:** Each DRT binds specific open-source code to a pool and is issued and redeemed on a distributed ledger.
-
-**Link:** [http://arxiv.org/abs/2609.21728v1](http://arxiv.org/abs/2609.21728v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Open Source`
-
-
-### 5. What is DeFi? | Benefits and Use of Decentralised Finance | ethereum.org
-
-**Summary:** Jul 26, 2026 · What's DeFi?
-
-**Why it matters:** DeFi is a collective term for financial products and services that are accessible to anyone who can use Ethereum – …
-
-**Link:** [https://ethereum.org/defi/](https://ethereum.org/defi/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2609.24954v1](http://arxiv.org/abs/2609.24954v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-## Markets / Tech / Finance
+### 2. SkelOT: Reusing AOT Compilation Across EVM Contract Families
 
-### 1. Federated Deep Clustering Networks for High-Dimensional and Heterogeneous Data
+**Summary:** Ahead-of-time (AOT) compilers (e.g., revmc, evmone, and DTVM) for the Ethereum Virtual Machine (EVM) reuse compilation artifacts at contract-code-hash granularity.
 
-**Summary:** Clustering high-dimensional data is a fundamental task in unsupervised machine learning with applications to a variety of domains.
+**Why it matters:** This granularity is poorly matched to real EVM workloads dominated by contract families: factory-, proxy-, and template-driven deployments that share instruction structure but differ in a small set of
 
-**Why it matters:** In the centralized data scenario, this task is commonly solved using deep clustering methods that utilize deep neural network architectures to learn clustering-friendly latent space representations.
-
-**Link:** [http://arxiv.org/abs/2609.21829v1](http://arxiv.org/abs/2609.21829v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling`
-
-
-### 2. A Fully Differentiable Neuro-Soft-Symbolic Framework for Perceptual Task Planning
-
-**Summary:** arXiv:2609.21221v1 Announce Type: new Abstract: Perceptual planning tasks require two key capabilities: accurately perceiving uncertain scenes and planning valid action sequences following logical rules.
-
-**Why it matters:** Conventional methods convert perception into discrete symbolic facts and then plan, discarding perceptual uncertainty and severing task-level feedback to perception.
-
-**Link:** [https://arxiv.org/abs/2609.21221](https://arxiv.org/abs/2609.21221) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.24404v1](http://arxiv.org/abs/2609.24404v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Signal-Centric Remote Sensing via Alternative Preprocessing and Acoustic Processing for ML-Driven Applications
+### 3. rApp/xApp Attestation: A New Security Use Case for O-RAN
 
-**Summary:** arXiv:2609.21123v1 Announce Type: new Abstract: The dominant method of processing sonar data is using image-based representations, requiring the preprocessing of image data on autonomous systems.
+**Summary:** The disaggregation and softwarization introduced by the Open Radio Access Network (O-RAN) architecture enable multi-vendor innovation but also expose the RAN Intelligent Controller (RIC) ecosystem to new runtime security risks.
 
-**Why it matters:** We propose an alternative data processing method for remote sensing applications via the use of data in Comma-Seperated Value format.
+**Why it matters:** Existing O-RAN specifications define strong safeguards for onboarding, authentication, identity management, and secure communication; however, they do not provide a concrete mechanism for verifying wh
 
-**Link:** [https://arxiv.org/abs/2609.21123](https://arxiv.org/abs/2609.21123) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. HMB-GAN: Hybrid Multi-B\'ezier GAN for Vector Shape Synthesis
-
-**Summary:** arXiv:2609.21158v1 Announce Type: new Abstract: We explore the use of hybrid quantum-classical generative adversarial networks for synthesising CAD-ready vector geometries.
-
-**Why it matters:** Unlike prior work that operates in rasterised or single-B\'ezier domains, we introduce HMB-GAN (Hybrid Multi-B\'ezier GAN), an end-to-end differentiable generative framework that constructs closed sha
-
-**Link:** [https://arxiv.org/abs/2609.21158](https://arxiv.org/abs/2609.21158) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Listen Before You Speak: Response Planning from Listener Facial Reactions for Conversational Speech Generation
-
-**Summary:** Conversational speech depends on dialogue context and the listener's immediately preceding behavior.
-
-**Why it matters:** We propose ReACT-TTS, a two-stage framework that uses a one-second pre-response listener facial sequence to plan the next utterance's emotion and prosody before speech realization.
-
-**Link:** [http://arxiv.org/abs/2609.21683v1](http://arxiv.org/abs/2609.21683v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.24296v1](http://arxiv.org/abs/2609.24296v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
+### 4. DiFA: Dual Evidence Fusion and Aggregation for Token-Level Text Anomaly Detection
+
+**Summary:** arXiv:2609.22136v1 Announce Type: new Abstract: Text anomaly detection, the task of identifying text instances that deviate from normal language patterns, is crucial for language-driven applications.
+
+**Why it matters:** However, most existing methods can only perform document-level anomaly detection, making it hard to locate harmful phrases or support targeted prevention.
+
+**Link:** [https://arxiv.org/abs/2609.22136](https://arxiv.org/abs/2609.22136) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. 5G-Shark: A Network Security Auditor for 5G Subscriber Privacy and Unauthenticated Signalling Resilience
+
+**Summary:** The fifth generation of mobile networks was standardised with an explicit mandate to close long-standing privacy and security gaps, mandating the concealment of the subscriber's permanent identity, resistance to generational downgrade, and protection
+
+**Why it matters:** Assessing whether these guarantees hold in operational networks, however, requires separating two sources of residual exposure that prior studies do not distinguish and do not evaluate in the wild: pr
+
+**Link:** [http://arxiv.org/abs/2609.24656v1](http://arxiv.org/abs/2609.24656v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+## Markets / Tech / Finance
+
+### 1. ZoAQ: Adaptive Zeroth-Order Querying via Query-Reuse Coupling
+
+**Summary:** arXiv:2609.22115v1 Announce Type: new Abstract: Zeroth-order optimization (ZOO) estimates updates from function evaluations, making perturbation queries a primary cost.
+
+**Why it matters:** Fixed budgets spend the same number of queries at every step, while adaptive controllers may offset their savings by using additional oracle calls to test estimator reliability.
+
+**Link:** [https://arxiv.org/abs/2609.22115](https://arxiv.org/abs/2609.22115) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Mobile Imaging Solutions for Medical Diagnosis: Trends and Applications
+
+**Summary:** Advances in processing power, camera technologies, and mobile image analysis have made smartphones and other mobile devices, such as laptops, increasingly suitable for medical diagnosis and healthcare applications.
+
+**Why it matters:** Researchers have developed low-cost solutions for the early detection and monitoring of various health conditions, including eye and ENT diseases, malnutrition, heart rate variability, skin and oral c
+
+**Link:** [http://arxiv.org/abs/2609.24814v1](http://arxiv.org/abs/2609.24814v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Beyond the Stitching Assumption: A Unified Framework for Multimodal Synthetic Data Evaluation via Semantic Quantization
+
+**Summary:** arXiv:2609.22149v1 Announce Type: new Abstract: Multimodal synthetic datasets combine structured attributes with free text, but are often evaluated separately.
+
+**Why it matters:** Such metrics can remain high after tabular--text pairings are disrupted.
+
+**Link:** [https://arxiv.org/abs/2609.22149](https://arxiv.org/abs/2609.22149) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 4. OSWorld-Pro: Process-based Evaluation for Computer Use Agents
+
+**Summary:** Evaluation of Computer-Use Agents (CUAs) is often limited to the final deliverables they create (at the end of hundreds of steps) and assessed with functional verifiers, as seen in OSWorld.
+
+**Why it matters:** However, such evaluation of end-state performance lacks transparency into how and why agents fail in various tasks, obfuscating critical insight for subsequent improvement.
+
+**Link:** [http://arxiv.org/abs/2609.24890v1](http://arxiv.org/abs/2609.24890v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Passive Hybrid Network-Based Intrusion Detection System (Hybrid-NIDS) Combining Suricata and Random Forest
+
+**Summary:** This paper evaluates a passive Hybrid Network-based Intrusion Detection System (Hybrid-NIDS) prototype that combines Suricata with Random Forest flow classification and centralized ELK-based alert handling.
+
+**Why it matters:** The study explicitly separates benchmark evaluation from PCAP/live operational validation and controls exact feature-duplicate leakage using feature hashing and group-aware splitting.
+
+**Link:** [http://arxiv.org/abs/2609.24393v1](http://arxiv.org/abs/2609.24393v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. Can Agents Design Better Chips with a Higher Level Abstraction?
+### 1. AI-inferred expressed well-being and collective-action discourse in climate-change campaigns on X
 
-**Summary:** arXiv:2609.21157v1 Announce Type: new Abstract: Large Language Model (LLM) agents are increasingly being explored for chip design, but most existing approaches operate directly at RTL.
+**Summary:** arXiv:2609.22096v1 Announce Type: new Abstract: Climate campaigns are often evaluated through attention and mobilization, but less is known about the well-being language that accompanies them.
 
-**Why it matters:** We ask whether agents can design better chips by leveraging higher-level abstractions.
+**Why it matters:** Whether campaign periods alter positive affect and hope, and whether happiness aligns with action language, remains unresolved.
 
-**Link:** [https://arxiv.org/abs/2609.21157](https://arxiv.org/abs/2609.21157) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.22096](https://arxiv.org/abs/2609.22096) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. An Empirical Cost Attribution of Context-Compression Gateways in Multi-Turn Coding Agents
+
+**Summary:** arXiv:2609.22114v1 Announce Type: new Abstract: Context compression is widely proposed as a way to cut the token bill of LLM coding agents, and public benchmarks report that aggressive compression preserves task-solving quality.
+
+**Why it matters:** These two facts do not imply the third one commonly assumed: that compressing file reads saves money in a real multi-turn agent.
+
+**Link:** [https://arxiv.org/abs/2609.22114](https://arxiv.org/abs/2609.22114) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. SLICEChat: Progressive In-Encoder Token Pruning for Whole-Slide Pathology Language Models
+
+**Summary:** Whole-slide pathology images (WSIs) contain gigapixel-scale visual content, creating a major scalability challenge for slide-level multimodal large language models (MLLMs).
+
+**Why it matters:** Existing approaches process thousands of patch tokens and typically apply compression only after slide encoding, leaving multimodal attention computationally expensive.
+
+**Link:** [http://arxiv.org/abs/2609.24894v1](http://arxiv.org/abs/2609.24894v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Detecting Hallucination in LLMs: Tracing the Topological Signatures of Impaired Context Sharing
+
+**Summary:** arXiv:2609.21096v1 Announce Type: new Abstract: In this work, we examine the topology of information flow patterns within attention graphs to effectively distinguish hallucinated from non-hallucinated responses.
+
+**Why it matters:** We analyze the Forman-Ricci curvature to identify structural patterns indicating information bottlenecks in attention graphs.
+
+**Link:** [https://arxiv.org/abs/2609.21096](https://arxiv.org/abs/2609.21096) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. GVPO++: Group Variance Policy Optimization for LLM Post-Training and On-Policy Distillation
+### 5. Decoupling Internal Representational Changes and Causal Importance in Fine-Tuned Large Language Models
 
-**Summary:** arXiv:2609.21432v1 Announce Type: new Abstract: Post-training plays a pivotal role in enhancing the reasoning capabilities and task-specific expertise of large language models (LLMs).
+**Summary:** arXiv:2609.21113v1 Announce Type: new Abstract: Fine-tuning has emerged as a widely adopted approach for adapting LLMs to a variety of downstream tasks.
 
-**Why it matters:** Despite recent advances in post-training methods, such as Group Relative Policy Optimization (GRPO), their practical deployment remains impeded by training instability arising from the reliance on imp
+**Why it matters:** However, how it reshapes their internal mechanisms remains poorly understood.
 
-**Link:** [https://arxiv.org/abs/2609.21432](https://arxiv.org/abs/2609.21432) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Driving on Registers, Reasoning on Risk: Risk-Aware Occupancy for Register-Based End-to-End Autonomous Driving
-
-**Summary:** arXiv:2609.21486v1 Announce Type: new Abstract: Multimodal trajectory prediction improves behavioral coverage in end-to-end autonomous driving, but existing methods remain limited by sparse scene representations.
-
-**Why it matters:** Incomplete evidence leads to low-quality candidate generation and unreliable ranking among geometrically similar trajectories.
-
-**Link:** [https://arxiv.org/abs/2609.21486](https://arxiv.org/abs/2609.21486) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 4. SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?
-
-**Summary:** arXiv:2609.21190v1 Announce Type: new Abstract: Ensuring the correctness of LLM-generated code is a core challenge for modern software engineering.
-
-**Why it matters:** Benchmarks for agentic code generation check correctness with held-out test suites, which are inherently incomplete and increasingly susceptible to memorization.
-
-**Link:** [https://arxiv.org/abs/2609.21190](https://arxiv.org/abs/2609.21190) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.21113](https://arxiv.org/abs/2609.21113) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. VISPATH: Visual-Intent-Guided Path Reasoning for Multimodal Knowledge Graph Question Answering
-
-**Summary:** arXiv:2609.20843v1 Announce Type: new Abstract: Knowledge graph question answering (KGQA) enables models to answer natural-language questions through structured graph reasoning and has achieved substantial progress across many benchmarks and applicat
-
-**Why it matters:** Recently, multimodal KGQA (MM-KGQA) has attracted increasing attention because many questions require jointly using multimodal inputs and KG evidence.
-
-**Link:** [https://arxiv.org/abs/2609.20843](https://arxiv.org/abs/2609.20843) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-21. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-22. Items are ranked by automated relevance scoring; verify before acting.*
