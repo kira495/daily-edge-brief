@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-24
+# Daily Edge Brief — 2026-09-25
 
 ## TL;DR
 
-- arXiv:2609.27041v1 Announce Type: new Abstract: Mathematical reasoning benchmarks are typically organized by topic, but language models may organize their internal computation by reusable reasoning approach instead. [LLM] [Reasoning]
-- Large Language Models (LLMs) introduce an exciting new paradigm for planning and navigation in robotics, but fail on even simple multi-robot tasks as team sizes grow. [LLM] [Reasoning] [Robotics]
-- As Large Language Models (LLMs) evolve into autonomous agents that alter real-world states, ensuring operational safety across multi-step workflows has become a critical challenge. [LLM]
-- arXiv:2609.27307v1 Announce Type: new Abstract: Graphical User Interface (GUI) agents enable the fulfillment of complex user instructions through multi-turn interactions with software environments, requiring step-wise reasoning and long-horizon memor [LLM] [Reasoning]
-- arXiv:2609.27033v1 Announce Type: new Abstract: Reward fine-tuning aims to update a pre-trained flow-based generative model to improve the downstream reward of its generated samples. 
-- arXiv:2609.27018v1 Announce Type: new Abstract: Residual vector quantization (RVQ) turns physiological waveforms into compact token sequences, but conventional masked modeling treats every incorrect token as equally costly. [DeFi]
+- arXiv:2609.28963v1 Announce Type: new Abstract: Group-based reinforcement learning (RL) methods, such as GRPO and its variants, have become a leading paradigm for training reasoning and agentic large language models (LLMs). [LLM] [Reasoning] [DeFi]
+- arXiv:2609.28603v1 Announce Type: new Abstract: Recently, Large Language Models (LLMs) have been increasingly able to solve advanced mathematical problems, including many that have been open for decades. [LLM] [DeFi]
+- arXiv:2609.28654v1 Announce Type: new Abstract: Object permanence and solidity are hallmarks of human cognitive priors. [LLM] [Reasoning]
+- arXiv:2609.28809v1 Announce Type: new Abstract: Mechanistic interpretability seeks to make verifiable statements about the internal behavior of large language models (LLMs). [LLM] [Reasoning]
+- arXiv:2609.28570v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven. [LLM] [Reasoning] [Multimodal]
+- arXiv:2609.28565v1 Announce Type: new Abstract: Post hoc explanation methods such as SHAP and LIME are widely used to interpret text classifiers, but their visualizations are mainly designed for left-to-right languages. 
 
 ## AI Research
 
-### 1. Math Reasoning in LLMs is Organized by Approach, Not Topic
+### 1. Back to the Definition: Estimating Step-Level Advantages via Trajectory Graphs for Agentic Reinforcement Learning
 
-**Summary:** arXiv:2609.27041v1 Announce Type: new Abstract: Mathematical reasoning benchmarks are typically organized by topic, but language models may organize their internal computation by reusable reasoning approach instead.
+**Summary:** arXiv:2609.28963v1 Announce Type: new Abstract: Group-based reinforcement learning (RL) methods, such as GRPO and its variants, have become a leading paradigm for training reasoning and agentic large language models (LLMs).
 
-**Why it matters:** In this paper, we investigate whether open math-capable LLMs organize internally by topical sub-skill or by reasoning approach, and we present evidence that the approach is the key.
+**Why it matters:** While their group-normalized advantage estimation is reliable at the response level, it becomes systematically biased at the step level, since coarse-grained trajectory-level advantages are hard to ac
 
-**Link:** [https://arxiv.org/abs/2609.27041](https://arxiv.org/abs/2609.27041) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.28963](https://arxiv.org/abs/2609.28963) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Controlling Collectives of AI Agents in Reasoning Space with Spatial Transformers
-
-**Summary:** Large Language Models (LLMs) introduce an exciting new paradigm for planning and navigation in robotics, but fail on even simple multi-robot tasks as team sizes grow.
-
-**Why it matters:** We propose COMPASS, a scalable, decentralized multi-robot architecture for controlling large collectives of agentic robots with reasoning space feedback control.
-
-**Link:** [http://arxiv.org/abs/2609.28247v1](http://arxiv.org/abs/2609.28247v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
 
 
-### 3. PASTABench: Proactive Assessment of Sequential Trajectories for Agent Safety
+### 2. Learning to Discover Interesting Mathematics
 
-**Summary:** As Large Language Models (LLMs) evolve into autonomous agents that alter real-world states, ensuring operational safety across multi-step workflows has become a critical challenge.
+**Summary:** arXiv:2609.28603v1 Announce Type: new Abstract: Recently, Large Language Models (LLMs) have been increasingly able to solve advanced mathematical problems, including many that have been open for decades.
 
-**Why it matters:** While recent work has moved beyond single-turn evaluation toward multi-turn paradigms, key limitations persist: step-level methods treat actions in isolation, missing how risks accumulate, while traje
+**Why it matters:** This opens the door to expansion of mathematical knowledge at unprecedented scale.
 
-**Link:** [http://arxiv.org/abs/2609.28197v1](http://arxiv.org/abs/2609.28197v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.28603](https://arxiv.org/abs/2609.28603) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 4. Learn How to Act from Your Own Interactions: On-Policy Self-Distillation for GUI Agents
+### 3. Training Object Permanence in World Models
 
-**Summary:** arXiv:2609.27307v1 Announce Type: new Abstract: Graphical User Interface (GUI) agents enable the fulfillment of complex user instructions through multi-turn interactions with software environments, requiring step-wise reasoning and long-horizon memor
+**Summary:** arXiv:2609.28654v1 Announce Type: new Abstract: Object permanence and solidity are hallmarks of human cognitive priors.
 
-**Why it matters:** Recent on-policy self-distillation (OPSD) methods have achieved strong performance on GUI grounding, a foundational subtask for GUI agents, owing to dense token-level supervision
+**Why it matters:** Recent studies show that video generation models, a paradigmatic class of current world models, have begun to show emerged reasoning abilities, making them ideal candidates for building human-like phy
 
-**Link:** [https://arxiv.org/abs/2609.27307](https://arxiv.org/abs/2609.27307) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.28654](https://arxiv.org/abs/2609.28654) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. WTF?! Simulation-Free Reinforcement Learning with Wasserstein-Tilted Flow Maps
+### 4. Stream Recursion Model (SRM)
 
-**Summary:** arXiv:2609.27033v1 Announce Type: new Abstract: Reward fine-tuning aims to update a pre-trained flow-based generative model to improve the downstream reward of its generated samples.
+**Summary:** arXiv:2609.28809v1 Announce Type: new Abstract: Mechanistic interpretability seeks to make verifiable statements about the internal behavior of large language models (LLMs).
 
-**Why it matters:** Existing methods typically formulate this problem as sampling from a reward-tilted distribution, the solution to a KL-regularized reward-maximization problem.
+**Why it matters:** Many interpretability techniques struggle to scale with the increasing size and depth of architectures.
 
-**Link:** [https://arxiv.org/abs/2609.27033](https://arxiv.org/abs/2609.27033) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.28809](https://arxiv.org/abs/2609.28809) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs
+
+**Summary:** arXiv:2609.28570v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven.
+
+**Why it matters:** We trace this to two weak points in the correction chain from reward to parameter update.
+
+**Link:** [https://arxiv.org/abs/2609.28570](https://arxiv.org/abs/2609.28570) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. GeoRVQ: Decoder-aware geometry for residual-token prediction in physiological signals
+### 1. When Explanations Cannot Be Read: Measuring and Correcting SHAP and LIME Rendering for Right-to-Left Languages
 
-**Summary:** arXiv:2609.27018v1 Announce Type: new Abstract: Residual vector quantization (RVQ) turns physiological waveforms into compact token sequences, but conventional masked modeling treats every incorrect token as equally costly.
+**Summary:** arXiv:2609.28565v1 Announce Type: new Abstract: Post hoc explanation methods such as SHAP and LIME are widely used to interpret text classifiers, but their visualizations are mainly designed for left-to-right languages.
 
-**Why it matters:** We propose GeoRVQ, a coarse-to-fine masked token model whose objective reflects the local response of a frozen waveform decoder.
+**Why it matters:** When applied to right-to-left (RTL) languages such as Urdu, Arabic, Persian, and Hebrew, the attribution values remain mathematically valid, while their visual presentation fails.
 
-**Link:** [https://arxiv.org/abs/2609.27018](https://arxiv.org/abs/2609.27018) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.28565](https://arxiv.org/abs/2609.28565) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. AT-SKM-Net: An Accelerated Trainable Sampling Kaczmarz-Motzkin Framework for Linear Hard-Constraint Feasibility on Dynamic Graphs
+
+**Summary:** Graph-structured optimization with linear constraints is fundamental to critical infrastructure but faces scalability limits due to massive strict hard constraints and high dimensionality.
+
+**Why it matters:** While recent projection-based methods such as Trainable Sampling Kaczmarz-Motzkin Net (T-SKM-Net) guarantee feasibility, they face high computational costs in dynamic environments by processing the en
+
+**Link:** [http://arxiv.org/abs/2609.30088v1](http://arxiv.org/abs/2609.30088v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. No More Free Lunch: Corpus Task Complexity Matters as Corpora Grow
+
+**Summary:** arXiv:2609.29245v1 Announce Type: new Abstract: Given a large corpus, the questions one might ask can vary -- from "When was the first human heart transplant?" to "What are all the contradictory claims in this literature?" -- but what makes some ques
+
+**Why it matters:** In this work, we define a notion of Corpus Task Complexity (CTC) that characterizes tasks by how their difficulty grows with corpus size; for instance, a retrieval query only requires a single linear 
+
+**Link:** [https://arxiv.org/abs/2609.29245](https://arxiv.org/abs/2609.29245) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Ethereum consensus mechanism - metaculus.com
+### 4. MQSS-Selector: RL-Guided Pass Selection for an MLIR Compilation Pipeline
 
-**Summary:** Sep 14, 2022 · Metaculus is an online forecasting platform and aggregation engine working to improve human …
+**Summary:** High Performance Computing (HPC) and Quantum Computing (QC) systems are increasingly converging towards unified High Performance Computing-Quantum Computing (HPCQC) infrastructures, driven by a growing need to bridge classical and quantum workflows, 
 
-**Why it matters:** New development in ethereum consensus mechanism - metaculus.com.
+**Why it matters:** However, today's QC devices are still in the Noisy Intermediate-Scale Quantum (NISQ) era, are error-prone and resource-limited, an
 
-**Link:** [https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/](https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2609.30104v1](http://arxiv.org/abs/2609.30104v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. The rise of the $100-billion RWA perp market
-
-**Summary:** RWA perp volume is up 44x in a year as round-the-clock exposure to stocks and commodities moves onchain.
-
-**Why it matters:** New development in the rise of the $100-billion rwa perp market.
-
-**Link:** [https://a16zcrypto.com/posts/article/rwa-perps-charts](https://a16zcrypto.com/posts/article/rwa-perps-charts) | Source: a16z crypto
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 4. Why the SEC should clarify exchange rules for blockchain apps: A safe harbor for software II
+### 5. Solana treasury firm SkyAI keeps board after shareholder protest, loses equity plan vote
 
-**Summary:** The SEC should clarify the circumstances in which developers of DEXs and their apps fall outside the Exchange Act’s exchange registration requirements.
+**Summary:** SkyAI’s board survived a shareholder protest, but its proposed equity pay plan fell by a wide margin.
 
-**Why it matters:** New development in why the sec should clarify exchange rules for blockchain apps.
+**Why it matters:** New development in solana treasury firm skyai keeps board after shareholder protest, loses equity plan vote.
 
-**Link:** [https://a16zcrypto.com/posts/article/sec-clarify-exchange-rules-blockchains](https://a16zcrypto.com/posts/article/sec-clarify-exchange-rules-blockchains) | Source: a16z crypto
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 5. Treasury’s cash balance nears $1 trillion while Bitcoin awaits a crucial market signal
-
-**Summary:** The Sept.
-
-**Why it matters:** 22 discussion outlined no investment size or timetable, while current money markets remain well supplied.
-
-**Link:** [https://cryptoslate.com/treasurys-cash-balance-nears-1-trillion-while-bitcoin-awaits-a-crucial-market-signal/](https://cryptoslate.com/treasurys-cash-balance-nears-1-trillion-while-bitcoin-awaits-a-crucial-market-signal/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/business/2026-09-24-solana-treasury-skyai-keeps-board-shareholder-protest-loses-equity-plan-vote-416298](https://www.theblock.co/news/business/2026-09-24-solana-treasury-skyai-keeps-board-shareholder-protest-loses-equity-plan-vote-416298) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. Provably Complete Generalized Planning with LLMs
+### 1. TAM-Chain: Multi-Scale Thyroid Cytology Classification via Absorbing Markov Chains and Shannon Entropy Uncertainty Quantification for False-Negative Suppression and Domain-Shift Adaptation
 
-**Summary:** arXiv:2609.27105v1 Announce Type: new Abstract: Generalized planning aims to compute a plan that solves all instances of a planning domain.
+**Summary:** arXiv:2609.28590v1 Announce Type: new Abstract: Background & Problem: Thyroid Fine-Needle Aspiration Biopsy (FNAB) cytology based on the Bethesda System plays a pivotal role in early thyroid cancer detection; however, deep learning approaches face su
 
-**Why it matters:** Recent work has used LLMs to automatically generate and debug such generalized plans in the form of Python programs and achieved perfect test data coverage for several domains.
+**Why it matters:** Methods: In this study, we propose TAM-Chain, a multi-scale (10x, 20x, 40x) thyroid cytology classification framework leveraging Absorbing Mar
 
-**Link:** [https://arxiv.org/abs/2609.27105](https://arxiv.org/abs/2609.27105) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. More on Muse, Amazon, and Walmart; Muse and Expedia; Whither Google?
-
-**Summary:** Meta needs Walmart to wait out Amazon; Expedia seeks to keep its middleware position; meanwhile, where is Google?
-
-**Why it matters:** New development in more on muse, amazon, and walmart; muse and expedia; whither google?.
-
-**Link:** [https://stratechery.com/2026/more-on-muse-amazon-and-walmart-muse-and-expedia-whither-google/](https://stratechery.com/2026/more-on-muse-amazon-and-walmart-muse-and-expedia-whither-google/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2609.28590](https://arxiv.org/abs/2609.28590) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. HARN: Hierarchical Associative Resonance Network for Event-Driven Multi-Timeframe Forecasting
+### 2. CRISS: A Retrieval-Augmented AI Chatbot for Assisting Cancer Registrars
 
-**Summary:** arXiv:2609.26822v1 Announce Type: new Abstract: Financial time series evolve across multiple temporal resolutions, challenging forecasting systems to incorporate newly available information without repeatedly recomputing unchanged representations.
+**Summary:** arXiv:2609.29075v1 Announce Type: new Abstract: Cancer registrars, including Oncology Data Specialists (ODSs), must interpret complex and frequently updated coding and staging standards.
 
-**Why it matters:** We introduce HARN, a Hierarchical Associative Resonance Network for event-driven multi-timeframe forecasting.
+**Why it matters:** We developed CRISS (Cancer Registry Intelligent Support System), a retrieval-augmented generation (RAG) conversational assistant that provides rapid, citation-supported access to registry guidance.
 
-**Link:** [https://arxiv.org/abs/2609.26822](https://arxiv.org/abs/2609.26822) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.29075](https://arxiv.org/abs/2609.29075) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Uncovering Residential PV-EV Co-Adoption from Smart-Meter Data: Load Archetypes and Detection for Demand-Side Planning
+
+**Summary:** arXiv:2609.28578v1 Announce Type: new Abstract: The increasing adoption of electric vehicles (EVs) and rooftop photovoltaic (PV) systems is reshaping residential electricity demand and creating new challenges for demand-side management (DSM), tariff 
+
+**Why it matters:** Much of the existing literature examines EV charging or PV generation in isolation, leaving the behavioral dynamics of household co-adoption less understood.
+
+**Link:** [https://arxiv.org/abs/2609.28578](https://arxiv.org/abs/2609.28578) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. ForgetMimic: Motion Unlearning for Reinforcement Learning Humanoid Control
+### 4. Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints
 
-**Summary:** Humanoid control, leveraging human demonstrations, has achieved diverse, agile, and natural locomotion behaviors through reinforcement learning (RL).
+**Summary:** arXiv:2609.29108v1 Announce Type: new Abstract: European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, in
 
-**Why it matters:** While this paradigm has yielded remarkable performance in physical humanoid control, how to eliminate specific motions from learned policies remains insufficiently explored.
+**Why it matters:** This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID I
 
-**Link:** [http://arxiv.org/abs/2609.28378v1](http://arxiv.org/abs/2609.28378v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.29108](https://arxiv.org/abs/2609.29108) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `Regulation` `Microstructure`
 
 
-### 5. Local Evidence and Geometric Readout Repair in Trained GNNs
+### 5. Upholding Robustness in Federated Learning: Trends, Emerging Strategies, and Research Opportunities
 
-**Summary:** arXiv:2609.27092v1 Announce Type: new Abstract: Many node-classification GNNs apply a linear classifier to a nonnegative mixture of local messages.
+**Summary:** arXiv:2609.28722v1 Announce Type: new Abstract: While Federated Learning (FL) has been widely adopted for protecting user privacy in machine learning, it remains vulnerable to various robustness challenges, including performance-impairment risks, inf
 
-**Why it matters:** An error can reflect either poor mixture weights or a reachable logit set poorly positioned for the classifier.
+**Why it matters:** This work offers a holistic synthesis of FL robustness along three tightly coupled angles: (i) a threat-centric view of robustness that categorizes the multifaceted attack surfaces, (ii) a
 
-**Link:** [https://arxiv.org/abs/2609.27092](https://arxiv.org/abs/2609.27092) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.28722](https://arxiv.org/abs/2609.28722) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. Agent-Editing World Model: Rethinking World Modeling for LLM Agents
+### 1. Reinforcement Learning with Verifiable Rewards for Small Search Agents
 
-**Summary:** Recent advances in large language models (LLMs) have enabled agents to tackle long-horizon tasks across diverse environments.
+**Summary:** arXiv:2609.28765v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) performs well on problems with clear rewards, such as mathematics and coding, but whether it also works where the reward is less clear remains open.
 
-**Why it matters:** To further improve agent performance, existing language world models typically predict environment observations, yet reconstructing high-entropy, execution-dependent tool responses offers limited valu
+**Why it matters:** The reason-over-search recipe applies RLVR to open-domain question answering, where retrieval grounds the answer and a match against the reference supplies the reward.
 
-**Link:** [http://arxiv.org/abs/2609.28416v1](http://arxiv.org/abs/2609.28416v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.28765](https://arxiv.org/abs/2609.28765) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 2. Agent Memory with Episodic Retrieval for Financial Decision-Making
+
+**Summary:** arXiv:2609.28771v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in financial analysis and reasoning, inspiring recent advances in agent-based trading frameworks.
+
+**Why it matters:** While these systems show promise, prior approaches either emphasize long-horizon forecasting or operate as stateless analyzers, limiting their applicability to the demands of trading in complicated se
+
+**Link:** [https://arxiv.org/abs/2609.28771](https://arxiv.org/abs/2609.28771) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Forecast-Dojo: Replayable Environments for Benchmarking and Training LLM Forecasting Agents
+
+**Summary:** arXiv:2609.28876v1 Announce Type: new Abstract: We introduce Forecast-Dojo, a replayable environment for benchmarking and training LLM forecasting agents.
+
+**Why it matters:** It combines resolved prediction-market questions with dated news, allowing agents to research an event and revisit their predictions at successive historical dates.
+
+**Link:** [https://arxiv.org/abs/2609.28876](https://arxiv.org/abs/2609.28876) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Reinforcement Learning with Decomposed Subtasks
+### 4. MeshHeal: Two-Timescale Self-Healing for Gray Failures in Decentralized LLM Agent Networks
 
-**Summary:** arXiv:2609.27035v1 Announce Type: new Abstract: Group Relative Policy Optimization (GRPO) and related policy-gradient methods for training language model agents collapse an entire multi-turn rollout into a single scalar trajectory reward before it en
+**Summary:** arXiv:2609.29015v1 Announce Type: new Abstract: Decentralized LLM-based multi-agent systems coordinate through local interactions, but an agent can remain responsive while its task-solving quality persistently degrades.
 
-**Why it matters:** When the task composes distinct skills, especially under sparse and delayed environmental feedback, this collapsing is lossy: the optimizer must implicitly infer which competency drove the outcome and
+**Why it matters:** Such gray failures require protecting current tasks before sufficient evidence exists to alter future routing, while still allowing recovered agents to rejoin.
 
-**Link:** [https://arxiv.org/abs/2609.27035](https://arxiv.org/abs/2609.27035) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.29015](https://arxiv.org/abs/2609.29015) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Policy-as-Skill: Governed LLM Decision Support with Evidence, Deterministic Control, and Audit
+### 5. SLCA-GRPO: Resolving Cross-Segment Credit Misattribution in Tool-Calling RL
 
-**Summary:** arXiv:2609.27087v1 Announce Type: new Abstract: Organizations increasingly use LLMs for policy, compliance, risk, and operational decision support, requiring evidence validation, review routing, version control, and auditability.
+**Summary:** arXiv:2609.29050v1 Announce Type: new Abstract: Tool-calling agents produce heterogeneous outputs, interleaving structured tool invocations with user-facing natural language summaries.
 
-**Why it matters:** We introduce Policy-as-Skill (PaS), a modular runtime that packages these functions as executable, versioned policy capabilities.
+**Why it matters:** This output heterogeneity presents a structural failure mode in standard on-policy Reinforcement Learning (RL): algorithms like GRPO indiscriminately broadcast a homogeneous trajectory-level scalar ad
 
-**Link:** [https://arxiv.org/abs/2609.27087](https://arxiv.org/abs/2609.27087) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.29050](https://arxiv.org/abs/2609.29050) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Verifiable Hidden Dynamics Play: Generating Agentic RL Environments from Solved Mechanisms
-
-**Summary:** arXiv:2609.27321v1 Announce Type: new Abstract: Language-model agents increasingly face long-horizon tasks with evolving state, interdependent decisions, and delayed outcomes.
-
-**Why it matters:** Scaling their training requires diverse agentic environments, dependable outcome signals, and low extension cost.
-
-**Link:** [https://arxiv.org/abs/2609.27321](https://arxiv.org/abs/2609.27321) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling`
-
-
-### 5. Signal2Symbol: Neuro-Symbolic Temporal Reasoning for Explainable Physiological Time-Series Anomaly Detection
-
-**Summary:** arXiv:2609.26820v1 Announce Type: new Abstract: Physiological time series such as electrocardiograms (ECG) and electroencephalograms (EEG) exhibit complex temporal structure, substantial acquisition variability, and a strong need for transparent deci
-
-**Why it matters:** Although deep models can achieve high detection performance, they often provide limited insight into why a segment is anomalous, how local anomalies relate over time, and whether a detection belongs t
-
-**Link:** [https://arxiv.org/abs/2609.26820](https://arxiv.org/abs/2609.26820) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-24. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-25. Items are ranked by automated relevance scoring; verify before acting.*
