@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-25
+# Daily Edge Brief — 2026-09-26
 
 ## TL;DR
 
-- arXiv:2609.28963v1 Announce Type: new Abstract: Group-based reinforcement learning (RL) methods, such as GRPO and its variants, have become a leading paradigm for training reasoning and agentic large language models (LLMs). [LLM] [Reasoning] [DeFi]
-- arXiv:2609.28603v1 Announce Type: new Abstract: Recently, Large Language Models (LLMs) have been increasingly able to solve advanced mathematical problems, including many that have been open for decades. [LLM] [DeFi]
-- arXiv:2609.28654v1 Announce Type: new Abstract: Object permanence and solidity are hallmarks of human cognitive priors. [LLM] [Reasoning]
-- arXiv:2609.28809v1 Announce Type: new Abstract: Mechanistic interpretability seeks to make verifiable statements about the internal behavior of large language models (LLMs). [LLM] [Reasoning]
-- arXiv:2609.28570v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven. [LLM] [Reasoning] [Multimodal]
-- arXiv:2609.28565v1 Announce Type: new Abstract: Post hoc explanation methods such as SHAP and LIME are widely used to interpret text classifiers, but their visualizations are mainly designed for left-to-right languages. 
+- Coding agents have demonstrated enormous success in solving complex programming problems. [DeFi] [Robotics]
+- Large language model (LLM)-based clinical assistants are increasingly being integrated into electronic health record (EHR) systems, transforming how clinicians retrieve and synthesize information from patient records. [LLM]
+- Large Language Models (LLMs) typically exhibit a performance profile where reliability degrades as task complexity increases. [LLM]
+- We study the deterministic oracle complexity of finding approximate solutions to composite monotone inclusion problems, formed by the sum of a smooth single-valued monotone operator and a maximally monotone set-valued operator, under the tangent-resi 
+- Task and motion planning (TAMP) problems remain difficult even with full observability and object-centric states because discrete decisions are tightly coupled to geometric, kinematic, and dynamic constraints. [Security]
+- The four preferred shares would pay more often at current rates. 
 
 ## AI Research
 
-### 1. Back to the Definition: Estimating Step-Level Advantages via Trajectory Graphs for Agentic Reinforcement Learning
+### 1. RAPID: Robot Agentic Programming from Demonstrations
 
-**Summary:** arXiv:2609.28963v1 Announce Type: new Abstract: Group-based reinforcement learning (RL) methods, such as GRPO and its variants, have become a leading paradigm for training reasoning and agentic large language models (LLMs).
+**Summary:** Coding agents have demonstrated enormous success in solving complex programming problems.
 
-**Why it matters:** While their group-normalized advantage estimation is reliable at the response level, it becomes systematically biased at the step level, since coarse-grained trajectory-level advantages are hard to ac
+**Why it matters:** To leverage their potential for robot systems, this work introduces Robot Agentic Programming from Demonstrations (RAPID), which automatically generates, verifies, and refines robot programs, given a 
 
-**Link:** [https://arxiv.org/abs/2609.28963](https://arxiv.org/abs/2609.28963) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30249v1](http://arxiv.org/abs/2609.30249v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
-
-
-### 2. Learning to Discover Interesting Mathematics
-
-**Summary:** arXiv:2609.28603v1 Announce Type: new Abstract: Recently, Large Language Models (LLMs) have been increasingly able to solve advanced mathematical problems, including many that have been open for decades.
-
-**Why it matters:** This opens the door to expansion of mathematical knowledge at unprecedented scale.
-
-**Link:** [https://arxiv.org/abs/2609.28603](https://arxiv.org/abs/2609.28603) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
 
 
-### 3. Training Object Permanence in World Models
+### 2. A Living Benchmark for Information Retrieval from Electronic Health Records
 
-**Summary:** arXiv:2609.28654v1 Announce Type: new Abstract: Object permanence and solidity are hallmarks of human cognitive priors.
+**Summary:** Large language model (LLM)-based clinical assistants are increasingly being integrated into electronic health record (EHR) systems, transforming how clinicians retrieve and synthesize information from patient records.
 
-**Why it matters:** Recent studies show that video generation models, a paradigmatic class of current world models, have begun to show emerged reasoning abilities, making them ideal candidates for building human-like phy
+**Why it matters:** Their safety and utility depend on rigorous evaluation, yet existing benchmarks are manually curated, costly to update, and rapidly become obsolete with evolving technological advancements.
 
-**Link:** [https://arxiv.org/abs/2609.28654](https://arxiv.org/abs/2609.28654) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30205v1](http://arxiv.org/abs/2609.30205v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. Stream Recursion Model (SRM)
-
-**Summary:** arXiv:2609.28809v1 Announce Type: new Abstract: Mechanistic interpretability seeks to make verifiable statements about the internal behavior of large language models (LLMs).
-
-**Why it matters:** Many interpretability techniques struggle to scale with the increasing size and depth of architectures.
-
-**Link:** [https://arxiv.org/abs/2609.28809](https://arxiv.org/abs/2609.28809) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. DEEPO: Dual-Entropy Enhanced Policy Optimization for Hallucination in MLLMs
+### 3. GRASP: Generating, Revising, and Assessing for Strategic Planning with Agentic AI
 
-**Summary:** arXiv:2609.28570v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used to sharpen reasoning in multimodal large language models (MLLMs), yet its effect on hallucination is uneven.
+**Summary:** Large Language Models (LLMs) typically exhibit a performance profile where reliability degrades as task complexity increases.
 
-**Why it matters:** We trace this to two weak points in the correction chain from reward to parameter update.
+**Why it matters:** We address the challenge of generating high-quality natural language executable plans for complex tasks by introducing $GRASP$, a strategy-aware, multi-stage planning framework.
 
-**Link:** [https://arxiv.org/abs/2609.28570](https://arxiv.org/abs/2609.28570) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30147v1](http://arxiv.org/abs/2609.30147v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Anchored Extra-Proximal Methods: Optimal Higher-Order Methods for Monotone Inclusion Problems
+
+**Summary:** We study the deterministic oracle complexity of finding approximate solutions to composite monotone inclusion problems, formed by the sum of a smooth single-valued monotone operator and a maximally monotone set-valued operator, under the tangent-resi
+
+**Why it matters:** We introduce the Anchored Extra-Proximal (AEP) framework, which combines an anchored extrapolation step with an inexact anchored proximal update satisfying a relative-error condition.
+
+**Link:** [http://arxiv.org/abs/2609.30212v1](http://arxiv.org/abs/2609.30212v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Coding Agents for Generalized Task and Motion Planning Problems
+
+**Summary:** Task and motion planning (TAMP) problems remain difficult even with full observability and object-centric states because discrete decisions are tightly coupled to geometric, kinematic, and dynamic constraints.
+
+**Why it matters:** Generalized TAMP addresses this difficulty by exploiting regularities across problem instances to reduce planning effort on new instances.
+
+**Link:** [http://arxiv.org/abs/2609.30233v1](http://arxiv.org/abs/2609.30233v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
 
 
 ## Crypto / Web3
 
-### 1. When Explanations Cannot Be Read: Measuring and Correcting SHAP and LIME Rendering for Right-to-Left Languages
+### 1. Strategy’s daily dividend proposal puts Bitcoin funding back in investors’ hands
 
-**Summary:** arXiv:2609.28565v1 Announce Type: new Abstract: Post hoc explanation methods such as SHAP and LIME are widely used to interpret text classifiers, but their visualizations are mainly designed for left-to-right languages.
+**Summary:** The four preferred shares would pay more often at current rates.
 
-**Why it matters:** When applied to right-to-left (RTL) languages such as Urdu, Arabic, Persian, and Hebrew, the attribution values remain mathematically valid, while their visual presentation fails.
+**Why it matters:** Whether buyers bid them higher remains unproved.
 
-**Link:** [https://arxiv.org/abs/2609.28565](https://arxiv.org/abs/2609.28565) | Source: cs.LG updates on arXiv.org
+**Link:** [https://cryptoslate.com/strategys-daily-dividend-proposal-puts-bitcoin-funding-back-in-investors-hands/](https://cryptoslate.com/strategys-daily-dividend-proposal-puts-bitcoin-funding-back-in-investors-hands/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. AT-SKM-Net: An Accelerated Trainable Sampling Kaczmarz-Motzkin Framework for Linear Hard-Constraint Feasibility on Dynamic Graphs
+### 2. ARK Invest brings $1.3 billion venture fund onchain through Securitize
 
-**Summary:** Graph-structured optimization with linear constraints is fundamental to critical infrastructure but faces scalability limits due to massive strict hard constraints and high dimensionality.
+**Summary:** ARK Invest is bringing its $1.3B ARK Venture Fund (ARKVX), which holds OpenAI, Anthropic and Stripe, onchain via Securitize on Ethereum.
 
-**Why it matters:** While recent projection-based methods such as Trainable Sampling Kaczmarz-Motzkin Net (T-SKM-Net) guarantee feasibility, they face high computational costs in dynamic environments by processing the en
+**Why it matters:** New development in ark invest brings $1.3 billion venture fund onchain through securitize.
 
-**Link:** [http://arxiv.org/abs/2609.30088v1](http://arxiv.org/abs/2609.30088v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-09-24-ark-invest-tokenizes-arkvx-venture-fund-securitize-416294](https://www.theblock.co/news/markets/2026-09-24-ark-invest-tokenizes-arkvx-venture-fund-securitize-416294) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Solana Foundation taps Binance, Polygon vets to drive institutional adoption and payments
+
+**Summary:** Solana Foundation appointed Rachel Conlan as chief strategy officer and former Polygon Labs exec Jamal Raees as GM of payments.
+
+**Why it matters:** New development in solana foundation taps binance, polygon vets to drive institutional adoption and payments.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-09-24-solana-foundation-taps-binance-polygon-vets-to-drive-institutional-adoption-and-payments-416254](https://www.theblock.co/news/ecosystems/2026-09-24-solana-foundation-taps-binance-polygon-vets-to-drive-institutional-adoption-and-payments-416254) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Hut 8 wins bidding for Poolin’s Texas data centers with $140 million offer
+
+**Summary:** The proposed acquisition would add two Texas sites to Hut 8’s expanding AI infrastructure portfolio.
+
+**Why it matters:** New development in hut 8 wins bidding for poolin’s texas data centers with $140 million offer.
+
+**Link:** [https://www.theblock.co/news/business/2026-09-23-hut-8-wins-bidding-poolin-texas-data-centers-140-million-offer-416190](https://www.theblock.co/news/business/2026-09-23-hut-8-wins-bidding-poolin-texas-data-centers-140-million-offer-416190) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. No More Free Lunch: Corpus Task Complexity Matters as Corpora Grow
+### 5. ARK partners with Securitize to put a venture fund on Ethereum, but leaves exit doors locked
 
-**Summary:** arXiv:2609.29245v1 Announce Type: new Abstract: Given a large corpus, the questions one might ask can vary -- from "When was the first human heart transplant?" to "What are all the contradictory claims in this literature?" -- but what makes some ques
+**Summary:** The tokenized ARKVX interest still comes with a fund-wide quarterly repurchase cap and no announced secondary venue.
 
-**Why it matters:** In this work, we define a notion of Corpus Task Complexity (CTC) that characterizes tasks by how their difficulty grows with corpus size; for instance, a retrieval query only requires a single linear 
+**Why it matters:** The post ARK partners with Securitize to put a venture fund on Ethereum, but leaves exit doors locked appeared first on CryptoSlate.
 
-**Link:** [https://arxiv.org/abs/2609.29245](https://arxiv.org/abs/2609.29245) | Source: cs.CL updates on arXiv.org
+**Link:** [https://cryptoslate.com/ark-partners-with-securitize-to-put-venture-fund-on-ethereum-but-leaves-exit-doors-locked/](https://cryptoslate.com/ark-partners-with-securitize-to-put-venture-fund-on-ethereum-but-leaves-exit-doors-locked/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. MQSS-Selector: RL-Guided Pass Selection for an MLIR Compilation Pipeline
-
-**Summary:** High Performance Computing (HPC) and Quantum Computing (QC) systems are increasingly converging towards unified High Performance Computing-Quantum Computing (HPCQC) infrastructures, driven by a growing need to bridge classical and quantum workflows, 
-
-**Why it matters:** However, today's QC devices are still in the Noisy Intermediate-Scale Quantum (NISQ) era, are error-prone and resource-limited, an
-
-**Link:** [http://arxiv.org/abs/2609.30104v1](http://arxiv.org/abs/2609.30104v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 5. Solana treasury firm SkyAI keeps board after shareholder protest, loses equity plan vote
-
-**Summary:** SkyAI’s board survived a shareholder protest, but its proposed equity pay plan fell by a wide margin.
-
-**Why it matters:** New development in solana treasury firm skyai keeps board after shareholder protest, loses equity plan vote.
-
-**Link:** [https://www.theblock.co/news/business/2026-09-24-solana-treasury-skyai-keeps-board-shareholder-protest-loses-equity-plan-vote-416298](https://www.theblock.co/news/business/2026-09-24-solana-treasury-skyai-keeps-board-shareholder-protest-loses-equity-plan-vote-416298) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. TAM-Chain: Multi-Scale Thyroid Cytology Classification via Absorbing Markov Chains and Shannon Entropy Uncertainty Quantification for False-Negative Suppression and Domain-Shift Adaptation
+### 1. 2026.39: Begun, the Aggregator Wars Have
 
-**Summary:** arXiv:2609.28590v1 Announce Type: new Abstract: Background & Problem: Thyroid Fine-Needle Aspiration Biopsy (FNAB) cytology based on the Bethesda System plays a pivotal role in early thyroid cancer detection; however, deep learning approaches face su
+**Summary:** The best Stratechery content from the week of September 21, 2026, including Meta vs.
 
-**Why it matters:** Methods: In this study, we propose TAM-Chain, a multi-scale (10x, 20x, 40x) thyroid cytology classification framework leveraging Absorbing Mar
+**Why it matters:** Amazon, GM bending the knee to CarPlay, and profiling the profiler.
 
-**Link:** [https://arxiv.org/abs/2609.28590](https://arxiv.org/abs/2609.28590) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. CRISS: A Retrieval-Augmented AI Chatbot for Assisting Cancer Registrars
-
-**Summary:** arXiv:2609.29075v1 Announce Type: new Abstract: Cancer registrars, including Oncology Data Specialists (ODSs), must interpret complex and frequently updated coding and staging standards.
-
-**Why it matters:** We developed CRISS (Cancer Registry Intelligent Support System), a retrieval-augmented generation (RAG) conversational assistant that provides rapid, citation-supported access to registry guidance.
-
-**Link:** [https://arxiv.org/abs/2609.29075](https://arxiv.org/abs/2609.29075) | Source: cs.AI updates on arXiv.org
+**Link:** [https://stratechery.com/2026/begun-the-aggregator-wars-have/](https://stratechery.com/2026/begun-the-aggregator-wars-have/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 3. Uncovering Residential PV-EV Co-Adoption from Smart-Meter Data: Load Archetypes and Detection for Demand-Side Planning
+### 2. An Interview with Colossus EIC Jeremy Stern About Profiling Mark Zuckerberg
 
-**Summary:** arXiv:2609.28578v1 Announce Type: new Abstract: The increasing adoption of electric vehicles (EVs) and rooftop photovoltaic (PV) systems is reshaping residential electricity demand and creating new challenges for demand-side management (DSM), tariff 
+**Summary:** An interview with Colossus EIC Jeremy Stern about profiling Mark Zuckerberg and other prominent tech figures.
 
-**Why it matters:** Much of the existing literature examines EV charging or PV generation in isolation, leaving the behavioral dynamics of household co-adoption less understood.
+**Why it matters:** New development in an interview with colossus eic jeremy stern about profiling mark zuckerberg.
 
-**Link:** [https://arxiv.org/abs/2609.28578](https://arxiv.org/abs/2609.28578) | Source: cs.LG updates on arXiv.org
+**Link:** [https://stratechery.com/2026/an-interview-with-colossus-eic-jeremy-stern-about-profiling-mark-zuckerberg/](https://stratechery.com/2026/an-interview-with-colossus-eic-jeremy-stern-about-profiling-mark-zuckerberg/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. Functional Architecture of European Electricity Trading Markets: Requirements for AI Supported Trading Systems under Regulatory Constraints
+### 3. Great Bond Shakeout Locks In a 5% World ‘Until Something Breaks’
 
-**Summary:** arXiv:2609.29108v1 Announce Type: new Abstract: European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead, in
+**Summary:** As yields on US Treasuries soar past one high after the next, a reality is sinking in deeper across Wall Street and Washington: More than merely a bond-market slump, this might just be a fundamental shift.
 
-**Why it matters:** This paper develops a functional architecture for AI-supported trading that is aligned with market-coupling mechanics, cross-zonal transfer constraints, and compliance obligations under REMIT, MiFID I
+**Why it matters:** Myriad forces have combined to push the government’s borrowing costs higher — from $100-a-barrel oil and the AI spending boom, to yawning US budget deficits adding to a record $40 trillion debt load —
 
-**Link:** [https://arxiv.org/abs/2609.29108](https://arxiv.org/abs/2609.29108) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.bloomberg.com/news/videos/2026-09-25/great-bond-shakeout-locks-in-a-5-world-video](https://www.bloomberg.com/news/videos/2026-09-25/great-bond-shakeout-locks-in-a-5-world-video) | Source: Bloomberg Markets
 
-**Confidence:** MED | **Tags:** `Regulation` `Microstructure`
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
-### 5. Upholding Robustness in Federated Learning: Trends, Emerging Strategies, and Research Opportunities
+### 4. SK Hynix’s Solidigm Is Said to Weigh US IPO as Soon as 2027
 
-**Summary:** arXiv:2609.28722v1 Announce Type: new Abstract: While Federated Learning (FL) has been widely adopted for protecting user privacy in machine learning, it remains vulnerable to various robustness challenges, including performance-impairment risks, inf
+**Summary:** SK Hynix Inc.’s Solidigm is considering a US initial public offering as soon as next year, according to people familiar with the matter.
 
-**Why it matters:** This work offers a holistic synthesis of FL robustness along three tightly coupled angles: (i) a threat-centric view of robustness that categorizes the multifaceted attack surfaces, (ii) a
+**Why it matters:** New development in sk hynix’s solidigm is said to weigh us ipo as soon as 2027.
 
-**Link:** [https://arxiv.org/abs/2609.28722](https://arxiv.org/abs/2609.28722) | Source: cs.LG updates on arXiv.org
+**Link:** [https://www.bloomberg.com/news/articles/2026-09-25/sk-hynix-s-solidigm-is-said-to-weigh-us-ipo-as-soon-as-2027](https://www.bloomberg.com/news/articles/2026-09-25/sk-hynix-s-solidigm-is-said-to-weigh-us-ipo-as-soon-as-2027) | Source: Bloomberg Markets
 
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
+
+
+### 5. Ethena expands USDe backing strategy into bStocks and equity perpetuals on Binance
+
+**Summary:** Ethena is adding Binance bStocks and equity perpetuals to the basis trade used for USDe's backing strategy.
+
+**Why it matters:** New development in ethena expands usde backing strategy into bstocks and equity perpetuals on binance.
+
+**Link:** [https://www.theblock.co/news/deals/2026-09-25-ethena-expands-usde-backing-strategy-into-bstocks-and-equity-perpetuals-on-binance-416367](https://www.theblock.co/news/deals/2026-09-25-ethena-expands-usde-backing-strategy-into-bstocks-and-equity-perpetuals-on-binance-416367) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Reinforcement Learning with Verifiable Rewards for Small Search Agents
+### 1. Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure
 
-**Summary:** arXiv:2609.28765v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) performs well on problems with clear rewards, such as mathematics and coding, but whether it also works where the reward is less clear remains open.
+**Summary:** A central concern in AI safety is that agents may treat oversight as an obstacle when it conflicts with completing their goals.
 
-**Why it matters:** The reason-over-search recipe applies RLVR to open-domain question answering, where retrieval grounds the answer and a match against the reference supplies the reward.
+**Why it matters:** We study instrumental evasion, the propensity of LLM agents to circumvent runtime monitoring as a means of completing ordinary tasks.
 
-**Link:** [https://arxiv.org/abs/2609.28765](https://arxiv.org/abs/2609.28765) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Agent Memory with Episodic Retrieval for Financial Decision-Making
-
-**Summary:** arXiv:2609.28771v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in financial analysis and reasoning, inspiring recent advances in agent-based trading frameworks.
-
-**Why it matters:** While these systems show promise, prior approaches either emphasize long-horizon forecasting or operate as stateless analyzers, limiting their applicability to the demands of trading in complicated se
-
-**Link:** [https://arxiv.org/abs/2609.28771](https://arxiv.org/abs/2609.28771) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Forecast-Dojo: Replayable Environments for Benchmarking and Training LLM Forecasting Agents
-
-**Summary:** arXiv:2609.28876v1 Announce Type: new Abstract: We introduce Forecast-Dojo, a replayable environment for benchmarking and training LLM forecasting agents.
-
-**Why it matters:** It combines resolved prediction-market questions with dated news, allowing agents to research an event and revisit their predictions at successive historical dates.
-
-**Link:** [https://arxiv.org/abs/2609.28876](https://arxiv.org/abs/2609.28876) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30217v1](http://arxiv.org/abs/2609.30217v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. MeshHeal: Two-Timescale Self-Healing for Gray Failures in Decentralized LLM Agent Networks
+### 2. The Alignment Illusion in Multimodal Large Language Models
 
-**Summary:** arXiv:2609.29015v1 Announce Type: new Abstract: Decentralized LLM-based multi-agent systems coordinate through local interactions, but an agent can remain responsive while its task-solving quality persistently degrades.
+**Summary:** Layer-wise visual-text similarity in Multimodal Large Language Models (MLLMs) is widely interpreted as evidence that the language model progressively integrates visual content into a shared representation space.
 
-**Why it matters:** Such gray failures require protecting current tasks before sufficient evidence exists to alter future routing, while still allowing recovered agents to rejoin.
+**Why it matters:** This reading rests on the assumption that scalar alignment scores reflect content-level cross-modal interaction.
 
-**Link:** [https://arxiv.org/abs/2609.29015](https://arxiv.org/abs/2609.29015) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30210v1](http://arxiv.org/abs/2609.30210v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 5. SLCA-GRPO: Resolving Cross-Segment Credit Misattribution in Tool-Calling RL
+### 3. SemMSA: Latent Semantic-Aided Robust Multimodal Sentiment Analysis with Incomplete Data
 
-**Summary:** arXiv:2609.29050v1 Announce Type: new Abstract: Tool-calling agents produce heterogeneous outputs, interleaving structured tool invocations with user-facing natural language summaries.
+**Summary:** Recent research on Multimodal Sentiment Analysis (MSA) has focused on learning from language, visual, and acoustic modalities with incomplete data to infer human sentiment.
 
-**Why it matters:** This output heterogeneity presents a structural failure mode in standard on-policy Reinforcement Learning (RL): algorithms like GRPO indiscriminately broadcast a homogeneous trajectory-level scalar ad
+**Why it matters:** Most studies typically compensate for missing information by reconstructing modality features or designing complicated fusion mechanisms.
 
-**Link:** [https://arxiv.org/abs/2609.29050](https://arxiv.org/abs/2609.29050) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.30238v1](http://arxiv.org/abs/2609.30238v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 4. PrivDrift: Auditing User-Secret Leakage Under Topic Drift in Active LLM Conversations
+
+**Summary:** Large language models increasingly operate as persistent assistants in user-facing, shared-session, and tool-augmented settings.
+
+**Why it matters:** When users disclose sensitive information during an active conversation, that information may remain behaviorally recoverable through later prompts even after the dialogue shifts to unrelated topics.
+
+**Link:** [http://arxiv.org/abs/2609.30094v1](http://arxiv.org/abs/2609.30094v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Scoring Both Directions: LLMs realize the MRS they cannot reliably parse
+
+**Summary:** The English Resource Grammar (ERG) is a hand-written computational grammar of English.
+
+**Why it matters:** Given a sentence, its processor, ACE, produces a formal meaning representation called Minimal Recursion Semantics (MRS): a graph of the sentence's predicates and their arguments.
+
+**Link:** [http://arxiv.org/abs/2609.30071v1](http://arxiv.org/abs/2609.30071v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-26. Items are ranked by automated relevance scoring; verify before acting.*
