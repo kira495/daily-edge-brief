@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-26
+# Daily Edge Brief — 2026-09-27
 
 ## TL;DR
 
-- Coding agents have demonstrated enormous success in solving complex programming problems. [DeFi] [Robotics]
-- Large language model (LLM)-based clinical assistants are increasingly being integrated into electronic health record (EHR) systems, transforming how clinicians retrieve and synthesize information from patient records. [LLM]
-- Large Language Models (LLMs) typically exhibit a performance profile where reliability degrades as task complexity increases. [LLM]
-- We study the deterministic oracle complexity of finding approximate solutions to composite monotone inclusion problems, formed by the sum of a smooth single-valued monotone operator and a maximally monotone set-valued operator, under the tangent-resi 
-- Task and motion planning (TAMP) problems remain difficult even with full observability and object-centric states because discrete decisions are tightly coupled to geometric, kinematic, and dynamic constraints. [Security]
-- The four preferred shares would pay more often at current rates. 
+- Distributed learning in embodied reinforcement-learning agents offers a degree of privacy by retaining raw sensor data on-device and transmitting only policy gradients to the server. [Scaling] [Regulation] [Robotics]
+- Latent neural surrogate solvers, or latent dynamics models, accelerate simulations of time-dependent physical systems by evolving a compressed latent space rather than resolving full-resolution fields directly. 
+- We introduce GridSFM, a framework that combines a pretrained foundation model across grid topologies with physics-informed fine-tuning for solving AC Optimal Power Flow (AC-OPF) at scale. 
+- Audio language models pass speech and text through a single decoder. [LLM]
+- Dedicated decision models such as Jev map unstructured language to probability distributions over finite choices, allowing their outputs to directly route requests, select tools, and trigger actions. 
+- KelpDAO sued LayerZero and Bryan Pellegrino over the April 18 rsETH exploit, alleging the bridge setup was endorsed in writing. [Security]
 
 ## AI Research
 
-### 1. RAPID: Robot Agentic Programming from Demonstrations
+### 1. Temporal Gradient Inversion for Private Trajectory Reconstruction in Embodied Reinforcement Learning
 
-**Summary:** Coding agents have demonstrated enormous success in solving complex programming problems.
+**Summary:** Distributed learning in embodied reinforcement-learning agents offers a degree of privacy by retaining raw sensor data on-device and transmitting only policy gradients to the server.
 
-**Why it matters:** To leverage their potential for robot systems, this work introduces Robot Agentic Programming from Demonstrations (RAPID), which automatically generates, verifies, and refines robot programs, given a 
+**Why it matters:** Yet temporal structure can amplify this leakage beyond single-frame attacks.
 
-**Link:** [http://arxiv.org/abs/2609.30249v1](http://arxiv.org/abs/2609.30249v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30258v1](http://arxiv.org/abs/2609.30258v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 2. A Living Benchmark for Information Retrieval from Electronic Health Records
-
-**Summary:** Large language model (LLM)-based clinical assistants are increasingly being integrated into electronic health record (EHR) systems, transforming how clinicians retrieve and synthesize information from patient records.
-
-**Why it matters:** Their safety and utility depend on rigorous evaluation, yet existing benchmarks are manually curated, costly to update, and rapidly become obsolete with evolving technological advancements.
-
-**Link:** [http://arxiv.org/abs/2609.30205v1](http://arxiv.org/abs/2609.30205v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Scaling` `Regulation` `Robotics`
 
 
-### 3. GRASP: Generating, Revising, and Assessing for Strategic Planning with Agentic AI
+### 2. Beyond Compression: Training Latent Representations for Stable Long-Horizon Rollout in Neural Surrogate Solvers
 
-**Summary:** Large Language Models (LLMs) typically exhibit a performance profile where reliability degrades as task complexity increases.
+**Summary:** Latent neural surrogate solvers, or latent dynamics models, accelerate simulations of time-dependent physical systems by evolving a compressed latent space rather than resolving full-resolution fields directly.
 
-**Why it matters:** We address the challenge of generating high-quality natural language executable plans for complex tasks by introducing $GRASP$, a strategy-aware, multi-stage planning framework.
+**Why it matters:** In principle this reduces computational cost and simplifies learning, but in practice errors often accumulate rapidly during long autoregressive rollouts, limiting predictive utility.
 
-**Link:** [http://arxiv.org/abs/2609.30147v1](http://arxiv.org/abs/2609.30147v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Anchored Extra-Proximal Methods: Optimal Higher-Order Methods for Monotone Inclusion Problems
-
-**Summary:** We study the deterministic oracle complexity of finding approximate solutions to composite monotone inclusion problems, formed by the sum of a smooth single-valued monotone operator and a maximally monotone set-valued operator, under the tangent-resi
-
-**Why it matters:** We introduce the Anchored Extra-Proximal (AEP) framework, which combines an anchored extrapolation step with an inexact anchored proximal update satisfying a relative-error condition.
-
-**Link:** [http://arxiv.org/abs/2609.30212v1](http://arxiv.org/abs/2609.30212v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30198v1](http://arxiv.org/abs/2609.30198v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Coding Agents for Generalized Task and Motion Planning Problems
+### 3. GridSFM: A Foundation Model for Solving AC Optimal Power Flow
 
-**Summary:** Task and motion planning (TAMP) problems remain difficult even with full observability and object-centric states because discrete decisions are tightly coupled to geometric, kinematic, and dynamic constraints.
+**Summary:** We introduce GridSFM, a framework that combines a pretrained foundation model across grid topologies with physics-informed fine-tuning for solving AC Optimal Power Flow (AC-OPF) at scale.
 
-**Why it matters:** Generalized TAMP addresses this difficulty by exploiting regularities across problem instances to reduce planning effort on new instances.
+**Why it matters:** It is a $15$ million parameter physics-inspired graph neural network pretrained across $54$ topologies of $500$ to $4{,}000$ buses.
 
-**Link:** [http://arxiv.org/abs/2609.30233v1](http://arxiv.org/abs/2609.30233v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30173v1](http://arxiv.org/abs/2609.30173v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
+
+
+### 4. Do Audio Language Models Hear and Read Distinctive Features Alike?
+
+**Summary:** Audio language models pass speech and text through a single decoder.
+
+**Why it matters:** We ask whether that decoder represents a distinctive feature in the same direction when a phoneme is heard and when it is read.
+
+**Link:** [http://arxiv.org/abs/2609.30167v1](http://arxiv.org/abs/2609.30167v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. JevOut: Natural Context Can Flip Decision Models
+
+**Summary:** Dedicated decision models such as Jev map unstructured language to probability distributions over finite choices, allowing their outputs to directly route requests, select tools, and trigger actions.
+
+**Why it matters:** Yet real-world inputs rarely arrive in isolation: they come with background details and surrounding context.
+
+**Link:** [http://arxiv.org/abs/2609.30243v1](http://arxiv.org/abs/2609.30243v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Strategy’s daily dividend proposal puts Bitcoin funding back in investors’ hands
+### 1. KelpDAO sues LayerZero, claims it endorsed setup used in $292 million rsETH exploit
 
-**Summary:** The four preferred shares would pay more often at current rates.
+**Summary:** KelpDAO sued LayerZero and Bryan Pellegrino over the April 18 rsETH exploit, alleging the bridge setup was endorsed in writing.
 
-**Why it matters:** Whether buyers bid them higher remains unproved.
+**Why it matters:** New development in kelpdao sues layerzero, claims it endorsed setup used in $292 million rseth exploit.
 
-**Link:** [https://cryptoslate.com/strategys-daily-dividend-proposal-puts-bitcoin-funding-back-in-investors-hands/](https://cryptoslate.com/strategys-daily-dividend-proposal-puts-bitcoin-funding-back-in-investors-hands/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/regulation/2026-09-25-kelpdao-sues-layerzero-claims-it-endorsed-setup-used-in-292-million-rseth-exploit-416361](https://www.theblock.co/news/regulation/2026-09-25-kelpdao-sues-layerzero-claims-it-endorsed-setup-used-in-292-million-rseth-exploit-416361) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 2. Fed proposes reserve limits, capital standards for stablecoin issuers under GENIUS Act
+
+**Summary:** The Federal Reserve proposed new measures for stablecoin issuers, including reserve-asset limits and standardized capital requirements.
+
+**Why it matters:** New development in fed proposes reserve limits, capital standards for stablecoin issuers under genius act.
+
+**Link:** [https://www.theblock.co/news/regulation/2026-09-24-fed-proposes-reserve-limits-capital-standards-stablecoin-issuers-genius-act-416336](https://www.theblock.co/news/regulation/2026-09-24-fed-proposes-reserve-limits-capital-standards-stablecoin-issuers-genius-act-416336) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. The NFT party is over and everybody now owes storage rent
+
+**Summary:** In 2021, Christie's sold a Beeple NFT for $69.35 million, and Sotheby's took another $24.40 million for 101 Bored Ape Yacht Club NFTs, giving cartoon primates the kind of auction-house treatment usually reserved for Fabergé eggs.
+
+**Why it matters:** But now, not five years later, one of the marketplaces that helped sell the digital art revolution is explaining [&#8230;] The post The NFT party is over and everybody
+
+**Link:** [https://cryptoslate.com/the-nft-party-is-over-and-everybody-now-owes-storage-rent/](https://cryptoslate.com/the-nft-party-is-over-and-everybody-now-owes-storage-rent/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. ARK Invest brings $1.3 billion venture fund onchain through Securitize
+### 4. Fed proposed stablecoin rule could trigger a 48-hour liquidation run
 
-**Summary:** ARK Invest is bringing its $1.3B ARK Venture Fund (ARKVX), which holds OpenAI, Anthropic and Stripe, onchain via Securitize on Ethereum.
+**Summary:** The Federal Reserve's proposed rules for the payment stablecoin issuers it supervises include a crisis clock measured in hours.
 
-**Why it matters:** New development in ark invest brings $1.3 billion venture fund onchain through securitize.
+**Why it matters:** An issuer whose reserves fall below the value of its outstanding tokens would have 24 hours to notify the Fed and submit a plan to restore full backing.
 
-**Link:** [https://www.theblock.co/news/markets/2026-09-24-ark-invest-tokenizes-arkvx-venture-fund-securitize-416294](https://www.theblock.co/news/markets/2026-09-24-ark-invest-tokenizes-arkvx-venture-fund-securitize-416294) | Source: The Block
+**Link:** [https://cryptoslate.com/fed-proposed-stablecoin-rule-could-trigger-a-48-hour-liquidation-run/](https://cryptoslate.com/fed-proposed-stablecoin-rule-could-trigger-a-48-hour-liquidation-run/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Solana Foundation taps Binance, Polygon vets to drive institutional adoption and payments
+### 5. Washington has $114 billion reasons to want Tether around
 
-**Summary:** Solana Foundation appointed Rachel Conlan as chief strategy officer and former Polygon Labs exec Jamal Raees as GM of payments.
+**Summary:** Not that long ago, Washington fined Tether for misleading people about the dollars behind its tokens.
 
-**Why it matters:** New development in solana foundation taps binance, polygon vets to drive institutional adoption and payments.
+**Why it matters:** Today, the company's insatiable appetite for American debt is the main argument for sending those tokens further around the world.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-09-24-solana-foundation-taps-binance-polygon-vets-to-drive-institutional-adoption-and-payments-416254](https://www.theblock.co/news/ecosystems/2026-09-24-solana-foundation-taps-binance-polygon-vets-to-drive-institutional-adoption-and-payments-416254) | Source: The Block
+**Link:** [https://cryptoslate.com/washington-has-114-billion-reasons-to-want-tether-around/](https://cryptoslate.com/washington-has-114-billion-reasons-to-want-tether-around/) | Source: CryptoSlate
 
 **Confidence:** MED
-
-
-### 4. Hut 8 wins bidding for Poolin’s Texas data centers with $140 million offer
-
-**Summary:** The proposed acquisition would add two Texas sites to Hut 8’s expanding AI infrastructure portfolio.
-
-**Why it matters:** New development in hut 8 wins bidding for poolin’s texas data centers with $140 million offer.
-
-**Link:** [https://www.theblock.co/news/business/2026-09-23-hut-8-wins-bidding-poolin-texas-data-centers-140-million-offer-416190](https://www.theblock.co/news/business/2026-09-23-hut-8-wins-bidding-poolin-texas-data-centers-140-million-offer-416190) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 5. ARK partners with Securitize to put a venture fund on Ethereum, but leaves exit doors locked
-
-**Summary:** The tokenized ARKVX interest still comes with a fund-wide quarterly repurchase cap and no announced secondary venue.
-
-**Why it matters:** The post ARK partners with Securitize to put a venture fund on Ethereum, but leaves exit doors locked appeared first on CryptoSlate.
-
-**Link:** [https://cryptoslate.com/ark-partners-with-securitize-to-put-venture-fund-on-ethereum-but-leaves-exit-doors-locked/](https://cryptoslate.com/ark-partners-with-securitize-to-put-venture-fund-on-ethereum-but-leaves-exit-doors-locked/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. 2026.39: Begun, the Aggregator Wars Have
+### 1. Reading List 2026-09-26
 
-**Summary:** The best Stratechery content from the week of September 21, 2026, including Meta vs.
+**Summary:** ASML&#8217;s lack of European sales, a California distributed power plant, Starlink as a planetary barometer, and more.
 
-**Why it matters:** Amazon, GM bending the knee to CarPlay, and profiling the profiler.
+**Why it matters:** New development in reading list 2026-09-26.
 
-**Link:** [https://stratechery.com/2026/begun-the-aggregator-wars-have/](https://stratechery.com/2026/begun-the-aggregator-wars-have/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.construction-physics.com/p/reading-list-2026-09-26](https://www.construction-physics.com/p/reading-list-2026-09-26) | Source: Construction Physics
 
-**Confidence:** MED
-
-
-### 2. An Interview with Colossus EIC Jeremy Stern About Profiling Mark Zuckerberg
-
-**Summary:** An interview with Colossus EIC Jeremy Stern about profiling Mark Zuckerberg and other prominent tech figures.
-
-**Why it matters:** New development in an interview with colossus eic jeremy stern about profiling mark zuckerberg.
-
-**Link:** [https://stratechery.com/2026/an-interview-with-colossus-eic-jeremy-stern-about-profiling-mark-zuckerberg/](https://stratechery.com/2026/an-interview-with-colossus-eic-jeremy-stern-about-profiling-mark-zuckerberg/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. Great Bond Shakeout Locks In a 5% World ‘Until Something Breaks’
+### 2. Higher Bond Yields Mark a Return to Normal
 
-**Summary:** As yields on US Treasuries soar past one high after the next, a reality is sinking in deeper across Wall Street and Washington: More than merely a bond-market slump, this might just be a fundamental shift.
+**Summary:** Ritholtz Wealth Management founder Barry Ritholtz tells Bloomberg This Weekend that rising bond yields reflect both a normalization of interest rates and inflationary pressures from factors including tariffs and higher energy prices.
 
-**Why it matters:** Myriad forces have combined to push the government’s borrowing costs higher — from $100-a-barrel oil and the AI spending boom, to yawning US budget deficits adding to a record $40 trillion debt load —
+**Why it matters:** Speaking with hosts David Gura and Christina Ruffini, Ritholtz says higher yields have made fixed income more attractive while investors should consider whether strong equity gains have pushed their p
 
-**Link:** [https://www.bloomberg.com/news/videos/2026-09-25/great-bond-shakeout-locks-in-a-5-world-video](https://www.bloomberg.com/news/videos/2026-09-25/great-bond-shakeout-locks-in-a-5-world-video) | Source: Bloomberg Markets
+**Link:** [https://www.bloomberg.com/news/videos/2026-09-26/higher-bond-yields-mark-a-return-to-normal-video](https://www.bloomberg.com/news/videos/2026-09-26/higher-bond-yields-mark-a-return-to-normal-video) | Source: Bloomberg Markets
 
 **Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
-### 4. SK Hynix’s Solidigm Is Said to Weigh US IPO as Soon as 2027
+### 3. Fed stablecoin proposal would make circulation a capital cost for supervised issuers
 
-**Summary:** SK Hynix Inc.’s Solidigm is considering a US initial public offering as soon as next year, according to people familiar with the matter.
+**Summary:** At $1 billion outstanding with no non-reserve revenue, the proposed operating-risk baseline would be $20 million before adjustments.
 
-**Why it matters:** New development in sk hynix’s solidigm is said to weigh us ipo as soon as 2027.
+**Why it matters:** The post Fed stablecoin proposal would make circulation a capital cost for supervised issuers appeared first on CryptoSlate.
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-09-25/sk-hynix-s-solidigm-is-said-to-weigh-us-ipo-as-soon-as-2027](https://www.bloomberg.com/news/articles/2026-09-25/sk-hynix-s-solidigm-is-said-to-weigh-us-ipo-as-soon-as-2027) | Source: Bloomberg Markets
+**Link:** [https://cryptoslate.com/fed-stablecoin-proposal-would-make-circulation-a-capital-cost-for-supervised-issuers/](https://cryptoslate.com/fed-stablecoin-proposal-would-make-circulation-a-capital-cost-for-supervised-issuers/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Birding Apps Bring More People Into the Wild
+
+**Summary:** On Bloomberg This Weekend, writer and photographer Alexandra Marvar explains how apps such as Merlin are making birding easier and more accessible, helping draw new people to a hobby that offers an escape into nature.
+
+**Why it matters:** Speaking with hosts David Gura and Christina Ruffini, Marvar also explores whether technology can remove some of the challenge, learning and satisfaction that traditionally come with identifying birds
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-09-26/birding-apps-bring-more-people-into-the-wild-video](https://www.bloomberg.com/news/videos/2026-09-26/birding-apps-bring-more-people-into-the-wild-video) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
-### 5. Ethena expands USDe backing strategy into bStocks and equity perpetuals on Binance
+### 5. Trump and Xi to meet twice more after summit fails to resolve tensions
 
-**Summary:** Ethena is adding Binance bStocks and equity perpetuals to the basis trade used for USDe's backing strategy.
+**Summary:** Observers say the US and China maintained good communications during state visit but achieved no breakthroughs in trade stand-off
 
-**Why it matters:** New development in ethena expands usde backing strategy into bstocks and equity perpetuals on binance.
+**Why it matters:** New development in trump and xi to meet twice more after summit fails to resolve tensions.
 
-**Link:** [https://www.theblock.co/news/deals/2026-09-25-ethena-expands-usde-backing-strategy-into-bstocks-and-equity-perpetuals-on-binance-416367](https://www.theblock.co/news/deals/2026-09-25-ethena-expands-usde-backing-strategy-into-bstocks-and-equity-perpetuals-on-binance-416367) | Source: The Block
+**Link:** [https://www.ft.com/content/bd99d372-d3d1-4972-a3fe-1bed8f71e14c?syn-25a6b1a6=1](https://www.ft.com/content/bd99d372-d3d1-4972-a3fe-1bed8f71e14c?syn-25a6b1a6=1) | Source: UK homepage
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure
+### 1. ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds
 
-**Summary:** A central concern in AI safety is that agents may treat oversight as an obstacle when it conflicts with completing their goals.
+**Summary:** Scientific discovery begins where known problems end.
 
-**Why it matters:** We study instrumental evasion, the propensity of LLM agents to circumvent runtime monitoring as a means of completing ordinary tasks.
+**Why it matters:** There, AI systems must engage in exploration: framing hypotheses, designing experiments, and iterating on the results.
 
-**Link:** [http://arxiv.org/abs/2609.30217v1](http://arxiv.org/abs/2609.30217v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30199v1](http://arxiv.org/abs/2609.30199v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Multimodal Thinking with Renderable Programs
+
+**Summary:** Current vision-language models (VLMs) excel at visual content understanding and text-based reasoning, yet their structure limits the advancement of incorporating images into the reasoning chain.
+
+**Why it matters:** Though Omnimodal models have made efforts in unifying text and image generation, they focus on visual tasks in the open-domain, lacking tractability due to rasterized or latent representations of imag
+
+**Link:** [http://arxiv.org/abs/2609.30130v1](http://arxiv.org/abs/2609.30130v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 3. R-DEIM Net: An Efficient Rationale-Augmented Dual-Expert Interaction Model for Paraphrase Detection
+
+**Summary:** Recent advances in paraphrase detection reveal a fundamental trade-off: large language models achieve high accuracy but require high computation, while efficient Siamese-BERT variants offer practical scalability with reduced transparency in rationale
+
+**Why it matters:** We present R-DEIM Net, a 76M-parameter dual-expert architecture exploring whether moderate-scale models can achieve competitive accuracy on paraphrase detection while enabling human-readable rationale
+
+**Link:** [http://arxiv.org/abs/2609.30100v1](http://arxiv.org/abs/2609.30100v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. The Alignment Illusion in Multimodal Large Language Models
+### 4. Return or Revise? Learning When Revision Helps Retrieval-Augmented QA
 
-**Summary:** Layer-wise visual-text similarity in Multimodal Large Language Models (MLLMs) is widely interpreted as evidence that the language model progressively integrates visual content into a shared representation space.
+**Summary:** We consider the decision of whether to return an existing draft answer or revise it using retrieved evidence, as in answer-revision systems.
 
-**Why it matters:** This reading rests on the assumption that scalar alignment scores reflect content-level cross-modal interaction.
+**Why it matters:** Draft confidence estimates whether the current answer is correct, but the decision requires estimating the effect of a specified revision.
 
-**Link:** [http://arxiv.org/abs/2609.30210v1](http://arxiv.org/abs/2609.30210v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30087v1](http://arxiv.org/abs/2609.30087v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. SemMSA: Latent Semantic-Aided Robust Multimodal Sentiment Analysis with Incomplete Data
-
-**Summary:** Recent research on Multimodal Sentiment Analysis (MSA) has focused on learning from language, visual, and acoustic modalities with incomplete data to infer human sentiment.
-
-**Why it matters:** Most studies typically compensate for missing information by reconstructing modality features or designing complicated fusion mechanisms.
-
-**Link:** [http://arxiv.org/abs/2609.30238v1](http://arxiv.org/abs/2609.30238v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED
 
 
-### 4. PrivDrift: Auditing User-Secret Leakage Under Topic Drift in Active LLM Conversations
+### 5. PoEM: Predicting RL Outcomes from Existing Policies
 
-**Summary:** Large language models increasingly operate as persistent assistants in user-facing, shared-session, and tool-augmented settings.
+**Summary:** Foundation models are post-trained with reinforcement learning (RL) to maximize specific rewards, such as human alignment, correctness, or instruction following.
 
-**Why it matters:** When users disclose sensitive information during an active conversation, that information may remain behaviorally recoverable through later prompts even after the dialogue shifts to unrelated topics.
+**Why it matters:** This post-training process is computationally intensive, sometimes unstable, and has to be run from scratch every time the reward model changes or when we want to combine multiple rewards.
 
-**Link:** [http://arxiv.org/abs/2609.30094v1](http://arxiv.org/abs/2609.30094v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.30226v1](http://arxiv.org/abs/2609.30226v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. Scoring Both Directions: LLMs realize the MRS they cannot reliably parse
-
-**Summary:** The English Resource Grammar (ERG) is a hand-written computational grammar of English.
-
-**Why it matters:** Given a sentence, its processor, ACE, produces a formal meaning representation called Minimal Recursion Semantics (MRS): a graph of the sentence's predicates and their arguments.
-
-**Link:** [http://arxiv.org/abs/2609.30071v1](http://arxiv.org/abs/2609.30071v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-26. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-27. Items are ranked by automated relevance scoring; verify before acting.*
