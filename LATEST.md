@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-09-29
+# Daily Edge Brief — 2026-09-30
 
 ## TL;DR
 
-- arXiv:2609.30465v2 Announce Type: new Abstract: Mixture-of-experts (MoE) models activate only a few experts per token yet store the entire expert pool. [LLM] [Reasoning]
-- LLM agents solve complex tasks by iteratively changing files, invoking local tools, and interacting with remote services, which modifies state across their local environment and remote services. [LLM]
-- arXiv:2609.30405v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed in settings where responses must reflect multiple, potentially interacting social norms and human values. [LLM]
-- arXiv:2609.30470v1 Announce Type: new Abstract: Multimodal Sentiment Analysis (MSA) aims to infer human emotions from multiple modalities such as text, audio, and vision. [Multimodal]
-- Mechanistic interpretability (MI) aims to explain a model's behaviour through analyzing its internal computations; circuit-based explanations aim to isolate these computations with compact subnetworks validated by ablating the rest of the model. 
-- In reinforcement learning with verifiable rewards (RLVR), imperfect verifiers can reward incorrect responses, creating opportunities for reward hacking. [Security]
+- As agents take on longer and more complex problems, controlling the execution becomes a task in its own right. [Reasoning] [Scaling]
+- arXiv:2609.36130v1 Announce Type: new Abstract: Long-running LLM agents compress past interactions into persistent memories that may be reused as premises for later tasks. [LLM] [Scaling]
+- arXiv:2609.35793v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly trained with reinforcement learning from verifiable rewards (RLVR). [LLM] [Scaling]
+- arXiv:2609.35911v1 Announce Type: new Abstract: Adapting large language model agents during deployment requires not only retaining past experience, but also turning new observations into timely guidance. [LLM]
+- arXiv:2609.35816v1 Announce Type: new Abstract: Large language model search agents are often trained with synthetic questions whose difficulty is increased through larger evidence graphs, additional hops, and longer trajectories. [LLM] [Reasoning]
+- Electronic invoices are replacing paper invoices worldwide, but today's centralized architectures leave three problems unsolved on the consumption side: an invoice can be submitted for reimbursement repeatedly, authenticity is difficult for recipient 
 
 ## AI Research
 
-### 1. RAZOR: Pruning Replaceable Experts in LLMs
+### 1. Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning
 
-**Summary:** arXiv:2609.30465v2 Announce Type: new Abstract: Mixture-of-experts (MoE) models activate only a few experts per token yet store the entire expert pool.
+**Summary:** As agents take on longer and more complex problems, controlling the execution becomes a task in its own right.
 
-**Why it matters:** Whole-expert pruning shrinks that pool, but for reasoning models it must remove experts without eroding reasoning ability.
+**Why it matters:** Each step in the run brings new control choices, like which partial work to build on, whether to start fresh, or when to stop.
 
-**Link:** [https://arxiv.org/abs/2609.30465](https://arxiv.org/abs/2609.30465) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.38147v1](http://arxiv.org/abs/2609.38147v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Scaling`
+
+
+### 2. Memory Is a Derivation: The Distributed-Evidence Paradox in Long-Term Agents
+
+**Summary:** arXiv:2609.36130v1 Announce Type: new Abstract: Long-running LLM agents compress past interactions into persistent memories that may be reused as premises for later tasks.
+
+**Why it matters:** This creates a distinct derivation problem: whether the memory actually follows from what the interaction history supports.
+
+**Link:** [https://arxiv.org/abs/2609.36130](https://arxiv.org/abs/2609.36130) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 3. Learning from the Gap Between Pass@K and Pass@1
+
+**Summary:** arXiv:2609.35793v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly trained with reinforcement learning from verifiable rewards (RLVR).
+
+**Why it matters:** An exact verifier can also support test-time scaling by selecting a passing response from multiple samples, while other deployments use beam search, adaptive sampling, or tools.
+
+**Link:** [https://arxiv.org/abs/2609.35793](https://arxiv.org/abs/2609.35793) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 4. Learn Now, Use Next, Trust Later: Prequential Test-Time Learning for LLM Agents
+
+**Summary:** arXiv:2609.35911v1 Announce Type: new Abstract: Adapting large language model agents during deployment requires not only retaining past experience, but also turning new observations into timely guidance.
+
+**Why it matters:** Many test-time learning methods, however, acquire knowledge from completed episodes.
+
+**Link:** [https://arxiv.org/abs/2609.35911](https://arxiv.org/abs/2609.35911) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. PrimeSeeker: Capability-Oriented Supervision for Deep Search Agents
+
+**Summary:** arXiv:2609.35816v1 Announce Type: new Abstract: Large language model search agents are often trained with synthetic questions whose difficulty is increased through larger evidence graphs, additional hops, and longer trajectories.
+
+**Why it matters:** These global properties, however, are only indirect proxies for the local retrieval capabilities required during search.
+
+**Link:** [https://arxiv.org/abs/2609.35816](https://arxiv.org/abs/2609.35816) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Planarian: Managing Agent State with Statepoints
+## Crypto / Web3
 
-**Summary:** LLM agents solve complex tasks by iteratively changing files, invoking local tools, and interacting with remote services, which modifies state across their local environment and remote services.
+### 1. Making Duplicate Reimbursement Unrepresentable: A Verified Ethereum E-Invoice System for Humans and AI Agents
 
-**Why it matters:** Today, agents and users must manage these changes explicitly, whether reverting exploratory actions or recovering from erroneous ones.
+**Summary:** Electronic invoices are replacing paper invoices worldwide, but today's centralized architectures leave three problems unsolved on the consumption side: an invoice can be submitted for reimbursement repeatedly, authenticity is difficult for recipient
 
-**Link:** [http://arxiv.org/abs/2609.35366v1](http://arxiv.org/abs/2609.35366v1) | Source: arXiv
+**Why it matters:** This paper presents the design, formal analysis, and implementation of a complete blockchain-based electronic invoice syste
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Adaptive Multi-Value Control in LLMs via Causal Activation Steering
-
-**Summary:** arXiv:2609.30405v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed in settings where responses must reflect multiple, potentially interacting social norms and human values.
-
-**Why it matters:** Activation steering offers a lightweight alternative to training-based alignment by modifying internal activations at inference time.
-
-**Link:** [https://arxiv.org/abs/2609.30405](https://arxiv.org/abs/2609.30405) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Reliability-aware Cross-sample Enhancement for Robust Multimodal Sentiment Analysis
-
-**Summary:** arXiv:2609.30470v1 Announce Type: new Abstract: Multimodal Sentiment Analysis (MSA) aims to infer human emotions from multiple modalities such as text, audio, and vision.
-
-**Why it matters:** In practice, inputs are often corrupted by noise and missing modalities, which degrades performance.
-
-**Link:** [https://arxiv.org/abs/2609.30470](https://arxiv.org/abs/2609.30470) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
-### 5. Rethinking Circuit Evaluation: Do Circuits Explain Model Errors?
-
-**Summary:** Mechanistic interpretability (MI) aims to explain a model's behaviour through analyzing its internal computations; circuit-based explanations aim to isolate these computations with compact subnetworks validated by ablating the rest of the model.
-
-**Why it matters:** We show that circuits validated this way may fail to recover the underlying mechanism of the model's behaviour by closely reproducing its successful decisions while failing to account for most of its 
-
-**Link:** [http://arxiv.org/abs/2609.35686v1](http://arxiv.org/abs/2609.35686v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.37819v1](http://arxiv.org/abs/2609.37819v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-## Crypto / Web3
+### 2. Harvest Season for SLUB: From io_uring vulnerability to Novel Sheaf-Based Exploitation Techniques
 
-### 1. Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control
+**Summary:** The Linux kernel's push for higher I/O performance and more efficient memory management has introduced new mechanisms that, while improving performance, also open new attack surfaces.
 
-**Summary:** In reinforcement learning with verifiable rewards (RLVR), imperfect verifiers can reward incorrect responses, creating opportunities for reward hacking.
+**Why it matters:** This research examines two of them together: the io_uring subsystem and the sheaf/barn caching mechanism added to the SLUB allocator in Linux 6.18.
 
-**Why it matters:** Using gradient flow with a fixed verifier, we characterize the conditions under which reward rises while correctness falls.
-
-**Link:** [http://arxiv.org/abs/2609.35677v1](http://arxiv.org/abs/2609.35677v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2609.37608v1](http://arxiv.org/abs/2609.37608v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 2. Zero Knowledge Proofs in Quantum Networks
+### 3. The Decision Value of Perception Compute
 
-**Summary:** Zero-knowledge proofs (ZKPs) enable the verification of a statement without revealing any information beyond its validity and constitute a fundamental primitive in cryptography and information theory.
+**Summary:** arXiv:2609.35910v1 Announce Type: new Abstract: Adaptive perception spends extra computation on inputs where perception is expected to improve.
 
-**Why it matters:** However, existing constructions rely on computational assumptions and are predominantly confined to bipartite settings, leaving their information-theoretic realization in bipartite or network scenario
+**Why it matters:** When perception feeds a downstream decision system, a better perception output need not produce a better decision.
 
-**Link:** [http://arxiv.org/abs/2609.35339v1](http://arxiv.org/abs/2609.35339v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `ZK`
-
-
-### 3. Succinct Arguments for QMA from Collapsing Hash Functions
-
-**Summary:** We prove the existence of succinct arguments for QMA, assuming only the existence of collapsing hash functions.
-
-**Why it matters:** This is the first scheme that relies only on unstructured ``Minicrypt'' assumptions, which are not known to imply public-key encryption.
-
-**Link:** [http://arxiv.org/abs/2609.35633v1](http://arxiv.org/abs/2609.35633v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Altcoin spot volume nears 4x Bitcoin’s as ETF inflows shrink across five sessions
-
-**Summary:** Altcoin spot volume has climbed to nearly four times Bitcoin's, the highest ratio since September 2025, according to Glassnode.
-
-**Why it matters:** Wintermute says retail clients on its OTC desk sold BTC last week to fund that rotation, while US spot Bitcoin ETFs took in nearly $2.4 billion over the same five sessions.
-
-**Link:** [https://cryptoslate.com/altcoin-spot-volume-nears-4x-bitcoins-as-etf-inflows-shrink-across-five-sessions/](https://cryptoslate.com/altcoin-spot-volume-nears-4x-bitcoins-as-etf-inflows-shrink-across-five-sessions/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Nearly 5,000 BTC leaves Bitget as hackers begin laundering $387 million haul
-
-**Summary:** Nearly 5,000 Bitcoin has left Bitget’s tracked reserves after the crypto exchange reopened withdrawals following its $387.5 million hack.
-
-**Why it matters:** On Sept.
-
-**Link:** [https://cryptoslate.com/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul/](https://cryptoslate.com/nearly-5000-btc-leaves-bitget-as-hackers-begin-laundering-387-million-haul/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
-
-
-## Markets / Tech / Finance
-
-### 1. When the Preconditioning Exponent Turns Negative: Learning-Rate Coupling and Cross-Environment Generalization
-
-**Summary:** arXiv:2609.30271v1 Announce Type: new Abstract: Adaptive optimizers are commonly parameterized by a fixed power of the second-moment estimate.
-
-**Why it matters:** Existing partially adaptive methods study exponents between momentum-like updates and the standard Adam square root, while the interaction between this exponent and the global learning rate is less un
-
-**Link:** [https://arxiv.org/abs/2609.30271](https://arxiv.org/abs/2609.30271) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Bringing AI to Autonomous Systems -- From Cognition to Collective Intelligence
-
-**Summary:** arXiv:2609.30291v1 Announce Type: new Abstract: The purpose of this article is to highlight the central role of autonomous systems as the ultimate stage in the development of AI, to explain the underlying technical challenges that require a combinati
-
-**Why it matters:** We present a comprehensive framework for the design and evaluation of autonomous systems, based on a generic agent architecture that characterizes their behavior as
-
-**Link:** [https://arxiv.org/abs/2609.30291](https://arxiv.org/abs/2609.30291) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Offline Policy Evaluation as a decision support tool for designing Adaptive Experiments
-
-**Summary:** arXiv:2609.30273v1 Announce Type: new Abstract: We investigate how historical data from fixed randomized experiments (A/B tests) can be used to inform the deployment of adaptive experiments based on contextual bandits.
-
-**Why it matters:** Given data collected under a static allocation, our goal is to assess which adaptive policies, if any, would have outperformed the original design and under what conditions.
-
-**Link:** [https://arxiv.org/abs/2609.30273](https://arxiv.org/abs/2609.30273) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Why Clipping Matters in AdaGrad? Toward a High-Probability Theory under Generalized Smoothness
-
-**Summary:** arXiv:2609.30276v1 Announce Type: new Abstract: We analyze the original same-step coordinate-wise AdaGrad under generalized smoothness and heavy-tailed noise with bounded variance.
-
-**Why it matters:** In this setting, local curvature may grow sub-quadratically with the gradient norm, and stochastic gradients are assumed to have only bounded conditional second moments.
-
-**Link:** [https://arxiv.org/abs/2609.30276](https://arxiv.org/abs/2609.30276) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Hybrid QKD-PQC Network Emulation through Automated and Scalable Cloud-Native Orchestration
-
-**Summary:** The ongoing transition toward quantum-safe networking has motivated the development of hybrid network architectures integrating Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC).
-
-**Why it matters:** However, the experimental evaluation of hybrid QKD-PQC network architectures remains constrained by the high cost and limited accessibility of quantum hardware, as well as by the limited support for h
-
-**Link:** [http://arxiv.org/abs/2609.35358v1](http://arxiv.org/abs/2609.35358v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Open Source`
-
-
-## Deep Cuts
-
-### 1. Harness Learning Enables Generalizable Test-Time Adaptation
-
-**Summary:** A language-model agent is jointly defined by its model and its harness, the executable program that organizes model calls, tool use, and information flow.
-
-**Why it matters:** Because different tasks call for different ways of organizing these operations, the harness needs to be adapted using feedback from the task at hand.
-
-**Link:** [http://arxiv.org/abs/2609.35738v1](http://arxiv.org/abs/2609.35738v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.35910](https://arxiv.org/abs/2609.35910) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. AI-Based Vulnerability Assessment Capability and Cyber Attack Graph Analysis
+### 4. The Price of Token Boundaries: Compression Certificates and Prediction
 
-**Summary:** Cyber threats targeting mission-critical infrastructure are becoming more sophisticated while the barrier to launching attacks continues to fall.
+**Summary:** arXiv:2609.35869v1 Announce Type: new Abstract: Pre-tokenisation restricts which text fragments can become prediction units, but its compression cost is obscured when tokenisers are compared only under the same boundaries.
 
-**Why it matters:** Traditional point solutions like antivirus and firewalls are reactive and fail to address the combinatorial complexity of modern attack surfaces.
+**Why it matters:** We measure this cost by bounding the minimum token count from both sides, with and without a regular-expression boundary rule.
 
-**Link:** [http://arxiv.org/abs/2609.35414v1](http://arxiv.org/abs/2609.35414v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.35869](https://arxiv.org/abs/2609.35869) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Security` `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. From Weak Data to Strong Policy: Q-Targets Enable Provable In-Context Reinforcement Learning
+### 5. Lights, Camera, Attack: Exploiting Temporal HDR Fusion with Pulsed Light
 
-**Summary:** arXiv:2609.30391v1 Announce Type: new Abstract: Existing in-context reinforcement learning methods mainly pretrain Transformers with supervised behavior-prediction objectives.
+**Summary:** Modern cameras widely use temporal High Dynamic Range (HDR) to improve visibility by capturing a sequence of exposures with different integration times and fusing them into a single image.
 
-**Why it matters:** This enables task inference from context, but makes the learned policy strongly depend on the quality of offline actions: when trajectories are weak or suboptimal, imitation itself becomes a biased le
+**Why it matters:** This process implicitly assumes that scene illumination remains sufficiently stable during capture.
 
-**Link:** [https://arxiv.org/abs/2609.30391](https://arxiv.org/abs/2609.30391) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2609.37742v1](http://arxiv.org/abs/2609.37742v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. Learned Compression of SAR Phase-History Data: A Rate-Honest Feasibility Study on GOTCHA
+
+**Summary:** arXiv:2609.35848v1 Announce Type: new Abstract: On-board compression of synthetic aperture radar (SAR) phase history is bandwidth-critical, and block-adaptive quantization (BAQ) remains the operational standard.
+
+**Why it matters:** We test whether a small convolutional autoencoder, with its encoder on the sensor, can compete with BAQ on complex phase-history patches from the AFRL GOTCHA collection.
+
+**Link:** [https://arxiv.org/abs/2609.35848](https://arxiv.org/abs/2609.35848) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Learning Native Reflection in Unified Models with Interleaved Reinforcement Learning
+### 2. Intrinsic Associative Memory on Riemannian Manifolds: Curvature, Capacity, and Emergent Modes
 
-**Summary:** Unified multimodal models can both look at and render images, so in principle they can repair their own generations: diagnose what an image gets wrong, revise it, observe the result, and diagnose again.
+**Summary:** arXiv:2609.35948v1 Announce Type: new Abstract: Geometry does more than constrain an associative memory: curvature determines what it remembers and which states it creates.
 
-**Why it matters:** Whether a revision helps is known only after it is rendered, so the reflection text and the image generation must be learned jointly, over the whole loop.
+**Why it matters:** We develop intrinsic dense associative memories on Riemannian manifolds by casting memory as Epanechnikov kernel-density mode seeking.
 
-**Link:** [http://arxiv.org/abs/2609.35767v1](http://arxiv.org/abs/2609.35767v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.35948](https://arxiv.org/abs/2609.35948) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED
 
 
-### 5. Reasoning with Continuous Latent Diffusion
+### 3. CADENCE: A Confidence-Adaptive Dual-Expert Network for Fast and Accurate Time Series Classification
 
-**Summary:** Continuous diffusion generates complete reasoning solutions through iterative refinement in latent space.
+**Summary:** arXiv:2609.35929v1 Announce Type: new Abstract: Time series classification (TSC) exhibits a sharp trade-off between accuracy and computational scalability.
 
-**Why it matters:** We introduce Latent Flow Reasoning Models (LFRMs), an ELF-based training and inference recipe.
+**Why it matters:** Meta-ensembles like HIVE-COTE 2.0 reach state-of-the-art accuracy but require extensive compute, whereas ultra-fast random convolutional transforms (e.g., MiniRocket, Hydra) run in seconds but struggl
 
-**Link:** [http://arxiv.org/abs/2609.35694v1](http://arxiv.org/abs/2609.35694v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.35929](https://arxiv.org/abs/2609.35929) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
+
+
+### 4. Can We Still Trust Disaster Social Sensing? Empirical Evidence on Detecting AI-Generated Social Media Posts
+
+**Summary:** arXiv:2609.35821v1 Announce Type: new Abstract: Disaster social sensing converts public social-media posts into evidence for situational awareness and humanitarian needs, but generative artificial intelligence (AI) can produce plausible messages that
+
+**Why it matters:** This study investigates whether text-based AI detectors can reliably distinguish human-authored from AI-generated disaster posts.
+
+**Link:** [https://arxiv.org/abs/2609.35821](https://arxiv.org/abs/2609.35821) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Making Cross-Continental Federated Learning Repeatable with FLIP: a Multi-Application Study
+
+**Summary:** arXiv:2609.36001v1 Announce Type: new Abstract: Federated learning (FL) in healthcare remains challenging, as the overhead of rebuilding governance guarantees for every collaboration stops most projects at the proof-of-concept stage.
+
+**Why it matters:** Here we present FLIP (Federated Learning Interoperability Platform), an open-source, multi-application platform that makes FL training and evaluation repeatable.
+
+**Link:** [https://arxiv.org/abs/2609.36001](https://arxiv.org/abs/2609.36001) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates` `Open Source`
+
+
+## Deep Cuts
+
+### 1. Resolving the Missing Financial Data Crisis: A Generative AI Pipeline for SEC 10-K Extraction
+
+**Summary:** arXiv:2609.35864v1 Announce Type: new Abstract: SEC 10-K filings contain substantial financial information that is not consistently captured in structured datasets, creating a missing-data problem affecting over 70% of firms and half of total market 
+
+**Why it matters:** This can disproportionately bias quantitative analysis against smaller firms, which may be excluded due to limited available data.
+
+**Link:** [https://arxiv.org/abs/2609.35864](https://arxiv.org/abs/2609.35864) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Causal and Interpretable Structures in LLM Compositional Tasks
+
+**Summary:** arXiv:2609.35970v1 Announce Type: new Abstract: Large language models are able to solve tasks whose answers depend on not only individual input tokens, but also on relations among them.
+
+**Why it matters:** How is such relational information represented and processed across transformer layers?
+
+**Link:** [https://arxiv.org/abs/2609.35970](https://arxiv.org/abs/2609.35970) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution
+
+**Summary:** Large language models (LLMs) enable agents to solve long-horizon tasks by generating a plan and then executing it in an environment.
+
+**Why it matters:** However, successful planning requires two distinct capabilities: selecting an appropriate plan for the task and executing it faithfully.
+
+**Link:** [http://arxiv.org/abs/2609.38108v1](http://arxiv.org/abs/2609.38108v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Probability is Not Enough: Exploring and Counting Divergent Tokens for Reasoning Uncertainty Quantification in LLMs
+
+**Summary:** As the chain-of-thought reasoning capabilities of large language models improve, evaluating and calibrating their reasoning confidence is becoming increasingly important for quantifying the uncertainty of their answers.
+
+**Why it matters:** Current methods for estimating the confidence of large language models are generally based on probabilities of selected key tokens, but the underlying mechanism remains unclear.
+
+**Link:** [http://arxiv.org/abs/2609.38070v1](http://arxiv.org/abs/2609.38070v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Jaxolotl: A Unified High-Performance Benchmark Suite for LTL-Based Multi-Task RL
+
+**Summary:** Training agents to follow arbitrary instructions is an important goal of multi-task reinforcement learning (RL).
+
+**Why it matters:** Linear temporal logic (LTL) provides a precise and structured formalism for specifying instructions to agents, and has been successfully adopted for training generalist multi-task policies.
+
+**Link:** [http://arxiv.org/abs/2609.38065v1](http://arxiv.org/abs/2609.38065v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-09-30. Items are ranked by automated relevance scoring; verify before acting.*
