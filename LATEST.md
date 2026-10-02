@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-01
+# Daily Edge Brief — 2026-10-02
 
 ## TL;DR
 
-- arXiv:2609.38288v1 Announce Type: new Abstract: We present AREX-2, an effort to advance the self-improving capability of LLM agents, which we define as the ability to iteratively refine a solution at test time. [LLM] [DeFi]
-- arXiv:2609.38372v1 Announce Type: new Abstract: A harness is the code around a language-model agent that organizes prompts, calls tools, manages context, and controls execution. 
-- arXiv:2609.38392v1 Announce Type: new Abstract: Personas used to seed LLM social simulations face a cold-start problem: existing methods lack a principled basis for deciding which attributes to include and how to assign their values. [LLM]
-- Speech-to-speech systems must solve tasks whose requirements emerge across conversational turns. [Reasoning]
-- Evolutionary search with large language models (LLMs) can stall when progress requires external knowledge the model lacks. [LLM]
-- A central question in the theory of quantum advantage is whether there are quantum advantage protocols with similar resource requirements as random circuit sampling that are also verifiable just from the classical outputs of the quantum computation. [Regulation]
+- arXiv:2610.00331v1 Announce Type: new Abstract: When selecting mathematical training data for LLMs, a natural organizing principle is topic: probability examples for probability targets. [LLM] [Reasoning]
+- arXiv:2610.00012v1 Announce Type: new Abstract: LLM agents increasingly act through modular systems, such as order, payment, inventory, and shipment services, where actions in one module change which transitions are valid in another. [LLM]
+- arXiv:2610.00437v1 Announce Type: new Abstract: LLM agents generate intermediate reasoning and actions token by token, making extended interactions slow and computationally expensive. [LLM] [Reasoning]
+- arXiv:2610.00025v1 Announce Type: new Abstract: Agent harnesses increasingly want to run small language models (SLMs) on the microtasks around a frontier large language model (LLM) planner: auto-approving shell commands, writing memory, selecting too [LLM] [DeFi]
+- arXiv:2610.00212v1 Announce Type: new Abstract: Public-service recommendations require evidence that matches the requested service, scope, and date. 
+- arXiv:2610.00529v1 Announce Type: new Abstract: The ontology-based contextual AI evaluation (OB-CAIE) methodology was developed to address a lack of scientific rigor that arises from unclear testing coverage, to balance human expertise and automation [DeFi]
 
 ## AI Research
 
-### 1. AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective Tasks
+### 1. Mathematical Transfer in LLMs Follows Reasoning Approach More Than Topic
 
-**Summary:** arXiv:2609.38288v1 Announce Type: new Abstract: We present AREX-2, an effort to advance the self-improving capability of LLM agents, which we define as the ability to iteratively refine a solution at test time.
+**Summary:** arXiv:2610.00331v1 Announce Type: new Abstract: When selecting mathematical training data for LLMs, a natural organizing principle is topic: probability examples for probability targets.
 
-**Why it matters:** This ability rests on two complementary capabilities: reflection, which produces a solution better than the current one, and long-horizon execution, which keeps the iteration effective over many round
+**Why it matters:** An alternative is reasoning approach: worked solutions that share a solution method with the target, even when the mathematical domain differs.
 
-**Link:** [https://arxiv.org/abs/2609.38288](https://arxiv.org/abs/2609.38288) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.00331](https://arxiv.org/abs/2610.00331) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 2. When Do Causal World Models Help Modular LLM Agents
+
+**Summary:** arXiv:2610.00012v1 Announce Type: new Abstract: LLM agents increasingly act through modular systems, such as order, payment, inventory, and shipment services, where actions in one module change which transitions are valid in another.
+
+**Why it matters:** Standard world models usually fit observational traces, but this is not the quantity needed for intervention-time planning: a trace may show that payment precedes shipment without identifying whether 
+
+**Link:** [https://arxiv.org/abs/2610.00012](https://arxiv.org/abs/2610.00012) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces
+
+**Summary:** arXiv:2610.00437v1 Announce Type: new Abstract: LLM agents generate intermediate reasoning and actions token by token, making extended interactions slow and computationally expensive.
+
+**Why it matters:** Jev-style models offer fast probabilistic predictions over finite fields, but require those fields to be specified in advance.
+
+**Link:** [https://arxiv.org/abs/2610.00437](https://arxiv.org/abs/2610.00437) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Measuring the Microtask Eligibility Gap: When Is an Off-the-Shelf SLM Enough for an Agent Harness?
+
+**Summary:** arXiv:2610.00025v1 Announce Type: new Abstract: Agent harnesses increasingly want to run small language models (SLMs) on the microtasks around a frontier large language model (LLM) planner: auto-approving shell commands, writing memory, selecting too
+
+**Why it matters:** We ask whether off-the-shelf SLMs meet practitioner-defined thresholds and, when they fail, why, and whether quantization changes the answer.
+
+**Link:** [https://arxiv.org/abs/2610.00025](https://arxiv.org/abs/2610.00025) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer
+### 5. EviGraph: Proof-Carrying Selective Recommendation over Temporal Public-Service Knowledge Graphs
 
-**Summary:** arXiv:2609.38372v1 Announce Type: new Abstract: A harness is the code around a language-model agent that organizes prompts, calls tools, manages context, and controls execution.
+**Summary:** arXiv:2610.00212v1 Announce Type: new Abstract: Public-service recommendations require evidence that matches the requested service, scope, and date.
 
-**Why it matters:** As models grow stronger, recent work has begun to let agents improve their own harnesses, a line of work known as self-evolving harnesses.
+**Why it matters:** Yet treating every missing detail as decisive can withhold useful recommendations.
 
-**Link:** [https://arxiv.org/abs/2609.38372](https://arxiv.org/abs/2609.38372) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.00212](https://arxiv.org/abs/2610.00212) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science
-
-**Summary:** arXiv:2609.38392v1 Announce Type: new Abstract: Personas used to seed LLM social simulations face a cold-start problem: existing methods lack a principled basis for deciding which attributes to include and how to assign their values.
-
-**Why it matters:** As a result, synthetic populations may misrepresent the demographic composition, latent attributes, and dependency structure that shape downstream behavior.
-
-**Link:** [https://arxiv.org/abs/2609.38392](https://arxiv.org/abs/2609.38392) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. SCB: SpeechConversationBench for Evaluating Multi-Turn Reasoning in Speech-to-Speech Models
-
-**Summary:** Speech-to-speech systems must solve tasks whose requirements emerge across conversational turns.
-
-**Why it matters:** We introduce SpeechConversationBench (SCB), a focused evaluation of spoken mathematical reasoning using 103 sharded GSM8K problems.
-
-**Link:** [http://arxiv.org/abs/2609.40198v1](http://arxiv.org/abs/2609.40198v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. EvoDuet: Bilevel Co-Evolution of Web Searching and Task Solving for Scientific Discovery
-
-**Summary:** Evolutionary search with large language models (LLMs) can stall when progress requires external knowledge the model lacks.
-
-**Why it matters:** Supplying relevant documents helps, but simply adding web search tool can keep returning the same pages as solutions change.
-
-**Link:** [http://arxiv.org/abs/2609.40340v1](http://arxiv.org/abs/2609.40340v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
 ## Crypto / Web3
 
-### 1. Verifiable quantum advantage based on polynomials with planted structures
+### 1. Ontology-Based Contextual AI Evaluations (OB-CAIE) Methodology
 
-**Summary:** A central question in the theory of quantum advantage is whether there are quantum advantage protocols with similar resource requirements as random circuit sampling that are also verifiable just from the classical outputs of the quantum computation.
+**Summary:** arXiv:2610.00529v1 Announce Type: new Abstract: The ontology-based contextual AI evaluation (OB-CAIE) methodology was developed to address a lack of scientific rigor that arises from unclear testing coverage, to balance human expertise and automation
 
-**Why it matters:** Here, we develop the idea of simulation secrets for verifiable advantage.
+**Why it matters:** OB-CAIE strengthens the current state of AI evaluations by addressing the first step in the scientific method by clearly defining what will be tested.
 
-**Link:** [http://arxiv.org/abs/2609.39918v1](http://arxiv.org/abs/2609.39918v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Natural Barriers to Quantum Extraction: On the Post-Quantum (In)security of (O)EKE and Masny-Rindal OT
-
-**Summary:** Encrypted key exchange (EKE), introduced by Bellovin and Merritt (IEEE S\&P 1992), and Masny-Rindal OT, introduced by Masny and Rindal (ACM CCS 2019), are highly-efficient methods for compiling essentially any KEM into advanced cryptographic protocol
-
-**Why it matters:** They have become leading candidates for practically-implementable PAKE and OT due to (1) their simplicity, (2) th
-
-**Link:** [http://arxiv.org/abs/2609.39844v1](http://arxiv.org/abs/2609.39844v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Defining and Categorising Human-AI Interactions in Clinical Trials: A Multidimensional Human-AI Classification Approach
-
-**Summary:** arXiv:2609.38559v1 Announce Type: new Abstract: This paper examines human-AI interactions (HAIIs) in clinical trials and presents a multidimensional categorisation framework that classifies interactions according to AI tasks, human-AI relationships, 
-
-**Why it matters:** We define HAII, examine existing taxonomies and extend existing categorisation approaches through this novel multidimensional framework.
-
-**Link:** [https://arxiv.org/abs/2609.38559](https://arxiv.org/abs/2609.38559) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.00529](https://arxiv.org/abs/2610.00529) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. On The Simplest Quantum-Secure Block Cipher
+### 2. Robust Is Salient: An Informed Adversary Moves the Optimal Signal onto the Salience Pole
 
-**Summary:** Pseudorandom permutations are ubiquitous in theoretical and applied cryptography.
+**Summary:** arXiv:2610.00233v1 Announce Type: new Abstract: When an informed adversary shares the audience of a constrained signalling channel, the signal that best protects the truth is the signal that best describes it.
 
-**Why it matters:** PRPs that offer security even against adversaries making quantum queries are of increasing interest, and used in applications ranging from constructing pseudorandom unitaries to separating SZK from BQ
+**Why it matters:** On 108 confirmatory items, the adversary-robust optimum aligns exactly with the salience pole from prior work.
 
-**Link:** [http://arxiv.org/abs/2609.40350v1](http://arxiv.org/abs/2609.40350v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.00233](https://arxiv.org/abs/2610.00233) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Verifiable Quantum Advantage and Computation via Quantum Circuit Obfuscation
+### 3. Which Tasks Survive Self-Supervised Learning?
 
-**Summary:** We construct protocols for classically verifiable quantum advantage and classical verification of ${BQP}$ computations using quantum indistinguishability obfuscation (qiO).
+**Summary:** arXiv:2609.38393v1 Announce Type: new Abstract: Same-instance self-supervised learning (SSL) learns representations by enforcing consistency across two views of the same underlying instance.
 
-**Why it matters:** Specifically, given qiO and assuming a slightly stronger version of ${BQP}{BPP}$, we construct a two-message quantum-advantage protocol that is efficiently and publicly verifiable.
+**Why it matters:** This principle alone, however, does not determine which downstream tasks remain recoverable from the learned representation.
 
-**Link:** [http://arxiv.org/abs/2609.40289v1](http://arxiv.org/abs/2609.40289v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.38393](https://arxiv.org/abs/2609.38393) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Blockchains create net new markets
+
+**Summary:** Blockchains are the first technology that lets the supply of markets catch up with latent global demand.
+
+**Why it matters:** New development in blockchains create net new markets.
+
+**Link:** [https://a16zcrypto.com/posts/article/blockchains-create-net-new-markets](https://a16zcrypto.com/posts/article/blockchains-create-net-new-markets) | Source: a16z crypto
+
+**Confidence:** MED
+
+
+### 5. Bitcoin ETFs’ 9-day, $3 billion inflow streak comes to an end as $149 million exits the funds
+
+**Summary:** Meanwhile, U.S.
+
+**Why it matters:** spot Ethereum ETFs saw $59.6 million in net outflows on Wednesday, led by $26.6 million exiting Fidelity's FETH fund.
+
+**Link:** [https://www.theblock.co/news/markets/2026-10-01-bitcoin-etfs-9-day-3-billion-inflow-streak-comes-to-an-end-as-149-million-exits-the-funds-417384](https://www.theblock.co/news/markets/2026-10-01-bitcoin-etfs-9-day-3-billion-inflow-streak-comes-to-an-end-as-149-million-exits-the-funds-417384) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Distribution Matching Distillation for Continuous Diffusion Language Models
+### 1. Travel Time Prediction in Supply Chain Management Using Machine Learning
 
-**Summary:** Continuous diffusion language models generate all tokens in parallel, yet high-quality generation can still require hundreds of network evaluations (NFEs).
+**Summary:** arXiv:2609.38190v1 Announce Type: new Abstract: The purpose of this research is to find data and methods using machine learning and deep learning to correctly predict the estimated travel time for transportation and logistics in a supply chain system
 
-**Why it matters:** We study how distributional distillation can reduce this cost by exploiting the student's probabilistic token outputs.
+**Why it matters:** The supply chain ecosystem is very complex and heavily relies on the transportation and logistics of raw materials and finished goods.
 
-**Link:** [http://arxiv.org/abs/2609.40235v1](http://arxiv.org/abs/2609.40235v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
-
-
-### 2. Rate 1/5 Non-Malleable Codes against Entangled Split-State Tampering
-
-**Summary:** We construct efficient information-theoretic non-malleable codes for classical messages that are secure against two noncommunicating local quantum tampering operations with arbitrary pre-shared entanglement.
-
-**Why it matters:** For every sufficiently small fixed $ξ>0$ and all sufficiently large first-share lengths $n$, the codes have rate at least $1/5-ξ$, perfect correctness, and error $2^{-n^{Ω(1)}}$.
-
-**Link:** [http://arxiv.org/abs/2609.39589v1](http://arxiv.org/abs/2609.39589v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. A Competing-Hazards Systematization of Loss of Control in Autonomous Agents
-
-**Summary:** arXiv:2609.38411v1 Announce Type: new Abstract: Leading AI developers have reported agents acting beyond their approved limits, which a United Nations panel described as an early warning of loss of human control.
-
-**Why it matters:** Yet incident reports and agent-safety evaluations describe these events differently, making it difficult to compare failures, trace risk across attempts, or separate agent behavior from the environmen
-
-**Link:** [https://arxiv.org/abs/2609.38411](https://arxiv.org/abs/2609.38411) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.38190](https://arxiv.org/abs/2609.38190) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. An Interview with Jason Del Rey About Muse, Amazon, and Walmart
+### 2. Disagreement-Regularized Imitation Learning for Image-Based Continuous Control with Gaussian and Beta Policies
 
-**Summary:** An interview with Jason Del Rey about Amazon versus Meta, which is a continuation of the oldest battle in retail between Amazon and Walmart.
+**Summary:** arXiv:2609.38407v1 Announce Type: new Abstract: Purpose: Behavior cloning can accumulate errors when a learned controller visits states outside the demonstrated distribution.
 
-**Why it matters:** New development in an interview with jason del rey about muse, amazon, and walmart.
+**Why it matters:** This study evaluates whether Disagreement-Regularized Imitation Learning (DRIL), which converts disagreement among cloned policies into a reinforcement-learning reward, improves image-based continuous
 
-**Link:** [https://stratechery.com/2026/an-interview-with-jason-del-rey-about-muse-amazon-and-walmart/](https://stratechery.com/2026/an-interview-with-jason-del-rey-about-muse-amazon-and-walmart/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2609.38407](https://arxiv.org/abs/2609.38407) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Compression Footprints as Security Signals for Model-Poisoning Defense in Federated Learning
+### 3. Halluscoring 2026: The first shared task on llms hallucination detection and answer verification
 
-**Summary:** Lossy compression is widely used in Federated Learning (FL) but is generally treated as an error source, while conventional poisoning defenses inspect update geometry.
+**Summary:** arXiv:2609.38355v2 Announce Type: new Abstract: We present HalluScoring 2026, a shared task for evaluating hallucination detection and factual verification in Arabic question answering under challenging generalization settings.
 
-**Why it matters:** In this work, we instead treat the compressor's response as a security signal: the input-dependent distortion and payload behavior induced by lossy compression can expose differences between honest an
+**Why it matters:** Its four subtasks are organized into two tasks.
 
-**Link:** [http://arxiv.org/abs/2609.40312v1](http://arxiv.org/abs/2609.40312v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2609.38355](https://arxiv.org/abs/2609.38355) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Frozen Scenes, Shifting Winners: Configuration Fragility in Text-to-3D Evaluation
+
+**Summary:** arXiv:2610.00447v1 Announce Type: new Abstract: Can a text-to-3D leaderboard change when every generated scene stays fixed?
+
+**Why it matters:** We audit this question for rendered-image evaluation, where camera settings and caption wording become part of the measurement protocol.
+
+**Link:** [https://arxiv.org/abs/2610.00447](https://arxiv.org/abs/2610.00447) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. An Input-Frugal Deep Learning Framework for Weather-Driven National Crop-Yield Forecasting: A Case Study of Brazilian Soybean
+
+**Summary:** arXiv:2609.38447v1 Announce Type: new Abstract: Reliable, timely crop-yield forecasts are essential for market stability and risk management, yet many approaches rely on costly or hard-to-scale inputs.
+
+**Why it matters:** We present a frugal, transferable, and architecture-agnostic deep learning framework that uses routine weather as the only time-varying input plus two lightweight static context inputs (crop year and 
+
+**Link:** [https://arxiv.org/abs/2609.38447](https://arxiv.org/abs/2609.38447) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Deep Cuts
 
-### 1. AI Agents are Vulnerable to Radicalization
+### 1. FlashDiffusion: Fused Tiled Kernel Spectral Decomposition
 
-**Summary:** arXiv:2609.38296v1 Announce Type: new Abstract: Large language models (LLMs) can influence people's beliefs, yet little is known about whether and how they can manipulate each other.
+**Summary:** arXiv:2609.38198v1 Announce Type: new Abstract: Diffusion maps, and kernel methods more generally, provide an interpretable nonlinear spectral representation basis for geometric learning.
 
-**Why it matters:** To investigate this, we simulate conversations between two agents: a target LLM that role-plays a human persona based on demographic and psychological attributes, and an influencer LLM that aims to ma
+**Why it matters:** In the geometric limit, small bandwidth, these matrices tend to be high rank and thus require materializing dense Gaussian kernels requires $O(N^2)$ memory.
 
-**Link:** [https://arxiv.org/abs/2609.38296](https://arxiv.org/abs/2609.38296) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2609.38198](https://arxiv.org/abs/2609.38198) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Conditional Generation of Creative Chess Puzzles with Diffusion Models
-
-**Summary:** arXiv:2609.38577v1 Announce Type: new Abstract: While modern language models demonstrate impressive generative capabilities, they often struggle with constrained, counter-intuitive creative tasks.
-
-**Why it matters:** To address this limitation, we explore chess puzzle generation as a rigorous testbed for computational creativity and reasoning, a domain where altering a single piece can invalidate an entire solutio
-
-**Link:** [https://arxiv.org/abs/2609.38577](https://arxiv.org/abs/2609.38577) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
-### 3. EVOKE: Eliciting World Knowledge in Agents for Transferable Decision-Making
+### 2. Characterizing a Configuration Where Inference-Time PRM-Pruned Fragment Grafting Is Inert: Evidence from Three Reasoning LMs
 
-**Summary:** arXiv:2609.38334v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as agents for multi-step decision-making, yet transfer poorly to unseen environments.
+**Summary:** arXiv:2610.00047v1 Announce Type: new Abstract: Diversity collapse in parallel chain-of-thought has motivated inference-time interventions built on a natural design: when a process reward model (PRM) prunes a chain, its high-PRM prefix is extracted a
 
-**Why it matters:** World-model methods address this by training agents to predict future observations, at the cost of additional training and errors that compound when predictions are used for planning.
+**Why it matters:** We isolate this mechanism, PRM-Pruned Fragment Grafting (PPFG), as the most cost-minimal operationalization of cross-trajectory step-level transfer, and test it at the
 
-**Link:** [https://arxiv.org/abs/2609.38334](https://arxiv.org/abs/2609.38334) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.00047](https://arxiv.org/abs/2610.00047) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Breaking Babel: A Self-Evolving Multi-Agent System for Long-Form Subtitle Translation
-
-**Summary:** arXiv:2609.38660v1 Announce Type: new Abstract: Long-form subtitle translation requires reasoning over discourse and cultural context spanning episodes or entire series, while maintaining consistent terminology and style.
-
-**Why it matters:** Existing single-LLM methods are largely sentence-level, and multi-agent systems often use static workflows that do not adapt to scene complexity or production context.
-
-**Link:** [https://arxiv.org/abs/2609.38660](https://arxiv.org/abs/2609.38660) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. MetaSteer: Context-Conditioned, nonlinear Steering via Attention-Projection Adaptation
+### 3. Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams
 
-**Summary:** arXiv:2609.38718v1 Announce Type: new Abstract: Steering large language models typically relies on linear, context-independent interventions in activation space, an assumption that recent work has challenged and that can induce an information bottlen
+**Summary:** arXiv:2610.00583v1 Announce Type: new Abstract: People are increasingly delegating tasks to AI agents, and those agents are increasingly encountering other people's agents over shared resources such as a codebase, a calendar, or a budget.
 
-**Why it matters:** We introduce MetaSteer, a method that learns nonlinear interventions with context-dependent effects and applies them to attention projection matrices, producing activation eff
+**Why it matters:** When each agent acts for a different user with different goals, coordination often fails, and the group ends up worse off than if a single agent had acted for everyone.
 
-**Link:** [https://arxiv.org/abs/2609.38718](https://arxiv.org/abs/2609.38718) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.00583](https://arxiv.org/abs/2610.00583) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. Activation-Conditioned Self-Distillation
+
+**Summary:** arXiv:2609.38342v1 Announce Type: new Abstract: On-policy self-distillation uses a model as its own teacher to provide dense supervision for reasoning, often through reference-solution conditioning.
+
+**Why it matters:** Providing privileged information does not by itself ensure effective token-level supervision throughout long responses.
+
+**Link:** [https://arxiv.org/abs/2609.38342](https://arxiv.org/abs/2609.38342) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Function-Space Transformer with Adaptive Anchors
+
+**Summary:** arXiv:2609.38348v1 Announce Type: new Abstract: Many forms of data, including physical fields, geometric shapes, and visual signals, are naturally described by functions over continuous domains but are observed through discrete samples.
+
+**Why it matters:** Representing these functions on fixed uniform grids imposes a trade-off between resolving localized variation and increasing computation across the domain.
+
+**Link:** [https://arxiv.org/abs/2609.38348](https://arxiv.org/abs/2609.38348) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-01. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-02. Items are ranked by automated relevance scoring; verify before acting.*
