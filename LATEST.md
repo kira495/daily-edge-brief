@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-05
+# Daily Edge Brief — 2026-10-06
 
 ## TL;DR
 
-- Designing a scientific instrument tests whether language-model agents can do physics rather than recall it, provided the grading cannot be argued with. [LLM]
-- LLM agents increasingly screen tool outputs with small prompt-injection detectors, and teams choose among detectors by their scores on public benchmarks. [LLM]
-- arXiv:2610.02525v1 Announce Type: new Abstract: Long-horizon research agents must decide both how to investigate and what to investigate next as evidence accumulates. [Reasoning]
-- arXiv:2610.02299v1 Announce Type: new Abstract: We introduce $$-Resilience, a model-free feature importance method that derives explanations directly from the data itself via 1D topological signals. [DeFi]
-- arXiv:2610.02744v1 Announce Type: new Abstract: Epidemic intervention policies are textual artefacts that human decision-makers interpret, justify, and revise through natural language, making large language models a natural candidate for epidemic pol [LLM] [Reasoning] [DeFi]
-- Ethereum's electricity use fell by about 99.95% after the move from proof of work to proof of stake. [Regulation]
+- Adversarial attacks on Large Language Models (LLMs) aim to induce harmful content. [LLM]
+- Sparse attention is a primary approach to reducing the latency of diffusion transformers in long-sequence generation tasks, such as video and high-resolution 3D asset generation. 
+- LLM agents that orchestrate frozen vision-language-action (VLA) policies improve across episodes through text memory, which records what the agent did but not how the task is done. [LLM] [Robotics] [Multimodal]
+- Open-source web agents are now strong enough to execute realistic browser tasks, but training them with reinforcement learning still depends on weak supervision: binary task success is too sparse for credit assignment, while frontier-language-model j [Scaling] [Open Source]
+- The unprecedented computational scale of modern artificial intelligence depends on complex, multi-billion-transistor Systems-on-Chip, yet the workflows that verify these chips remain stubbornly manual. [LLM] [Scaling]
+- Token-level differentially private (DP) prompt optimization methods such as DP-OPT can become unstable under tight privacy budgets: on GSM8K, DP-OPT obtains $49.528.5\%$ across 30 runs, and a logged search trajectory reveals prompt-template drift and 
 
 ## AI Research
 
-### 1. NeutronGym: Physics-Graded Neutron Instrument Design for LLM Agents
+### 1. Reward Stealing Attack on Large Language Models
 
-**Summary:** Designing a scientific instrument tests whether language-model agents can do physics rather than recall it, provided the grading cannot be argued with.
+**Summary:** Adversarial attacks on Large Language Models (LLMs) aim to induce harmful content.
 
-**Why it matters:** We introduce NeutronGym, to our knowledge the first executable environment for neutron instrument design: agents build instruments through validating tools, McStas ray-traces what they build, and a le
+**Why it matters:** However, existing methods suffer from high computational costs or strict model-pairing dependencies, limiting their scalability and transferability.
 
-**Link:** [http://arxiv.org/abs/2610.03631v1](http://arxiv.org/abs/2610.03631v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Passing the Test You Trained On: Re-evaluating Prompt-Injection Detectors for LLM Agents
-
-**Summary:** LLM agents increasingly screen tool outputs with small prompt-injection detectors, and teams choose among detectors by their scores on public benchmarks.
-
-**Why it matters:** We ask whether those scores predict how a detector behaves inside an agent.
-
-**Link:** [http://arxiv.org/abs/2610.03448v1](http://arxiv.org/abs/2610.03448v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.06670v1](http://arxiv.org/abs/2610.06670v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Learning What to Investigate Next: Meta-Reasoning for Long-Horizon Research Agents
+### 2. MC-Sparse: Deconstructing and Closing the Dense-Sparse Attention Gap in Diffusion Transformers
 
-**Summary:** arXiv:2610.02525v1 Announce Type: new Abstract: Long-horizon research agents must decide both how to investigate and what to investigate next as evidence accumulates.
+**Summary:** Sparse attention is a primary approach to reducing the latency of diffusion transformers in long-sequence generation tasks, such as video and high-resolution 3D asset generation.
 
-**Why it matters:** This is hard to learn because such decisions are sparse in long execution traces, and their consequences may emerge several investigations later.
+**Why it matters:** However, existing methods can degrade generation quality and fidelity at high sparsity levels.
 
-**Link:** [https://arxiv.org/abs/2610.02525](https://arxiv.org/abs/2610.02525) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.06801v1](http://arxiv.org/abs/2610.06801v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. $\Psi$-Resilience: Model-Free Feature Importance from 1D Topological Signals
-
-**Summary:** arXiv:2610.02299v1 Announce Type: new Abstract: We introduce $$-Resilience, a model-free feature importance method that derives explanations directly from the data itself via 1D topological signals.
-
-**Why it matters:** Our method constructs a class-disagreement landscape by estimating class-conditional densities and taking their pointwise absolute difference along the feature axis.
-
-**Link:** [https://arxiv.org/abs/2610.02299](https://arxiv.org/abs/2610.02299) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
-### 5. EpiWorld: Grounding LLM Policy Agents in Epidemiological World Models
+### 3. Recursive Video In-Context Learning for Agentic Robot
 
-**Summary:** arXiv:2610.02744v1 Announce Type: new Abstract: Epidemic intervention policies are textual artefacts that human decision-makers interpret, justify, and revise through natural language, making large language models a natural candidate for epidemic pol
+**Summary:** LLM agents that orchestrate frozen vision-language-action (VLA) policies improve across episodes through text memory, which records what the agent did but not how the task is done.
 
-**Why it matters:** A naive LLM, however, lacks the epidemic dynamics needed to project intervention consequences, the quantitative surveillance signals required to assess severity, and the institutional constraints that
+**Why it matters:** A demonstration video shows it, but fits poorly into an agent's context.
 
-**Link:** [https://arxiv.org/abs/2610.02744](https://arxiv.org/abs/2610.02744) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.06843v1](http://arxiv.org/abs/2610.06843v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
+
+
+### 4. CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling
+
+**Summary:** Open-source web agents are now strong enough to execute realistic browser tasks, but training them with reinforcement learning still depends on weak supervision: binary task success is too sparse for credit assignment, while frontier-language-model j
+
+**Why it matters:** We introduce CLIFT, a training and test-time scaling method built around conformal self-verification.
+
+**Link:** [http://arxiv.org/abs/2610.06829v1](http://arxiv.org/abs/2610.06829v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Open Source`
+
+
+### 5. Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification
+
+**Summary:** The unprecedented computational scale of modern artificial intelligence depends on complex, multi-billion-transistor Systems-on-Chip, yet the workflows that verify these chips remain stubbornly manual.
+
+**Why it matters:** Although Large Language Models (LLMs) have made rapid inroads into Electronic Design Automation (EDA), approximately 74.6% of existing studies target static Register-Transfer Level (RTL) code generati
+
+**Link:** [http://arxiv.org/abs/2610.06790v1](http://arxiv.org/abs/2610.06790v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. Quantifying Ethereum Energy Consumption via Network Mapping
+### 1. DP-ES: Differentially Private Evolution Strategies for Prompt Optimization
 
-**Summary:** Ethereum's electricity use fell by about 99.95% after the move from proof of work to proof of stake.
+**Summary:** Token-level differentially private (DP) prompt optimization methods such as DP-OPT can become unstable under tight privacy budgets: on GSM8K, DP-OPT obtains $49.528.5\%$ across 30 runs, and a logged search trajectory reveals prompt-template drift and
 
-**Why it matters:** Service providers still need to report operational energy use, e.g.
+**Why it matters:** We diagnose these as structural consequences of greedy token-by-token construction over privately aggregated counts.
 
-**Link:** [http://arxiv.org/abs/2610.03440v1](http://arxiv.org/abs/2610.03440v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. How to Have a Sensitive Debate: An Instance-Optimal Protocol for AI Debate
-
-**Summary:** arXiv:2610.02557v1 Announce Type: new Abstract: As powerful AI systems reach and sometimes surpass the abilities of human experts across a range of cognitively demanding tasks, the problem of accurate oversight and supervision of these systems has be
-
-**Why it matters:** One promising approach is AI debate, which seeks to leverage a debate between two powerful AIs to break complex questions down into simpler claims that can be easily judged directly.
-
-**Link:** [https://arxiv.org/abs/2610.02557](https://arxiv.org/abs/2610.02557) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.06236v1](http://arxiv.org/abs/2610.06236v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. EyeRobot 2.0: Active Gaze for Precise Manipulation without Wrist Cameras
+### 2. Metaplanet sold 10,000 BTC in Q3 before buying back 11,000 BTC to ‘demonstrate liquidity’
 
-**Summary:** Inspired by human vision, we introduce a framework using active gaze to enable fine-grained bimanual manipulation with only a single stereo camera.
+**Summary:** Metaplanet added a net 1,000 BTC during the third quarter as its total bitcoin holdings reached 44,000 BTC.
 
-**Why it matters:** EyeRobot 2.0 physically attends to a 3D fixation point in the scene by swiveling two eye viewpoints to center their gaze on it.
+**Why it matters:** New development in metaplanet sold 10,000 btc in q3 before buying back 11,000 btc to ‘demonstrate liquidity’.
 
-**Link:** [http://arxiv.org/abs/2610.03710v1](http://arxiv.org/abs/2610.03710v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/business/2026-10-05-metaplanet-sold-10000-btc-in-q3-before-buying-back-11000-btc-to-demonstrate-liquidity-417640](https://www.theblock.co/news/business/2026-10-05-metaplanet-sold-10000-btc-in-q3-before-buying-back-11000-btc-to-demonstrate-liquidity-417640) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED
 
 
-### 4. Apple and a Hacker’s Future
+### 3. Direct Intermediate Initialization for Tilted Diffusion Samplers
 
-**Summary:** I was happy for years in Apple's walled garden; with AI, however, their protections feel like limitations.
+**Summary:** Some diffusion posterior samplers construct Gaussian-tilted intermediate distributions along the reverse process.
 
-**Why it matters:** New development in apple and a hacker’s future.
+**Why it matters:** We observe that these targets can be pulled back to clean-space posteriors with weaker conditioning, with samples transported analytically to the corresponding noisy-space target through a Gaussian br
 
-**Link:** [https://stratechery.com/2026/apple-and-a-hackers-future/](https://stratechery.com/2026/apple-and-a-hackers-future/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2610.06834v1](http://arxiv.org/abs/2610.06834v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 5. Ethereum’s past outflow charts can change when more exchange wallets are identified
+### 4. Finding Gaussian Structure in Bosonic States
 
-**Summary:** Coin Metrics rebuilt ETH Standard flows, but an outflow trading claim still needs the data available at the decision time.
+**Summary:** We study agnostic tomography of pure bosonic Gaussian states: given copies of an arbitrary $n$-mode bosonic state $ρ$, the goal is to output a pure Gaussian state whose infidelity with $ρ$ is at most ${opt} + ε$, where ${opt}$ is the minimum infideli
 
-**Why it matters:** The post Ethereum’s past outflow charts can change when more exchange wallets are identified appeared first on CryptoSlate.
+**Why it matters:** We give efficient protocols achieving this in both the high and low fidelity regimes.
 
-**Link:** [https://cryptoslate.com/ethereums-past-outflow-charts-can-change-when-more-exchange-wallets-are-identified/](https://cryptoslate.com/ethereums-past-outflow-charts-can-change-when-more-exchange-wallets-are-identified/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2610.06810v1](http://arxiv.org/abs/2610.06810v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 5. DeFi Development sees NAV per share more than doubling, holds 2.56 million SOL
+
+**Summary:** DFDV says preliminary Q3 estimates show NAV per share more than doubled as its Solana treasury grew to 2.56 million SOL.
+
+**Why it matters:** New development in defi development sees nav per share more than doubling, holds 2.56 million sol.
+
+**Link:** [https://www.theblock.co/news/markets/2026-10-05-defi-development-nav-per-share-doubles-2-56-million-sol-417674](https://www.theblock.co/news/markets/2026-10-05-defi-development-nav-per-share-doubles-2-56-million-sol-417674) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. HXAI: Hierarchical Privacy-Preserving Explainable AI in Distributed Energy Systems
+### 1. Private online learning and prediction for Littlestone classes
 
-**Summary:** arXiv:2610.02504v1 Announce Type: new Abstract: Balancing electricity demand and supply is increasingly difficult due to the inherent intermittency of renewable power generation and the stochastic power consumption.
+**Summary:** We study mistake bounds for differentially private online learning and online prediction under oblivious realisable adversaries.
 
-**Why it matters:** Grid operators require fine-grained, decision-relevant insights into household energy consumption to manage peak loads and design responsive tariffs, but increased transparency at this level raises si
+**Why it matters:** Online learning requires the learner to release a hypothesis at each time step whereas in online prediction, the learner only needs to make predictions without releasing a hypothesis.
 
-**Link:** [https://arxiv.org/abs/2610.02504](https://arxiv.org/abs/2610.02504) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 2. The Price of Greenwashing: Algorithmic Verification and Market Discipline using Conformal Machine Learning
-
-**Summary:** arXiv:2610.02225v1 Announce Type: new Abstract: While corporate sustainability mandates are expanding, the systemic reliance on self-reported emissions data exposes financial markets to pervasive greenwashing.
-
-**Why it matters:** Current literature relies heavily on subjective ESG ratings or textual sentiment analysis, leaving a critical econometric gap in objectively quantifying physical climate realities.
-
-**Link:** [https://arxiv.org/abs/2610.02225](https://arxiv.org/abs/2610.02225) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Less Decoder is More Encoder: Geometric Representation Learning from Novel View Synthesis
-
-**Summary:** This paper examines the role of Novel View Synthesis (NVS) in geometric representation learning.
-
-**Why it matters:** In principle, NVS should reason about 3D scene structure, thereby enabling transferable multi-view geometric representations.
-
-**Link:** [http://arxiv.org/abs/2610.03717v1](http://arxiv.org/abs/2610.03717v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. On the Convergence of Success Conditioning for Policy Optimization
-
-**Summary:** Success conditioning is a strategy for improving decision-making policies in stochastic environments; it updates a policy by increasing the probability of taking actions that yield successful outcomes.
-
-**Why it matters:** Success conditioning is common to many reinforcement learning applications, yet its limiting behavior and convergence rates are not well understood.
-
-**Link:** [http://arxiv.org/abs/2610.03642v1](http://arxiv.org/abs/2610.03642v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. MRVQ: One Resident Index for Dimension- and Rate-Elastic Vector Search
-
-**Summary:** Dense-retrieval services must switch among embedding-prefix dimensions and index bit rates as latency, quality, and memory budgets change.
-
-**Why it matters:** Tuning a quantizer separately for each rate gives the best quality, but the retrieval tier then holds several code streams and quantizer states at once.
-
-**Link:** [http://arxiv.org/abs/2610.03651v1](http://arxiv.org/abs/2610.03651v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-## Deep Cuts
-
-### 1. FrugalEvo: Towards Cost-Aware LLM-Guided Program Evolution
-
-**Summary:** LLM-guided evolutionary methods, such as AlphaEvolve, have emerged as powerful approaches for challenging computational optimization problems, such as circle packing.
-
-**Why it matters:** However, prior work typically optimizes performance gain over a fixed number of iterations.
-
-**Link:** [http://arxiv.org/abs/2610.03675v1](http://arxiv.org/abs/2610.03675v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. When a Correct Reward Is Not Enough: Diagnosing and Guiding PPO in an Analytically Solved Broker-Trader Game
-
-**Summary:** Reinforcement learning (RL) is increasingly used for financial optimal-control problems when complex dynamics make analytical strategies difficult to obtain.
-
-**Why it matters:** There are financial mathematics literactures which provides many solved models whose equations and controls could evaluate and guide learning; we ask whether RL can exploit these results.
-
-**Link:** [http://arxiv.org/abs/2610.03598v1](http://arxiv.org/abs/2610.03598v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 3. Rethinking What to Cache in Few-Step Diffusion Transformers: Solver-Aware Target Selection
-
-**Summary:** Diffusion Transformers (DiTs) can generate high-quality images and videos, but generating each sample requires multiple costly DiT forward passes.
-
-**Why it matters:** Two common ways to accelerate DiT sampling are step distillation, which reduces the number of sampling steps, and caching, which skips some DiT evaluations by reusing a tensor computed at an earlier s
-
-**Link:** [http://arxiv.org/abs/2610.03577v1](http://arxiv.org/abs/2610.03577v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.06822v1](http://arxiv.org/abs/2610.06822v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. A Near-Zero Monitor Readout Is Not Evidence of Behavioral Control
+### 2. Cryptanalysis of a Class of Ideal Secret Sharing Schemes Based on the CRT for Polynomial Rings
 
-**Summary:** Post-training with verifiable rewards can induce reward hacking, motivating the use of monitors within the training objective rather than solely for offline auditing.
+**Summary:** Based on the CRT for polynomial rings, Yang, Zhu, Fu and Xia (ISIT 2026) proposed a compartmented secret sharing scheme for the compartmented access structure with lower bounds, claiming it can be ideal.
 
-**Why it matters:** We show that a low monitor readout does not identify whether such an intervention controls behavior.
+**Why it matters:** We exhibit three families of unauthorized subsets that reconstruct the secret.
 
-**Link:** [http://arxiv.org/abs/2610.03458v1](http://arxiv.org/abs/2610.03458v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.06312v1](http://arxiv.org/abs/2610.06312v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Security`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. CLIMB: Confidence-Guided Complementary Evidence for Multimodal Retrieval-Augmented Generation
+### 3. SatBleed: Security of Commoditized Communication Modules in Satellites
 
-**Summary:** Multimodal large language models (MLLMs) have shown strong visual reasoning abilities, but knowledge-intensive visual question answering often requires external textual evidence beyond the image and the model's parametric knowledge.
+**Summary:** Substantial reduction in launch and manufacturing costs has resulted in the accelerated deployment of small satellite missions, with commercial off-the-shelf (COTS) components becoming the prevailing standard for specific subsystems.
 
-**Why it matters:** Existing multimodal RAG systems commonly rely on Top-$K$ retrieval or reranking, which may return redundant passages and provide limited control over whether an answer update is sufficiently supported
+**Why it matters:** However, this modular architecture introduces critical security risks, most notably in the Communication Subsystem (COM), which is continuously exposed by design and implicitly trusted as the entry po
 
-**Link:** [http://arxiv.org/abs/2610.03421v1](http://arxiv.org/abs/2610.03421v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.06258v1](http://arxiv.org/abs/2610.06258v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
+
+
+### 4. Security Is More Than a Library Call: How Security Features Live in Code
+
+**Summary:** Implementing security features---functionalities that protect sensitive data or prevent malicious actions by attackers---is important for ensuring the security and integrity of software systems.
+
+**Why it matters:** Correctly implementing access control, cryptography, or other security features is challenging as they require substantial domain expertise, careful design, and custom implementation to integrate them
+
+**Link:** [http://arxiv.org/abs/2610.06132v1](http://arxiv.org/abs/2610.06132v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Game Decompilation, Is This Legal?, A Well-Trodden Path
+
+**Summary:** Games are being decompiled, but the real risk to gaming is new games and increased personalization.
+
+**Why it matters:** New development in game decompilation, is this legal?, a well-trodden path.
+
+**Link:** [https://stratechery.com/2026/game-decompilation-is-this-legal-a-well-trodden-path/](https://stratechery.com/2026/game-decompilation-is-this-legal-a-well-trodden-path/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. TranScope: What the Software Hides About LLM Training Data, the Hardware Reveals at Scale, and Accelerators Magnify
+
+**Summary:** Membership is the root privacy primitive in machine learning: to date, no hardware-based out-of-distribution detection on black-box models has been demonstrated against constant-time, static neural networks with masked confidence.
+
+**Why it matters:** This paper performs the first cycle-level examination of how large language models and vision transformers interact with various modern microarchitecture components, including integrated accelerators,
+
+**Link:** [http://arxiv.org/abs/2610.06848v1](http://arxiv.org/abs/2610.06848v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. MemPilot: Orchestrating On-Demand Multimodal Memory Curation for LLM Agents
+
+**Summary:** Memory has become integral to the LLM agent ecosystem, supporting information retention and reuse across interactions.
+
+**Why it matters:** However, most existing agent memory systems construct memory in a query-agnostic manner, which can incur unnecessary preprocessing cost and discard details that later prove essential.
+
+**Link:** [http://arxiv.org/abs/2610.06830v1](http://arxiv.org/abs/2610.06830v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 3. TasteVal: Measuring the Experimental Research Taste of AI Systems Against Human Experts
+
+**Summary:** We introduce TasteVal, a benchmark to evaluate the experimental research taste of frontier models.
+
+**Why it matters:** We define research taste as the ability to pick interesting problems to solve, design experiments, and interpret experimental results.
+
+**Link:** [http://arxiv.org/abs/2610.06824v1](http://arxiv.org/abs/2610.06824v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Sharpen Without Search: On-Policy Distillation of Sequence-Level Power Distribution
+
+**Summary:** A language model can give a correct answer more probability than any single incorrect answer and still usually sample an incorrect one, because the incorrect answers together hold more probability.
+
+**Why it matters:** The power distribution raises each complete answer's probability to a power above one and renormalizes, shifting probability toward answers the model finds most likely (sharpening).
+
+**Link:** [http://arxiv.org/abs/2610.06804v1](http://arxiv.org/abs/2610.06804v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Towards Looped Models Done Right, Part II: Rethinking at Fixed Points
+
+**Summary:** Every recurrence of a looped language model adds cost in training, decoding, prefill, and reinforcement learning (RL).
+
+**Why it matters:** The closer recurrent states get to fixed points, the less the path to them matters.
+
+**Link:** [http://arxiv.org/abs/2610.06833v1](http://arxiv.org/abs/2610.06833v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-05. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-06. Items are ranked by automated relevance scoring; verify before acting.*
