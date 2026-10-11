@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-10
+# Daily Edge Brief — 2026-10-11
 
 ## TL;DR
 
-- The memory-bound nature of the decoding stage of large language model (LLM) inference incurs significant latency. [LLM] [Rates]
-- Agents are deployed in applications from trip planners and stock trading to IT incident triage. [LLM] [Regulation]
-- While caching key-value (KV) states accelerates Large Language Model (LLM) decoding, this cache can dominate memory usage at long context lengths. [LLM] [Security]
-- Unauthorized model distillation, in which a model is trained on the outputs of a proprietary large language model (LLM), is a growing threat to model providers. [LLM] [Reasoning]
-- LLM agents can spend millions of tokens during vulnerability discovery without producing a working proof of concept (PoC). [LLM] [Security] [DeFi]
-- Tokenizers are commonly optimized for compression, but a compact vocabulary does not necessarily distribute its capacity evenly across languages. 
+- An optimistic rollup is safe as long as at least one honest validator executes its state transition function (STF) and disputes any assertion that is inconsistent with the result of the execution. 
+- Watermarking large language models is popular for tracing chatbot and agentic outputs, yet detectors remain unreleased since exposing them could let attackers do targeted edits with the detector's feedback. [LLM] [Regulation]
+- Retrieval-Augmented Generation (RAG) systems extend large language models (LLMs) with external knowledge through a multi-stage pipeline. [LLM] [Regulation]
+- METR's 50\% time horizon measures the human completion time of software tasks that an AI solves with 50\% probability, allowing AI capabilities to be expressed in interpretable units. 
+- Recent incidents have highlighted the challenge of monitoring LLM agents and the danger of models deceiving people. [LLM]
+- Metaplanet sold 10,000 BTC and bought back 11,000 at a higher average price to show it was willing to sell its Bitcoin. [Rates]
 
 ## AI Research
 
-### 1. SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference
+### 1. One Node, Two Roles: Simultaneous Contests for Validation and Attention in Rollups
 
-**Summary:** The memory-bound nature of the decoding stage of large language model (LLM) inference incurs significant latency.
+**Summary:** An optimistic rollup is safe as long as at least one honest validator executes its state transition function (STF) and disputes any assertion that is inconsistent with the result of the execution.
 
-**Why it matters:** Layer-wise training-free network pruning approaches guided by the Hessian have been a prominent solution to this problem, as pruning reduces the number of nonzero parameters read from memory during de
+**Why it matters:** Allowing anyone to participate, however, does not give incentive to do so: as long as every assertion is correct, verifying assertion correctness goes unpaid.
 
-**Link:** [http://arxiv.org/abs/2610.12327v1](http://arxiv.org/abs/2610.12327v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12220v1](http://arxiv.org/abs/2610.12220v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Rates`
+**Confidence:** MED
 
 
-### 2. OnTrack: Real-Time Monitoring and Intervention in LLM Agent Trajectories via Streaming Structure-Aware Optimal Transport
+### 2. Could LLM Watermark Detection be Public?
 
-**Summary:** Agents are deployed in applications from trip planners and stock trading to IT incident triage.
+**Summary:** Watermarking large language models is popular for tracing chatbot and agentic outputs, yet detectors remain unreleased since exposing them could let attackers do targeted edits with the detector's feedback.
 
-**Why it matters:** In most cases, LLM agents work autonomously with minimal rule-based safeguarding, leading to cost and safety issues from irreversible actions.
+**Why it matters:** However, watermarks are already vulnerable to uninformed tampering attacks.
 
-**Link:** [http://arxiv.org/abs/2610.12375v1](http://arxiv.org/abs/2610.12375v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12106v1](http://arxiv.org/abs/2610.12106v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. VFold: Symmetry-Aware Cross-Layer Value Cache Compression
+### 3. A Security Meta-Model for Retrieval-Augmented Generation Systems
 
-**Summary:** While caching key-value (KV) states accelerates Large Language Model (LLM) decoding, this cache can dominate memory usage at long context lengths.
+**Summary:** Retrieval-Augmented Generation (RAG) systems extend large language models (LLMs) with external knowledge through a multi-stage pipeline.
 
-**Why it matters:** One solution is to compress this memory by exploiting inter-layer cache similarities.
+**Why it matters:** While this architecture can improve the factual grounding of generated answers, it introduces structural attack surfaces that extend beyond those of standalone LLMs.
 
-**Link:** [http://arxiv.org/abs/2610.12338v1](http://arxiv.org/abs/2610.12338v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.11893v1](http://arxiv.org/abs/2610.11893v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 4. Poster: A Preliminary Study of LLM Distillation Inference
-
-**Summary:** Unauthorized model distillation, in which a model is trained on the outputs of a proprietary large language model (LLM), is a growing threat to model providers.
-
-**Why it matters:** We study distillation inference: determining whether a suspect model was distilled from another model or trained independently.
-
-**Link:** [http://arxiv.org/abs/2610.12137v1](http://arxiv.org/abs/2610.12137v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 5. Where Do the Tokens Go? Understanding and Reducing Costs in LLM Agents for Vulnerability Discovery
+### 4. On the estimation and validity of AI time horizons---a statistical look at the METR plot
 
-**Summary:** LLM agents can spend millions of tokens during vulnerability discovery without producing a working proof of concept (PoC).
+**Summary:** METR's 50\% time horizon measures the human completion time of software tasks that an AI solves with 50\% probability, allowing AI capabilities to be expressed in interpretable units.
 
-**Why it matters:** What consumes that budget, and why does it fail to produce results?
+**Why it matters:** On 228 tasks and 26 AIs, we recompute the time horizons using splines and item-response theory to relax the assumption that the AI difficulty of a task depends linearly on the log of human time.
 
-**Link:** [http://arxiv.org/abs/2610.11602v1](http://arxiv.org/abs/2610.11602v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12466v1](http://arxiv.org/abs/2610.12466v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi`
+**Confidence:** MED
+
+
+### 5. Caught in the Act: Probes Effectively Detect Sabotage and Catch Unverbalized Deception
+
+**Summary:** Recent incidents have highlighted the challenge of monitoring LLM agents and the danger of models deceiving people.
+
+**Why it matters:** We show that white-box deception detection via probes can be scaled up to frontier monitoring settings by collecting the largest deception dataset to date for training probes and introducing a novel p
+
+**Link:** [http://arxiv.org/abs/2610.12445v1](http://arxiv.org/abs/2610.12445v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Latent Core Tokenizer: Compress, but Meaningfully
+### 1. Bitcoin companies are learning that holding forever takes cash
 
-**Summary:** Tokenizers are commonly optimized for compression, but a compact vocabulary does not necessarily distribute its capacity evenly across languages.
+**Summary:** Metaplanet sold 10,000 BTC and bought back 11,000 at a higher average price to show it was willing to sell its Bitcoin.
 
-**Why it matters:** We introduce the Latent Core Tokenizer (LCT), a language-agnostic approach that separates structural discovery from vocabulary construction.
+**Why it matters:** The Japanese treasury company was pursuing a credit rating and better access to financing, and its Oct.
 
-**Link:** [http://arxiv.org/abs/2610.12376v1](http://arxiv.org/abs/2610.12376v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/bitcoin-companies-are-learning-that-holding-forever-takes-cash/](https://cryptoslate.com/bitcoin-companies-are-learning-that-holding-forever-takes-cash/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 2. Moving Target Defense in SDN-enabled EV Charging Network
-
-**Summary:** Software-Defined Networking (SDN) is emerging as a promis- ing technology for EV Charging infrastructure (EVCI) since it enables flexible, programmable control of EVCI networks, yet its security gain to EVCI remains underexplored.
-
-**Why it matters:** SDN-enabled EVCI faces an increas- ing number of cyber threats arising from the convergence of IT and OT components; in particular, low-rate Denial-of-Service (DoS) attacks.
-
-**Link:** [http://arxiv.org/abs/2610.11996v1](http://arxiv.org/abs/2610.11996v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. HPQ-AKE: A Provably Secure Sign-Less Hybrid Authenticated Key Exchange Protocol for Bandwidth-Constrained IoT and Edge Networks
+### 2. Ether ETFs extend outflow streak to nine days as Solana funds snap record 14-week inflow run
 
-**Summary:** Securing bandwidth-constrained Internet of Things (IoT) and edge networks during post-quantum migration creates an authentication trade-off: ML-KEM provides post-quantum key establishment, whereas post-quantum signatures increase certificate-chain si
+**Summary:** Spot bitcoin, solana, and ether ETFs all logged weekly outflows following last week's trading, a notable shift for some of the funds.
 
-**Why it matters:** We present HPQ-AKE, a sign-less hybrid authenticated key exchange for RSA-enabled IoT gateways and edge/cloud services that replaces transcript signatures with dual KEMs.
+**Why it matters:** New development in ether etfs extend outflow streak to nine days as solana funds snap record 14-week inflow run.
 
-**Link:** [http://arxiv.org/abs/2610.12024v1](http://arxiv.org/abs/2610.12024v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Samsung to launch USDC transfers on Solana for US Galaxy users
-
-**Summary:** The South Korean tech giant said the feature is built into Samsung Wallet, with fiat on- and off-ramps, rather than a separate crypto app.
-
-**Why it matters:** New development in samsung to launch usdc transfers on solana for us galaxy users.
-
-**Link:** [https://www.theblock.co/news/business/2026-10-07-samsung-to-launch-usdc-transfers-on-solana-for-us-galaxy-users-418004](https://www.theblock.co/news/business/2026-10-07-samsung-to-launch-usdc-transfers-on-solana-for-us-galaxy-users-418004) | Source: The Block
+**Link:** [https://www.theblock.co/news/markets/2026-10-10-ether-etfs-extend-outflow-streak-to-nine-days-as-solana-funds-snap-record-14-week-inflow-run-418215](https://www.theblock.co/news/markets/2026-10-10-ether-etfs-extend-outflow-streak-to-nine-days-as-solana-funds-snap-record-14-week-inflow-run-418215) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. Solana doubles block production speed to 200ms as network prepares for Alpenglow upgrade
+### 3. Bitcoin’s weekend rebound faces an $80,400 test after nearly $730 million in ETF outflows
 
-**Summary:** The final SIMD-0525 step halves Solana’s original slot-time target, shortening leader windows and epochs while per-slot budgets keep work capacity roughly steady.
+**Summary:** Bitcoin traded near $82,900 in PerpFinder’s Oct.
 
-**Why it matters:** The post Solana doubles block production speed to 200ms as network prepares for Alpenglow upgrade appeared first on CryptoSlate.
+**Why it matters:** 10, 09:36 UTC snapshot, with traders watching whether the weekend rebound brings fresh leverage or further position unwinding.
 
-**Link:** [https://cryptoslate.com/solana-doubles-block-production-speed-to-200ms-as-network-prepares-for-alpenglow-upgrade/](https://cryptoslate.com/solana-doubles-block-production-speed-to-200ms-as-network-prepares-for-alpenglow-upgrade/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/bitcoin-faces-weekend-test-as-80400-level-determines-next-move/](https://cryptoslate.com/bitcoin-faces-weekend-test-as-80400-level-determines-next-move/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Luxor’s reported 6–13% annualized Bitcoin yield depends on mining delivery
+
+**Summary:** Luxor’s paired forwards can fix gross BTC receipts, while mining delivery, counterparty performance and financing terms still determine repayment.
+
+**Why it matters:** The post Luxor’s reported 6–13% annualized Bitcoin yield depends on mining delivery appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/bitcoins-reported-6-13-mining-yield-still-carries-miner-credit-risk/](https://cryptoslate.com/bitcoins-reported-6-13-mining-yield-still-carries-miner-credit-risk/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. BTCPay Docker users must opt into Tor at their next update to keep onion access
+
+**Summary:** Existing installations must explicitly select Tor at their next setup or update, even though existing Tor data is preserved.
+
+**Why it matters:** The post BTCPay Docker users must opt into Tor at their next update to keep onion access appeared first on CryptoSlate.
+
+**Link:** [https://cryptoslate.com/btcpays-docker-servers-must-opt-into-tor-to-keep-onion-access/](https://cryptoslate.com/btcpays-docker-servers-must-opt-into-tor-to-keep-onion-access/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Verification with Transfer: Exact Information Frontiers and Their Price in Calls
+### 1. 2026.41: It’s Not You, It’s Me
 
-**Summary:** A verifier that accepts or rejects whole answers reveals little: under a flat prior over $k$-bit answers, zero error needs $2^k-1$ verifications.
+**Summary:** The best Stratechery content from the week of October 5, 2026, including drifting apart from Apple, Facebook complications, and the delightful absurdity of U.S.-China dynamics.
 
-**Why it matters:** The usual remedy is to solve related source tasks, either all first, as a curriculum does, or interleaved with verification.
+**Why it matters:** New development in 2026.41.
 
-**Link:** [http://arxiv.org/abs/2610.12211v1](http://arxiv.org/abs/2610.12211v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/its-not-you-its-me/](https://stratechery.com/2026/its-not-you-its-me/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 2. From Public Posts to AI-Search Citations: Measuring the Fragility of AI Search
+### 2. Reading List 10/10/26
 
-**Summary:** As more users ask AI systems for information, AI-search platforms are becoming a common gateway to web information.
+**Summary:** Propane in air conditioners, Anduril making submarine parts, nuclear reactors on the moon, the robotic hand landscape, and more.
 
-**Why it matters:** Unlike traditional search, which maps keywords to ranked pages, AI search retrieves pages, filters sources, selects citations, and generates answers before users see sources.
+**Why it matters:** New development in reading list 10/10/26.
 
-**Link:** [http://arxiv.org/abs/2610.11932v1](http://arxiv.org/abs/2610.11932v1) | Source: arXiv
+**Link:** [https://www.construction-physics.com/p/reading-list-101026](https://www.construction-physics.com/p/reading-list-101026) | Source: Construction Physics
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Secure Aggregate Encryption with Identity-Based Authentication for Multi-Vendor FPGA Cloud Deployment
-
-**Summary:** Secure deployment of FPGA bitstreams in heterogeneous multi-vendor cloud infrastructures requires scalable authorization, authenticated device access, and bitstream protection throughout the deployment lifecycle.
-
-**Why it matters:** Existing approaches typically address these functions through separate mechanisms, increasing coordination and key management requirements.
-
-**Link:** [http://arxiv.org/abs/2610.11873v1](http://arxiv.org/abs/2610.11873v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 4. Improved Local Leakage Resilience of Shamir Secret Sharing and Worst-Case Optimal Polynomial Intersection
+### 3. The Rise and Fall of the Plasma Screen
 
-**Summary:** We study two problems: Local Leakage Resilience (LLR) for Shamir secret sharing, and worst-case Optimal Polynomial Intersection (OPI).
+**Summary:** In 1960, a team at the University of Illinois released the first version of their PLATO &#8220;computerized instruction system,&#8221; a network of what would eventually be thousands of computer terminals connected to large mainframe computers.
 
-**Why it matters:** Both problems concern polynomials $Q(X)$ of degree less than $k$, over a prime-order finite field ${F}_p$.
+**Why it matters:** New development in the rise and fall of the plasma screen.
 
-**Link:** [http://arxiv.org/abs/2610.12357v1](http://arxiv.org/abs/2610.12357v1) | Source: arXiv
+**Link:** [https://www.construction-physics.com/p/the-rise-and-fall-of-the-plasma-screen](https://www.construction-physics.com/p/the-rise-and-fall-of-the-plasma-screen) | Source: Construction Physics
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
 
 
-### 5. Local Sensitivity in Exponential Selection: Failure Modes and Valid Calibrations
+### 4. CFTC proposes a divide between prediction contracts and sportsbook wagers
 
-**Summary:** Selection is a task that chooses one element from a finite public candidate range to maximize a data-dependent score.
+**Summary:** An event-contract proposal and separate casino-wager rule sharpen the federal classification boundary while leaving state-law access disputes unresolved.
 
-**Why it matters:** In differential privacy (DP), the exponential mechanism (EM) samples a candidate at a temperature calibrated to the global sensitivity.
+**Why it matters:** The post CFTC proposes a divide between prediction contracts and sportsbook wagers appeared first on CryptoSlate.
 
-**Link:** [http://arxiv.org/abs/2610.11870v1](http://arxiv.org/abs/2610.11870v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/cftc-proposes-new-divide-between-prediction-contracts-and-sportsbook-wagers/](https://cryptoslate.com/cftc-proposes-new-divide-between-prediction-contracts-and-sportsbook-wagers/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Jefferies Says Found Fraud in $900 Million of Radiant Deals
+
+**Summary:** A Jefferies-run fund said in court proceedings that it has evidence of alleged fraudulent conduct by iron ore traders Radiant World and Sapphire Minmetals in receivables-financing deals with a face value of almost $900 million.
+
+**Why it matters:** New development in jefferies says found fraud in $900 million of radiant deals.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-10-10/jefferies-says-it-found-fraud-in-900-million-of-radiant-deals](https://www.bloomberg.com/news/articles/2026-10-10/jefferies-says-it-found-fraud-in-900-million-of-radiant-deals) | Source: Bloomberg Markets
+
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Bi-FORK: Generative Modeling of High-Dimensional Bifurcating Systems
+### 1. HANS: A Handwritten Answer Sheet Dataset for Noisy Hybrid Document Parsing
 
-**Summary:** Bifurcations are ubiquitous in physical systems, from structural buckling to fluid and climate dynamics, yet they remain largely unexplored in deep learning.
+**Summary:** Intelligent grading and automated scoring technologies constitute critical infrastructure for smart education.
 
-**Why it matters:** At a symmetry-breaking bifurcation, a single input admits multiple equally valid solutions, violating the one-to-one assumption underlying most learned physical surrogates.
+**Why it matters:** However, existing document parsing and handwriting recognition benchmarks are predominantly designed for well-structured printed documents or isolated mathematical expressions, lacking datasets that c
 
-**Link:** [http://arxiv.org/abs/2610.12449v1](http://arxiv.org/abs/2610.12449v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12363v1](http://arxiv.org/abs/2610.12363v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Ecology of AI Agents: Collaboration Creates a Population Threshold for Takeoff
-
-**Summary:** AI agents can now conduct real-world cyberattacks, scale up capabilities with the number of agents, and collectively pursue misaligned goals to obtain rewards.
-
-**Why it matters:** Together, these factors raise the risk of a population explosion of misaligned agents: agents could compromise computers and secretly deploy additional agents, creating a self-reinforcing cycle where 
-
-**Link:** [http://arxiv.org/abs/2610.12436v1](http://arxiv.org/abs/2610.12436v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 3. SpaceFlow: Locally Controllable 3D Generation
+### 2. Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict
 
-**Summary:** Current 3D generation methods lack explicit local control: geometric adherence is often defined by a global control strength, and appearance cannot be specified locally.
+**Summary:** When retrieved evidence contradicts an agent's prior beliefs, does it revise its answer, acknowledge uncertainty, or persist with an incorrect conclusion?
 
-**Why it matters:** We present SpaceFlow, a training-free pipeline for locally controllable 3D generation from text descriptions and a collection of geometric primitives.
+**Why it matters:** Existing evaluations of agentic systems focus primarily on task success, offering limited insight into how agents handle such conflicts.
 
-**Link:** [http://arxiv.org/abs/2610.12399v1](http://arxiv.org/abs/2610.12399v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12360v1](http://arxiv.org/abs/2610.12360v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. One Block, Multiple Depths: Recurrent Vision Transformers with Depth-Programmed Experts
+
+**Summary:** In this work, we show that a single Transformer block, applied recurrently, can match the accuracy of a full-depth vision encoder at comparable inference FLOPs without intermediate feature distillation.
+
+**Why it matters:** reViT restores depth-specific transformations by representing the FFN at each recurrent depth as a convex combination of a small shared expert bank.
+
+**Link:** [http://arxiv.org/abs/2610.12448v1](http://arxiv.org/abs/2610.12448v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. HRIL: Learning Multimodal Synergy via Higher-Order Tensor Modeling
+### 4. VioLA: Learning Generalist Humanoid Control Policies from Human Data
 
-**Summary:** Self-supervised multimodal representation learning has achieved remarkable success across diverse domains, yet capturing synergistic information remains challenging due to the complexity of cross-modal interactions.
+**Summary:** Teaching a humanoid to follow instructions with its whole body runs into two obstacles.
 
-**Why it matters:** Unlike the shared information across individual modalities, synergy arises when task-relevant signals emerge only from the joint configuration of multiple modalities and cannot be recovered from any m
+**Why it matters:** Its action space is large and tightly coupled: legs, arms, and fingers must move together while the robot keeps its balance, which makes joint-level actions hard to learn.
 
-**Link:** [http://arxiv.org/abs/2610.12393v1](http://arxiv.org/abs/2610.12393v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12435v1](http://arxiv.org/abs/2610.12435v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 5. Verdict Without the Rule: Diagnosing and Auditing Regulatory Rule Sensitivity in LLM Compliance Systems
+### 5. FAITH: Feasibility-Aware Safety-Filtered RL for High-Dimensional Systems
 
-**Summary:** Large language model compliance systems are deployed on the assumption that a verdict depends on the regulatory rule it is given.
+**Summary:** Safe reinforcement learning commonly places safety and task performance in the same policy objective, where they can introduce competing updates.
 
-**Why it matters:** We test this directly across five models and 20 regulatory and platform-policy domains: delete, swap, or negate the governing rule while holding the case fixed, and check whether the verdict changes (
+**Why it matters:** Safety filters separate them at action execution, but classical designs require an analytic safety function and dynamics model, and standard minimal-intervention filters are myopic to long-horizon tas
 
-**Link:** [http://arxiv.org/abs/2610.12313v1](http://arxiv.org/abs/2610.12313v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.12432v1](http://arxiv.org/abs/2610.12432v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-10. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-11. Items are ranked by automated relevance scoring; verify before acting.*
