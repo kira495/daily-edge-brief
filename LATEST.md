@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-12
+# Daily Edge Brief — 2026-10-13
 
 ## TL;DR
 
-- arXiv:2610.12881v1 Announce Type: new Abstract: Understanding and manipulating spatial relations is fundamental to AI systems that reason about physical environments and construct grounded world models. [LLM] [Reasoning] [Multimodal]
-- arXiv:2610.12651v1 Announce Type: new Abstract: LLM agents executing multi-step workflows fail in two fundamentally different ways: recoverable slips, which further attempts can repair, and knowledge gaps, which retrying cannot resolve. [LLM]
-- Large language models (LLMs) have shown strong results in classical code generation and are increasingly used to write the unit tests that safeguard that code. [LLM]
-- On-policy self-distillation promises to replace the sparse outcome signal of verifiable-reward RL with dense token-level credit: a teacher conditioned on the reference solution scores the student's own rollout, and the resulting distributional shift  [Reasoning]
-- Image-to-video (I2V) diffusion models can animate a single reference image into high-quality, subject-consistent videos, posing threats of misuse as anyone can turn personal photos into fabricated videos without consent. 
-- arXiv:2610.12680v1 Announce Type: new Abstract: Background: Discontinuity in neonatal EEG is a critical marker of brain dysfunction but can be difficult to quantify visually. [DeFi]
+- Coding agents often make useful progress before they fail, but retry-from-scratch discards the machine state created along the way. 
+- arXiv:2610.12536v1 Announce Type: new Abstract: EliteTable is a self-improving program-search algorithm guided by large language models (LLMs) that uses a fixed-capacity table of high-scoring solutions to guide new proposals, edits of existing soluti [LLM]
+- arXiv:2610.12593v1 Announce Type: new Abstract: The continued improvement of large language models increasingly depends on synthetic experience, yet effective data synthesis for interactive agents requires not only executable and verifiable trajector [LLM]
+- arXiv:2610.12789v1 Announce Type: new Abstract: Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills. [LLM]
+- arXiv:2610.12855v1 Announce Type: new Abstract: On-Policy Self-distillation is a self-improvement paradigm that enables large language models (LLMs) to improve their capabilities by leveraging the same model as both teacher and student under differen [LLM]
+- Banks don’t want to avoid KYC; they want to avoid redundant KYC. 
 
 ## AI Research
 
-### 1. Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing
+### 1. Returning to Development States: When Full Sandbox Snapshots Help Coding Agents
 
-**Summary:** arXiv:2610.12881v1 Announce Type: new Abstract: Understanding and manipulating spatial relations is fundamental to AI systems that reason about physical environments and construct grounded world models.
+**Summary:** Coding agents often make useful progress before they fail, but retry-from-scratch discards the machine state created along the way.
 
-**Why it matters:** However, existing evaluations of multimodal large language models (MLLMs) for spatial reasoning rely predominantly on static question-answering (QA) over small-scale or synthetic scenes, rarely probin
+**Why it matters:** This makes failure recovery an interesting search problem: if intermediate environment states preserve meaningful progress, restoring and branching from them could outperform repeatedly restarting fro
 
-**Link:** [https://arxiv.org/abs/2610.12881](https://arxiv.org/abs/2610.12881) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 2. SynAct: Synergistic Active Feedback Learning for LLM Agents
-
-**Summary:** arXiv:2610.12651v1 Announce Type: new Abstract: LLM agents executing multi-step workflows fail in two fundamentally different ways: recoverable slips, which further attempts can repair, and knowledge gaps, which retrying cannot resolve.
-
-**Why it matters:** Expert feedback can address the latter, but expert attention is scarce.
-
-**Link:** [https://arxiv.org/abs/2610.12651](https://arxiv.org/abs/2610.12651) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. QTestBench: A Test Framework for Evaluating LLM-Generated Quantum Code
-
-**Summary:** Large language models (LLMs) have shown strong results in classical code generation and are increasingly used to write the unit tests that safeguard that code.
-
-**Why it matters:** Whether they can do the same for quantum software is less clear, because quantum programs are probabilistic, depend on numerical tolerances, and are judged by domain-specific checkers, so a well-forme
-
-**Link:** [http://arxiv.org/abs/2610.13811v1](http://arxiv.org/abs/2610.13811v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. A Privileged Teacher That Only Scores Cannot Search: Critique-Conditioned On-Policy Self-Distillation for Reasoning
-
-**Summary:** On-policy self-distillation promises to replace the sparse outcome signal of verifiable-reward RL with dense token-level credit: a teacher conditioned on the reference solution scores the student's own rollout, and the resulting distributional shift 
-
-**Why it matters:** We investigate whether this scoring signal actually contains corrective credit.
-
-**Link:** [http://arxiv.org/abs/2610.13744v1](http://arxiv.org/abs/2610.13744v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. LETHE: Defending against Unauthorized Image-to-Video Generation via Value Diversity Collapse
-
-**Summary:** Image-to-video (I2V) diffusion models can animate a single reference image into high-quality, subject-consistent videos, posing threats of misuse as anyone can turn personal photos into fabricated videos without consent.
-
-**Why it matters:** A promising solution is to proactively add an adversarial perturbation to the image before release, such that videos generated from it would be unfaithful or visually corrupted.
-
-**Link:** [http://arxiv.org/abs/2610.13333v1](http://arxiv.org/abs/2610.13333v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.13841v1](http://arxiv.org/abs/2610.13841v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 2. EliteTable: Self-Improving Program Search for Executable Control Policies
+
+**Summary:** arXiv:2610.12536v1 Announce Type: new Abstract: EliteTable is a self-improving program-search algorithm guided by large language models (LLMs) that uses a fixed-capacity table of high-scoring solutions to guide new proposals, edits of existing soluti
+
+**Why it matters:** Performance was evaluated across six Gymnasium control tasks, each with ten generations and fifty candidate slots per generation.
+
+**Link:** [https://arxiv.org/abs/2610.12536](https://arxiv.org/abs/2610.12536) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Know What You Don't Know: Agentic Data Synthesis by Evolving Generation Space for Closed-Loop Learning
+
+**Summary:** arXiv:2610.12593v1 Announce Type: new Abstract: The continued improvement of large language models increasingly depends on synthetic experience, yet effective data synthesis for interactive agents requires not only executable and verifiable trajector
+
+**Why it matters:** Existing methods increasingly incorporate environment feedback, data validation, or learner failures, but still face a feedback-to-decision gap: observed weaknesses d
+
+**Link:** [https://arxiv.org/abs/2610.12593](https://arxiv.org/abs/2610.12593) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. EvoBelief: Falsifiable World Models for Self-Improving LLM Agents
+
+**Summary:** arXiv:2610.12789v1 Announce Type: new Abstract: Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills.
+
+**Why it matters:** Yet even procedurally capable agents can fail when their beliefs about environment dynamics are incomplete, incorrect, or outdated.
+
+**Link:** [https://arxiv.org/abs/2610.12789](https://arxiv.org/abs/2610.12789) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Mitigating Capability Degradation in LLM Self-Improvement via Representation Geometry Regularization
+
+**Summary:** arXiv:2610.12855v1 Announce Type: new Abstract: On-Policy Self-distillation is a self-improvement paradigm that enables large language models (LLMs) to improve their capabilities by leveraging the same model as both teacher and student under differen
+
+**Why it matters:** However, we find that OPSD methods can progressively degrade previously acquired capabilities: queries that are correctly responded at earlier training stages may become incorrectly responded as optim
+
+**Link:** [https://arxiv.org/abs/2610.12855](https://arxiv.org/abs/2610.12855) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Expert-level detection of low-voltage intervals in EEG as a robust biomarker of neonatal encephalopathy
+### 1. The key to getting more institutions onchain: Rethinking KYC
 
-**Summary:** arXiv:2610.12680v1 Announce Type: new Abstract: Background: Discontinuity in neonatal EEG is a critical marker of brain dysfunction but can be difficult to quantify visually.
+**Summary:** Banks don’t want to avoid KYC; they want to avoid redundant KYC.
 
-**Why it matters:** Inter-burst intervals (IBIs) are a key characteristic of discontinuity, yet their definition does not easily translate to AI detection.
+**Why it matters:** New development in the key to getting more institutions onchain.
 
-**Link:** [https://arxiv.org/abs/2610.12680](https://arxiv.org/abs/2610.12680) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Equal-Budget Monte Carlo Tree Search versus Randomized-Restart List Scheduling for DAG Workflows: A Controlled Equal-Budget Computational Study
-
-**Summary:** arXiv:2610.12542v1 Announce Type: new Abstract: Monte Carlo Tree Search (MCTS) is often proposed for scheduling directed-acyclic-graph (DAG) workflows, yet most studies never run the comparison that could refute it - giving a much simpler method the 
-
-**Why it matters:** We run that comparison under a controlled protocol.
-
-**Link:** [https://arxiv.org/abs/2610.12542](https://arxiv.org/abs/2610.12542) | Source: cs.AI updates on arXiv.org
+**Link:** [https://a16zcrypto.com/posts/article/rethinking-kyc](https://a16zcrypto.com/posts/article/rethinking-kyc) | Source: a16z crypto
 
 **Confidence:** MED
 
 
-### 3. Towards Defining, Measuring, and Leveraging Creativity in AI Applications
+### 2. Understanding Verification Vulnerabilities in Cross-chain Bridges: An Empirical Study
 
-**Summary:** arXiv:2610.12845v1 Announce Type: new Abstract: Despite extensive research, computational creativity still lacks a conceptually grounded, practically relevant, and empirically applicable formal definition across contexts such as art, scientific resea
+**Summary:** With the rapid development of blockchain technology, numerous heterogeneous blockchains have emerged, each featuring distinct architectures, consensus mechanisms, and application ecosystems.
 
-**Why it matters:** Existing approaches to creativity often focus on proposing informal conceptual definitions without providing formal computational concepts.
+**Why it matters:** Cross-chain bridges have consequently become a critical infrastructure component, typically relying on smart contracts to facilitate message passing and asset transfers across heterogeneous blockchain
 
-**Link:** [https://arxiv.org/abs/2610.12845](https://arxiv.org/abs/2610.12845) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.13170v1](http://arxiv.org/abs/2610.13170v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. CLUE: A Contrastive Learning Framework for Unsupervised Event Type Induction and Annotation
-
-**Summary:** arXiv:2610.12580v1 Announce Type: new Abstract: Event ontology is the foundational framework for defining events in a dataset.
-
-**Why it matters:** Event type induction generally involves domain experts who define guidelines for creating event types and their names based on the dataset's domain and scope.
-
-**Link:** [https://arxiv.org/abs/2610.12580](https://arxiv.org/abs/2610.12580) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. Goal-Oriented Bundle Management and Flow Control for Deep-Space Communications via Reinforcement Learning
+### 3. CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management
 
-**Summary:** Deep-space communications operate under intermittent connectivity, long propagation delays, and relay storage constraints.
+**Summary:** Vulnerability patching is critical for safeguarding an enterprise's software ecosystem from cyber attacks.
 
-**Why it matters:** In such networks, the Bundle Protocol enables store-carry-forward communication, requiring relay nodes to manage limited storage and scarce contact opportunities.
+**Why it matters:** However, patching requires adequate preparation for potential system downtime and for unforeseen effects of the patched software on a live system.
 
-**Link:** [http://arxiv.org/abs/2610.13923v1](http://arxiv.org/abs/2610.13923v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems
-
-**Summary:** arXiv:2610.12822v1 Announce Type: new Abstract: Multi-agent systems are increasingly used to solve coding tasks by coordinating agents that share code and plans.
-
-**Why it matters:** These agents are often optimized with reinforcement learning (RL) using automated evaluators, but bypassing evaluation can earn reward without producing a genuine solution.
-
-**Link:** [https://arxiv.org/abs/2610.12822](https://arxiv.org/abs/2610.12822) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.13071v1](http://arxiv.org/abs/2610.13071v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 2. Beyond Semantic IDs: Finite-Beam Reachability and Continuous-Query Generation in Generative Recommendation
+### 4. Bitmine adds 12,532 ETH as Tom Lee flags potential ‘largest-ever’ crypto bull market
 
-**Summary:** arXiv:2610.12977v1 Announce Type: new Abstract: Generative recommendation (GR) of social media platforms commonly retrieves items by autoregressively decoding discrete Semantic IDs (SIDs) with finite-width beam search.
+**Summary:** Bitmine (BMNR) added 12,532 ETH last week, lifting its Ethereum treasury to 6.03 million tokens, or 4.9% of supply, with 84% staked.
 
-**Why it matters:** This work examines how this output interface constrains whether held-out targets enter finite returned lists, while distinguishing catalog-wide scoreability from empirical top-K support.
+**Why it matters:** New development in bitmine adds 12,532 eth as tom lee flags potential ‘largest-ever’ crypto bull market.
 
-**Link:** [https://arxiv.org/abs/2610.12977](https://arxiv.org/abs/2610.12977) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/news/business/2026-10-12-bitmine-eth-holdings-6-million-ether-treasury-418296](https://www.theblock.co/news/business/2026-10-12-bitmine-eth-holdings-6-million-ether-treasury-418296) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. Semiconductor | Definition, Examples, Types, Uses, Materials, Devices ...
+
+**Summary:** Sep 6, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an …
+
+**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials, devices ....
+
+**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. KL Before and After Mixing: A Round-Complexity Separation in Parallel Sampling
+
+**Summary:** A parallel sampler can choose at random which coordinates to generate together.
+
+**Why it matters:** For a target $p$ and the output law $q_U$ of a schedule $U$ drawn afresh for each output, we compare the schedule-averaged divergence ${E}_U D_{{KL}}(p\|q_U)$ with the output-law divergence $D_{{KL}}(
+
+**Link:** [http://arxiv.org/abs/2610.13924v1](http://arxiv.org/abs/2610.13924v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. People Making Conversation: Evaluating How Naturally Speech Models Converse
+### 2. A Systematic Study of Security Enforcement at Android Inter-Component Boundaries
 
-**Summary:** arXiv:2610.12802v1 Announce Type: new Abstract: A conversational speech model has to decide, at every pause, whether to speak.
+**Summary:** Android's inter-process communication (IPC) mechanisms (Activities, Services, BroadcastReceivers, ContentProviders, and URI scheme handlers) form the primary interface between applications and between applications and the system.
 
-**Why it matters:** Existing evaluations test boundary detection, policy adherence, or aggregate statistics, not this decision.
+**Why it matters:** We present a systematic study of security enforcement comprising 120 evaluations (99 inter-component interface evaluations across five interface categories, 10 platform security-control evaluations, a
 
-**Link:** [https://arxiv.org/abs/2610.12802](https://arxiv.org/abs/2610.12802) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.13597v1](http://arxiv.org/abs/2610.13597v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Unreliable Narrator Framing as a Cost-effective Mechanism for Satire Explanation of Australian and American Satirical News
+
+**Summary:** arXiv:2610.12863v1 Announce Type: new Abstract: Satirical news is a unique form of misinformation: it is intended to be humorous by the original publication source but can be misinterpreted.
+
+**Why it matters:** Explanation of satirical news articles is challenging because recent and local context needs to be incorporated.
+
+**Link:** [https://arxiv.org/abs/2610.12863](https://arxiv.org/abs/2610.12863) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Error Rate is Not Enough: Costs of Augmentation in Low-Resource ASR
+### 4. Partially Informed Stochastic Optimization via Zeroth-Order Residual Tracking
 
-**Summary:** Data augmentation is standard practice for low-resource automatic speech recognition (ASR), but its benefits are almost always reported as aggregate error rates, leaving open why and when a method helps.
+**Summary:** Many optimization problems provide direct access to only part of the gradient, while the remaining component must be inferred from function evaluations.
 
-**Why it matters:** On four low-resource languages and English at five data sizes, we cross two augmentations that modify existing audio (speed perturbation and SpecAugment) with two that modify text transcriptions and s
+**Why it matters:** This structure arises in performative prediction, performative reinforcement learning, and bilevel optimization with a black-box lower level.
 
-**Link:** [http://arxiv.org/abs/2610.13807v1](http://arxiv.org/abs/2610.13807v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.13871v1](http://arxiv.org/abs/2610.13871v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. DeFiRank: Federated Pairwise Ranking for Governance in Decentralized Financial Networks
+### 5. Retractions Revisited: A Replication, Extension, and Mechanistic Evaluation of Linguistic Obfuscation Effects in Fraudulent Science
 
-**Summary:** arXiv:2610.12916v1 Announce Type: new Abstract: Existing governance approaches in decentralized financial networks rely on manual review processes conducted by human committees, which introduces subjective bias, creates a scalability bottleneck under
+**Summary:** Prior work suggests fraudulent scientists write their articles with higher rates of linguistic obfuscation than genuine scientists, with a possible mechanism suggesting obfuscation makes research more costly for a reader to analyze.
 
-**Why it matters:** To address these limitations, we propose , a federated learning-based pairwise ranking framework in which multiple institutions collaborative
+**Why it matters:** This result has not undergone additional empirical scrutiny in the open science era, nor have other psychological mechanisms been evaluated.
 
-**Link:** [https://arxiv.org/abs/2610.12916](https://arxiv.org/abs/2610.12916) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.13678v1](http://arxiv.org/abs/2610.13678v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Beyond Binary Verifiable Rewards: Behavioral Self-Rewarding for SWE Agents
+### 1. Collaborative Theory of Mind: Learning to Self-Revise by Anticipating User Responses
 
-**Summary:** arXiv:2610.12598v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) provides reliable supervision for software engineering agents through executable tests, but binary rewards fail to distinguish trajectories with sub
+**Summary:** arXiv:2610.12872v1 Announce Type: new Abstract: Large language models (LLMs) demonstrate strong individual task performance, yet still struggle to collaborate with users over extended, multi-turn interactions, for example by attempting solutions befo
 
-**Why it matters:** We investigate whether the current policy can judge its own trajectories and use these judgments to improve task performance without a separately trained reward model.
+**Why it matters:** We propose Collaborative Theory of Mind (CToM), a framework that addresses these challenges by explicitly training LLMs to anticipate user respo
 
-**Link:** [https://arxiv.org/abs/2610.12598](https://arxiv.org/abs/2610.12598) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.12872](https://arxiv.org/abs/2610.12872) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. CacheScope: Exact-Compute Allocation for Training-Free Diffusion Acceleration
-
-**Summary:** arXiv:2610.12530v1 Announce Type: new Abstract: Training-free feature reuse accelerates diffusion transformer inference by replacing full denoising computation at selected steps with cached approximations.
-
-**Why it matters:** Existing methods mainly improve the reconstruction of skipped features, but we find that once a stable first-order reconstructor is used, increasing reconstruction complexity brings limited gains, whe
-
-**Link:** [https://arxiv.org/abs/2610.12530](https://arxiv.org/abs/2610.12530) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models
+### 2. GeoFitBench-LLM: A Benchmark for Assessing Large Language Models' Capabilities in Geospatial Data Requirements Elicitation for Geo-Analytic Tasks
 
-**Summary:** arXiv:2610.12572v1 Announce Type: new Abstract: Online reinforcement learning (RL) fine-tunes diffusion models with black-box rewards, but reverse-process methods such as Flow-GRPO are limited in efficiency by poor credit assignment, while forward-pr
+**Summary:** arXiv:2610.12669v1 Announce Type: new Abstract: Large language models are becoming central to GeoAI systems, yet their evaluation rarely considers the elicitation of geospatial data requirements.
 
-**Why it matters:** We show that NFT-style objectives contain a hidden forward--reverse consistency force that joint positive--ne
+**Why it matters:** This omission is critical as retrieval oriented geo-analytic tasks cannot be supported reliably without first identifying the necessary datasets and constraints.
 
-**Link:** [https://arxiv.org/abs/2610.12572](https://arxiv.org/abs/2610.12572) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.12669](https://arxiv.org/abs/2610.12669) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. Evo$^2$: Evolving the Evolver through Weight-Harness Co-Evolution
-
-**Summary:** arXiv:2610.13025v1 Announce Type: new Abstract: Self-evolving agents are increasingly used to improve language model systems without human intervention through either weight updates or harness improvements.
-
-**Why it matters:** Existing approaches typically pursue these directions separately: some methods update model weights using self-generated experience, while others rewrite the harness that defines how an agent uses pro
-
-**Link:** [https://arxiv.org/abs/2610.13025](https://arxiv.org/abs/2610.13025) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. X-AgentRed: Red-Teaming Personal Agents in Evolving Multi-Service Ecosystems
+### 3. Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding
 
-**Summary:** Personal agents increasingly connect to services across the web and applications by using tools.
+**Summary:** arXiv:2610.12939v1 Announce Type: new Abstract: Decoder hidden states from different layers of large language models (LLMs) often encode complementary information.
 
-**Why it matters:** As the effects of their actions accumulate and interact across services, unintended or harmful outcomes can arise when agents fulfill benign user requests.
+**Why it matters:** However, existing speculative decoding methods typically rely on a small set of target-model layers chosen using fixed, position-based heuristics.
 
-**Link:** [http://arxiv.org/abs/2610.13886v1](http://arxiv.org/abs/2610.13886v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.12939](https://arxiv.org/abs/2610.12939) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. What Should SFT Learn? Conditional Information Gain for Generalizable Post-Training
+
+**Summary:** arXiv:2610.12995v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) remains a widely used approach for post-training large language models, because fixed demonstrations can directly introduce desired reasoning strategies and behavioral patte
+
+**Why it matters:** Yet forcing a model to imitate externally provided trajectories may also interfere with behaviors already supported by pretraining, limiting generalization beyond the training distribution.
+
+**Link:** [https://arxiv.org/abs/2610.12995](https://arxiv.org/abs/2610.12995) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Evaluating LLM Creativity through Long-Tail Performance
+
+**Summary:** arXiv:2610.12998v1 Announce Type: new Abstract: Creativity benchmarks for large language models (LLMs) vary widely in task and metric design.
+
+**Why it matters:** This raises the question of whether they capture a common notion of creativity.
+
+**Link:** [https://arxiv.org/abs/2610.12998](https://arxiv.org/abs/2610.12998) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-13. Items are ranked by automated relevance scoring; verify before acting.*
