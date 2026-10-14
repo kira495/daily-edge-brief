@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-13
+# Daily Edge Brief — 2026-10-14
 
 ## TL;DR
 
-- Coding agents often make useful progress before they fail, but retry-from-scratch discards the machine state created along the way. 
-- arXiv:2610.12536v1 Announce Type: new Abstract: EliteTable is a self-improving program-search algorithm guided by large language models (LLMs) that uses a fixed-capacity table of high-scoring solutions to guide new proposals, edits of existing soluti [LLM]
-- arXiv:2610.12593v1 Announce Type: new Abstract: The continued improvement of large language models increasingly depends on synthetic experience, yet effective data synthesis for interactive agents requires not only executable and verifiable trajector [LLM]
-- arXiv:2610.12789v1 Announce Type: new Abstract: Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills. [LLM]
-- arXiv:2610.12855v1 Announce Type: new Abstract: On-Policy Self-distillation is a self-improvement paradigm that enables large language models (LLMs) to improve their capabilities by leveraging the same model as both teacher and student under differen [LLM]
-- Banks don’t want to avoid KYC; they want to avoid redundant KYC. 
+- Agentic robotics places a large language model (LLM) agent in the robot control loop, where it composes perception, motion, and vision-language-action (VLA) tools under the guidance of a memory and thereby generalizes to new tasks without retraining. [LLM] [Reasoning] [Robotics] [Multimodal]
+- Reasoning models achieve strong performance through long chains of thought (CoT), but often spend more tokens than needed to solve a problem. [Reasoning]
+- It is difficult to accurately model the physics of the interaction between a robot and the objects it manipulates, including contact mechanics, coupled contact dynamics, deformations, stiffness and friction. [Robotics]
+- Large language models (LLMs) generally rely on sampling temperature to regulate the amount of randomness in their outputs. [LLM]
+- Frontier language-model agents can now improve robots on their own: they write control code, test it, and keep what works as skills and memories for the next task. [Robotics]
+- Modern attack surfaces are inherently dynamic. [Security] [Regulation]
 
 ## AI Research
 
-### 1. Returning to Development States: When Full Sandbox Snapshots Help Coding Agents
+### 1. ChunkAct: Action Chunking for Agentic Robotics
 
-**Summary:** Coding agents often make useful progress before they fail, but retry-from-scratch discards the machine state created along the way.
+**Summary:** Agentic robotics places a large language model (LLM) agent in the robot control loop, where it composes perception, motion, and vision-language-action (VLA) tools under the guidance of a memory and thereby generalizes to new tasks without retraining.
 
-**Why it matters:** This makes failure recovery an interesting search problem: if intermediate environment states preserve meaningful progress, restoring and branching from them could outperform repeatedly restarting fro
+**Why it matters:** This generality comes at a steep price in efficiency.
 
-**Link:** [http://arxiv.org/abs/2610.13841v1](http://arxiv.org/abs/2610.13841v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.18874v1](http://arxiv.org/abs/2610.18874v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. EliteTable: Self-Improving Program Search for Executable Control Policies
-
-**Summary:** arXiv:2610.12536v1 Announce Type: new Abstract: EliteTable is a self-improving program-search algorithm guided by large language models (LLMs) that uses a fixed-capacity table of high-scoring solutions to guide new proposals, edits of existing soluti
-
-**Why it matters:** Performance was evaluated across six Gymnasium control tasks, each with ten generations and fifty candidate slots per generation.
-
-**Link:** [https://arxiv.org/abs/2610.12536](https://arxiv.org/abs/2610.12536) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
 
 
-### 3. Know What You Don't Know: Agentic Data Synthesis by Evolving Generation Space for Closed-Loop Learning
+### 2. DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning
 
-**Summary:** arXiv:2610.12593v1 Announce Type: new Abstract: The continued improvement of large language models increasingly depends on synthetic experience, yet effective data synthesis for interactive agents requires not only executable and verifiable trajector
+**Summary:** Reasoning models achieve strong performance through long chains of thought (CoT), but often spend more tokens than needed to solve a problem.
 
-**Why it matters:** Existing methods increasingly incorporate environment feedback, data validation, or learner failures, but still face a feedback-to-decision gap: observed weaknesses d
+**Why it matters:** Existing ways to shorten the CoT require additional training for each model, add a fixed steering vector to the model's hidden states, or use decoding heuristics such as stopping early or banning word
 
-**Link:** [https://arxiv.org/abs/2610.12593](https://arxiv.org/abs/2610.12593) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.18862v1](http://arxiv.org/abs/2610.18862v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. EvoBelief: Falsifiable World Models for Self-Improving LLM Agents
-
-**Summary:** arXiv:2610.12789v1 Announce Type: new Abstract: Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills.
-
-**Why it matters:** Yet even procedurally capable agents can fail when their beliefs about environment dynamics are incomplete, incorrect, or outdated.
-
-**Link:** [https://arxiv.org/abs/2610.12789](https://arxiv.org/abs/2610.12789) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Mitigating Capability Degradation in LLM Self-Improvement via Representation Geometry Regularization
+### 3. RoboSimStudio: An Interactive Toolkit for Rapid Real2Sim of Robot Manipulation Tasks
 
-**Summary:** arXiv:2610.12855v1 Announce Type: new Abstract: On-Policy Self-distillation is a self-improvement paradigm that enables large language models (LLMs) to improve their capabilities by leveraging the same model as both teacher and student under differen
+**Summary:** It is difficult to accurately model the physics of the interaction between a robot and the objects it manipulates, including contact mechanics, coupled contact dynamics, deformations, stiffness and friction.
 
-**Why it matters:** However, we find that OPSD methods can progressively degrade previously acquired capabilities: queries that are correctly responded at earlier training stages may become incorrectly responded as optim
+**Why it matters:** We present RoboSimStudio (RSS), an interactive toolkit that makes choices of solver, contact model, and physical parameters explicit and editable, allowing both humans and coding agents to iteratively
 
-**Link:** [https://arxiv.org/abs/2610.12855](https://arxiv.org/abs/2610.12855) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.18835v1](http://arxiv.org/abs/2610.18835v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. Read the Room Before Your Model Generates
+
+**Summary:** Large language models (LLMs) generally rely on sampling temperature to regulate the amount of randomness in their outputs.
+
+**Why it matters:** Mainstream methods for selecting temperature typically involve fixed, heuristic global settings and context or token-level calibration, rather than a geometrically interpretable representation of the 
+
+**Link:** [http://arxiv.org/abs/2610.18820v1](http://arxiv.org/abs/2610.18820v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. SEAR: Self-Evolving Agentic Robotics
+
+**Summary:** Frontier language-model agents can now improve robots on their own: they write control code, test it, and keep what works as skills and memories for the next task.
+
+**Why it matters:** We introduce SEAR (Self-Evolving Agentic Robotics), a framework and benchmark built around two questions.
+
+**Link:** [http://arxiv.org/abs/2610.18792v1](http://arxiv.org/abs/2610.18792v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. The key to getting more institutions onchain: Rethinking KYC
+### 1. Dynamic Attack Surfaces: A Queue of Branching Processes
 
-**Summary:** Banks don’t want to avoid KYC; they want to avoid redundant KYC.
+**Summary:** Modern attack surfaces are inherently dynamic.
 
-**Why it matters:** New development in the key to getting more institutions onchain.
+**Why it matters:** Vulnerabilities emerge over time and they remain exposed to exploit until defenders discover and patch them.
 
-**Link:** [https://a16zcrypto.com/posts/article/rethinking-kyc](https://a16zcrypto.com/posts/article/rethinking-kyc) | Source: a16z crypto
+**Link:** [http://arxiv.org/abs/2610.18721v1](http://arxiv.org/abs/2610.18721v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 2. Bitcoin defies $800 million crypto wipeout as South Korea’s AI stock market crashes
+
+**Summary:** Bitcoin rebounded above $83,000 on Tuesday despite a sharp Asian stock selloff, as cryptocurrency liquidations exceeded $800 million.
+
+**Why it matters:** BTC recovered after briefly slipping below $81,000, while semiconductor shares continued a deepening rout that sent South Korea&#039;s benchmark KOSPI index down 6%.
+
+**Link:** [https://cryptoslate.com/bitcoin-defies-800-million-crypto-wipeout-as-south-koreas-ai-stock-market-crashes/](https://cryptoslate.com/bitcoin-defies-800-million-crypto-wipeout-as-south-koreas-ai-stock-market-crashes/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. Interactive Brokers moves into Ethereum’s $110 billion staking market as institutional demand accelerates
+
+**Summary:** Zerohash rewards can compound after fees, while eligibility rules and unstaking delays limit access to the service and funds.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/interactive-brokers-moves-into-ethereums-110-billion-staking-market-as-institutional-demand-accelerates/](https://cryptoslate.com/interactive-brokers-moves-into-ethereums-110-billion-staking-market-as-institutional-demand-accelerates/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 2. Understanding Verification Vulnerabilities in Cross-chain Bridges: An Empirical Study
+### 4. Metaplanet unveils $380 million share buyback after stock crashes nearly 90% from peak
 
-**Summary:** With the rapid development of blockchain technology, numerous heterogeneous blockchains have emerged, each featuring distinct architectures, consensus mechanisms, and application ecosystems.
+**Summary:** Metaplanet plans to raise $329 million to refinance Bitcoin-backed loans and fund share buybacks after its stock has declined 90% from its peak.
 
-**Why it matters:** Cross-chain bridges have consequently become a critical infrastructure component, typically relying on smart contracts to facilitate message passing and asset transfers across heterogeneous blockchain
+**Why it matters:** On Oct.
 
-**Link:** [http://arxiv.org/abs/2610.13170v1](http://arxiv.org/abs/2610.13170v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/metaplanet-unveils-380-million-share-buyback-after-stock-crashes-nearly-90-from-peak/](https://cryptoslate.com/metaplanet-unveils-380-million-share-buyback-after-stock-crashes-nearly-90-from-peak/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. CAPE - Context-Aware Prioritization Engine for Vulnerability Scoring and Management
-
-**Summary:** Vulnerability patching is critical for safeguarding an enterprise's software ecosystem from cyber attacks.
-
-**Why it matters:** However, patching requires adequate preparation for potential system downtime and for unforeseen effects of the patched software on a live system.
-
-**Link:** [http://arxiv.org/abs/2610.13071v1](http://arxiv.org/abs/2610.13071v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 4. Bitmine adds 12,532 ETH as Tom Lee flags potential ‘largest-ever’ crypto bull market
+### 5. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
 
-**Summary:** Bitmine (BMNR) added 12,532 ETH last week, lifting its Ethereum treasury to 6.03 million tokens, or 4.9% of supply, with 84% staked.
+**Summary:** Sep 5, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of …
 
-**Why it matters:** New development in bitmine adds 12,532 eth as tom lee flags potential ‘largest-ever’ crypto bull market.
+**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
 
-**Link:** [https://www.theblock.co/news/business/2026-10-12-bitmine-eth-holdings-6-million-ether-treasury-418296](https://www.theblock.co/news/business/2026-10-12-bitmine-eth-holdings-6-million-ether-treasury-418296) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. Semiconductor | Definition, Examples, Types, Uses, Materials, Devices ...
-
-**Summary:** Sep 6, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an …
-
-**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials, devices ....
-
-**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
+**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. KL Before and After Mixing: A Round-Complexity Separation in Parallel Sampling
+### 1. Fast Rates for Offline Q-Learning with KL Regularization
 
-**Summary:** A parallel sampler can choose at random which coordinates to generate together.
+**Summary:** This paper investigates offline Q-learning for finite-horizon Markov decision processes with Kullback-Leibler (KL) regularization.
 
-**Why it matters:** For a target $p$ and the output law $q_U$ of a schedule $U$ drawn afresh for each output, we compare the schedule-averaged divergence ${E}_U D_{{KL}}(p\|q_U)$ with the output-law divergence $D_{{KL}}(
+**Why it matters:** Recent studies have shown that KL regularization can yield fast rates in offline decision-making problems.
 
-**Link:** [http://arxiv.org/abs/2610.13924v1](http://arxiv.org/abs/2610.13924v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.18839v1](http://arxiv.org/abs/2610.18839v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 2. A Rate Transfer Method: Convergence Rates in Stochastic Gradient Descent via Stochastic Calculus
+
+**Summary:** We develop a rate-transfer method that converts finite-time Lyapunov estimates for an associated stochastic differential equation (SDE) into finite-time convergence bounds for stochastic gradient algorithms.
+
+**Why it matters:** Under generic moment and smoothness conditions, the convergence analysis of the stochastic gradient method reduces to a calculus argument verifying a Lyapunov generator inequality for the SDE.
+
+**Link:** [http://arxiv.org/abs/2610.18739v1](http://arxiv.org/abs/2610.18739v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. A Systematic Study of Security Enforcement at Android Inter-Component Boundaries
+### 3. Looking Complete Is Not Being Grounded: Evaluating LLM Sitreps Against Human-Authored Situation Reports
 
-**Summary:** Android's inter-process communication (IPC) mechanisms (Activities, Services, BroadcastReceivers, ContentProviders, and URI scheme handlers) form the primary interface between applications and between applications and the system.
+**Summary:** Evaluation for automatic crisis reporting should measure what practitioners need, not what is convenient to compare.
 
-**Why it matters:** We present a systematic study of security enforcement comprising 120 evaluations (99 inter-component interface evaluations across five interface categories, 10 platform security-control evaluations, a
+**Why it matters:** Through LLM-assisted, author-approved content analysis, we derive a 15-slot information schema from professional humanitarian situation reports using qualitative content analysis, then evaluate 121 hu
 
-**Link:** [http://arxiv.org/abs/2610.13597v1](http://arxiv.org/abs/2610.13597v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.18762v1](http://arxiv.org/abs/2610.18762v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Registration is a Representation Problem: Solving Whole-Body PET/CT Registration
+
+**Summary:** Raw image intensities are a poor surrogate for similarity across images in correspondence problems.
+
+**Why it matters:** Further, while auxiliary segmentation labels can provide semantic identification and improve matching, they can assign only coarse identities to fine-grained anatomy and often cover only a subset of s
+
+**Link:** [http://arxiv.org/abs/2610.18804v1](http://arxiv.org/abs/2610.18804v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Tanchun: Robust Flow-Based HTTP(S) DDoS Detection via Behavioral Attribute Guidance
+
+**Summary:** HTTP(S) DDoS attacks have surged in frequency and scale, posing a significant threat to network security.
+
+**Why it matters:** Flow-based detection is a promising solution for large-scale HTTP(S) DDoS detection due to its decryption-free operation and scalability.
+
+**Link:** [http://arxiv.org/abs/2610.18406v1](http://arxiv.org/abs/2610.18406v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Unreliable Narrator Framing as a Cost-effective Mechanism for Satire Explanation of Australian and American Satirical News
-
-**Summary:** arXiv:2610.12863v1 Announce Type: new Abstract: Satirical news is a unique form of misinformation: it is intended to be humorous by the original publication source but can be misinterpreted.
-
-**Why it matters:** Explanation of satirical news articles is challenging because recent and local context needs to be incorporated.
-
-**Link:** [https://arxiv.org/abs/2610.12863](https://arxiv.org/abs/2610.12863) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Partially Informed Stochastic Optimization via Zeroth-Order Residual Tracking
-
-**Summary:** Many optimization problems provide direct access to only part of the gradient, while the remaining component must be inferred from function evaluations.
-
-**Why it matters:** This structure arises in performative prediction, performative reinforcement learning, and bilevel optimization with a black-box lower level.
-
-**Link:** [http://arxiv.org/abs/2610.13871v1](http://arxiv.org/abs/2610.13871v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Retractions Revisited: A Replication, Extension, and Mechanistic Evaluation of Linguistic Obfuscation Effects in Fraudulent Science
-
-**Summary:** Prior work suggests fraudulent scientists write their articles with higher rates of linguistic obfuscation than genuine scientists, with a possible mechanism suggesting obfuscation makes research more costly for a reader to analyze.
-
-**Why it matters:** This result has not undergone additional empirical scrutiny in the open science era, nor have other psychological mechanisms been evaluated.
-
-**Link:** [http://arxiv.org/abs/2610.13678v1](http://arxiv.org/abs/2610.13678v1) | Source: arXiv
-
-**Confidence:** MED
-
-
 ## Deep Cuts
 
-### 1. Collaborative Theory of Mind: Learning to Self-Revise by Anticipating User Responses
+### 1. BLADE: Auditing Information Use for Failure Attribution in LLM Multi-Agent Systems
 
-**Summary:** arXiv:2610.12872v1 Announce Type: new Abstract: Large language models (LLMs) demonstrate strong individual task performance, yet still struggle to collaborate with users over extended, multi-turn interactions, for example by attempting solutions befo
+**Summary:** Large language model multi-agent systems extend individual agents' capabilities through collaboration across specialized roles, tools, and workflows.
 
-**Why it matters:** We propose Collaborative Theory of Mind (CToM), a framework that addresses these challenges by explicitly training LLMs to anticipate user respo
+**Why it matters:** Yet collaboration makes failures harder to diagnose: one agent may misinterpret a correct result while others carry the mistake forward.
 
-**Link:** [https://arxiv.org/abs/2610.12872](https://arxiv.org/abs/2610.12872) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. GeoFitBench-LLM: A Benchmark for Assessing Large Language Models' Capabilities in Geospatial Data Requirements Elicitation for Geo-Analytic Tasks
-
-**Summary:** arXiv:2610.12669v1 Announce Type: new Abstract: Large language models are becoming central to GeoAI systems, yet their evaluation rarely considers the elicitation of geospatial data requirements.
-
-**Why it matters:** This omission is critical as retrieval oriented geo-analytic tasks cannot be supported reliably without first identifying the necessary datasets and constraints.
-
-**Link:** [https://arxiv.org/abs/2610.12669](https://arxiv.org/abs/2610.12669) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.18780v1](http://arxiv.org/abs/2610.18780v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding
+### 2. PreciseCoder: Faithful and Generalizable Debugging Beyond Unit-Test Rewards
 
-**Summary:** arXiv:2610.12939v1 Announce Type: new Abstract: Decoder hidden states from different layers of large language models (LLMs) often encode complementary information.
+**Summary:** Reinforcement learning (RL) from unit tests is the common recipe for post-training code models, but a unit test only asks whether the final program passes.
 
-**Why it matters:** However, existing speculative decoding methods typically rely on a small set of target-model layers chosen using fixed, position-based heuristics.
+**Why it matters:** We analyze what this unit-test-only reward teaches a model during debugging and find that, while it raises pass rates, it also teaches the model to edit more and to hallucinate bugs in code that is al
 
-**Link:** [https://arxiv.org/abs/2610.12939](https://arxiv.org/abs/2610.12939) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.18755v1](http://arxiv.org/abs/2610.18755v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. What Should SFT Learn? Conditional Information Gain for Generalizable Post-Training
+### 3. ARACDE: Retrofitting Databases with ABAC using External Authorization Engines
 
-**Summary:** arXiv:2610.12995v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) remains a widely used approach for post-training large language models, because fixed demonstrations can directly introduce desired reasoning strategies and behavioral patte
+**Summary:** This paper proposes a methodology for decoupling the authorization logic of a relational database from its core data management engine, enabling specification of advanced access control policies with minimal changes to the code base.
 
-**Why it matters:** Yet forcing a model to imitate externally provided trajectories may also interfere with behaviors already supported by pretraining, limiting generalization beyond the training distribution.
+**Why it matters:** Our decoupled authorization architecture, which we call ARCADE, externalizes access request resolution to a formally verifiable policy engine (e.g., Cedar), while the database itself enforces those de
 
-**Link:** [https://arxiv.org/abs/2610.12995](https://arxiv.org/abs/2610.12995) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.18660v1](http://arxiv.org/abs/2610.18660v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. AesCode: Aesthetic Code Generation with Decoupled Cross-Modal Rewards
+
+**Summary:** Generating information-rich visual artifacts such as slides, posters, and dashboards as code is appealing because the outputs are structured, editable, and verifiable.
+
+**Why it matters:** Yet code models cannot see how their choices of layout and color come together on the canvas, often limiting spatial planning and aesthetic quality.
+
+**Link:** [http://arxiv.org/abs/2610.18860v1](http://arxiv.org/abs/2610.18860v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Hybrid Reasoning Agents
+
+**Summary:** How can we build an agent that thinks beyond human language, yet still acts through it in the external environment?
+
+**Why it matters:** Modern LLM agents still reason and interact through text, while latent reasoning offers an efficient internal medium but lacks native tool access and reasoning transparency.
+
+**Link:** [http://arxiv.org/abs/2610.18861v1](http://arxiv.org/abs/2610.18861v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Evaluating LLM Creativity through Long-Tail Performance
-
-**Summary:** arXiv:2610.12998v1 Announce Type: new Abstract: Creativity benchmarks for large language models (LLMs) vary widely in task and metric design.
-
-**Why it matters:** This raises the question of whether they capture a common notion of creativity.
-
-**Link:** [https://arxiv.org/abs/2610.12998](https://arxiv.org/abs/2610.12998) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-13. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-14. Items are ranked by automated relevance scoring; verify before acting.*
