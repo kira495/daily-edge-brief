@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-16
+# Daily Edge Brief — 2026-10-17
 
 ## TL;DR
 
-- Deep search agents solve knowledge-intensive tasks through long-horizon, multi-turn interactions, where assigning credit to individual search decisions is fundamentally difficult. 
-- arXiv:2610.20665v1 Announce Type: new Abstract: Large language model (LLM) agents can solve complex interactive tasks, yet reasoning and tool calls take time. [LLM] [Reasoning]
-- arXiv:2610.20667v1 Announce Type: new Abstract: Rapid advances in AI capabilities are causing benchmarks to saturate. 
-- arXiv:2610.21040v1 Announce Type: new Abstract: Recursive Self-Improvement (RSI) has gained wide attention for its ability to work with limited data. 
-- Large language models (LLMs) acquire new skills through fine-tuning, but it can destroy capabilities they already have: catastrophic forgetting remains a central obstacle to continual learning in LLMs. [LLM]
-- Modern platforms such as Ethereum and Polkadot nowadays execute Byzantine fault-tolerant consensus protocols over large validator committees, often comprising hundreds of nodes. 
+- We develop a robust reinforcement learning (RL) framework for learning adaptive treatment policies that generalize across patients and remain reliable under errors in the measured biomarker and shifts in the disease dynamics. 
+- Large language models (LLMs) are becoming prevalent in scenarios where honesty is critical. [LLM]
+- Large language models (LLMs) can generate differential diagnoses for complex cases, but a useful second opinion must also be factually grounded, clinically coherent, actionable, and safe. [LLM] [Regulation]
+- Recurring expressions in model-written text are often treated as signatures of machine authorship, yet most of them serve legitimate functions. [LLM]
+- Orchestrating multiple agents on a complex task requires reconciling local subtask execution with global task planning. [DeFi]
+- DeFi Development is raising the dividend rate on its CHAD preferred stock to 14% from 13% as it taps CHAD sales to grow its Solana treasury. [DeFi] [Rates]
 
 ## AI Research
 
-### 1. KnowGPO: Knowledge-Grouped Policy Optimization for Search Agents
+### 1. Robust Reinforcement Learning for Dynamic Treatment Regimes under Model and Measurement Uncertainty
 
-**Summary:** Deep search agents solve knowledge-intensive tasks through long-horizon, multi-turn interactions, where assigning credit to individual search decisions is fundamentally difficult.
+**Summary:** We develop a robust reinforcement learning (RL) framework for learning adaptive treatment policies that generalize across patients and remain reliable under errors in the measured biomarker and shifts in the disease dynamics.
 
-**Why it matters:** Outcome-based reinforcement learning provides only a single terminal reward shared across an entire trajectory.
+**Why it matters:** By modeling the patient as a hidden context, we address generalization and robustness in a unified manner through robust contextual Markov decision processes.
 
-**Link:** [http://arxiv.org/abs/2610.22331v1](http://arxiv.org/abs/2610.22331v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. The World Won't Wait: Evaluating and Teaching Agents Under a Live Clock
-
-**Summary:** arXiv:2610.20665v1 Announce Type: new Abstract: Large language model (LLM) agents can solve complex interactive tasks, yet reasoning and tool calls take time.
-
-**Why it matters:** In continuously changing environments, an otherwise correct action may arrive too late.
-
-**Link:** [https://arxiv.org/abs/2610.20665](https://arxiv.org/abs/2610.20665) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Evaluating Model Capabilities After Benchmark Saturation
-
-**Summary:** arXiv:2610.20667v1 Announce Type: new Abstract: Rapid advances in AI capabilities are causing benchmarks to saturate.
-
-**Why it matters:** Once several models approach perfect scores, a benchmark loses its power to differentiate between them, and with it its utility for informing AI safety cases and frontier policies.
-
-**Link:** [https://arxiv.org/abs/2610.20667](https://arxiv.org/abs/2610.20667) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.22336v1](http://arxiv.org/abs/2610.22336v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Recursive Reward Improvement via Adversarial Meta-Prompt Evolution
+### 2. CAT-alyzing Honesty: Continuous Adversarial Training for Transferable LLM Honesty
 
-**Summary:** arXiv:2610.21040v1 Announce Type: new Abstract: Recursive Self-Improvement (RSI) has gained wide attention for its ability to work with limited data.
+**Summary:** Large language models (LLMs) are becoming prevalent in scenarios where honesty is critical.
 
-**Why it matters:** In a proposer-solver loop, a proposer model writes training tasks and a solver model learns to solve them through reinforcement learning.
+**Why it matters:** However, despite alignment training, these models still exhibit dishonest behaviour, such as outputting claims that contradict some knowledge or are not supported by what is accessible in context.
 
-**Link:** [https://arxiv.org/abs/2610.21040](https://arxiv.org/abs/2610.21040) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Towards Continual Learning: Mitigating Forgetting With Subspace Tuning
-
-**Summary:** Large language models (LLMs) acquire new skills through fine-tuning, but it can destroy capabilities they already have: catastrophic forgetting remains a central obstacle to continual learning in LLMs.
-
-**Why it matters:** Recent works connect forgetting to how far, and along which directions, fine-tuning moves the weights.
-
-**Link:** [http://arxiv.org/abs/2610.22293v1](http://arxiv.org/abs/2610.22293v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22292v1](http://arxiv.org/abs/2610.22292v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. AI Consilium: a Benchmark of LLM Clinical Multidisciplinary Second Opinions
+
+**Summary:** Large language models (LLMs) can generate differential diagnoses for complex cases, but a useful second opinion must also be factually grounded, clinically coherent, actionable, and safe.
+
+**Why it matters:** We developed a multidimensional benchmark using 300 diagnostically resolved NEJM--MedQA cases: 110 for physician reference ratings and Judge calibration and 190 for held-out evaluation.
+
+**Link:** [http://arxiv.org/abs/2610.22298v1](http://arxiv.org/abs/2610.22298v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. Not X, but When: Diagnosing a Mandarin LLM Writing Tic through Contextual Appropriateness
+
+**Summary:** Recurring expressions in model-written text are often treated as signatures of machine authorship, yet most of them serve legitimate functions.
+
+**Why it matters:** Whether such an expression is a tic depends on whether the model knows when it is called for.
+
+**Link:** [http://arxiv.org/abs/2610.22249v1](http://arxiv.org/abs/2610.22249v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration
+
+**Summary:** Orchestrating multiple agents on a complex task requires reconciling local subtask execution with global task planning.
+
+**Why it matters:** Dynamic dispatch approaches provide execution flexibility but do not explicitly model subtask hierarchies or dependencies, while predefined workflows impose this structure but fix the decomposition be
+
+**Link:** [http://arxiv.org/abs/2610.22195v1](http://arxiv.org/abs/2610.22195v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Crypto / Web3
 
-### 1. On the Robustness of Gossip Protocols in Modern Blockchains
+### 1. DeFi Development boosts CHAD dividend to 14% amid push to grow Solana holdings
 
-**Summary:** Modern platforms such as Ethereum and Polkadot nowadays execute Byzantine fault-tolerant consensus protocols over large validator committees, often comprising hundreds of nodes.
+**Summary:** DeFi Development is raising the dividend rate on its CHAD preferred stock to 14% from 13% as it taps CHAD sales to grow its Solana treasury.
 
-**Why it matters:** At this scale, complete graph topologies for connecting nodes are impractical, leading systems to adopt various gossip mechanisms, often in an ad hoc manner.
+**Why it matters:** New development in defi development boosts chad dividend to 14% amid push to grow solana holdings.
 
-**Link:** [http://arxiv.org/abs/2610.21526v1](http://arxiv.org/abs/2610.21526v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-10-15-defi-development-chad-dividend-rate-14-418694](https://www.theblock.co/news/markets/2026-10-15-defi-development-chad-dividend-rate-14-418694) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 2. Fast post-quantum signature aggregation with lattice SNARKs
+
+**Summary:** Today we're releasing Aerie, which aggregates lattice-based signatures using lattice-based SNARKs
+
+**Why it matters:** New development in fast post-quantum signature aggregation with lattice snarks.
+
+**Link:** [https://a16zcrypto.com/posts/article/fast-post-quantum-signature-aggregation-with-lattice-snarks](https://a16zcrypto.com/posts/article/fast-post-quantum-signature-aggregation-with-lattice-snarks) | Source: a16z crypto
 
 **Confidence:** MED
 
 
-### 2. NEST: Stale-Robust Tokenized-Stock Measurement for a Crypto-Treasury LETF Stack
+### 3. 以太坊 - 维基百科，自由的百科全书
 
-**Summary:** Tokenized equities trade while listed markets are closed, so their marks could improve off-hours measurement along layered exposures that link Bitcoin, crypto-treasury stocks, and leveraged ETFs.
+**Summary:** Ethereum is like bitcoin in that its ether motivates a network of peers to validate transactions, secure the network, and achieve …
 
-**Why it matters:** A token return and the next opening gap, however, share the price move from the previous close to the token mark, so part of their apparent fit is mechanical.
+**Why it matters:** New development in 以太坊 - 维基百科，自由的百科全书.
 
-**Link:** [http://arxiv.org/abs/2610.21491v1](http://arxiv.org/abs/2610.21491v1) | Source: arXiv
+**Link:** [https://zh.wikipedia.org/wiki/以太坊](https://zh.wikipedia.org/wiki/以太坊) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. Pricing the Unprovable: Ambiguity, Turnstile Runs, and the Verifiability Discount in Crypto Protocols
-
-**Summary:** Privacy-preserving protocols can repair a vulnerability without establishing whether it was exploited beforehand, even when no theft is reported and aggregate supply is protected.
-
-**Why it matters:** We call the potential value reduction from this gap the verifiability discount.
-
-**Link:** [http://arxiv.org/abs/2610.21540v1](http://arxiv.org/abs/2610.21540v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 4. Defining and Generating Compositional Structure
+### 4. How Ethereum Works
 
-**Summary:** arXiv:2610.20922v1 Announce Type: new Abstract: Compositional structure is pervasive in nature and across scales: atoms combine into molecules, molecules into cells, and cells into organisms, while further compositional hierarchies appear within each
+**Summary:** The focus is how Ethereum works under the hood: how it tracks and updates state, how transactions flow through the network, how computation is priced through gas, how smart contracts and token standards make Ethereum programmable, and how other Layer
 
-**Why it matters:** More broadly, compositionality, the reuse and recombination of parts into novel structures, is a fundamental source of interesting complexity in both natural and artificial systems.
+**Why it matters:** New development in how ethereum works.
 
-**Link:** [https://arxiv.org/abs/2610.20922](https://arxiv.org/abs/2610.20922) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/learn/ethereum/how-ethereum-works-418525](https://www.theblock.co/learn/ethereum/how-ethereum-works-418525) | Source: The Block
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. SMT-Boosted Security Types and Correctness for Low-Level MPC
+### 5. CleanSpark and BitFuFu see bitcoin production slip in September as Canaan remains flat
 
-**Summary:** Secure Multi-Party Computation (MPC) is an important enabling technology for data privacy in modern distributed applications.
+**Summary:** CleanSpark is ending monthly mining reports, while BitFuFu faces uncertainty over its Ethiopia deal.
 
-**Why it matters:** We develop a new Hoare logic and type theory to automatically enforce correctness, confidentiality, and integrity properties of protocols written in the Prelude/Overture language framework.
+**Why it matters:** New development in cleanspark and bitfufu see bitcoin production slip in september as canaan remains flat.
 
-**Link:** [http://arxiv.org/abs/2610.22047v1](http://arxiv.org/abs/2610.22047v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/business/2026-10-15-cleanspark-bitfufu-bitcoin-production-slip-september-canaan-remains-flat-418686](https://www.theblock.co/news/business/2026-10-15-cleanspark-bitfufu-bitcoin-production-slip-september-canaan-remains-flat-418686) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Learning Topology-Aware Representations for Mechanics-Relevant TPMS Metamaterials
+### 1. Explore Once, Evaluate Many: Multiple Policy Evaluation for Stochastic Linear Bandits
 
-**Summary:** arXiv:2610.20684v1 Announce Type: new Abstract: Learning informative representations of mechanical Triply Periodic Minimal Surface (TPMS) metamaterials is important for mechanics analysis and structural design, yet existing methods have rarely explic
+**Summary:** We study how to evaluate $K$ target policies simultaneously in stochastic contextual bandits with linear reward structure.
 
-**Why it matters:** We propose a topology-aware representation learning framework that integrates persistent homology into a DMAE back
+**Why it matters:** Given a known $d$-dimensional feature map and reward-free access to policy queries, we propose PRISMA (Policy evaluation through Regularized Information Sharing and Mixture Allocation), an algorithm t
 
-**Link:** [https://arxiv.org/abs/2610.20684](https://arxiv.org/abs/2610.20684) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. Deep Reinforcement Learning for HPC Job Scheduling: A Statistical Evaluation
-
-**Summary:** arXiv:2610.21008v1 Announce Type: new Abstract: Deep Reinforcement Learning (DRL) offers learned job selection for High-Performance Computing (HPC), but performance against heuristics alone does not establish value beyond action masking.
-
-**Why it matters:** Six DRL treatments are compared: Proximal Policy Optimization (PPO), Advantage Actor-Critic (A2C), and Deep Q-Network (DQN), each with and without masking.
-
-**Link:** [https://arxiv.org/abs/2610.21008](https://arxiv.org/abs/2610.21008) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.22252v1](http://arxiv.org/abs/2610.22252v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. AVC-Reward: Event-Centric Audio-Video Consistency Evaluation
+### 2. Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO
 
-**Summary:** As joint audio-video generation models become more capable, they can generate audio-visual scenes exhibiting three forms of complexity: multi-event composition, multi-layer audio mixture, and asymmetric cross-modal relations.
+**Summary:** Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO The phrase "told investors" appears four times in this FT article, which reports on Anthropic's day of hosting investors on Wednesday.
 
-**Why it matters:** However, current evaluations largely reuse metrics from earlier simple and unidirectional tasks.
+**Why it matters:** Lots of details in here from "people with knowledge of the matter".
 
-**Link:** [http://arxiv.org/abs/2610.22321v1](http://arxiv.org/abs/2610.22321v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. When Correctness Feedback Erases Evidence: Phase-Separated Completeness Auditing in Verus
-
-**Summary:** arXiv:2610.20676v1 Announce Type: new Abstract: Correctness feedback suppresses the very evidence that specification-completeness auditing is designed to uncover: programs that satisfy a written contract but violate intended behavior.
-
-**Why it matters:** We demonstrate this objective reversal on 12 Verus/Rust tasks across four model families under matched call budgets.
-
-**Link:** [https://arxiv.org/abs/2610.20676](https://arxiv.org/abs/2610.20676) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. Selection-Safe Conformal Early Exit: Distribution-Free Coverage under Adaptive Depth
-
-**Summary:** arXiv:2610.20773v1 Announce Type: new Abstract: Calibrating a conformal prediction set at each early exit does not preserve coverage once a data-dependent exit is selected.
-
-**Why it matters:** We construct one terminal path score from prefix maxima, calibrate a single split-conformal quantile, and return nested prefix sets that all contain the valid terminal set.
-
-**Link:** [https://arxiv.org/abs/2610.20773](https://arxiv.org/abs/2610.20773) | Source: cs.LG updates on arXiv.org
+**Link:** [https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/](https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
+
+
+### 3. 2026.42: Home At Last
+
+**Summary:** The best Stratechery content from the week of October 12, 2026, including what Apple is doing, SpaceX's appetite, and the title, takes, and the Washington Wizards.
+
+**Why it matters:** New development in 2026.42.
+
+**Link:** [https://stratechery.com/2026/home-at-last/](https://stratechery.com/2026/home-at-last/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 4. Chirp Pong
+
+**Summary:** Tool: Chirp Pong Another game experiment - I wanted to see if it was feasible to have a two player game on two separate phones running in static HTML where the networking code uses chirps sent via the microphone.
+
+**Why it matters:** It seems to work!
+
+**Link:** [https://simonwillison.net/2026/Oct/15/chirp-pong/](https://simonwillison.net/2026/Oct/15/chirp-pong/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+### 5. Tree Appreciator
+
+**Summary:** Tool: Tree Appreciator Another game experiment with Claude.
+
+**Why it matters:** This one used the default Claude iPhone app (chat mode, not Claude Code mode), where I prompted Claude Opus 5.5 Max with: Build a three js game called "Tree appreciator" - it shows you two algorithmic
+
+**Link:** [https://simonwillison.net/2026/Oct/14/tree-appreciator/](https://simonwillison.net/2026/Oct/14/tree-appreciator/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Deep Cuts
 
-### 1. Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries
+### 1. Private Retrieval Augmented Generation via Random Projection
 
-**Summary:** Reasoning over long document contexts remains a challenge for large language models (LLMs).
+**Summary:** Retrieval-Augmented Generation (RAG) enhances the capabilities of large language models (LLMs) by querying external structured knowledge.
 
-**Why it matters:** Standard retrieval methods are inherently reactive, bottlenecking agents with complex, cross-document reasoning at inference time, while precomputed structures like knowledge graphs often fall short b
+**Why it matters:** However, it can also introduce privacy risks by leaking sensitive information from the retrieval datastore.
 
-**Link:** [http://arxiv.org/abs/2610.22273v1](http://arxiv.org/abs/2610.22273v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. QuasiLeak-Bench: Evaluating LLM-Based Privacy Detectors on Policy-Conditioned Quasi-Evidence Group Recovery
-
-**Summary:** Natural language messages often contain quasi-identifiers that are weak in isolation but can jointly reveal an individual's private attributes.
-
-**Why it matters:** We call such a jointly revealing set of cues a quasi-evidence group.
-
-**Link:** [http://arxiv.org/abs/2610.21333v1](http://arxiv.org/abs/2610.21333v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22297v1](http://arxiv.org/abs/2610.22297v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. StepSafe: Learning Timely Intervention with Context-Aware Safety Reasoning
+### 2. BiShield-TEE: On the (In-)Security of Unilateral Weight Obfuscation in On-Device TEE-Shielded LLM Partition
 
-**Summary:** arXiv:2610.20960v1 Announce Type: new Abstract: Safety in agentic systems is inherently sequential: whether an action is safe depends on prior actions, tool outputs, information disclosures, and interactions among agents.
+**Summary:** On-device deployment of large language models (LLMs) is increasingly adopted due to latency and privacy requirements, but exposes proprietary models to reverse engineering and intellectual property theft.
 
-**Why it matters:** Recent work has shifted agent safety guardrails from post-hoc trajectory-level assessment toward step-level action diagnosis and proactive risk prediction, yet existing training objectives provide lim
+**Why it matters:** Trusted Execution Environments (TEEs) provide hardware-enforced isolation for on-device inference, yet most TEE-based parameter obfuscation relies on unilateral matrix transformations that obfuscate o
 
-**Link:** [https://arxiv.org/abs/2610.20960](https://arxiv.org/abs/2610.20960) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.21565v1](http://arxiv.org/abs/2610.21565v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. PRISM: PRIvileged Sibling-guided Multi-Agent Topology Design
-
-**Summary:** arXiv:2610.20628v1 Announce Type: new Abstract: Multi-agent systems (MAS) based on large language models (LLMs) have become a powerful way to address complex problems, and their effectiveness depends critically on the collaboration topology that deci
-
-**Why it matters:** Recent work learns to generate this topology from the task query, fitting the generator to corpora of execution-verified graphs.
-
-**Link:** [https://arxiv.org/abs/2610.20628](https://arxiv.org/abs/2610.20628) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
 
 
-### 5. MindEval2: Clinically Grounded Patients and Rubrics for Evaluating Language Models in Mental Health Support
+### 3. T2-z: Test-Time Optimization of Environment Latents for Robotic World Models
 
-**Summary:** With people increasingly turning to AI chatbots for mental health support, the need to evaluate these tools is becoming more pressing.
+**Summary:** Predicting how the world responds to an action requires more than what can be seen: robots must account for environmental factors that are neither directly observable nor explicitly specified, from physical properties such as friction and mass to hum
 
-**Why it matters:** Recent benchmarks attempt to mimic a realistic setting by simulating multi-turn interactions with synthetic patients and evaluating them with an LLM-as-a-judge.
+**Why it matters:** We introduce T2-Z for test-time optimization of environment latents, which augments a robotic world model with a learnable environment latent to condition world predictions.
 
-**Link:** [http://arxiv.org/abs/2610.22314v1](http://arxiv.org/abs/2610.22314v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22364v1](http://arxiv.org/abs/2610.22364v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+
+
+### 4. Rethinking Routing Exploration in Modern Mixture-of-Experts
+
+**Summary:** Mixture-of-experts (MoE) models have become an important approach for scaling model parameters.
+
+**Why it matters:** Modern MoE architectures increasingly combine two design choices: fine-grained expert segmentation and shared experts.
+
+**Link:** [http://arxiv.org/abs/2610.22353v1](http://arxiv.org/abs/2610.22353v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 5. FDE-Gym: The Last Mile of AI Delivery
+
+**Summary:** Existing agent benchmarks typically evaluate agents on well-specified tasks defined by issue reports, specifications, or task tickets.
+
+**Why it matters:** Real-world customer delivery is different: forward-deployed engineers (FDEs) must clarify ambiguous requirements, work in live systems, and uncover unstated constraints.
+
+**Link:** [http://arxiv.org/abs/2610.22350v1](http://arxiv.org/abs/2610.22350v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-16. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-17. Items are ranked by automated relevance scoring; verify before acting.*
