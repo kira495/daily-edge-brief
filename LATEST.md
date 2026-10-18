@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-17
+# Daily Edge Brief — 2026-10-18
 
 ## TL;DR
 
-- We develop a robust reinforcement learning (RL) framework for learning adaptive treatment policies that generalize across patients and remain reliable under errors in the measured biomarker and shifts in the disease dynamics. 
-- Large language models (LLMs) are becoming prevalent in scenarios where honesty is critical. [LLM]
-- Large language models (LLMs) can generate differential diagnoses for complex cases, but a useful second opinion must also be factually grounded, clinically coherent, actionable, and safe. [LLM] [Regulation]
-- Recurring expressions in model-written text are often treated as signatures of machine authorship, yet most of them serve legitimate functions. [LLM]
-- Orchestrating multiple agents on a complex task requires reconciling local subtask execution with global task planning. [DeFi]
-- DeFi Development is raising the dividend rate on its CHAD preferred stock to 14% from 13% as it taps CHAD sales to grow its Solana treasury. [DeFi] [Rates]
+- Recent 3D world models increasingly use features from geometry foundation models (GFMs) as predictive world states, benefiting from their rich geometric priors. 
+- We introduce 3DCodeVerse, a research ecosystem that enables coding agents to create editable and verifiable 3D content at scale. [Reasoning] [Open Source]
+- Continuous diffusion language models (CDLMs) offer an alternative approach to parallel language generation; however, most existing studies directly use transformer architectures from either causal large language models (LLMs) or Diffusion Transformer [LLM] [Multimodal]
+- Large language model (LLM)-based agents and multi-agent systems increasingly tackle complex tasks through long-horizon tool use and inter-agent collaboration. [LLM]
+- We study rational synthesis for stochastic multi-agent systems with unknown dynamics, where each agent is equipped with its own probabilistic temporal objective specified using Probabilistic Linear Temporal Logic on Finite Traces (${PLTL}_f}$). 
+- Bitwise CIO Matt Hougan predicts an AI bubble collapse would prompt government bailouts and eventually fuel a bitcoin rally. 
 
 ## AI Research
 
-### 1. Robust Reinforcement Learning for Dynamic Treatment Regimes under Model and Measurement Uncertainty
+### 1. GeoState: Learning View-Decoupled Geometry States for 3D World Modeling
 
-**Summary:** We develop a robust reinforcement learning (RL) framework for learning adaptive treatment policies that generalize across patients and remain reliable under errors in the measured biomarker and shifts in the disease dynamics.
+**Summary:** Recent 3D world models increasingly use features from geometry foundation models (GFMs) as predictive world states, benefiting from their rich geometric priors.
 
-**Why it matters:** By modeling the patient as a hidden context, we address generalization and robustness in a unified manner through robust contextual Markov decision processes.
+**Why it matters:** However, the view dependence of these features entangles scene dynamics with camera-induced variation, making the resulting state evolution harder to predict.
 
-**Link:** [http://arxiv.org/abs/2610.22336v1](http://arxiv.org/abs/2610.22336v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22343v1](http://arxiv.org/abs/2610.22343v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. CAT-alyzing Honesty: Continuous Adversarial Training for Transferable LLM Honesty
+### 2. 3DCodeVerse: Exploring 3D Worlds as Code
 
-**Summary:** Large language models (LLMs) are becoming prevalent in scenarios where honesty is critical.
+**Summary:** We introduce 3DCodeVerse, a research ecosystem that enables coding agents to create editable and verifiable 3D content at scale.
 
-**Why it matters:** However, despite alignment training, these models still exhibit dishonest behaviour, such as outputting claims that contradict some knowledge or are not supported by what is accessible in context.
+**Why it matters:** 3DCodeVerse comprises large-scale, high-quality datasets of executable 3D code, a coding harness for spatial reasoning and automated verification, and practical guidance for 3D coding.
 
-**Link:** [http://arxiv.org/abs/2610.22292v1](http://arxiv.org/abs/2610.22292v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22341v1](http://arxiv.org/abs/2610.22341v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Open Source`
+
+
+### 3. Designing Transformers for Continuous Diffusion Language Models
+
+**Summary:** Continuous diffusion language models (CDLMs) offer an alternative approach to parallel language generation; however, most existing studies directly use transformer architectures from either causal large language models (LLMs) or Diffusion Transformer
+
+**Why it matters:** In this paper, we conduct a systematic study on Transformer architectures for CDLMs and introduce Language Diffusion Transformer (LangDiT), combining feature and query-key normalizati
+
+**Link:** [http://arxiv.org/abs/2610.22330v1](http://arxiv.org/abs/2610.22330v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Learning to Steer LLM Agents and Multi-Agent Systems
+
+**Summary:** Large language model (LLM)-based agents and multi-agent systems increasingly tackle complex tasks through long-horizon tool use and inter-agent collaboration.
+
+**Why it matters:** However, these systems are prone to deviating from the overall goal as execution unfolds, which wastes execution resources and leads to undesired outcomes, a failure termed goal drift.
+
+**Link:** [http://arxiv.org/abs/2610.22316v1](http://arxiv.org/abs/2610.22316v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. AI Consilium: a Benchmark of LLM Clinical Multidisciplinary Second Opinions
+### 5. Learning Rational Strategies for Temporal Objectives in Multi-Agent Systems
 
-**Summary:** Large language models (LLMs) can generate differential diagnoses for complex cases, but a useful second opinion must also be factually grounded, clinically coherent, actionable, and safe.
+**Summary:** We study rational synthesis for stochastic multi-agent systems with unknown dynamics, where each agent is equipped with its own probabilistic temporal objective specified using Probabilistic Linear Temporal Logic on Finite Traces (${PLTL}_f}$).
 
-**Why it matters:** We developed a multidimensional benchmark using 300 diagnostically resolved NEJM--MedQA cases: 110 for physician reference ratings and Judge calibration and 190 for held-out evaluation.
+**Why it matters:** We impose solution concepts (e.g., Nash equilibrium, subgame-perfect equilibrium) as constraints on the joint strategy profile, using payoffs derived from each agent's probability of satisfying its te
 
-**Link:** [http://arxiv.org/abs/2610.22298v1](http://arxiv.org/abs/2610.22298v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22287v1](http://arxiv.org/abs/2610.22287v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 4. Not X, but When: Diagnosing a Mandarin LLM Writing Tic through Contextual Appropriateness
-
-**Summary:** Recurring expressions in model-written text are often treated as signatures of machine authorship, yet most of them serve legitimate functions.
-
-**Why it matters:** Whether such an expression is a tic depends on whether the model knows when it is called for.
-
-**Link:** [http://arxiv.org/abs/2610.22249v1](http://arxiv.org/abs/2610.22249v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. HTN-Orchestrate: A Hierarchical Task Network Framework for Multi-Agent Orchestration
-
-**Summary:** Orchestrating multiple agents on a complex task requires reconciling local subtask execution with global task planning.
-
-**Why it matters:** Dynamic dispatch approaches provide execution flexibility but do not explicitly model subtask hierarchies or dependencies, while predefined workflows impose this structure but fix the decomposition be
-
-**Link:** [http://arxiv.org/abs/2610.22195v1](http://arxiv.org/abs/2610.22195v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. DeFi Development boosts CHAD dividend to 14% amid push to grow Solana holdings
+### 1. Bitwise CIO argues bitcoin will benefit whether AI booms or busts
 
-**Summary:** DeFi Development is raising the dividend rate on its CHAD preferred stock to 14% from 13% as it taps CHAD sales to grow its Solana treasury.
+**Summary:** Bitwise CIO Matt Hougan predicts an AI bubble collapse would prompt government bailouts and eventually fuel a bitcoin rally.
 
-**Why it matters:** New development in defi development boosts chad dividend to 14% amid push to grow solana holdings.
+**Why it matters:** New development in bitwise cio argues bitcoin will benefit whether ai booms or busts.
 
-**Link:** [https://www.theblock.co/news/markets/2026-10-15-defi-development-chad-dividend-rate-14-418694](https://www.theblock.co/news/markets/2026-10-15-defi-development-chad-dividend-rate-14-418694) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-### 2. Fast post-quantum signature aggregation with lattice SNARKs
-
-**Summary:** Today we're releasing Aerie, which aggregates lattice-based signatures using lattice-based SNARKs
-
-**Why it matters:** New development in fast post-quantum signature aggregation with lattice snarks.
-
-**Link:** [https://a16zcrypto.com/posts/article/fast-post-quantum-signature-aggregation-with-lattice-snarks](https://a16zcrypto.com/posts/article/fast-post-quantum-signature-aggregation-with-lattice-snarks) | Source: a16z crypto
+**Link:** [https://www.theblock.co/news/markets/2026-10-15-bitwise-cio-argues-bitcoin-will-benefit-whether-ai-booms-or-busts-418668](https://www.theblock.co/news/markets/2026-10-15-bitwise-cio-argues-bitcoin-will-benefit-whether-ai-booms-or-busts-418668) | Source: The Block
 
 **Confidence:** MED
 
 
-### 3. 以太坊 - 维基百科，自由的百科全书
+### 2. Ethereum sets October 26 for Hoodi’s 200 million gas test
 
-**Summary:** Ethereum is like bitcoin in that its ether motivates a network of peers to validate transactions, secure the network, and achieve …
+**Summary:** Hoodi’s Glamsterdam test schedules a 200 million gas target, while the mainnet activation date remains undecided.
 
-**Why it matters:** New development in 以太坊 - 维基百科，自由的百科全书.
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://zh.wikipedia.org/wiki/以太坊](https://zh.wikipedia.org/wiki/以太坊) | Source: DuckDuckGo
+**Link:** [https://cryptoslate.com/ethereum-sets-october-26-scaling-test-with-hoodi-node-upgrades-required/](https://cryptoslate.com/ethereum-sets-october-26-scaling-test-with-hoodi-node-upgrades-required/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. How Ethereum Works
-
-**Summary:** The focus is how Ethereum works under the hood: how it tracks and updates state, how transactions flow through the network, how computation is priced through gas, how smart contracts and token standards make Ethereum programmable, and how other Layer
-
-**Why it matters:** New development in how ethereum works.
-
-**Link:** [https://www.theblock.co/learn/ethereum/how-ethereum-works-418525](https://www.theblock.co/learn/ethereum/how-ethereum-works-418525) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. CleanSpark and BitFuFu see bitcoin production slip in September as Canaan remains flat
+### 3. Ripple Prime adds RWA swaps referencing perpetual futures listed on Hyperliquid
 
-**Summary:** CleanSpark is ending monthly mining reports, while BitFuFu faces uncertainty over its Ethiopia deal.
+**Summary:** Ripple Prime has added RWA perpetual swaps tied to equities, ETFs, metals, energy and currencies, with 24/7 trading and settlement.
 
-**Why it matters:** New development in cleanspark and bitfufu see bitcoin production slip in september as canaan remains flat.
+**Why it matters:** New development in ripple prime adds rwa swaps referencing perpetual futures listed on hyperliquid.
 
-**Link:** [https://www.theblock.co/news/business/2026-10-15-cleanspark-bitfufu-bitcoin-production-slip-september-canaan-remains-flat-418686](https://www.theblock.co/news/business/2026-10-15-cleanspark-bitfufu-bitcoin-production-slip-september-canaan-remains-flat-418686) | Source: The Block
+**Link:** [https://www.theblock.co/news/business/2026-10-15-ripple-prime-rwa-swaps-perpetual-futures-hyperliquid-418681](https://www.theblock.co/news/business/2026-10-15-ripple-prime-rwa-swaps-perpetual-futures-hyperliquid-418681) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. Starknet opens seven-day vote on independent Layer 1 over quantum risks
+
+**Summary:** Starknet opened a seven-day poll on Thursday asking STRK holders whether to research an independent post-quantum Layer 1.
+
+**Why it matters:** New development in starknet opens seven-day vote on independent layer 1 over quantum risks.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-10-15-starknet-opens-seven-day-vote-on-independent-layer-1-over-quantum-risks-418673](https://www.theblock.co/news/ecosystems/2026-10-15-starknet-opens-seven-day-vote-on-independent-layer-1-over-quantum-risks-418673) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Strive’s bitcoin buying spree earns 27% price target hike from TD Cowen
+
+**Summary:** Strive plans fresh funding for bitcoin purchases as TD Cowen sees warrant-related stock pressure easing.
+
+**Why it matters:** New development in strive’s bitcoin buying spree earns 27% price target hike from td cowen.
+
+**Link:** [https://www.theblock.co/news/markets/2026-10-16-strives-bitcoin-buying-spree-earns-27-price-target-hike-td-cowen-418839](https://www.theblock.co/news/markets/2026-10-16-strives-bitcoin-buying-spree-earns-27-price-target-hike-td-cowen-418839) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Explore Once, Evaluate Many: Multiple Policy Evaluation for Stochastic Linear Bandits
+### 1. Reading List 10/17/26
 
-**Summary:** We study how to evaluate $K$ target policies simultaneously in stochastic contextual bandits with linear reward structure.
+**Summary:** Icon&#8217;s fundraising, employment in China&#8217;s solar industry, grid-scale battery reliability, Tesla&#8217;s flying roadster, and more.
 
-**Why it matters:** Given a known $d$-dimensional feature map and reward-free access to policy queries, we propose PRISMA (Policy evaluation through Regularized Information Sharing and Mixture Allocation), an algorithm t
+**Why it matters:** New development in reading list 10/17/26.
 
-**Link:** [http://arxiv.org/abs/2610.22252v1](http://arxiv.org/abs/2610.22252v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO
-
-**Summary:** Anthropic tells investors quarterly revenue up nearly 50% to $16.8bn ahead of IPO The phrase "told investors" appears four times in this FT article, which reports on Anthropic's day of hosting investors on Wednesday.
-
-**Why it matters:** Lots of details in here from "people with knowledge of the matter".
-
-**Link:** [https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/](https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/) | Source: Simon Willison's Weblog
+**Link:** [https://www.construction-physics.com/p/reading-list-101726](https://www.construction-physics.com/p/reading-list-101726) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 3. 2026.42: Home At Last
+### 2. GitHub - eastwood/fsharp-aoc-2023
 
-**Summary:** The best Stratechery content from the week of October 12, 2026, including what Apple is doing, SpaceX's appetite, and the title, takes, and the Washington Wizards.
+**Summary:** Contribute to eastwood/fsharp-aoc-2023 development by creating an account on GitHub.
 
-**Why it matters:** New development in 2026.42.
+**Why it matters:** New development in github - eastwood/fsharp-aoc-2023.
 
-**Link:** [https://stratechery.com/2026/home-at-last/](https://stratechery.com/2026/home-at-last/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 4. Chirp Pong
-
-**Summary:** Tool: Chirp Pong Another game experiment - I wanted to see if it was feasible to have a two player game on two separate phones running in static HTML where the networking code uses chirps sent via the microphone.
-
-**Why it matters:** It seems to work!
-
-**Link:** [https://simonwillison.net/2026/Oct/15/chirp-pong/](https://simonwillison.net/2026/Oct/15/chirp-pong/) | Source: Simon Willison's Weblog
+**Link:** [https://github.com/eastwood/fsharp-aoc-2023](https://github.com/eastwood/fsharp-aoc-2023) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 5. Tree Appreciator
+### 3. GitHub - eastwood/lsp-typescript-demo
 
-**Summary:** Tool: Tree Appreciator Another game experiment with Claude.
+**Summary:** Contribute to eastwood/lsp-typescript-demo development by creating an account on GitHub.
 
-**Why it matters:** This one used the default Claude iPhone app (chat mode, not Claude Code mode), where I prompted Claude Opus 5.5 Max with: Build a three js game called "Tree appreciator" - it shows you two algorithmic
+**Why it matters:** New development in github - eastwood/lsp-typescript-demo.
 
-**Link:** [https://simonwillison.net/2026/Oct/14/tree-appreciator/](https://simonwillison.net/2026/Oct/14/tree-appreciator/) | Source: Simon Willison's Weblog
+**Link:** [https://github.com/eastwood/lsp-typescript-demo/tree/master](https://github.com/eastwood/lsp-typescript-demo/tree/master) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. Google demonstrates quantum computing breakthrough as observers weigh Q-day implications
+
+**Summary:** Google demonstrated "magic state cultivation," potentially helping address one of quantum computing's most significant bottlenecks.
+
+**Why it matters:** New development in google demonstrates quantum computing breakthrough as observers weigh q-day implications.
+
+**Link:** [https://www.theblock.co/news/web3/2026-10-16-google-quantum-computing-breakthrough-418787](https://www.theblock.co/news/web3/2026-10-16-google-quantum-computing-breakthrough-418787) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. MSCI finalizes index rules that put Strategy, crypto treasury firms at risk of exclusion
+
+**Summary:** MSCI's new non-operating company rules could exclude Strategy, Metaplanet and SharpLink.
+
+**Why it matters:** The final list of affected firms is due Nov.
+
+**Link:** [https://www.theblock.co/news/business/2026-10-15-msci-rules-could-exclude-strategy-mstr-from-indexes-418729](https://www.theblock.co/news/business/2026-10-15-msci-rules-could-exclude-strategy-mstr-from-indexes-418729) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
 ## Deep Cuts
 
-### 1. Private Retrieval Augmented Generation via Random Projection
+### 1. Asking Smarter Questions: Targeted Active Preference Learning for Underspecified Rewards
 
-**Summary:** Retrieval-Augmented Generation (RAG) enhances the capabilities of large language models (LLMs) by querying external structured knowledge.
+**Summary:** Reward learning typically assumes the human's input covers everything that matters for the task.
 
-**Why it matters:** However, it can also introduce privacy risks by leaking sensitive information from the retrieval datastore.
+**Why it matters:** In practice, humans can only attend to so much at once, so their teaching naturally captures some features---or aspects of the task---better than others.
 
-**Link:** [http://arxiv.org/abs/2610.22297v1](http://arxiv.org/abs/2610.22297v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22285v1](http://arxiv.org/abs/2610.22285v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. BiShield-TEE: On the (In-)Security of Unilateral Weight Obfuscation in On-Device TEE-Shielded LLM Partition
-
-**Summary:** On-device deployment of large language models (LLMs) is increasingly adopted due to latency and privacy requirements, but exposes proprietary models to reverse engineering and intellectual property theft.
-
-**Why it matters:** Trusted Execution Environments (TEEs) provide hardware-enforced isolation for on-device inference, yet most TEE-based parameter obfuscation relies on unilateral matrix transformations that obfuscate o
-
-**Link:** [http://arxiv.org/abs/2610.21565v1](http://arxiv.org/abs/2610.21565v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Regulation`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 3. T2-z: Test-Time Optimization of Environment Latents for Robotic World Models
+### 2. Topology-Inspired Fine-Tuning for Wind-Field Super-Resolution
 
-**Summary:** Predicting how the world responds to an action requires more than what can be seen: robots must account for environmental factors that are neither directly observable nor explicitly specified, from physical properties such as friction and mass to hum
+**Summary:** Scientific super-resolution (SR) models are typically optimized with pointwise reconstruction losses, yet scientific interpretation often hinges on extrema, connected regions, and multiscale scalar structure.
 
-**Why it matters:** We introduce T2-Z for test-time optimization of environment latents, which augments a robotic world model with a learnable environment latent to condition world predictions.
+**Why it matters:** We characterize this tension with pretrained CNN and GAN wind-field SR models.
 
-**Link:** [http://arxiv.org/abs/2610.22364v1](http://arxiv.org/abs/2610.22364v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22262v1](http://arxiv.org/abs/2610.22262v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 4. Rethinking Routing Exploration in Modern Mixture-of-Experts
-
-**Summary:** Mixture-of-experts (MoE) models have become an important approach for scaling model parameters.
-
-**Why it matters:** Modern MoE architectures increasingly combine two design choices: fine-grained expert segmentation and shared experts.
-
-**Link:** [http://arxiv.org/abs/2610.22353v1](http://arxiv.org/abs/2610.22353v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED
 
 
-### 5. FDE-Gym: The Last Mile of AI Delivery
+### 3. OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling
 
-**Summary:** Existing agent benchmarks typically evaluate agents on well-specified tasks defined by issue reports, specifications, or task tickets.
+**Summary:** Generative visual verifiers play a crucial role in advancing multimodal intelligence.
 
-**Why it matters:** Real-world customer delivery is different: forward-deployed engineers (FDEs) must clarify ambiguous requirements, work in live systems, and uncover unstated constraints.
+**Why it matters:** To enhance the robustness of visual verifiers in complex multimodal scenarios involving compositional requirements, we move beyond conventional binary verifiers that produce only True/False discrete j
 
-**Link:** [http://arxiv.org/abs/2610.22350v1](http://arxiv.org/abs/2610.22350v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.22355v1](http://arxiv.org/abs/2610.22355v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 4. Training Reasoning Models to Generate Diverse Scientific Ideas
+
+**Summary:** One of the first steps of a research pipeline is generating ideas.
+
+**Why it matters:** Large Language Models (LLMs) are increasingly used to automate this step, but most of this work optimizes the quality of individual ideas, while overlooking diversity.
+
+**Link:** [http://arxiv.org/abs/2610.22324v1](http://arxiv.org/abs/2610.22324v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Language Is a Security Surface for Agent Guards
+
+**Summary:** Step-level guards decide, before each tool call, whether an agent's next action is safe given the user's request and the trajectory so far.
+
+**Why it matters:** Users write those requests in many languages, while guard prompts and the benchmarks on which purpose-built guards are trained and evaluated are English.
+
+**Link:** [http://arxiv.org/abs/2610.22244v1](http://arxiv.org/abs/2610.22244v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-18. Items are ranked by automated relevance scoring; verify before acting.*
