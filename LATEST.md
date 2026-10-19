@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-18
+# Daily Edge Brief — 2026-10-19
 
 ## TL;DR
 
-- Recent 3D world models increasingly use features from geometry foundation models (GFMs) as predictive world states, benefiting from their rich geometric priors. 
-- We introduce 3DCodeVerse, a research ecosystem that enables coding agents to create editable and verifiable 3D content at scale. [Reasoning] [Open Source]
-- Continuous diffusion language models (CDLMs) offer an alternative approach to parallel language generation; however, most existing studies directly use transformer architectures from either causal large language models (LLMs) or Diffusion Transformer [LLM] [Multimodal]
-- Large language model (LLM)-based agents and multi-agent systems increasingly tackle complex tasks through long-horizon tool use and inter-agent collaboration. [LLM]
-- We study rational synthesis for stochastic multi-agent systems with unknown dynamics, where each agent is equipped with its own probabilistic temporal objective specified using Probabilistic Linear Temporal Logic on Finite Traces (${PLTL}_f}$). 
-- Bitwise CIO Matt Hougan predicts an AI bubble collapse would prompt government bailouts and eventually fuel a bitcoin rally. 
+- arXiv:2610.22469v1 Announce Type: new Abstract: LLM-based agents are increasingly credited with the competences of practical reasoning: planning, monitoring, and correcting their own actions. [LLM] [Reasoning]
+- arXiv:2610.22426v1 Announce Type: new Abstract: LLM agents are used to check records against an organization's requirements, for example whether a vulnerability report is ready for investigation. [LLM] [Reasoning] [Security]
+- arXiv:2610.22668v1 Announce Type: new Abstract: Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query. [LLM] [Reasoning]
+- arXiv:2610.22708v1 Announce Type: new Abstract: Text-based world models have recently shown potential to simulate complex RL environment state transitions for a diverse set of use cases. 
+- Large language model (LLM) agents tackle complex tasks through reasoning and interaction with external environments. [LLM] [Reasoning]
+- arXiv:2610.22603v1 Announce Type: new Abstract: Recent breakthroughs in AI for mathematics---ranging from Olympiad medal performances to resolving long-standing open conjectures---have rapidly expanded what automated systems can achieve. [DeFi]
 
 ## AI Research
 
-### 1. GeoState: Learning View-Decoupled Geometry States for 3D World Modeling
+### 1. Testing the Planning Claims of LLM-Based Agents against Formal Semantics
 
-**Summary:** Recent 3D world models increasingly use features from geometry foundation models (GFMs) as predictive world states, benefiting from their rich geometric priors.
+**Summary:** arXiv:2610.22469v1 Announce Type: new Abstract: LLM-based agents are increasingly credited with the competences of practical reasoning: planning, monitoring, and correcting their own actions.
 
-**Why it matters:** However, the view dependence of these features entangles scene dynamics with camera-induced variation, making the resulting state evolution harder to predict.
+**Why it matters:** Their success is attributed to the prompting strategies and agent architectures built around the model, such as chain-of-thought, search-based prompting, self-refinement, reflection, critics and tool-
 
-**Link:** [http://arxiv.org/abs/2610.22343v1](http://arxiv.org/abs/2610.22343v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.22469](https://arxiv.org/abs/2610.22469) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. 3DCodeVerse: Exploring 3D Worlds as Code
-
-**Summary:** We introduce 3DCodeVerse, a research ecosystem that enables coding agents to create editable and verifiable 3D content at scale.
-
-**Why it matters:** 3DCodeVerse comprises large-scale, high-quality datasets of executable 3D code, a coding harness for spatial reasoning and automated verification, and practical guidance for 3D coding.
-
-**Link:** [http://arxiv.org/abs/2610.22341v1](http://arxiv.org/abs/2610.22341v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Open Source`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Designing Transformers for Continuous Diffusion Language Models
+### 2. PRIME: Towards Verifiable Evidence-Grounded Reasoning in LLM Agents
 
-**Summary:** Continuous diffusion language models (CDLMs) offer an alternative approach to parallel language generation; however, most existing studies directly use transformer architectures from either causal large language models (LLMs) or Diffusion Transformer
+**Summary:** arXiv:2610.22426v1 Announce Type: new Abstract: LLM agents are used to check records against an organization's requirements, for example whether a vulnerability report is ready for investigation.
 
-**Why it matters:** In this paper, we conduct a systematic study on Transformer architectures for CDLMs and introduce Language Diffusion Transformer (LangDiT), combining feature and query-key normalizati
+**Why it matters:** Requirements often allow several ways to be met, such as a severity rating with a curator-reviewed advisory or a published advisory link.
 
-**Link:** [http://arxiv.org/abs/2610.22330v1](http://arxiv.org/abs/2610.22330v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.22426](https://arxiv.org/abs/2610.22426) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. Learning to Steer LLM Agents and Multi-Agent Systems
-
-**Summary:** Large language model (LLM)-based agents and multi-agent systems increasingly tackle complex tasks through long-horizon tool use and inter-agent collaboration.
-
-**Why it matters:** However, these systems are prone to deviating from the overall goal as execution unfolds, which wastes execution resources and leads to undesired outcomes, a failure termed goal drift.
-
-**Link:** [http://arxiv.org/abs/2610.22316v1](http://arxiv.org/abs/2610.22316v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
 
 
-### 5. Learning Rational Strategies for Temporal Objectives in Multi-Agent Systems
+### 3. From Relevant Memories to Sufficient Evidence: Rethinking Memory Utilization in LLM Agents
 
-**Summary:** We study rational synthesis for stochastic multi-agent systems with unknown dynamics, where each agent is equipped with its own probabilistic temporal objective specified using Probabilistic Linear Temporal Logic on Finite Traces (${PLTL}_f}$).
+**Summary:** arXiv:2610.22668v1 Announce Type: new Abstract: Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query.
 
-**Why it matters:** We impose solution concepts (e.g., Nash equilibrium, subgame-perfect equilibrium) as constraints on the joint strategy profile, using payoffs derived from each agent's probability of satisfying its te
+**Why it matters:** Essential information may remain fragmented across memory records, obscured by abstraction, or disconnected from the relations required for reasoning.
 
-**Link:** [http://arxiv.org/abs/2610.22287v1](http://arxiv.org/abs/2610.22287v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.22668](https://arxiv.org/abs/2610.22668) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations
+
+**Summary:** arXiv:2610.22708v1 Announce Type: new Abstract: Text-based world models have recently shown potential to simulate complex RL environment state transitions for a diverse set of use cases.
+
+**Why it matters:** However, no standardized benchmark exists to compare, study and improve these models.
+
+**Link:** [https://arxiv.org/abs/2610.22708](https://arxiv.org/abs/2610.22708) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 5. From Trajectories to Differentiated Skills: Cognitive Differentiation for Self-Improving Agents
+
+**Summary:** Large language model (LLM) agents tackle complex tasks through reasoning and interaction with external environments.
+
+**Why it matters:** Agent skills provide persistent, transferable capabilities that guide task planning, inform contextual decisions, support tool use, and enable executable procedures.
+
+**Link:** [http://arxiv.org/abs/2610.23599v1](http://arxiv.org/abs/2610.23599v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Bitwise CIO argues bitcoin will benefit whether AI booms or busts
+### 1. At the Limits of Computability: Steps Towards Autonomous AI Discovery on the Busy Beaver Frontier
 
-**Summary:** Bitwise CIO Matt Hougan predicts an AI bubble collapse would prompt government bailouts and eventually fuel a bitcoin rally.
+**Summary:** arXiv:2610.22603v1 Announce Type: new Abstract: Recent breakthroughs in AI for mathematics---ranging from Olympiad medal performances to resolving long-standing open conjectures---have rapidly expanded what automated systems can achieve.
 
-**Why it matters:** New development in bitwise cio argues bitcoin will benefit whether ai booms or busts.
+**Why it matters:** Yet these successes primarily concern predefined, human-formulated problems, leaving open how AI systems can autonomously uncover mathematical structure and formulate new questions.
 
-**Link:** [https://www.theblock.co/news/markets/2026-10-15-bitwise-cio-argues-bitcoin-will-benefit-whether-ai-booms-or-busts-418668](https://www.theblock.co/news/markets/2026-10-15-bitwise-cio-argues-bitcoin-will-benefit-whether-ai-booms-or-busts-418668) | Source: The Block
+**Link:** [https://arxiv.org/abs/2610.22603](https://arxiv.org/abs/2610.22603) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Ethereum sets October 26 for Hoodi’s 200 million gas test
-
-**Summary:** Hoodi’s Glamsterdam test schedules a 200 million gas target, while the mainnet activation date remains undecided.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/ethereum-sets-october-26-scaling-test-with-hoodi-node-upgrades-required/](https://cryptoslate.com/ethereum-sets-october-26-scaling-test-with-hoodi-node-upgrades-required/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Ripple Prime adds RWA swaps referencing perpetual futures listed on Hyperliquid
+### 2. Bad Diagnosis: Analyzing Consent and Data Collection Practices of Mobile Medical Apps
 
-**Summary:** Ripple Prime has added RWA perpetual swaps tied to equities, ETFs, metals, energy and currencies, with 24/7 trading and settlement.
+**Summary:** Mobile health (mHealth) apps collect personally-identifiable information while handling uniquely sensitive medical data, ranging from mental health records to real-time glucose or heart rate monitoring -- yet they remain poorly understood at scale.
 
-**Why it matters:** New development in ripple prime adds rwa swaps referencing perpetual futures listed on hyperliquid.
+**Why it matters:** We present the first comprehensive analysis of consent and data collection practices across 10,000+ mHealth apps on the Google Play Store, combining static analysis and privacy policy examination.
 
-**Link:** [https://www.theblock.co/news/business/2026-10-15-ripple-prime-rwa-swaps-perpetual-futures-hyperliquid-418681](https://www.theblock.co/news/business/2026-10-15-ripple-prime-rwa-swaps-perpetual-futures-hyperliquid-418681) | Source: The Block
+**Link:** [http://arxiv.org/abs/2610.23851v1](http://arxiv.org/abs/2610.23851v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Starknet opens seven-day vote on independent Layer 1 over quantum risks
-
-**Summary:** Starknet opened a seven-day poll on Thursday asking STRK holders whether to research an independent post-quantum Layer 1.
-
-**Why it matters:** New development in starknet opens seven-day vote on independent layer 1 over quantum risks.
-
-**Link:** [https://www.theblock.co/news/ecosystems/2026-10-15-starknet-opens-seven-day-vote-on-independent-layer-1-over-quantum-risks-418673](https://www.theblock.co/news/ecosystems/2026-10-15-starknet-opens-seven-day-vote-on-independent-layer-1-over-quantum-risks-418673) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Strive’s bitcoin buying spree earns 27% price target hike from TD Cowen
+### 3. Task-aligned spectral inductive biases in parameterized quantum circuits
 
-**Summary:** Strive plans fresh funding for bitcoin purchases as TD Cowen sees warrant-related stock pressure easing.
+**Summary:** Parameterized quantum circuits are widely investigated in quantum machine learning, yet how their architecture can provide task-aligned inductive biases remains poorly understood.
 
-**Why it matters:** New development in strive’s bitcoin buying spree earns 27% price target hike from td cowen.
+**Why it matters:** We study data reuploading quantum circuits with two distinct inputs: a signal that varies between samples and a fixed, task-defined spectral query that specifies how the signal should be probed.
 
-**Link:** [https://www.theblock.co/news/markets/2026-10-16-strives-bitcoin-buying-spree-earns-27-price-target-hike-td-cowen-418839](https://www.theblock.co/news/markets/2026-10-16-strives-bitcoin-buying-spree-earns-27-price-target-hike-td-cowen-418839) | Source: The Block
+**Link:** [http://arxiv.org/abs/2610.23834v1](http://arxiv.org/abs/2610.23834v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Task-aware Kernel Stein certificates for Rényi differential privacy
+
+**Summary:** Rènyi differential privacy, based on Rènyi divergence, has become a notion of choice for privacy guarantees.
+
+**Why it matters:** However, outside the Gaussian setting, Rènyi divergence can be difficult to compute.
+
+**Link:** [http://arxiv.org/abs/2610.23798v1](http://arxiv.org/abs/2610.23798v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. On the (In)stability of Adaptive Fee Mechanisms in Multi-Chain Systems
+
+**Summary:** EIP-1559 has become the dominant transaction fee mechanism in permissionless blockchains, regulating scarce block space through an adaptive base fee.
+
+**Why it matters:** The design balances a trade-off between responsiveness to demand fluctuations and stability of long-term resource usage.
+
+**Link:** [http://arxiv.org/abs/2610.23305v1](http://arxiv.org/abs/2610.23305v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 10/17/26
+### 1. Parametric Resonance in Primal-Dual Learning for Slowly Non-Stationary Constrained MDPs
 
-**Summary:** Icon&#8217;s fundraising, employment in China&#8217;s solar industry, grid-scale battery reliability, Tesla&#8217;s flying roadster, and more.
+**Summary:** Primal-dual methods for constrained Markov decision processes are analyzed under a two-timescale assumption, with non-stationarity entering through two channels.
 
-**Why it matters:** New development in reading list 10/17/26.
+**Why it matters:** In the additive channel, where the constraint level oscillates, the dual oscillation saturates at a floor set by the moving optimum and is amplified linearly by the timescale ratio.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-101726](https://www.construction-physics.com/p/reading-list-101726) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 2. GitHub - eastwood/fsharp-aoc-2023
-
-**Summary:** Contribute to eastwood/fsharp-aoc-2023 development by creating an account on GitHub.
-
-**Why it matters:** New development in github - eastwood/fsharp-aoc-2023.
-
-**Link:** [https://github.com/eastwood/fsharp-aoc-2023](https://github.com/eastwood/fsharp-aoc-2023) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2610.23788v1](http://arxiv.org/abs/2610.23788v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. GitHub - eastwood/lsp-typescript-demo
+### 2. Initiating Removal from Operational Symptoms in Federated Vehicular Networks
 
-**Summary:** Contribute to eastwood/lsp-typescript-demo development by creating an account on GitHub.
+**Summary:** arXiv:2610.22584v1 Announce Type: new Abstract: Connected vehicles train a driving model through federated learning (FL) and drive with it, so a faulty contribution often surfaces only as a delayed symptom on the road.
 
-**Why it matters:** New development in github - eastwood/lsp-typescript-demo.
+**Why it matters:** Federated unlearning (FU) assumes that a removal request names what to forget.
 
-**Link:** [https://github.com/eastwood/lsp-typescript-demo/tree/master](https://github.com/eastwood/lsp-typescript-demo/tree/master) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2610.22584](https://arxiv.org/abs/2610.22584) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Gold Edges Higher as Traders Monitor Oil Price and Fed Rate Path
+
+**Summary:** Gold edged higher as crude futures fell and traders monitored for clues on whether the Federal Reserve will hike interest rates next week.
+
+**Why it matters:** New development in gold edges higher as traders monitor oil price and fed rate path.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-10-18/gold-edges-higher-as-traders-ease-rate-hike-bets-on-warsh-speech](https://www.bloomberg.com/news/articles/2026-10-18/gold-edges-higher-as-traders-ease-rate-hike-bets-on-warsh-speech) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Can Microbes Solve the Copper Problem?
+
+**Summary:** The global copper supply is on a collision course with growing electricity demand.
+
+**Why it matters:** Now some companies are turning to biomining, the process of using microbes to extract metals, to boost supply.
+
+**Link:** [https://www.bloomberg.com/news/videos/2026-10-19/can-microbes-solve-the-copper-problem-video](https://www.bloomberg.com/news/videos/2026-10-19/can-microbes-solve-the-copper-problem-video) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
-### 4. Google demonstrates quantum computing breakthrough as observers weigh Q-day implications
+### 5. Robotics - Wikipedia
 
-**Summary:** Google demonstrated "magic state cultivation," potentially helping address one of quantum computing's most significant bottlenecks.
+**Summary:** Robotics usually combines four aspects of design work: a power source (e.g.
 
-**Why it matters:** New development in google demonstrates quantum computing breakthrough as observers weigh q-day implications.
+**Why it matters:** a battery), mechanical construction, a control system …
 
-**Link:** [https://www.theblock.co/news/web3/2026-10-16-google-quantum-computing-breakthrough-418787](https://www.theblock.co/news/web3/2026-10-16-google-quantum-computing-breakthrough-418787) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. MSCI finalizes index rules that put Strategy, crypto treasury firms at risk of exclusion
-
-**Summary:** MSCI's new non-operating company rules could exclude Strategy, Metaplanet and SharpLink.
-
-**Why it matters:** The final list of affected firms is due Nov.
-
-**Link:** [https://www.theblock.co/news/business/2026-10-15-msci-rules-could-exclude-strategy-mstr-from-indexes-418729](https://www.theblock.co/news/business/2026-10-15-msci-rules-could-exclude-strategy-mstr-from-indexes-418729) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
-
-
-## Deep Cuts
-
-### 1. Asking Smarter Questions: Targeted Active Preference Learning for Underspecified Rewards
-
-**Summary:** Reward learning typically assumes the human's input covers everything that matters for the task.
-
-**Why it matters:** In practice, humans can only attend to so much at once, so their teaching naturally captures some features---or aspects of the task---better than others.
-
-**Link:** [http://arxiv.org/abs/2610.22285v1](http://arxiv.org/abs/2610.22285v1) | Source: arXiv
+**Link:** [https://en.m.wikipedia.org/wiki/Robotics](https://en.m.wikipedia.org/wiki/Robotics) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `Robotics`
 
 
-### 2. Topology-Inspired Fine-Tuning for Wind-Field Super-Resolution
+## Deep Cuts
 
-**Summary:** Scientific super-resolution (SR) models are typically optimized with pointwise reconstruction losses, yet scientific interpretation often hinges on extrema, connected regions, and multiscale scalar structure.
+### 1. From GAN-Based Models to GPT-5: A Taxonomy-Guided Study of Human Performance in Detecting Deepfake Face Images
 
-**Why it matters:** We characterize this tension with pretrained CNN and GAN wind-field SR models.
+**Summary:** Generative models for deepfakes have rapidly evolved from GAN-based architectures to diffusion models and multimodal large language models (MLLMs).
 
-**Link:** [http://arxiv.org/abs/2610.22262v1](http://arxiv.org/abs/2610.22262v1) | Source: arXiv
+**Why it matters:** However, empirical research on human performance in detecting deepfake face images has not kept pace.
 
-**Confidence:** MED
+**Link:** [http://arxiv.org/abs/2610.23144v1](http://arxiv.org/abs/2610.23144v1) | Source: arXiv
 
-
-### 3. OmniVerifier-C1: Decomposed Graded Verifier for Rule-Governed Generative World Modeling
-
-**Summary:** Generative visual verifiers play a crucial role in advancing multimodal intelligence.
-
-**Why it matters:** To enhance the robustness of visual verifiers in complex multimodal scenarios involving compositional requirements, we move beyond conventional binary verifiers that produce only True/False discrete j
-
-**Link:** [http://arxiv.org/abs/2610.22355v1](http://arxiv.org/abs/2610.22355v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
-### 4. Training Reasoning Models to Generate Diverse Scientific Ideas
+### 2. Repairing LLM-Generated Specifications with Deterministic Diagnosis
 
-**Summary:** One of the first steps of a research pipeline is generating ideas.
+**Summary:** arXiv:2610.22568v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as formalizers: given a reasoning problem expressed in natural language, they produce a formal specification that a symbolic solver can then solve, wit
 
-**Why it matters:** Large Language Models (LLMs) are increasingly used to automate this step, but most of this work optimizes the quality of individual ideas, while overlooking diversity.
+**Why it matters:** Many specifications are runnable yet semantically wrong, encoding incorrect constraints, domains, objectives, predicates, or goals, and solver-error feedback dries up once execution succeeds.
 
-**Link:** [http://arxiv.org/abs/2610.22324v1](http://arxiv.org/abs/2610.22324v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.22568](https://arxiv.org/abs/2610.22568) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Language Is a Security Surface for Agent Guards
+### 3. A Plausible Explanation Is Enough to Mislead Multimodal Judges
 
-**Summary:** Step-level guards decide, before each tool call, whether an agent's next action is safe given the user's request and the trajectory so far.
+**Summary:** arXiv:2610.22631v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) increasingly serve as judges in training and evaluation pipelines, often assessing answers together with explanations.
 
-**Why it matters:** Users write those requests in many languages, while guard prompts and the benchmarks on which purpose-built guards are trained and evaluated are English.
+**Why it matters:** Although AI judges are sensitive to textual factors, it remains unclear whether ordinary plausible explanations can sway judgments requiring visual verification.
 
-**Link:** [http://arxiv.org/abs/2610.22244v1](http://arxiv.org/abs/2610.22244v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.22631](https://arxiv.org/abs/2610.22631) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Rethinking the design space of Vanilla Pixel Diffusion Transformers
+
+**Summary:** Pixel-space diffusion models have recently re-emerged as a compelling alternative to latent diffusion, avoiding the lossy latent bottleneck and separately trained autoencoder.
+
+**Why it matters:** JiT shows that a vanilla diffusion transformer can generate directly in pixel space by replacing the commonly used velocity prediction (${u}$-prediction) with clean image prediction (${x_0}$-predictio
+
+**Link:** [http://arxiv.org/abs/2610.23854v1](http://arxiv.org/abs/2610.23854v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. AI-Driven Reproducibility and Analytical Robustness in Scientific Discovery
+
+**Summary:** Reproducible and analytically robust research findings are essential to scientific progress, but evaluating these properties typically requires costly manual effort.
+
+**Why it matters:** We investigate whether LLM agents can help automate reproduction and robustness analysis, using a medical case study grounded in the Surveillance, Epidemiology, and End Results (SEER) database, a wide
+
+**Link:** [http://arxiv.org/abs/2610.23845v1](http://arxiv.org/abs/2610.23845v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-19. Items are ranked by automated relevance scoring; verify before acting.*
