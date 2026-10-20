@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-19
+# Daily Edge Brief — 2026-10-20
 
 ## TL;DR
 
-- arXiv:2610.22469v1 Announce Type: new Abstract: LLM-based agents are increasingly credited with the competences of practical reasoning: planning, monitoring, and correcting their own actions. [LLM] [Reasoning]
-- arXiv:2610.22426v1 Announce Type: new Abstract: LLM agents are used to check records against an organization's requirements, for example whether a vulnerability report is ready for investigation. [LLM] [Reasoning] [Security]
-- arXiv:2610.22668v1 Announce Type: new Abstract: Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query. [LLM] [Reasoning]
-- arXiv:2610.22708v1 Announce Type: new Abstract: Text-based world models have recently shown potential to simulate complex RL environment state transitions for a diverse set of use cases. 
-- Large language model (LLM) agents tackle complex tasks through reasoning and interaction with external environments. [LLM] [Reasoning]
-- arXiv:2610.22603v1 Announce Type: new Abstract: Recent breakthroughs in AI for mathematics---ranging from Olympiad medal performances to resolving long-standing open conjectures---have rapidly expanded what automated systems can achieve. [DeFi]
+- Reasoning models often run into problems without noticing them, even when symptoms are visible in their own text. [Reasoning]
+- Harness development plays a crucial role in building capable AI agents. [LLM]
+- Protein language models (pLMs) are powerful tools for protein annotation and mutation-effect prediction, but progress has largely depended on scaling model size and data, making them expensive and prone to memorization. [LLM] [Reasoning] [Scaling]
+- Multimodal large language models (MLLMs) have made rapid progress on visual reasoning, yet many tasks require evidence that is difficult to obtain through internal reasoning alone: our controlled study on 22 benchmarks shows that simply increasing th [LLM] [Reasoning] [DeFi] [Multimodal]
+- Multimodal reinforcement learning with verifiable rewards (RLVR) provides reliable task-level supervision, yet offers limited guidance for localizing errors in visual reasoning. [Reasoning] [Multimodal]
+- Bilevel optimization provides a framework for machine learning tasks such as hyperparameter optimization, data reweighting, and meta-learning. [Security]
 
 ## AI Research
 
-### 1. Testing the Planning Claims of LLM-Based Agents against Formal Semantics
+### 1. SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models
 
-**Summary:** arXiv:2610.22469v1 Announce Type: new Abstract: LLM-based agents are increasingly credited with the competences of practical reasoning: planning, monitoring, and correcting their own actions.
+**Summary:** Reasoning models often run into problems without noticing them, even when symptoms are visible in their own text.
 
-**Why it matters:** Their success is attributed to the prompting strategies and agent architectures built around the model, such as chain-of-thought, search-based prompting, self-refinement, reflection, critics and tool-
+**Why it matters:** In humans, metacognition separates monitoring from control: fast, intuitive signals keep watch while slow, deliberate reasoning unfolds and help decide whether to continue, change course, or stop.
 
-**Link:** [https://arxiv.org/abs/2610.22469](https://arxiv.org/abs/2610.22469) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.26793v1](http://arxiv.org/abs/2610.26793v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. PRIME: Towards Verifiable Evidence-Grounded Reasoning in LLM Agents
-
-**Summary:** arXiv:2610.22426v1 Announce Type: new Abstract: LLM agents are used to check records against an organization's requirements, for example whether a vulnerability report is ready for investigation.
-
-**Why it matters:** Requirements often allow several ways to be met, such as a severity rating with a curator-reviewed advisory or a published advisory link.
-
-**Link:** [https://arxiv.org/abs/2610.22426](https://arxiv.org/abs/2610.22426) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. From Relevant Memories to Sufficient Evidence: Rethinking Memory Utilization in LLM Agents
+### 2. HarnessPro: Recursive Harness Self-Improvement with Pareto Optimization for Performance-Cost Trade-offs
 
-**Summary:** arXiv:2610.22668v1 Announce Type: new Abstract: Long-term memory enables LLM agents to reuse past experiences, yet retrieving relevant memories does not necessarily provide sufficient evidence for answering a query.
+**Summary:** Harness development plays a crucial role in building capable AI agents.
 
-**Why it matters:** Essential information may remain fragmented across memory records, obscured by abstraction, or disconnected from the relations required for reasoning.
+**Why it matters:** Recent approaches improve harnesses through recursive self-improvement (RSI), but their performance gains often come with higher execution costs.
 
-**Link:** [https://arxiv.org/abs/2610.22668](https://arxiv.org/abs/2610.22668) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.26770v1](http://arxiv.org/abs/2610.26770v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 4. GlobeBench: Evaluating Text-Based World Model Capabilities for Scalable Environment Simulations
-
-**Summary:** arXiv:2610.22708v1 Announce Type: new Abstract: Text-based world models have recently shown potential to simulate complex RL environment state transitions for a diverse set of use cases.
-
-**Why it matters:** However, no standardized benchmark exists to compare, study and improve these models.
-
-**Link:** [https://arxiv.org/abs/2610.22708](https://arxiv.org/abs/2610.22708) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. From Trajectories to Differentiated Skills: Cognitive Differentiation for Self-Improving Agents
+### 3. recAMPLIFY: Large-Scale Pretraining of Recursive Protein Language Models
 
-**Summary:** Large language model (LLM) agents tackle complex tasks through reasoning and interaction with external environments.
+**Summary:** Protein language models (pLMs) are powerful tools for protein annotation and mutation-effect prediction, but progress has largely depended on scaling model size and data, making them expensive and prone to memorization.
 
-**Why it matters:** Agent skills provide persistent, transferable capabilities that guide task planning, inform contextual decisions, support tool use, and enable executable procedures.
+**Why it matters:** Test-time scaling offers a complementary path, but methods developed for autoregressive LLMs do not transfer directly: masked encoders lack a generation loop, and amino acids do not verbalize in a rea
 
-**Link:** [http://arxiv.org/abs/2610.23599v1](http://arxiv.org/abs/2610.23599v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.26747v1](http://arxiv.org/abs/2610.26747v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+
+
+### 4. OpenVLHarness: Real World Visual Agentic Tool-Use with Multimodal Memory
+
+**Summary:** Multimodal large language models (MLLMs) have made rapid progress on visual reasoning, yet many tasks require evidence that is difficult to obtain through internal reasoning alone: our controlled study on 22 benchmarks shows that simply increasing th
+
+**Why it matters:** Such tasks demand grounded perception, external knowledge, and numerical measurements obtained through heterogeneous tools, whose outputs must be made interpretable to the model and retai
+
+**Link:** [http://arxiv.org/abs/2610.26860v1](http://arxiv.org/abs/2610.26860v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Multimodal`
+
+
+### 5. Reinforcement Learning with Visually Attributable On-Policy Self-Distillation
+
+**Summary:** Multimodal reinforcement learning with verifiable rewards (RLVR) provides reliable task-level supervision, yet offers limited guidance for localizing errors in visual reasoning.
+
+**Why it matters:** On-policy self-distillation (OPSD) complements this supervision with dense token-level corrections from a privileged teacher equipped with an evidence-centered visual view.
+
+**Link:** [http://arxiv.org/abs/2610.26856v1](http://arxiv.org/abs/2610.26856v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. At the Limits of Computability: Steps Towards Autonomous AI Discovery on the Busy Beaver Frontier
+### 1. Newton-Based Methods for Bilevel Optimization Beyond Lower-Level Strong Convexity
 
-**Summary:** arXiv:2610.22603v1 Announce Type: new Abstract: Recent breakthroughs in AI for mathematics---ranging from Olympiad medal performances to resolving long-standing open conjectures---have rapidly expanded what automated systems can achieve.
+**Summary:** Bilevel optimization provides a framework for machine learning tasks such as hyperparameter optimization, data reweighting, and meta-learning.
 
-**Why it matters:** Yet these successes primarily concern predefined, human-formulated problems, leaving open how AI systems can autonomously uncover mathematical structure and formulate new questions.
+**Why it matters:** Existing Newton-based bilevel methods typically rely on the classical hypergradient formula, which is generally unavailable when lower-level solutions are nonunique and the lower-level Hessian is sing
 
-**Link:** [https://arxiv.org/abs/2610.22603](https://arxiv.org/abs/2610.22603) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Bad Diagnosis: Analyzing Consent and Data Collection Practices of Mobile Medical Apps
-
-**Summary:** Mobile health (mHealth) apps collect personally-identifiable information while handling uniquely sensitive medical data, ranging from mental health records to real-time glucose or heart rate monitoring -- yet they remain poorly understood at scale.
-
-**Why it matters:** We present the first comprehensive analysis of consent and data collection practices across 10,000+ mHealth apps on the Google Play Store, combining static analysis and privacy policy examination.
-
-**Link:** [http://arxiv.org/abs/2610.23851v1](http://arxiv.org/abs/2610.23851v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Task-aligned spectral inductive biases in parameterized quantum circuits
-
-**Summary:** Parameterized quantum circuits are widely investigated in quantum machine learning, yet how their architecture can provide task-aligned inductive biases remains poorly understood.
-
-**Why it matters:** We study data reuploading quantum circuits with two distinct inputs: a signal that varies between samples and a fixed, task-defined spectral query that specifies how the signal should be probed.
-
-**Link:** [http://arxiv.org/abs/2610.23834v1](http://arxiv.org/abs/2610.23834v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Task-aware Kernel Stein certificates for Rényi differential privacy
-
-**Summary:** Rènyi differential privacy, based on Rènyi divergence, has become a notion of choice for privacy guarantees.
-
-**Why it matters:** However, outside the Gaussian setting, Rènyi divergence can be difficult to compute.
-
-**Link:** [http://arxiv.org/abs/2610.23798v1](http://arxiv.org/abs/2610.23798v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.26839v1](http://arxiv.org/abs/2610.26839v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 5. On the (In)stability of Adaptive Fee Mechanisms in Multi-Chain Systems
+### 2. Proof-of-Machine-Learning-Inference: Mining Knowledge, Not Hashes
 
-**Summary:** EIP-1559 has become the dominant transaction fee mechanism in permissionless blockchains, regulating scarce block space through an adaptive base fee.
+**Summary:** Bitcoin-style Proof-of-Work (PoW) secures permissionless blockchains but spends substantial computation on hash puzzles which have no utility other than extending the chain.
 
-**Why it matters:** The design balances a trade-off between responsiveness to demand fluctuations and stability of long-term resource usage.
+**Why it matters:** At the same time, we have seen that the rise of generative AI has created significant demand for computational resources that are unfortunately available only to a few players.
 
-**Link:** [http://arxiv.org/abs/2610.23305v1](http://arxiv.org/abs/2610.23305v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.26713v1](http://arxiv.org/abs/2610.26713v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Mise-en-Video: Fine-Grained 3D Control for Multi-Shot Video Generation
+
+**Summary:** Recent advances in text-to-video generation have enabled high-fidelity single-shot synthesis, yet practical storytelling creation requires multi-shot videos with both strong inter-shot consistency and fine-grained controllability.
+
+**Why it matters:** Existing multi-shot video generation approaches achieve strong consistency but still fall short in controllability.
+
+**Link:** [http://arxiv.org/abs/2610.26801v1](http://arxiv.org/abs/2610.26801v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Temporal Dynamics and Security Assessment of SRT Protocol: A 96-Day Longitudinal Analysis of Production Streaming Infrastructure
+
+**Summary:** This study presents a 96-day longitudinal analysis of Secure Reliable Transport (SRT) protocol behavior in a production streaming environment between Iraq and Turkey, examining 262,672 transport metric samples and 5,033,104 system resource measuremen
+
+**Why it matters:** The research addresses temporal patterns, system-resource relationships, attack vulnerability, and anomaly detection.
+
+**Link:** [http://arxiv.org/abs/2610.26402v1](http://arxiv.org/abs/2610.26402v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
+
+
+### 5. Fortress: Fork Resistant Transparency logs Relying on Social graph Structure
+
+**Summary:** Transparency systems -- such as Key Transparency (KT), Certificate Transparency, and binary transparency -- require that all honest participants see the same view of an untrusted server's directory, or, failing that, that the misbehaviour is publicly
+
+**Why it matters:** Every existing design closes this gap with an external trust anchor: a publicly available bulletin board (BB), a blockchain, or an out-of-band (OOB) gossip network among auditors.
+
+**Link:** [http://arxiv.org/abs/2610.26327v1](http://arxiv.org/abs/2610.26327v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Parametric Resonance in Primal-Dual Learning for Slowly Non-Stationary Constrained MDPs
+### 1. CoopUQ: Robust Multi-Robot Social Navigation via Uncertainty-Aware Cooperative Forecasting
 
-**Summary:** Primal-dual methods for constrained Markov decision processes are analyzed under a two-timescale assumption, with non-stationarity entering through two channels.
+**Summary:** Reinforcement learning enables mobile robots to make fast and scalable navigation decisions in constrained human-shared environments.
 
-**Why it matters:** In the additive channel, where the constraint level oscillates, the dual oscillation saturates at a floor set by the moving optimum and is amplified linearly by the timescale ratio.
+**Why it matters:** However, directly extending single-robot approaches to multi-robot settings often fails to ensure safety and efficiency, especially under occlusions and out-of-distribution (OOD) scenarios, where indi
 
-**Link:** [http://arxiv.org/abs/2610.23788v1](http://arxiv.org/abs/2610.23788v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Initiating Removal from Operational Symptoms in Federated Vehicular Networks
-
-**Summary:** arXiv:2610.22584v1 Announce Type: new Abstract: Connected vehicles train a driving model through federated learning (FL) and drive with it, so a faulty contribution often surfaces only as a delayed symptom on the road.
-
-**Why it matters:** Federated unlearning (FU) assumes that a removal request names what to forget.
-
-**Link:** [https://arxiv.org/abs/2610.22584](https://arxiv.org/abs/2610.22584) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. Gold Edges Higher as Traders Monitor Oil Price and Fed Rate Path
-
-**Summary:** Gold edged higher as crude futures fell and traders monitored for clues on whether the Federal Reserve will hike interest rates next week.
-
-**Why it matters:** New development in gold edges higher as traders monitor oil price and fed rate path.
-
-**Link:** [https://www.bloomberg.com/news/articles/2026-10-18/gold-edges-higher-as-traders-ease-rate-hike-bets-on-warsh-speech](https://www.bloomberg.com/news/articles/2026-10-18/gold-edges-higher-as-traders-ease-rate-hike-bets-on-warsh-speech) | Source: Bloomberg Markets
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Can Microbes Solve the Copper Problem?
-
-**Summary:** The global copper supply is on a collision course with growing electricity demand.
-
-**Why it matters:** Now some companies are turning to biomining, the process of using microbes to extract metals, to boost supply.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-10-19/can-microbes-solve-the-copper-problem-video](https://www.bloomberg.com/news/videos/2026-10-19/can-microbes-solve-the-copper-problem-video) | Source: Bloomberg Markets
-
-**Confidence:** MED
-
-
-### 5. Robotics - Wikipedia
-
-**Summary:** Robotics usually combines four aspects of design work: a power source (e.g.
-
-**Why it matters:** a battery), mechanical construction, a control system …
-
-**Link:** [https://en.m.wikipedia.org/wiki/Robotics](https://en.m.wikipedia.org/wiki/Robotics) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2610.26852v1](http://arxiv.org/abs/2610.26852v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Robotics`
 
 
-## Deep Cuts
+### 2. Learning to Refer: Inference-Time Collaboration in Decentralized Federated Learning
 
-### 1. From GAN-Based Models to GPT-5: A Taxonomy-Guided Study of Human Performance in Detecting Deepfake Face Images
+**Summary:** In decentralized federated learning, heterogeneous clients may develop complementary expertise, yet each query is typically evaluated only by the client where it arrives.
 
-**Summary:** Generative models for deepfakes have rapidly evolved from GAN-based architectures to diffusion models and multimodal large language models (MLLMs).
+**Why it matters:** To exploit this distributed expertise without global coordination, we formulate inference-time collaboration as budgeted local expert referral, a graph-constrained routing process in which a query can
 
-**Why it matters:** However, empirical research on human performance in detecting deepfake face images has not kept pace.
+**Link:** [http://arxiv.org/abs/2610.26800v1](http://arxiv.org/abs/2610.26800v1) | Source: arXiv
 
-**Link:** [http://arxiv.org/abs/2610.23144v1](http://arxiv.org/abs/2610.23144v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Security` `Rates` `Scaling`
 
 
-### 2. Repairing LLM-Generated Specifications with Deterministic Diagnosis
+### 3. AfriBED: a Speech Recognition Bias Evaluation Dataset for Low Resource African Languages
 
-**Summary:** arXiv:2610.22568v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as formalizers: given a reasoning problem expressed in natural language, they produce a formal specification that a symbolic solver can then solve, wit
+**Summary:** Despite advancements in automatic speech recognition systems (ASR), current systems exhibit speaker-attribute bias, i.e., their speech recognition performance is biased against certain speakers based on their demographic attributes such as gender, ac
 
-**Why it matters:** Many specifications are runnable yet semantically wrong, encoding incorrect constraints, domains, objectives, predicates, or goals, and solver-error feedback dries up once execution succeeds.
+**Why it matters:** However, accurately assessing speaker attribute bias in a given ASR system requires the availability of a bias evaluation dataset with comparable speech across subgroups of a speaker attribute.
 
-**Link:** [https://arxiv.org/abs/2610.22568](https://arxiv.org/abs/2610.22568) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. A Plausible Explanation Is Enough to Mislead Multimodal Judges
-
-**Summary:** arXiv:2610.22631v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) increasingly serve as judges in training and evaluation pipelines, often assessing answers together with explanations.
-
-**Why it matters:** Although AI judges are sensitive to textual factors, it remains unclear whether ordinary plausible explanations can sway judgments requiring visual verification.
-
-**Link:** [https://arxiv.org/abs/2610.22631](https://arxiv.org/abs/2610.22631) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 4. Rethinking the design space of Vanilla Pixel Diffusion Transformers
-
-**Summary:** Pixel-space diffusion models have recently re-emerged as a compelling alternative to latent diffusion, avoiding the lossy latent bottleneck and separately trained autoencoder.
-
-**Why it matters:** JiT shows that a vanilla diffusion transformer can generate directly in pixel space by replacing the commonly used velocity prediction (${u}$-prediction) with clean image prediction (${x_0}$-predictio
-
-**Link:** [http://arxiv.org/abs/2610.23854v1](http://arxiv.org/abs/2610.23854v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.26821v1](http://arxiv.org/abs/2610.26821v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. AI-Driven Reproducibility and Analytical Robustness in Scientific Discovery
+### 4. Next Best Action: Causal Constrained Offline RL for Business Action Targeting
 
-**Summary:** Reproducible and analytically robust research findings are essential to scientific progress, but evaluating these properties typically requires costly manual effort.
+**Summary:** Next Best Action (NBA) systems must select among customer interventions (e.g., discounts, promotions, and lifecycle actions), maximize long-term economic value, satisfy complex operational constraints, and remain causally grounded.
 
-**Why it matters:** We investigate whether LLM agents can help automate reproduction and robustness analysis, using a medical case study grounded in the Surveillance, Epidemiology, and End Results (SEER) database, a wide
+**Why it matters:** Existing approaches lack a rigorous framework for meeting these requirements jointly.
 
-**Link:** [http://arxiv.org/abs/2610.23845v1](http://arxiv.org/abs/2610.23845v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.26817v1](http://arxiv.org/abs/2610.26817v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Do You Trust Apple?
+
+**Summary:** Apple has a lot of trust in terms of delivering integrated products and preserving privacy; the real trust question is if you think Siri AI will justify investing more in their ecosystem.
+
+**Why it matters:** New development in do you trust apple?.
+
+**Link:** [https://stratechery.com/2026/do-you-trust-apple/](https://stratechery.com/2026/do-you-trust-apple/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. LatComm: Reusable Context Compression for Latent Communication between Large Language Models
+
+**Summary:** Systems that combine several large language models (LLMs) often use one context for many questions.
+
+**Why it matters:** When the context is passed between models as text, the receiving model processes all of its tokens again for every question.
+
+**Link:** [http://arxiv.org/abs/2610.26840v1](http://arxiv.org/abs/2610.26840v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 2. ProteinGeoBench: Frontier Structural-Biology Agents Are Fluent at Lookup but Lost in Geometry
+
+**Summary:** Frontier agents retrieve structural metadata well and compute geometry from coordinates less reliably.
+
+**Why it matters:** We ask how much of a benchmark score reflects that gap and how much reflects the evaluation configuration around the model.
+
+**Link:** [http://arxiv.org/abs/2610.26829v1](http://arxiv.org/abs/2610.26829v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Text-to-Image Generative Modeling Without Language Pretraining
+
+**Summary:** Modern text-to-image (T2I) systems use internet-scale language pretraining for text-conditioned image generation.
+
+**Why it matters:** We ask whether language pretraining is necessary for strong T2I generation.
+
+**Link:** [http://arxiv.org/abs/2610.26863v1](http://arxiv.org/abs/2610.26863v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. ASTOR: Benchmarking and Improving Autoformulation for Soft-Constraint Optimization with a Formal Grammar
+
+**Summary:** Real-world decision problems combine two qualitatively different kinds of constraints: requirements that must be satisfied, called hard constraints, and preferences that can be violated, called soft constraints.
+
+**Why it matters:** Because these problems are often posed to decision-makers in natural language, large language models offer a natural tool for assisting with their solution.
+
+**Link:** [http://arxiv.org/abs/2610.26819v1](http://arxiv.org/abs/2610.26819v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 5. Connection Escrow: Holding AI-Agent Pod Egress in the Kernel Until an Isolated Verifier Rules
+
+**Summary:** AI agents in containers act by opening network connections, and the text that drives them can be hostile.
+
+**Why it matters:** Controls placed between the agent and its tools are bypassed by a child process or a direct socket, and their approval is not tied to the connection the kernel later opens.
+
+**Link:** [http://arxiv.org/abs/2610.26501v1](http://arxiv.org/abs/2610.26501v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-20. Items are ranked by automated relevance scoring; verify before acting.*
