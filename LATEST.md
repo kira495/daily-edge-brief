@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-22
+# Daily Edge Brief — 2026-10-23
 
 ## TL;DR
 
-- arXiv:2610.28770v1 Announce Type: new Abstract: RLVR improves language-model reasoning, but commonly relies on independent stochastic rollouts for exploration, which can repeatedly sample similar failed strategies. [LLM] [Reasoning]
-- arXiv:2610.28709v1 Announce Type: new Abstract: Evaluating the energy transmission ratio of an X-ray beam through a polymer composite is a challenging task in radiation shielding studies. 
-- arXiv:2610.28886v1 Announce Type: new Abstract: LLM judges increasingly mediate benchmark evaluation, model selection, data curation, and training. [LLM]
-- Coding agents are typically evaluated using one-shot, well-formulated prompts. 
-- Reinforcement learning (RL) is an effective way to strengthen the long-context reasoning of large language models (LLMs), but it needs training data that are long, diverse, challenging, and verifiable. [LLM] [Reasoning]
-- A quantum computer could recover the key of any Ethereum account whose public key appears on chain. 
+- arXiv:2610.28706v1 Announce Type: new Abstract: LLM-driven evolutionary search is a promising paradigm for scientific discovery, but existing methods remain costly and slow, often applying expensive reasoning uniformly while underusing evidence from  [LLM] [Reasoning]
+- arXiv:2610.30841v1 Announce Type: new Abstract: Ambiguity is a central feature of natural communication: a sentence, image, or sound may remain underspecified until evidence from the other channels is considered. [LLM] [Reasoning] [Scaling] [Multimodal]
+- arXiv:2610.29023v1 Announce Type: new Abstract: Large language model (LLM) agents are often improved by iterating until a fixed verifier is done. [LLM]
+- arXiv:2610.30533v1 Announce Type: new Abstract: Industry Foundation Classes (IFC), the standard for building information exchange in architecture, engineering, and construction (AEC), is increasingly queried through large language models (LLMs) using [LLM]
+- Meta-reinforcement learning aims to train agents that adapt quickly to unseen tasks from limited interaction, but this requires representing task evidence over long interaction histories. 
+- arXiv:2610.29122v2 Announce Type: new Abstract: Individual patient data are the gold standard for secondary analysis of time-to-event evidence, but they are rarely released, and reconstruction from a published Kaplan-Meier figure could help. [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. ReAPO: Retry-Aware Policy Optimization for Efficient Exploration in LLM Reasoning
+### 1. SpecEvo: Speculative Evolution with Large Language Models for Cost-Efficient Scientific Discovery
 
-**Summary:** arXiv:2610.28770v1 Announce Type: new Abstract: RLVR improves language-model reasoning, but commonly relies on independent stochastic rollouts for exploration, which can repeatedly sample similar failed strategies.
+**Summary:** arXiv:2610.28706v1 Announce Type: new Abstract: LLM-driven evolutionary search is a promising paradigm for scientific discovery, but existing methods remain costly and slow, often applying expensive reasoning uniformly while underusing evidence from 
 
-**Why it matters:** Prior work has seen success with approaches that guide exploration by introducing dependence into the sampling process by including incorrect solutions in the context for subsequent attempts.
+**Why it matters:** We introduce Speculative Evolution (SpecEvo), a multi-LLM framework that coordinates lightweight and frontier models through continual consolidation of search evidence.
 
-**Link:** [https://arxiv.org/abs/2610.28770](https://arxiv.org/abs/2610.28770) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.28706](https://arxiv.org/abs/2610.28706) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. STAR-XPC: Set Transformer for Estimating X-ray Transmission in Polymer Composites
+### 2. TRIAD: Benchmarking Omni-Modal Ambiguity in Multimodal Large Language Models
 
-**Summary:** arXiv:2610.28709v1 Announce Type: new Abstract: Evaluating the energy transmission ratio of an X-ray beam through a polymer composite is a challenging task in radiation shielding studies.
+**Summary:** arXiv:2610.30841v1 Announce Type: new Abstract: Ambiguity is a central feature of natural communication: a sentence, image, or sound may remain underspecified until evidence from the other channels is considered.
 
-**Why it matters:** The reference solution with Monte Carlo transport simulation is highly accurate but computationally expensive: each of our reference simulations is capped at $410^9$ photon histories and a 20,000 s (o
+**Why it matters:** Yet current multimodal benchmarks mostly test perception, recognition, or reasoning over already determinate inputs, leaving unclear whether omni-modal large language models can resolve ambiguity dist
 
-**Link:** [https://arxiv.org/abs/2610.28709](https://arxiv.org/abs/2610.28709) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.30841](https://arxiv.org/abs/2610.30841) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling` `Multimodal`
 
 
-### 3. SANE: Automated Scorer-Specific Metamorphic Testing for LLM Judges
+### 3. Inheritance as an Admission Test for LLM Prompt Merge Operators
 
-**Summary:** arXiv:2610.28886v1 Announce Type: new Abstract: LLM judges increasingly mediate benchmark evaluation, model selection, data curation, and training.
+**Summary:** arXiv:2610.29023v1 Announce Type: new Abstract: Large language model (LLM) agents are often improved by iterating until a fixed verifier is done.
 
-**Why it matters:** Their decisions are useful only when each judge responds reliably to changes affecting its scoring criterion.
+**Why it matters:** Once that verifier saturates, the loop has nothing left to climb.
 
-**Link:** [https://arxiv.org/abs/2610.28886](https://arxiv.org/abs/2610.28886) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.29023](https://arxiv.org/abs/2610.29023) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. SWE-DIVE: Multi-Turn Coding Agent Evaluation with Dynamic User Simulation
+### 4. IFC-MCQ: Automatically Generating Multiple-Choice Benchmarks for Evaluating LLM Agents on IFC Data Retrieval
 
-**Summary:** Coding agents are typically evaluated using one-shot, well-formulated prompts.
+**Summary:** arXiv:2610.30533v1 Announce Type: new Abstract: Industry Foundation Classes (IFC), the standard for building information exchange in architecture, engineering, and construction (AEC), is increasingly queried through large language models (LLMs) using
 
-**Why it matters:** Benchmarks such as SWE-bench use existing GitHub issues as input for a coding agent and evaluate whether the agent successfully solves the task.
+**Why it matters:** Evaluating these systems at scale is difficult because free-text answers require costly human or LLM-based review.
 
-**Link:** [http://arxiv.org/abs/2610.30047v1](http://arxiv.org/abs/2610.30047v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.30533](https://arxiv.org/abs/2610.30533) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. METTA: Memory-Enhanced Test-Time Adaptation for Meta-Reinforcement Learning
+
+**Summary:** Meta-reinforcement learning aims to train agents that adapt quickly to unseen tasks from limited interaction, but this requires representing task evidence over long interaction histories.
+
+**Why it matters:** Classical recurrent agents compress experience into hidden states, while transformer-based agents retrieve from past trajectories at quadratic memory and computation cost.
+
+**Link:** [http://arxiv.org/abs/2610.31656v1](http://arxiv.org/abs/2610.31656v1) | Source: arXiv
 
 **Confidence:** MED
-
-
-### 5. LongZero: Enhancing Long-Context Reasoning in LLMs from Zero Data
-
-**Summary:** Reinforcement learning (RL) is an effective way to strengthen the long-context reasoning of large language models (LLMs), but it needs training data that are long, diverse, challenging, and verifiable.
-
-**Why it matters:** Human annotation of such data is expensive, naturally occurring data are too scarce to sustain RL, and existing synthesis methods depend on external corpora or stronger teacher models, which become ha
-
-**Link:** [http://arxiv.org/abs/2610.30132v1](http://arxiv.org/abs/2610.30132v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. PQ-Vault: Provably Quantum-Safe Asset Custody for Unmodified Ethereum
+### 1. StochIKM: Automated High-Fidelity Reconstruction of Individual Patient Data from Published Kaplan-Meier Curves
 
-**Summary:** A quantum computer could recover the key of any Ethereum account whose public key appears on chain.
+**Summary:** arXiv:2610.29122v2 Announce Type: new Abstract: Individual patient data are the gold standard for secondary analysis of time-to-event evidence, but they are rarely released, and reconstruction from a published Kaplan-Meier figure could help.
 
-**Why it matters:** We prove that no sidechain or bridge that leaves Ethereum's rules unchanged can protect such accounts: their funds must move into a contract whose release condition relies only on quantum-safe primiti
+**Why it matters:** Existing methods all claim high fidelity, each judged by whichever agreements it happens to achieve, and each returns a single dataset although the map from figure to data is not bijective.
 
-**Link:** [http://arxiv.org/abs/2610.29230v1](http://arxiv.org/abs/2610.29230v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.29122](https://arxiv.org/abs/2610.29122) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Regular Syndrome Decoding Is Easier Than Previously Estimated
-
-**Summary:** The Regular Syndrome Decoding (RSD) problem is a structured variant of classical Syndrome Decoding and underlies a growing number of efficient cryptographic constructions, including zero knowledge protocols, pseudorandom correlation generators, and M
-
-**Why it matters:** Although RSD is generally believed to be computationally hard, recent works have shown that algebraic attacks can outperform information set decoding on important RSD parameter regimes.
-
-**Link:** [http://arxiv.org/abs/2610.29175v1](http://arxiv.org/abs/2610.29175v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `ZK`
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 3. Today's PHP Security Release, and How We're Strengthening PHP Security
+### 2. How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions
 
-**Summary:** Today&#x27;s PHP Security Release, and How We&#x27;re Strengthening PHP Security If you're running anything on PHP it's vital you upgrade - today's updates (across the entire PHP 8.x line) address two remote code execution holes, and there have been 
+**Summary:** Purpose: To describe an evidence-aware retrieval evaluation protocol for a clinical retrieval-augmented generation (RAG) system over breast lesion management literature, addressing the dependence of retrieval scores on annotation coverage.
 
-**Why it matters:** <p
+**Why it matters:** Methods: An 18-document corpus and an 18-query development benchmark, with one Yes/No or WH-question per document, were used.
 
-**Link:** [https://simonwillison.net/2026/Oct/21/php-security-release/](https://simonwillison.net/2026/Oct/21/php-security-release/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 4. MoonPay, Upbit parent Dunamu explore collaboration on stablecoin payments, GIWA expansion
-
-**Summary:** The companies also plan to explore ways to broaden global access to Dunamu's Ethereum Layer 2, GIWA chain.
-
-**Why it matters:** New development in moonpay, upbit parent dunamu explore collaboration on stablecoin payments, giwa expansion.
-
-**Link:** [https://www.theblock.co/news/business/2026-10-20-moonpay-upbit-dunamu-421476](https://www.theblock.co/news/business/2026-10-20-moonpay-upbit-dunamu-421476) | Source: The Block
+**Link:** [http://arxiv.org/abs/2610.31606v1](http://arxiv.org/abs/2610.31606v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Robotics | Definition, Components, Unimate, Applications, & Facts ...
+### 3. Layer 2 Scaling Solutions
 
-**Summary:** Oct 14, 2026 · Robotics research continues to focus on improving autonomy, adaptability, and human-robot interaction.
+**Summary:** Layer 2 scaling solutions help blockchains like Ethereum process more activity without forcing every transaction to happen directly on the base chain.
 
-**Why it matters:** Advances in …
+**Why it matters:** Ethereum’s main network is secure and decentralized, but blockspace is limited.
 
-**Link:** [https://www.britannica.com/technology/robotics](https://www.britannica.com/technology/robotics) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/learn/campus/layer-2-scaling-solutions-419685](https://www.theblock.co/learn/campus/layer-2-scaling-solutions-419685) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 4. Bitcoin ETFs sold through 7 of 8 crashes even as Wall Street makes BTC selloffs less violent
+
+**Summary:** Bitcoin ETFs recorded outflows during seven of eight major selloffs, challenging expectations that Wall Street investors would support prices during downturns.
+
+**Why it matters:** A new DWF Labs report shared with CryptoSlate found that US spot Bitcoin exchange-traded funds consistently lost money during market declines of at least 15% since their January 2024 launch, while att
+
+**Link:** [https://cryptoslate.com/bitcoin-etfs-sold-through-7-of-8-crashes-even-as-wall-street-makes-btc-selloffs-less-violent/](https://cryptoslate.com/bitcoin-etfs-sold-through-7-of-8-crashes-even-as-wall-street-makes-btc-selloffs-less-violent/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Uniswap’s aggregator hooks go live on Ethereum, Base and Robinhood Chain
+
+**Summary:** Uniswap Labs has launched aggregator hooks, allowing Uniswap v4 to route trades through liquidity held on external platforms.
+
+**Why it matters:** New development in uniswap’s aggregator hooks go live on ethereum, base and robinhood chain.
+
+**Link:** [https://www.theblock.co/news/defi/2026-10-22-uniswaps-aggregator-hooks-go-live-ethereum-base-robinhood-chain-421932](https://www.theblock.co/news/defi/2026-10-22-uniswaps-aggregator-hooks-go-live-ethereum-base-robinhood-chain-421932) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. A Quasipolynomial Algorithm for $\ell_\infty$ Contractions
+### 1. Rethinking SAE Evaluation: An Atomic Interpretable Unit Framework Reveals Hidden Polysemanticity and Redundancy
 
-**Summary:** We give an algorithm for computing an $$-approximate fixed point of any $d$-dimensional nonexpansion with respect to the $_$ norm in time $(1/)^{O(^2 d)}$.
+**Summary:** arXiv:2610.30474v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) were originally motivated by discovering monosemantic features, a property that characterizes individual features but does not specify what the learned feature set should look
 
-**Why it matters:** At its core, our method uses a boosting argument to geometrically shrink a search region.
+**Why it matters:** As SAEs have increasingly been adopted for attribution, circuit discovery, and intervention, researchers have begun evaluating metrics that describe global properties of the feature set, such as spars
 
-**Link:** [http://arxiv.org/abs/2610.30122v1](http://arxiv.org/abs/2610.30122v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Translation and data ethics
-
-**Summary:** arXiv:2610.28710v1 Announce Type: new Abstract: This chapter introduces data ethics for translation and discusses a number of ethical issues regarding data.
-
-**Why it matters:** These include issues of copyright, ownership and bias, which apply to all types of data, whereas there are further issues particular to minoritised language communities and those on either side of the
-
-**Link:** [https://arxiv.org/abs/2610.28710](https://arxiv.org/abs/2610.28710) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. Query Feedback and Teaching for Stable and Certifiable Language Generation
-
-**Summary:** arXiv:2610.28918v1 Announce Type: new Abstract: Language generation in the limit studies whether a learner observing an enumeration of an unknown target language can eventually generate only valid, previously unseen elements.
-
-**Why it matters:** We study stability, introduced by Kalavasis, Mehrotra, and Velegkas (2025), which requires the generator's infinite output set to eventually remain unchanged, and introduce the stronger notion of cert
-
-**Link:** [https://arxiv.org/abs/2610.28918](https://arxiv.org/abs/2610.28918) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.30474](https://arxiv.org/abs/2610.30474) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Netflix Earnings, Business or Franchise, Disney’s Deal
+### 2. Federated Differentially Private Optimization via Low-Rank Preconditioning
 
-**Summary:** Netflix has a solid business, which is exactly the problem: the company increasingly seems like a business and not a franchise, at least in terms of growth.
+**Summary:** We consider differentially private (DP) optimization in the federated setting, where a DP estimate of the feature covariance matrix serves as a Hessian approximation for generalized linear models.
 
-**Why it matters:** New development in netflix earnings, business or franchise, disney’s deal.
+**Why it matters:** Existing central DP methods for covariance estimation have communication cost that grows quadratically in the data dimension, while existing baselines with linear communication cost are only locally p
 
-**Link:** [https://stratechery.com/2026/netflix-earnings-business-or-franchise-disneys-deal/](https://stratechery.com/2026/netflix-earnings-business-or-franchise-disneys-deal/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2610.31069v1](http://arxiv.org/abs/2610.31069v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Sketch2Sim: an end-to-end modular framework for hand-drawn circuit analysis
+
+**Summary:** arXiv:2610.28836v1 Announce Type: new Abstract: This study proposes a sketch-to-simulation system to solve handwritten circuit diagrams.
+
+**Why it matters:** The system converts raw images into a Simulation Program with Integrated Circuit Emphasis (SPICE)-compatible netlist and automatically calculates the circuit's nodal voltages and currents.
+
+**Link:** [https://arxiv.org/abs/2610.28836](https://arxiv.org/abs/2610.28836) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Beyond Policy Engines: Binding-Complete Execution Admission
+### 4. Context-Augmented, Session-Calibrated Blood Pressure Tracking from Photoplethysmography
 
-**Summary:** Policy engines determine whether evaluated policies permit a request, but a correct ALLOW decision does not establish complete governance-source participation, exact context binding, or sufficient grounds for execution admission.
+**Summary:** arXiv:2610.29091v1 Announce Type: new Abstract: Objective.To distinguish the contributions of acquisition context and photoplethysmography (PPG) to session-calibrated blood pressure (BP) tracking.Approach.
 
-**Why it matters:** This paper examines the gap between policy evaluation and execution admission.
+**Why it matters:** The original comparison used three repeats of five-fold participant-level cross-validation in 653 AuroraBP participants, excluding calibration-labelled prediction targets.
 
-**Link:** [http://arxiv.org/abs/2610.29701v1](http://arxiv.org/abs/2610.29701v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.29091](https://arxiv.org/abs/2610.29091) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Recursive Self-Improvement on a Budget: Scoring Code Edits Before They Run
+
+**Summary:** arXiv:2610.29121v1 Announce Type: new Abstract: A coding agent that rewrites its own scaffold has to choose which proposed edit to expand before that edit has been evaluated, and the search then has to return one agent.
+
+**Why it matters:** Each run fits one linear readout on the parent's steering-split solve rate and eight coordinates of the proposed diff, from 96 scaffold edits labeled by four evaluations of a 16-instance fit split, an
+
+**Link:** [https://arxiv.org/abs/2610.29121](https://arxiv.org/abs/2610.29121) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Omni-Woodpecker: Hallucination Correction via Evidence-Prior Rebalancing for Omni LLMs
+### 1. Bilingual Language Models Capture Cross-Linguistic Influence in Second-Language Reading
 
-**Summary:** arXiv:2610.27103v1 Announce Type: new Abstract: Recent Omni LLMs (OLLMs) have demonstrated remarkable capabilities in joint audio-visual reasoning, yet cross-modal hallucinations remain a major challenge.
+**Summary:** While monolingual language model (LM) surprisal is widely established as a predictor of reading times, it cannot capture the non-native (L2) reading dynamics that are shaped by the reader's first language (L1).
 
-**Why it matters:** Existing mitigation methods mainly operate at the output level, overlooking the entanglement of grounding evidence and learned priors within fused representations.
+**Why it matters:** In this work, we investigate whether the cross-lingual transfer within bilingual models aligns with human L1-driven biases during L2 reading.
 
-**Link:** [https://arxiv.org/abs/2610.27103](https://arxiv.org/abs/2610.27103) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.31620v1](http://arxiv.org/abs/2610.31620v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. SimHack: Predicting the onset of detectable reward hacking before RL training
-
-**Summary:** arXiv:2610.28707v1 Announce Type: new Abstract: When training LLMs to code with reinforcement learning, reward hacking is often detectable but difficult to prevent, since (a) environment hardening is increasingly difficult as training environments gr
-
-**Why it matters:** We instead study whether we can predict when detectable reward hacking becomes dominant before executing an RL run, enabling
-
-**Link:** [https://arxiv.org/abs/2610.28707](https://arxiv.org/abs/2610.28707) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. The Data Differentiator Framework (DDF): Quantifying Marginal Data Value with Information-Theoretic and Game-Theoretic Measures in an Agentic Evaluation Pipeline (SDSAE)
+### 2. Behavior Beyond Text: Evaluating Refusal Transfer Failure in LLM Agents
 
-**Summary:** arXiv:2610.28933v1 Announce Type: new Abstract: In data-rich enterprises the hard question is not whether a candidate dataset is good in isolation, but whether it adds information beyond what the organization already holds, and whether that increment
+**Summary:** arXiv:2610.28982v1 Announce Type: new Abstract: While large language models are increasingly deployed as tool-calling agents, their safety evaluations still focus primarily on their ability to refuse harmful requests in text.
 
-**Why it matters:** We present the Data Differentiator Framework (DDF), a composite scoring method for candidate data assets that combines (i) a mutual-information-based redundancy penalty against the existing portfolio,
+**Why it matters:** We investigate whether the refusal behavior in text transfers to tool use.
 
-**Link:** [https://arxiv.org/abs/2610.28933](https://arxiv.org/abs/2610.28933) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.28982](https://arxiv.org/abs/2610.28982) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. MoEZip: Routing-Aware KV Cache Compression for Sparse Mixture-of-Experts LLMs
+
+**Summary:** arXiv:2610.30206v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) language models scale model capacity efficiently by activating a small subset of parameters per token.
+
+**Why it matters:** However, in long-context inference, memory remains a major bottleneck because the KV cache grows linearly with sequence length.
+
+**Link:** [https://arxiv.org/abs/2610.30206](https://arxiv.org/abs/2610.30206) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. NEST: Nested Embedding Representation for Multiscale Clustering
+
+**Summary:** arXiv:2610.30520v1 Announce Type: new Abstract: Real-world data often exhibits cluster structure at multiple resolutions, yet existing methods typically learn a single partition or construct an explicit hierarchy.
+
+**Why it matters:** Inspired by Matryoshka Representation Learning, we introduce NEST, an unsupervised framework that encodes coarse-to-fine structure within a single embedding.
+
+**Link:** [https://arxiv.org/abs/2610.30520](https://arxiv.org/abs/2610.30520) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Is Anyone Enforcing the Cartel? What Reinforcement Learning Teaches LLM Agents in Markets
+### 5. FusionEval: Benchmarking Model Fusion for Large Language Models
 
-**Summary:** arXiv:2610.28787v1 Announce Type: new Abstract: Evaluations of large language model (LLM) agents report that pricing agents collude at others' expense.
+**Summary:** arXiv:2610.30162v1 Announce Type: new Abstract: Model fusion aims to integrate the capabilities of multi-expert models into a single model.
 
-**Why it matters:** Yet collusion is defined by enforcement: a cartel, in which competitors share monopoly profits, holds only if a member who cheats is punished.
+**Why it matters:** Existing evaluations offer limited coverage of reasoning with long chains of thought and tool use, while strong average performance can mask substantial losses in individual expert capabilities.
 
-**Link:** [https://arxiv.org/abs/2610.28787](https://arxiv.org/abs/2610.28787) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.30162](https://arxiv.org/abs/2610.30162) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. Language Impairment as a Lens onto Large Language Models
-
-**Summary:** arXiv:2610.28992v1 Announce Type: new Abstract: Although large language models (LLMs) encode language in highly distributed spaces, they remain vulnerable to focal disruptions---a phenomenon strikingly similar to how localized brain damage causes cli
-
-**Why it matters:** To investigate this theoretical tension, we ask whether LLMs possess a functional structure analogous to the human language system, by introducing a novel mechanistic interpretability framework inspir
-
-**Link:** [https://arxiv.org/abs/2610.28992](https://arxiv.org/abs/2610.28992) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-23. Items are ranked by automated relevance scoring; verify before acting.*
