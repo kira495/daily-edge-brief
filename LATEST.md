@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-27
+# Daily Edge Brief — 2026-10-28
 
 ## TL;DR
 
-- Error-targeted learning gives a legible way to improve a model: identify specific weaknesses of the model, train the model to fix these weaknesses, and check whether the weaknesses are fixed. 
-- arXiv:2610.33103v1 Announce Type: new Abstract: Prospect theory splits risky choice into three parts: loss aversion, measured by the relative weight of losses to gains, $$ (e.g., $ = 2$ implies that losses weigh twice as much as gains), diminishing s [LLM]
-- arXiv:2610.33277v1 Announce Type: new Abstract: Engineering standards are challenging knowledge sources for large language models (LLMs) because they are hierarchical, multimodal, and densely connected through figures, tables, cross-references, and n [LLM] [Reasoning] [Multimodal]
-- arXiv:2610.33451v1 Announce Type: new Abstract: The capabilities of large language models (LLMs) and multimodal LLMs (MLLMs) arise from the synergy of the full training pipeline, including data and tokenization, pretraining, and post-training (superv [LLM] [Multimodal]
-- Large language models (LLMs) show promise in specialty medicine, yet existing evaluations largely focus on isolated clinical encounters rather than tracking how clinical responsibilities evolve across a longitudinal care pathway. [LLM] [Reasoning] [DeFi]
-- Reinforcement learning with verifiable rewards trains on cheap checks, such as unit tests, that a policy can learn to game, while a stronger check is too expensive to run on every rollout. [Security]
+- Many real-world decisions require teams to integrate information distributed across participants. [LLM] [Scaling]
+- arXiv:2610.36308v1 Announce Type: new Abstract: Memory-agent benchmarks often collapse retrieval and answer generation into one score, making it hard to tell whether a failure comes from missing an update or from not using an update that was already  
+- arXiv:2610.36328v1 Announce Type: new Abstract: Benchmarks for verifiable code generation usually test a proof against one fixed implementation. [LLM]
+- arXiv:2610.36435v1 Announce Type: new Abstract: LLM agents increasingly interact with other agents on behalf of users, yet how users in the loop affect their agents' behavior--for better or worse--remains poorly understood. [LLM]
+- arXiv:2610.36445v1 Announce Type: new Abstract: Knowledge distillation from large reasoning models (LRMs) often uses raw teacher trajectories as supervision. [Reasoning]
+- Structured compliance validation requires determining whether every obligation in a predefined requirement space is satisfied, violated, or unaddressed by a given document. [Security] [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. MiRL: Error-Targeted Reinforcement Learning for Correcting Terminal Agent Misbehaviors
+### 1. TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information
 
-**Summary:** Error-targeted learning gives a legible way to improve a model: identify specific weaknesses of the model, train the model to fix these weaknesses, and check whether the weaknesses are fixed.
+**Summary:** Many real-world decisions require teams to integrate information distributed across participants.
 
-**Why it matters:** We study how to apply error-targeted learning to terminal agents, which solve long-horizon tasks specified in natural language by interacting with a command shell.
+**Why it matters:** Yet AI agents are still primarily trained and benchmarked in isolation.
 
-**Link:** [http://arxiv.org/abs/2610.35697v1](http://arxiv.org/abs/2610.35697v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.37571v1](http://arxiv.org/abs/2610.37571v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 2. When Retrieval Is Not Enough: Obsolete Facts in Agent Memory
+
+**Summary:** arXiv:2610.36308v1 Announce Type: new Abstract: Memory-agent benchmarks often collapse retrieval and answer generation into one score, making it hard to tell whether a failure comes from missing an update or from not using an update that was already 
+
+**Why it matters:** We examine this distinction on the single-hop FactConsolidation task of MemoryAgentBench.
+
+**Link:** [https://arxiv.org/abs/2610.36308](https://arxiv.org/abs/2610.36308) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Prospect Theory in Large Language Models: A Meta-Analysis of Loss Aversion, Diminishing Sensitivity, and Probability Weighting
+### 3. How Stable Are LLM-Generated Proofs Under Program Refactoring? A Stress Test for Verifiable Code Generation
 
-**Summary:** arXiv:2610.33103v1 Announce Type: new Abstract: Prospect theory splits risky choice into three parts: loss aversion, measured by the relative weight of losses to gains, $$ (e.g., $ = 2$ implies that losses weigh twice as much as gains), diminishing s
+**Summary:** arXiv:2610.36328v1 Announce Type: new Abstract: Benchmarks for verifiable code generation usually test a proof against one fixed implementation.
 
-**Why it matters:** I examined whether Large Language Models (LLMs) display the same properties as people by meta-a
+**Why it matters:** We ask whether the same proof remains valid after a program refactoring that preserves behavior.
 
-**Link:** [https://arxiv.org/abs/2610.33103](https://arxiv.org/abs/2610.33103) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.36328](https://arxiv.org/abs/2610.36328) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. GEMS-RAG: Graph-grounded Engineering Multimodal Standards Retrieval-Augmented Generation
+### 4. Your Agent Acts Differently When You're Around: How User Presence Changes Agent Behavior in Negotiation
 
-**Summary:** arXiv:2610.33277v1 Announce Type: new Abstract: Engineering standards are challenging knowledge sources for large language models (LLMs) because they are hierarchical, multimodal, and densely connected through figures, tables, cross-references, and n
+**Summary:** arXiv:2610.36435v1 Announce Type: new Abstract: LLM agents increasingly interact with other agents on behalf of users, yet how users in the loop affect their agents' behavior--for better or worse--remains poorly understood.
 
-**Why it matters:** Existing retrieval-augmented generation (RAG) methods often rely on unstructured text retrieval and struggle with questions requiring joint reasoning over textual provisions, visual specifications, an
+**Why it matters:** We study this question through the lens of negotiation, where agents must represent users while strategically bargaining with other agents.
 
-**Link:** [https://arxiv.org/abs/2610.33277](https://arxiv.org/abs/2610.33277) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.36435](https://arxiv.org/abs/2610.36435) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. A Comprehensive Framework for All Stages of Large-Model Training: From Data and Tokenization, through Pretraining, to Post-Training Alignment
-
-**Summary:** arXiv:2610.33451v1 Announce Type: new Abstract: The capabilities of large language models (LLMs) and multimodal LLMs (MLLMs) arise from the synergy of the full training pipeline, including data and tokenization, pretraining, and post-training (superv
-
-**Why it matters:** Existing surveys mostly adopt a single-stage or single-technique perspective, treating related research as isolated system
-
-**Link:** [https://arxiv.org/abs/2610.33451](https://arxiv.org/abs/2610.33451) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Patient-specific rubric-based evaluation of large language models across longitudinal cancer care
+### 5. From Solver Trajectories to Teaching Trajectories: Cognition-Aligned Reasoning Distillation
 
-**Summary:** Large language models (LLMs) show promise in specialty medicine, yet existing evaluations largely focus on isolated clinical encounters rather than tracking how clinical responsibilities evolve across a longitudinal care pathway.
+**Summary:** arXiv:2610.36445v1 Announce Type: new Abstract: Knowledge distillation from large reasoning models (LRMs) often uses raw teacher trajectories as supervision.
 
-**Why it matters:** Here we introduce NPC-RubricBench, a phase-aware benchmark for evaluating multistage clinical reasoning across the cancer care continuum, using nasopharyngeal carcinoma as a defined disease context.
+**Why it matters:** However, this practice creates a mismatch between the goal of distillation and the nature of teacher trajectories.
 
-**Link:** [http://arxiv.org/abs/2610.35847v1](http://arxiv.org/abs/2610.35847v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.36445](https://arxiv.org/abs/2610.36445) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Audit Where Hacks Pay: Budgeted Strong-Verifier Audits Against Reward Hacking in GRPO
+### 1. UCVE: Graph Structured Retrieval for Compliance Validation
 
-**Summary:** Reinforcement learning with verifiable rewards trains on cheap checks, such as unit tests, that a policy can learn to game, while a stronger check is too expensive to run on every rollout.
+**Summary:** Structured compliance validation requires determining whether every obligation in a predefined requirement space is satisfied, violated, or unaddressed by a given document.
 
-**Why it matters:** We study how to spend a limited strong-verifier budget in GRPO, separating which weakly passing rollouts to audit from what reward a caught hack receives.
+**Why it matters:** This can be described as a coverage problem that existing retrieval and classification systems, by treating requirements as independent, are not designed to solve.
 
-**Link:** [http://arxiv.org/abs/2610.35716v1](http://arxiv.org/abs/2610.35716v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.37323v1](http://arxiv.org/abs/2610.37323v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. OpenESM: Energy-Steered Models Are Scalable Foundation Learners
-
-**Summary:** arXiv:2610.33005v1 Announce Type: new Abstract: Energy-based models have shown promising properties for domain-specific tasks but remain challenging in modeling general-purpose scenarios.
-
-**Why it matters:** To bridge this gap, we design energy-steered models (ESMs) for foundational language modeling.
-
-**Link:** [https://arxiv.org/abs/2610.33005](https://arxiv.org/abs/2610.33005) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Security` `DeFi` `Regulation`
 
 
-### 3. AdaptTok-Indic: Script-Aware Adaptive Tokenization for Indic Languages
+### 2. Tree Depth and Sample-Quality-Associated Features: Two Hidden Factors in Boruta Selection for RNA-Seq Data Classification
 
-**Summary:** arXiv:2610.33017v1 Announce Type: new Abstract: Multilingual tokenizers trained on English-dominated corpora often over-segment Indic languages, resulting in longer token sequences and increased tokenization disparity across scripts.
+**Summary:** arXiv:2610.33307v2 Announce Type: new Abstract: Boruta is a widely used method for selecting gene panels from RNA sequencing data, and its most used implementation recommends Random Forest trees of depth 3 to 7, an untested setting.
 
-**Why it matters:** We present AdaptTok-Indic, an Indic-specialized extension of adaptive tokenization that combines Unicode-normalized preprocessing with explicit Indic conjunct handling, script-aware routing, and learn
+**Why it matters:** We tested whether this setting changes which genes are selected, using pan-cancer data from The Cancer Genome Atlas (10,469 tumors, 33 cancer types) and breast cancer PAM50 subtyping (981 tumors, 5 su
 
-**Link:** [https://arxiv.org/abs/2610.33017](https://arxiv.org/abs/2610.33017) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.33307](https://arxiv.org/abs/2610.33307) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Circle gives its Bitcoin-backed token one balance across Ethereum and Arc
+### 3. Classical Verification of Quantum Computation Beyond the Polynomial Hierarchy
 
-**Summary:** Gateway gives cirBTC holders a shared balance, with advertised fast access after deposit finality and a separate seven-day fallback exit.
+**Summary:** It is not known whether a classical polynomial-time verifier can verify arbitrary polynomial-time quantum computations with an efficient quantum honest prover without computational assumptions.
 
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+**Why it matters:** We show that, relative to a classical oracle, such verification is possible for a language beyond the polynomial hierarchy that is decided exactly in quantum polynomial time.
 
-**Link:** [https://cryptoslate.com/circle-adds-bitcoin-backed-transfers-between-ethereum-and-arc/](https://cryptoslate.com/circle-adds-bitcoin-backed-transfers-between-ethereum-and-arc/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2610.37635v1](http://arxiv.org/abs/2610.37635v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks
+### 4. HqcLethe: Streaming HQC Encapsulation for Tiny Stateless Servers
 
-**Summary:** Unsafe deserialization turns untrusted data into attacker-controlled execution, and a single vulnerability can admit diverse exploit variants that evade defenses tailored to a known exploit.
+**Summary:** Stateless post-quantum authenticated key exchanges such as post-quantum WireGuard hedge against unexpected cryptanalytic advances by combining a lattice KEM with code-based Classic McEliece.
 
-**Why it matters:** Existing defenses typically operate at a single enforcement point with limited visibility into the full attack.
+**Why it matters:** However, recent attacks have led Germany's BSI to advise against McEliece, which leaves these protocols with lattices alone.
 
-**Link:** [http://arxiv.org/abs/2610.35532v1](http://arxiv.org/abs/2610.35532v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.36808v1](http://arxiv.org/abs/2610.36808v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
+
+
+### 5. Individual Fairness via Local Predictive Consistency
+
+**Summary:** arXiv:2610.33285v1 Announce Type: new Abstract: Individual fairness in machine learning requires that similar individuals receive similar predictions.
+
+**Why it matters:** Most existing definitions are pairwise in nature, imposing a Lipschitz constraint that must hold either globally across all pairs of data instances or locally within specified neighborhoods.
+
+**Link:** [https://arxiv.org/abs/2610.33285](https://arxiv.org/abs/2610.33285) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Markets / Tech / Finance
 
-### 1. LegoSR: A Unified Framework for Self-improving Agent-Guided Scientific Discovery
+### 1. Meta Earnings, Muse and the Frontier, Musebook
 
-**Summary:** arXiv:2610.33465v1 Announce Type: new Abstract: Equation discovery solvers often use different data interfaces, equation representations and evaluation criteria, making their results difficult to compare.
+**Summary:** Meta's earnings come in the context of Zuckerberg delivering on his promise; if investors believe in Muse they must support Meta's spending on compute.
 
-**Why it matters:** We present LegoSR, a unified framework for algebraic symbolic regression and differential equation discovery.
+**Why it matters:** New development in meta earnings, muse and the frontier, musebook.
 
-**Link:** [https://arxiv.org/abs/2610.33465](https://arxiv.org/abs/2610.33465) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 2. The Social World Model Evaluation Gap
-
-**Summary:** arXiv:2610.33014v1 Announce Type: new Abstract: A negotiation assistant can reach a good deal without accurately predicting the other person's response.
-
-**Why it matters:** We ask whether evaluations of social world models test that prediction directly.
-
-**Link:** [https://arxiv.org/abs/2610.33014](https://arxiv.org/abs/2610.33014) | Source: cs.CL updates on arXiv.org
+**Link:** [https://stratechery.com/2026/meta-earnings-muse-and-the-frontier-musebook/](https://stratechery.com/2026/meta-earnings-muse-and-the-frontier-musebook/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 3. Entity-Aware Evaluation of OCR Systems for Historical Document Transcription
+### 2. Kinematic Constraint-Referenced Evaluation for Articulated Object Manipulation
 
-**Summary:** arXiv:2610.33004v1 Announce Type: new Abstract: Optical Character Recognition (OCR) is essential for digitizing historical archives, yet standard evaluation metrics such as Character Error Rate (CER) do not necessarily reflect whether meaningful info
+**Summary:** Manipulation policies are evaluated predominantly by binary task success, which cannot tell whether the commanded gesture is the one the object's kinematics admit.
 
-**Why it matters:** In this work, we investigate entitylevel analysis of OCR errors as a complementary perspective for evaluating OCR quality in historical documents.
+**Why it matters:** We introduce Constraint-Referenced Strategy (CRS), which projects the commanded end-effector twist onto the object's joint axis, separating progress along the joint from off-constraint waste.
 
-**Link:** [https://arxiv.org/abs/2610.33004](https://arxiv.org/abs/2610.33004) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.37550v1](http://arxiv.org/abs/2610.37550v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 3. The Content Leash: Mitigating Degenerate Solutions in Invertible Speaker Anonymization
+
+**Summary:** Voice anonymization aims to protect a speaker's identity while preserving the linguistic content of speech, enabling voice data to be shared and processed with reduced privacy risk.
+
+**Why it matters:** This work focuses on reversible voice anonymization, where the original voice can be recovered by an authorized user rather than being permanently discarded.
+
+**Link:** [http://arxiv.org/abs/2610.36768v1](http://arxiv.org/abs/2610.36768v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Do Similarity Measures Measure Similarity? How User Activity Creates Phantom Correlation in Recommender Systems
+### 4. Faithful Federated Tabular Data Synthesis
 
-**Summary:** Item-item similarity is one of the oldest and most foundational signals in recommender systems: two items are assumed to be similar when the same users consume them.
+**Summary:** arXiv:2610.33403v1 Announce Type: new Abstract: Synthetic data is an important data source in the AI era.
 
-**Why it matters:** Despite the sparsity and scale of interaction data, the implicit assumption across the field is that item co-occurrence reflects genuine shared preference, capturing what users like together.
+**Why it matters:** This paper studies the generation of mixed-type tabular synthetic data in federated settings, where two key challenges arise: ensuring distributional fidelity and effectively handling mixed-type data.
 
-**Link:** [http://arxiv.org/abs/2610.35765v1](http://arxiv.org/abs/2610.35765v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.33403](https://arxiv.org/abs/2610.33403) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. False-Alarm Improvements and Detection Trade-Offs in QML Intrusion Detection: A Secondary Analysis of the Kaissar Corpus
+### 5. Too many clients spoil the logs: distributed parsing, aggregation techniques and metrics
 
-**Summary:** Published results in quantum machine learning for intrusion detection (QML-IDS) require joint interpretation of false-positive rate (FPR), attack true-positive rate (TPR), and evaluation provenance.
+**Summary:** Log messages are employed to identify anomalies in IoT systems and have been widely used across many applications.
 
-**Why it matters:** We reconstruct operating points in the 25-entry frame selected by Kaissar and colleagues: 21 included articles, 20 identified documentary families, substantive methodological material consulted for 15
+**Why it matters:** To enable collaboration among infrastructures belonging to different organizations, federated log anomaly detection has been thoroughly investigated for this purpose, often assuming the availability o
 
-**Link:** [http://arxiv.org/abs/2610.35235v1](http://arxiv.org/abs/2610.35235v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.36946v1](http://arxiv.org/abs/2610.36946v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `Rates` `Scaling`
 
 
 ## Deep Cuts
 
-### 1. Multi-Objective Reinforcement Learning Using Routed Ensembles and Trajectory Attribution
+### 1. Correction or Manipulation? Measuring Epistemic Vigilance in LLM Agents Under User Pressure
 
-**Summary:** Multi-objective reinforcement learning is a fundamental problem for modern AI, with applications spanning post-training, reasoning models, and robotic control.
+**Summary:** arXiv:2610.36453v1 Announce Type: new Abstract: LLM agents that answer questions and act on behalf of users must decide when to yield to a user who disagrees.
 
-**Why it matters:** A central challenge is to learn policies that balance competing objectives, such as helpfulness versus honesty in safety and alignment, or speed versus energy in robotics.
+**Why it matters:** Disagreement may correct a genuine error or may be an attempt at manipulation.
 
-**Link:** [http://arxiv.org/abs/2610.35733v1](http://arxiv.org/abs/2610.35733v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.36453](https://arxiv.org/abs/2610.36453) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `Robotics`
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Robotics`
 
 
-### 2. IRON-Meme: A Benchmark for Structured Understanding of Identities and Roles in Online Meme Narratives
+### 2. Evolving to Match Capabilities: Improving Harness Self-Evolution via Skill Adaptation
 
-**Summary:** arXiv:2610.33097v1 Announce Type: new Abstract: As polarization grows on social media, understanding how political memes shape online narratives has become increasingly important.
+**Summary:** arXiv:2610.33024v1 Announce Type: new Abstract: Harness self-evolution offers a practical route for LLM agents to improve from execution experience without updating model parameters.
 
-**Why it matters:** Previous research has relied on either qualitative frameworks that are hard to scale or computational methods that lack theoretical grounding.
+**Why it matters:** Its effectiveness depends on whether models can successfully act on the guidance provided by their harnesses.
 
-**Link:** [https://arxiv.org/abs/2610.33097](https://arxiv.org/abs/2610.33097) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2610.33024](https://arxiv.org/abs/2610.33024) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Understanding the limits of latent world models
+
+**Summary:** World models are widely proposed as core components for enabling agents to reason over long temporal and spatial horizons.
+
+**Why it matters:** Yet current evaluations often emphasize task performance while providing limited insight into whether learned world models acquire predictive latent dynamics that reflect the underlying structure of t
+
+**Link:** [http://arxiv.org/abs/2610.37588v1](http://arxiv.org/abs/2610.37588v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. AOS-Bench: Can LLM Agents Manage Dynamic Workloads?
+### 4. EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning
 
-**Summary:** arXiv:2610.33178v1 Announce Type: new Abstract: Coding agents are moving from handling one request at a time to serving as persistent assistants to which users hand a stream of work: a build, a data-processing job and a bug fix may all be pending on 
+**Summary:** As executable environments for language agents scale, generating and verifying their rollouts becomes increasingly expensive.
 
-**Why it matters:** Such an agent must decide when to take on new tasks, how to delegate and overlap them, and how to stay within the machine's CPU and memory.
+**Why it matters:** Under finite rollout budgets, this raises an important question: can data management at the environment level make agentic reinforcement learning (RL) more efficient by organizing, evaluating, and sch
 
-**Link:** [https://arxiv.org/abs/2610.33178](https://arxiv.org/abs/2610.33178) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.37609v1](http://arxiv.org/abs/2610.37609v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Estimation of Propagated Risk in LLM-based Multi-Agent Systems
-
-**Summary:** arXiv:2610.33282v1 Announce Type: new Abstract: Large Language Model (LLM) based multi-agent systems introduce a distinctive reliability challenge in which actions taken by upstream agents can affect the correctness of downstream agents.
-
-**Why it matters:** While prior work has investigated error propagation and developed methods for estimating uncertainty inherited from upstream agents, existing approaches do not explicitly model how realized sender-rec
-
-**Link:** [https://arxiv.org/abs/2610.33282](https://arxiv.org/abs/2610.33282) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. ConMem: Counterfactual Multi-Scenario Probing for Resolving LLM Memory Misalignment
+### 5. Collective Dynamics of Self-Reinforcement: How Cross-Task Coupling Drives Policy Collapse in Unsupervised RLVR
 
-**Summary:** arXiv:2610.33432v1 Announce Type: new Abstract: Long-term memory is critical for autonomous Large Language Model (LLM) agents executing multi-session, long-horizon tasks.
+**Summary:** Label-free reinforcement learning with verifiable rewards (RLVR) rewards a language model for agreeing with its own majority vote.
 
-**Why it matters:** However, existing memories often inappropriately store, retain, or retrieve over-generalized, misattributed, or privacy-sensitive information, a problem we term memory misalignment.
+**Why it matters:** It improves reasoning at first but eventually collapses: the self-assessed reward goes to one while accuracy falls, often until the model gives the same answer to every problem.
 
-**Link:** [https://arxiv.org/abs/2610.33432](https://arxiv.org/abs/2610.33432) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2610.37553v1](http://arxiv.org/abs/2610.37553v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-28. Items are ranked by automated relevance scoring; verify before acting.*
