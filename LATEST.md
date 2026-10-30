@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-10-29
+# Daily Edge Brief — 2026-10-30
 
 ## TL;DR
 
-- A persistent belief in modern AI is that sufficiently large learners trained on sufficiently much data can make explicit domain knowledge optional. [Reasoning] [DeFi]
-- Large language models (LLMs) are increasingly used to make and execute decisions that affect living systems. [LLM] [Reasoning]
-- Visual world models increasingly support spatial reasoning by generating RGB views of unobserved states. [Reasoning]
-- When an LLM group's discussion is compressed into a short memory for a final decision maker, what should the memory keep? [LLM]
-- Chain-of-thought reasoning has substantially advanced video understanding in multimodal large language models (MLLMs). [LLM] [Reasoning] [Multimodal]
-- Novel view synthesis and 3D reconstruction have advanced rapidly with radiance fields and splatting, yet their memory and computational demands limit their use in resource-constrained settings. [Security]
+- Data attribution methods for Language Models (LMs) are typically evaluated using downstream tasks like fact retrieval. [LLM]
+- Realistic, fast robotics simulations could enable large-scale training of embodied AI models that transfer to the real world. [Scaling] [Robotics]
+- An autonomous research laboratory could conduct an entire study, from formulating questions to preparing manuscripts. [LLM]
+- Long-context models repeatedly solve closely related retrieval problems. [Security] [DeFi]
+- The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation. 
+- Polygon added Solana to its payments platform, connecting businesses to bank funding, cross-chain transfers, stablecoins and global payouts. 
 
 ## AI Research
 
-### 1. The Structure Gap: When More Data Cannot Replace Structured Reasoning
+### 1. Elucidating the Design Space of LM Data Attribution
 
-**Summary:** A persistent belief in modern AI is that sufficiently large learners trained on sufficiently much data can make explicit domain knowledge optional.
+**Summary:** Data attribution methods for Language Models (LMs) are typically evaluated using downstream tasks like fact retrieval.
 
-**Why it matters:** This paper examines a limitation of that belief.
+**Why it matters:** However, existing evaluations vary multiple dataset properties simultaneously, making it impossible to isolate exactly why an attribution algorithm fails.
 
-**Link:** [http://arxiv.org/abs/2610.37523v1](http://arxiv.org/abs/2610.37523v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
-
-
-### 2. Teach reality, not ethics: a drop-in continued-pretraining corpus installs coupled human-biosphere-AI welfare dispositions across model families
-
-**Summary:** Large language models (LLMs) are increasingly used to make and execute decisions that affect living systems.
-
-**Why it matters:** Yet, to our knowledge, ecological reasoning is not a focus of pre- or post-training.
-
-**Link:** [http://arxiv.org/abs/2610.37484v1](http://arxiv.org/abs/2610.37484v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Representing the Unseen: Rethinking Visual Imagination for Spatial Reasoning
-
-**Summary:** Visual world models increasingly support spatial reasoning by generating RGB views of unobserved states.
-
-**Why it matters:** However, RGB has become the default interface largely because it is well suited for visual generation, rather than necessarily being the most effective representation for downstream reasoning.
-
-**Link:** [http://arxiv.org/abs/2610.37437v1](http://arxiv.org/abs/2610.37437v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions
-
-**Summary:** When an LLM group's discussion is compressed into a short memory for a final decision maker, what should the memory keep?
-
-**Why it matters:** Two natural heuristics keep the rarest claims or the claims relevant to the decision criteria.
-
-**Link:** [http://arxiv.org/abs/2610.37624v1](http://arxiv.org/abs/2610.37624v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.40655v1](http://arxiv.org/abs/2610.40655v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. VideoLVR: Latent Visual Reasoning over Grounded Video Evidence
+### 2. Gym-Anything for Robotics: Scaling physical simulations with digital agents
 
-**Summary:** Chain-of-thought reasoning has substantially advanced video understanding in multimodal large language models (MLLMs).
+**Summary:** Realistic, fast robotics simulations could enable large-scale training of embodied AI models that transfer to the real world.
 
-**Why it matters:** However, language-based reasoning traces do not provide a reliable mechanism for models to revisit relevant visual evidence, leading to visual forgetting and impairing their ability to reason over vid
+**Why it matters:** However, despite decades of progress, available simulations cover only a narrow range of real-world tasks and physical phenomena.
 
-**Link:** [http://arxiv.org/abs/2610.37613v1](http://arxiv.org/abs/2610.37613v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.40565v1](http://arxiv.org/abs/2610.40565v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `Scaling` `Robotics`
+
+
+### 3. Collaborative AI agents for autonomous experimental research with solid-state quantum spins
+
+**Summary:** An autonomous research laboratory could conduct an entire study, from formulating questions to preparing manuscripts.
+
+**Why it matters:** Artificial intelligence (AI) offers one route towards this goal.
+
+**Link:** [http://arxiv.org/abs/2610.40589v1](http://arxiv.org/abs/2610.40589v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Retrieval as Traversal: Value-Indexed Memory for Stateful Long-Context Agents
+
+**Summary:** Long-context models repeatedly solve closely related retrieval problems.
+
+**Why it matters:** Attention or global retrieval can retain large stores, but each forward pass again searches for what matters.
+
+**Link:** [http://arxiv.org/abs/2610.40545v1](http://arxiv.org/abs/2610.40545v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 5. An ODE-based Sampler for Discrete Diffusion Models
+
+**Summary:** The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation.
+
+**Why it matters:** In this paper we address the question whether an analogous formulation exists for discrete diffusion models and answer it affirmatively by introducing exponential residual flows (ERFs).
+
+**Link:** [http://arxiv.org/abs/2610.40618v1](http://arxiv.org/abs/2610.40618v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction
+### 1. Polygon adds Solana to payment stack linking bank accounts, crypto and payouts
 
-**Summary:** Novel view synthesis and 3D reconstruction have advanced rapidly with radiance fields and splatting, yet their memory and computational demands limit their use in resource-constrained settings.
+**Summary:** Polygon added Solana to its payments platform, connecting businesses to bank funding, cross-chain transfers, stablecoins and global payouts.
 
-**Why it matters:** We introduce Hexels: novel planar hexagonal surface elements with a first-order spatial color field for efficient 3D scene and 2D image representation.
+**Why it matters:** New development in polygon adds solana to payment stack linking bank accounts, crypto and payouts.
 
-**Link:** [http://arxiv.org/abs/2610.37668v1](http://arxiv.org/abs/2610.37668v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 2. Asynchronous Verifiable and Complete Secret Sharing: From Design Patterns to System-Level Trade-offs
-
-**Summary:** Modern secret sharing protocols promise robust secret sharing in fully asynchronous Byzantine systems, but their practical costs remain difficult to compare across papers, assumptions, and workloads.
-
-**Why it matters:** The difficulty is not merely experimental: protocols with similar asymptotic guarantees often place very different work on the critical path through their choices of dissemination, verification, batch
-
-**Link:** [http://arxiv.org/abs/2610.37234v1](http://arxiv.org/abs/2610.37234v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. UniPCH: A Unified Framework for Cross-Chain Payments via Payment Channel Hubs
-
-**Summary:** Payment channel hubs (PCHs) enable private cross-chain payments, but existing protocols remain difficult to extend across heterogeneous blockchains.
-
-**Why it matters:** Their payment flows often depend on how particular blockchains represent transactions, authorize channel updates, and settle balances.
-
-**Link:** [http://arxiv.org/abs/2610.36866v1](http://arxiv.org/abs/2610.36866v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/defi/2026-10-29-polygon-adds-solana-payment-stack-432115](https://www.theblock.co/news/defi/2026-10-29-polygon-adds-solana-payment-stack-432115) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Semiconductor - Definition, Examples, Types, Uses
+### 2. Coinbase adds Ripple’s RLUSD stablecoin across retail, exchange and Prime platforms
 
-**Summary:** Jan 6, 2026 · A semiconductor is a solid material whose electrical conductivity is intermediate between that of metals and insulators …
+**Summary:** RLUSD is live on Coinbase with 1:1 USD conversion on XRP Ledger, Ethereum and Base, capping a big week of news for Ripple.
 
-**Why it matters:** New development in semiconductor - definition, examples, types, uses.
+**Why it matters:** New development in coinbase adds ripple’s rlusd stablecoin across retail, exchange and prime platforms.
 
-**Link:** [https://sciencenotes.org/semiconductor-definition-examples-types-uses/](https://sciencenotes.org/semiconductor-definition-examples-types-uses/) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/news/business/2026-10-28-coinbase-adds-ripple-rlusd-stablecoin-432009](https://www.theblock.co/news/business/2026-10-28-coinbase-adds-ripple-rlusd-stablecoin-432009) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
 
 
-### 5. Game Boy Color on My Conference Badge
+### 3. Silicon Valley shifts AI funding to crypto using an Ethereum ICO blueprint
 
-**Summary:** Game Boy Color on My Conference Badge I'm at GitHub Universe this week and, similar to last year, the conference badge is a full-blown color screen computer.
+**Summary:** Its October startup request pairs blockchain capital raising with stablecoins, trading and agent infrastructure ahead of a November 2 deadline.
 
-**Why it matters:** I've been hacking around with it again, and then I ran into with Steve Francia...
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/](https://simonwillison.net/2026/Oct/27/game-boy-color-on-my-conference-badge/) | Source: Simon Willison's Weblog
+**Link:** [https://cryptoslate.com/silicon-valley-shifts-ai-funding-to-crypto-using-an-ethereum-ico-blueprint/](https://cryptoslate.com/silicon-valley-shifts-ai-funding-to-crypto-using-an-ethereum-ico-blueprint/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 4. Strategy reports $19.5 billion in Q3 net income as preferred shareholders approve daily dividends
+
+**Summary:** Strategy reported $19.53B in Q3 net income on a $20.91B bitcoin gain, holds 848,517 BTC, and moves preferreds to daily dividends.
+
+**Why it matters:** New development in strategy reports $19.5 billion in q3 net income as preferred shareholders approve daily dividends.
+
+**Link:** [https://www.theblock.co/news/business/2026-10-29-strategy-q3-net-income-preferred-daily-dividends-432141](https://www.theblock.co/news/business/2026-10-29-strategy-q3-net-income-preferred-daily-dividends-432141) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Curve Finance launches on Stellar in first native deployment outside EVM ecosystem
+
+**Summary:** Curve Finance has launched on Stellar mainnet, its first native deployment outside the Ethereum Virtual Machine (EVM) ecosystem.
+
+**Why it matters:** New development in curve finance launches on stellar in first native deployment outside evm ecosystem.
+
+**Link:** [https://www.theblock.co/news/defi/2026-10-29-curve-finance-stellar-432121](https://www.theblock.co/news/defi/2026-10-29-curve-finance-stellar-432121) | Source: The Block
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. webframe: evaluated as a scraper and a sandbox
+### 1. FARMS: A Verifiable Foundation for Automated Computational Science
 
-**Summary:** Research: webframe: evaluated as a scraper and a sandbox webframe is a neat little project from Jeff Lindsay which lets you "run a web page like a program" - you point it at a URL or file and it executes it in a hidden headless web view and outputs c
+**Summary:** Automated computational science could accelerate discovery by selecting, adapting and developing numerical methods.
 
-**Why it matters:** New development in webframe.
+**Why it matters:** This prospect requires mathematical knowledge that AI systems can interpret and reuse with explicit guarantees.
 
-**Link:** [https://simonwillison.net/2026/Oct/26/webframe-evaluation/](https://simonwillison.net/2026/Oct/26/webframe-evaluation/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED
-
-
-### 2. Anthropic S-1, The Cost of Compute, Who Is Paying?
-
-**Summary:** Anthropic's IPO is finally here; the core business is very profitable, but competition may eat all of the profits, even as investors are set up for endless dilution.
-
-**Why it matters:** New development in anthropic s-1, the cost of compute, who is paying?.
-
-**Link:** [https://stratechery.com/2026/anthropic-s-1-the-cost-of-compute-who-is-paying/](https://stratechery.com/2026/anthropic-s-1-the-cost-of-compute-who-is-paying/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2610.40560v1](http://arxiv.org/abs/2610.40560v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. When uncertainty quantification fails: structural vulnerabilities and corrections for selective prediction under clinical class imbalance
+### 2. Sharp Tech on Video: Anthropic’s S-1 and What It Means for Meta and Muse, You Can See Everything, and Brewers!
 
-**Summary:** Background.
+**Summary:** Sharp Tech is, for the first time, available on video.
 
-**Why it matters:** Selective prediction systems improve the safety of clinical artificial intelligence by deferring ambiguous cases to human experts while automating high-confidence decisions.
+**Why it matters:** You have three ways to consume it: YouTube, Spotify, and here on Stratechery.
 
-**Link:** [http://arxiv.org/abs/2610.37561v1](http://arxiv.org/abs/2610.37561v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Multi-Label Agreement: A Flexible Framework for Inter-Annotator Reliability
-
-**Summary:** Reliable evaluation of inter-annotator agreement (IAA) is important for assessing the consistency of annotation processes.
-
-**Why it matters:** While established IAA metrics such as Cohen's kappa, Fleiss' kappa, and Krippendorff's alpha are commonly applied in single-label settings, multi-label tasks require additional decisions about how ful
-
-**Link:** [http://arxiv.org/abs/2610.37292v1](http://arxiv.org/abs/2610.37292v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/sharp-tech-on-video-anthropics-s-1-and-what-it-means-for-meta-and-muse-you-can-see-everything-and-brewers/](https://stratechery.com/2026/sharp-tech-on-video-anthropics-s-1-and-what-it-means-for-meta-and-muse-you-can-see-everything-and-brewers/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 5. Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms
+### 3. DYNAS: A Dynamic Network Penetration Testing Framework Using Deep Hierarchical Reinforcement Learning
 
-**Summary:** AI chatbot platforms have become one of the most popular web interfaces users interact with online, routinely receiving personal and intimate information shared under an expectation of privacy.
+**Summary:** As network scale and uncertainty complicate automated penetration testing, reinforcement learning (RL) environments must support controlled evaluation under defensive and non-stationary conditions.
 
-**Why it matters:** Yet, on the web application side, these platforms have the ability to embed third-party analytics, advertising, and session replay scripts that operate silently alongside the chatbot, creating an unde
+**Why it matters:** We present DYNAS (Dynamic Network Attack Simulator), which combines parameterized large-scale scenario generation with stateful intrusion detection responses, explicit scan false-positive and false-ne
 
-**Link:** [http://arxiv.org/abs/2610.37467v1](http://arxiv.org/abs/2610.37467v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.40214v1](http://arxiv.org/abs/2610.40214v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. Luggage re-identification: A study of strategies towards a real-world application
+
+**Summary:** Luggage re-identification (ReID) is a critical task in video surveillance for forensics, security or border management (suspicious or abandoned luggage recognition), as well as luggage management (lost luggage recovery).
+
+**Why it matters:** It enables the association of observations of the same luggage across disjoint camera views in complex environments such as airports, train stations and border crossing.
+
+**Link:** [http://arxiv.org/abs/2610.40643v1](http://arxiv.org/abs/2610.40643v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Multistatic ISAC with Deep Learning-Based Clutter Suppression for 5G and Beyond
+
+**Summary:** Integrated sensing and communications (ISAC) systems using 5G and beyond signals of opportunity enable joint wireless sensing and communication using shared infrastructure and spectrum resources.
+
+**Why it matters:** While multistatic ISAC can increase sensing coverage with spatially distributed receivers, dense and dynamic clutter can significantly degrade bistatic range and Doppler estimation, leading to errors 
+
+**Link:** [http://arxiv.org/abs/2610.40586v1](http://arxiv.org/abs/2610.40586v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Deep Cuts
 
-### 1. Pushing Dexterity and Safety for In-Hand Object Pose Reaching That Works Remarkably Well
+### 1. Difficulty Calibration Across Time for Membership Inference in Diffusion Models
 
-**Summary:** Dexterous manipulation with multi-fingered hands is the next frontier of robotics, yet learned hand skills remain limited to simple grasps or basic repeated motions, such as rotating an object.
+**Summary:** Modern diffusion models are trained on massive datasets that often include copyrighted or private images.
 
-**Why it matters:** As robots attempt more demanding in-hand maneuvers, safety, such as not dropping the object, becomes critical, yet it is rarely measured.
+**Why it matters:** Membership inference attacks (MIAs) address this by testing whether a given image was in a model's training set.
 
-**Link:** [http://arxiv.org/abs/2610.37652v1](http://arxiv.org/abs/2610.37652v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 2. Zero-Shot Multimodal Event Spotting in Soccer Broadcasts
-
-**Summary:** Automatic soccer event spotting supports highlight generation, video indexing, and sports analytics, but existing methods depend on large annotated datasets and soccer-specific training.
-
-**Why it matters:** We present a zero-shot framework that detects, classifies, and temporally localizes events in full-length soccer broadcasts without task-specific parameter training.
-
-**Link:** [http://arxiv.org/abs/2610.37583v1](http://arxiv.org/abs/2610.37583v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
-
-
-### 3. Metacognitive Decoding: Efficient Inference for Diffusion Language Agents
-
-**Summary:** Diffusion language models offer a promising path to efficient agents through parallel token generation.
-
-**Why it matters:** However, efficient interaction requires adapting both where computation is spent and how much text is generated.
-
-**Link:** [http://arxiv.org/abs/2610.37642v1](http://arxiv.org/abs/2610.37642v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Follow the Gradient: Tracing Safety Degradation Back to Training Data
-
-**Summary:** Fine-tuning Large Language Models (LLMs) on instruction data can quietly erode their safety, even when no training example looks harmful.
-
-**Why it matters:** Because this safety-degrading data looks benign, standard content filters struggle to catch it.
-
-**Link:** [http://arxiv.org/abs/2610.37481v1](http://arxiv.org/abs/2610.37481v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Test-Time Communication in Trading Agent Swarms
-
-**Summary:** Communication between agents has mostly been studied on tasks with a shared objective and fast, clear feedback.
-
-**Why it matters:** Trading has neither: each agent manages its own account, with decisions being scored by markets late and noisily.
-
-**Link:** [http://arxiv.org/abs/2610.37448v1](http://arxiv.org/abs/2610.37448v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.40616v1](http://arxiv.org/abs/2610.40616v1) | Source: arXiv
 
 **Confidence:** MED
 
 
+### 2. Preserving Utility in Continual LLM Unlearning via Orthogonal Projections
+
+**Summary:** Unlearning concerns the task of removing the influence of a sensitive portion of the training data, such as protected, copyrighted or private text, from a model without retraining it from scratch.
+
+**Why it matters:** While unlearning requests happen continuously during a model's lifetime, the vast majority of LLM unlearning methods are ill-suited for iterated removal, yielding steep decay in forgetting and utility
+
+**Link:** [http://arxiv.org/abs/2610.40483v1](http://arxiv.org/abs/2610.40483v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. rTaste: Do Research Agents Have Taste? Evaluating Early Stage Research Judgment
+
+**Summary:** Do research agents have taste, the judgment of which experiments are worth running before their outcomes are known?
+
+**Why it matters:** We give six frontier models seven recent NLP papers.
+
+**Link:** [http://arxiv.org/abs/2610.40488v1](http://arxiv.org/abs/2610.40488v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Surprise Alone Learns Lies: Evidence-Gated Continual Learning for LLMs from Streaming Claims
+
+**Summary:** Continual learning methods for large language models increasingly decide what to learn by surprise, keeping the inputs the model finds least predictable.
+
+**Why it matters:** This rule is unsafe when the stream contains lies.
+
+**Link:** [http://arxiv.org/abs/2610.39840v1](http://arxiv.org/abs/2610.39840v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. InferD: A Honeypot Framework for AI Inference Infrastructure
+
+**Summary:** Large language model serving stacks, commercial inference APIs, vector databases, and agent orchestration gateways are now ex- posed on the public internet and indexed by commodity scanners within hours of deployment.
+
+**Why it matters:** The threat characteristics of this sur- face are only beginning to be measured, and the honeypot frame- works that could measure it were designed for conventional net- work services rather than for AI
+
+**Link:** [http://arxiv.org/abs/2610.39807v1](http://arxiv.org/abs/2610.39807v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-10-30. Items are ranked by automated relevance scoring; verify before acting.*
