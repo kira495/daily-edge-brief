@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-01
+# Daily Edge Brief — 2026-11-02
 
 ## TL;DR
 
-- The Neural Thickets hypothesis posits that pretrained language models lie in dense neighborhoods of task-specific experts in weight space, which random Gaussian perturbations can uncover. [LLM]
-- We present TextSeal2, a distortion-free watermark for large language models that keeps its signal under speculative decoding: tokens that replace rejected drafts remain watermarked with the same keys, and the acceptance rate is unchanged. [LLM]
-- Proactive assistants offer short, memory-grounded hints during a conversation, deciding when to assist and what to suggest. 
-- Building and scaling computer-using agents (CUAs) across desktop, mobile, and web environments requires reliable task-completion verification for data curation, evaluation, and reinforcement learning. [LLM] [Scaling] [Multimodal]
-- World models can achieve strong control performance without faithfully capturing the dynamics of their environment, limiting their potential for mechanistic interpretability and scientific discovery. 
-- Agave leaves the applied-rate field empty, so verifying a staking fee requires historical validator state and delegation evidence. 
+- arXiv:2610.41291v1 Announce Type: new Abstract: Long-horizon LLM agents play an important role in solving complex and sustained tasks, with ever-growing interaction contexts. [LLM]
+- Reinforcement learning with verifiable rewards (RLVR) has become the standard method for training language models to reason. [LLM] [Reasoning]
+- arXiv:2610.41041v1 Announce Type: new Abstract: Continual reinforcement learning (CRL) requires agents to operate under environmental changes while reusing prior knowledge whenever possible. 
+- arXiv:2610.41391v1 Announce Type: new Abstract: Growing submission volumes have renewed interest in using large language models (LLMs) to support peer review. [LLM]
+- Planning with world models enables test-time adaptation for embodied agents, offering superior generalization over direct policy learning. [Robotics]
+- Centralized exchanges (CEXs) are key gateways between traditional finance and digital asset markets, yet identifying their blockchain addresses remains challenging. [Regulation]
 
 ## AI Research
 
-### 1. Rethinking Neural Thickets Without Weight Perturbations
+### 1. In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents
 
-**Summary:** The Neural Thickets hypothesis posits that pretrained language models lie in dense neighborhoods of task-specific experts in weight space, which random Gaussian perturbations can uncover.
+**Summary:** arXiv:2610.41291v1 Announce Type: new Abstract: Long-horizon LLM agents play an important role in solving complex and sustained tasks, with ever-growing interaction contexts.
 
-**Why it matters:** We reproduce the reported gains, but show that they do not require this geometric explanation.
+**Why it matters:** However, these accumulated contexts will raise substantial computational cost and obscure key decision-relevant evidence.
 
-**Link:** [http://arxiv.org/abs/2610.40649v1](http://arxiv.org/abs/2610.40649v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races
-
-**Summary:** We present TextSeal2, a distortion-free watermark for large language models that keeps its signal under speculative decoding: tokens that replace rejected drafts remain watermarked with the same keys, and the acceptance rate is unchanged.
-
-**Why it matters:** It also preserves output diversity and adds no measurable inference latency.
-
-**Link:** [http://arxiv.org/abs/2610.40613v1](http://arxiv.org/abs/2610.40613v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.41291](https://arxiv.org/abs/2610.41291) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder
+### 2. CRoS: Causality Reward on Scrambled CoTs Improves Accuracy and Reasoning Faithfulness
 
-**Summary:** Proactive assistants offer short, memory-grounded hints during a conversation, deciding when to assist and what to suggest.
+**Summary:** Reinforcement learning with verifiable rewards (RLVR) has become the standard method for training language models to reason.
 
-**Why it matters:** Current systems split this between a gate and a larger generator; we evaluate both together on 28,058 decision points.
+**Why it matters:** However, RLVR typically relies solely on outcome correctness, which does not guarantee that the CoT causally contributes to the final answer.
 
-**Link:** [http://arxiv.org/abs/2610.40611v1](http://arxiv.org/abs/2610.40611v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.42054v1](http://arxiv.org/abs/2610.42054v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. VeriCUA: Verification as Agentic Exploration for Computer-Using Agents
-
-**Summary:** Building and scaling computer-using agents (CUAs) across desktop, mobile, and web environments requires reliable task-completion verification for data curation, evaluation, and reinforcement learning.
-
-**Why it matters:** Typical automated approaches prompt vision-language models (VLMs) to judge trajectories or generate programs to inspect application state.
-
-**Link:** [http://arxiv.org/abs/2610.40578v1](http://arxiv.org/abs/2610.40578v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. world2vec: Mechanistic world models through latent dynamics learning
+### 3. Before We Adapt: The Zero-Shot Generalization Bottleneck in Continual World Models
 
-**Summary:** World models can achieve strong control performance without faithfully capturing the dynamics of their environment, limiting their potential for mechanistic interpretability and scientific discovery.
+**Summary:** arXiv:2610.41041v1 Announce Type: new Abstract: Continual reinforcement learning (CRL) requires agents to operate under environmental changes while reusing prior knowledge whenever possible.
 
-**Why it matters:** Here, we introduce world2vec to learn mechanistic world models without reward information directly from observations and actions.
+**Why it matters:** We argue that model-based reinforcement learning provides a promising framework for this setting because learned world models (WMs) can, in principle, support change detection, knowledge reuse, adapta
 
-**Link:** [http://arxiv.org/abs/2610.40637v1](http://arxiv.org/abs/2610.40637v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2610.41041](https://arxiv.org/abs/2610.41041) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
+
+
+### 4. Comparative Evaluation of LLM-Based Review Paradigms for Academic Paper Quality Assessment
+
+**Summary:** arXiv:2610.41391v1 Announce Type: new Abstract: Growing submission volumes have renewed interest in using large language models (LLMs) to support peer review.
+
+**Why it matters:** It remains unclear how such evaluation should be structured, how much the model matters, and whether LLM scores predict research impact.
+
+**Link:** [https://arxiv.org/abs/2610.41391](https://arxiv.org/abs/2610.41391) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Hierarchical World Models with Implicit Dynamics
+
+**Summary:** Planning with world models enables test-time adaptation for embodied agents, offering superior generalization over direct policy learning.
+
+**Why it matters:** However, long-horizon tasks remain hindered by cumulative errors and search complexity.
+
+**Link:** [http://arxiv.org/abs/2610.42146v1](http://arxiv.org/abs/2610.42146v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
 
 
 ## Crypto / Web3
 
-### 1. Solana’s reward records leave stakers with a gap in validator fee data
+### 1. On-Chain Behavioral Signatures for Classifying Centralized Exchange Addresses on Ethereum Using Proof-of-Reserves
 
-**Summary:** Agave leaves the applied-rate field empty, so verifying a staking fee requires historical validator state and delegation evidence.
+**Summary:** Centralized exchanges (CEXs) are key gateways between traditional finance and digital asset markets, yet identifying their blockchain addresses remains challenging.
+
+**Why it matters:** Existing approaches often rely on opaque attribution labels or treat exchanges as secondary classification targets, leaving generalization to unseen exchanges insufficiently examined.
+
+**Link:** [http://arxiv.org/abs/2610.41888v1](http://arxiv.org/abs/2610.41888v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Reparo: Synthesizing and Validating Access Control Policies
+
+**Summary:** Writing correct access control policies for software applications is difficult because it requires expertise in the authorization language and a thorough understanding of the application's authorization requirements.
+
+**Why it matters:** Existing synthesis and mining approaches assume explicit authorization inputs and a trusted reference policy.
+
+**Link:** [http://arxiv.org/abs/2610.41800v1](http://arxiv.org/abs/2610.41800v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+
+
+### 3. Beyond Smart Homes: Characterizing IoT Vulnerabilities Across Sectors, Vendors, and Products
+
+**Summary:** The Internet of Things (IoT) has expanded beyond consumer smart homes to sectors, such as industrial systems, healthcare, and smart cities, broadening the IoT attack surface.
+
+**Why it matters:** Prior empirical work has focused on studying aggregate IoT vulnerability characteristics or specific protocols, so patching is directed by aggregate security guidance.
+
+**Link:** [http://arxiv.org/abs/2610.42032v1](http://arxiv.org/abs/2610.42032v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 4. Tracked Binance wallets record $2.5 billion in outflows as withdrawals reopen after hack
+
+**Summary:** Binance&#039;s tracked cryptocurrency wallets recorded $2,510 million in net outflows on Nov.
+
+**Why it matters:** 1 after the exchange resumed withdrawals following its $6.3 billion security breach.
+
+**Link:** [https://cryptoslate.com/tracked-binance-wallets-record-2-5-billion-in-outflows-as-withdrawals-reopen-after-hack/](https://cryptoslate.com/tracked-binance-wallets-record-2-5-billion-in-outflows-as-withdrawals-reopen-after-hack/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi` `Regulation`
+
+
+### 5. Polygon brings US banking access to Solana’s $15 billion stablecoin market
+
+**Summary:** Polygon’s OMS expansion lets eligible foreign businesses connect Solana stablecoins to bank rails after verification, within early-access and jurisdiction limits.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/solanas-reward-records-leave-stakers-with-a-gap-in-validator-fee-data/](https://cryptoslate.com/solanas-reward-records-leave-stakers-with-a-gap-in-validator-fee-data/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market/](https://cryptoslate.com/polygon-brings-us-banking-access-to-solanas-15-billion-stablecoin-market/) | Source: CryptoSlate
 
 **Confidence:** MED
-
-
-### 2. Why Ripple’s $16 trillion payment volume isn’t boosting XRP
-
-**Summary:** Buying XRP doesn’t give you shares in Ripple, although the company’s growing list of new ventures and financial partners makes it easy to assume their fortunes should move together.
-
-**Why it matters:** Ripple can earn a lot of money from those relationships without passing a dollar to token holders, who have no claim on its profits.
-
-**Link:** [https://cryptoslate.com/ripple-is-winning-everywhere-so-why-isnt-xrp/](https://cryptoslate.com/ripple-is-winning-everywhere-so-why-isnt-xrp/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. Hackers hijack a dozen DeFi websites, all registered with Name.com, and steal about $138,000
-
-**Summary:** All 12 hijacked domains are registered through Name.com, according to registry records accessed by The Block, suggesting a compromise.
-
-**Why it matters:** New development in hackers hijack a dozen defi websites, all registered with name.com, and steal about $138,000.
-
-**Link:** [https://www.theblock.co/news/defi/2026-10-31-hackers-hijack-a-dozen-defi-websites-all-registered-with-name-com-and-steal-about-138000-432251](https://www.theblock.co/news/defi/2026-10-31-hackers-hijack-a-dozen-defi-websites-all-registered-with-name-com-and-steal-about-138000-432251) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 4. Chainalysis says hacker using ‘offensive agentic techniques’ accessed its customers’ names and emails
-
-**Summary:** The firm has also been tracking Binance’s separate multibillion-dollar hack, and said the attackers are using a Tron protocol to dodge stablecoin freezes.
-
-**Why it matters:** New development in chainalysis says hacker using ‘offensive agentic techniques’ accessed its customers’ names and emails.
-
-**Link:** [https://www.theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244](https://www.theblock.co/news/business/2026-10-31-chainalysis-says-hacker-using-offensive-agentic-techniques-accessed-its-customers-names-and-emails-432244) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 5. Bitcoin slides below $77,000, BNB drops amid Binance hack
-
-**Summary:** BNB lost 7.1%, while Binance Co-CEO Yi He pledged that the exchange will cover all user losses resulting from the hack.
-
-**Why it matters:** New development in bitcoin slides below $77,000, bnb drops amid binance hack.
-
-**Link:** [https://www.theblock.co/news/markets/2026-10-29-bitcoin-slides-below-77000-binance-hack-432183](https://www.theblock.co/news/markets/2026-10-29-bitcoin-slides-below-77000-binance-hack-432183) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security`
 
 
 ## Markets / Tech / Finance
 
-### 1. Reading List 10/31/26
+### 1. Physiological Trajectories and Observation Patterns in ICU Mortality Prediction: Transportability Under Changing Measurement Conditions
 
-**Summary:** Space fiber optic cable manufacturing, nuclear district heating, Spain&#8217;s high-speed rail crash, China&#8217;s spaceplane, and more.
+**Summary:** Objective: To distinguish the transferable predictive value of physiological trajectories from that of observation patterns in ICU mortality prediction, and to assess whether measurement timing affects performance independently of observation quantit
 
-**Why it matters:** New development in reading list 10/31/26.
+**Why it matters:** Materials and Methods: In-hospital mortality was predicted at 48 hours using MIMIC-III, MIMIC-IV, and eICU.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-103126](https://www.construction-physics.com/p/reading-list-103126) | Source: Construction Physics
-
-**Confidence:** MED
-
-
-### 2. A New Kind of Chemistry
-
-**Summary:** Thanks to Kyle Schiller at Marathon Fusion for conversations and information that informed this essay.
-
-**Why it matters:** New development in a new kind of chemistry.
-
-**Link:** [https://www.construction-physics.com/p/a-new-kind-of-chemistry](https://www.construction-physics.com/p/a-new-kind-of-chemistry) | Source: Construction Physics
+**Link:** [http://arxiv.org/abs/2610.42126v1](http://arxiv.org/abs/2610.42126v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Strategy’s preferred-stock fix sets up renewed bitcoin buying, analysts say
+### 2. OrionLink: Single Sign-On with Oblivious Identity Brokers
 
-**Summary:** Strategy fell after Q3 earnings, but StoneX &amp; TD Cowen kept buy ratings, citing $4.83B cash reserve and more stable STRC preferred structure.
+**Summary:** Single Sign-On (SSO) is a federated authentication mechanism that improves user experience by enabling access to multiple services, or Relying Parties (RPs), through a single authentication at an Identity Provider (IdP).
 
-**Why it matters:** New development in strategy’s preferred-stock fix sets up renewed bitcoin buying, analysts say.
+**Why it matters:** To reduce integration complexity, many RPs rely on third-party Identity Brokers (Brokers) that aggregate numerous IdPs into a unified interface, thereby simplifying protocol management and interoperab
 
-**Link:** [https://www.theblock.co/news/business/2026-10-30-strategy-mstr-preferred-stock-bitcoin-buying-analysts-432214](https://www.theblock.co/news/business/2026-10-30-strategy-mstr-preferred-stock-bitcoin-buying-analysts-432214) | Source: The Block
+**Link:** [http://arxiv.org/abs/2610.41323v1](http://arxiv.org/abs/2610.41323v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Omniprediction for All Mixable Proper Losses and Beyond
+
+**Summary:** arXiv:2610.41023v1 Announce Type: new Abstract: Omniprediction concerns the task of making predictions that are simultaneously accurate with respect to different losses.
+
+**Why it matters:** Earlier results by [CV09] show that in an online learning setting, $O((|{F}||{L}|))$ regret is achievable simultaneously against every predictor in a finite predictor class ${F}$ and for every loss in
+
+**Link:** [https://arxiv.org/abs/2610.41023](https://arxiv.org/abs/2610.41023) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Trezor reports suspected hardware implant in Safe 5 sold by CryptoBilis
+### 4. Adaptive Personalization Under Preference Epistemic Uncertainty
 
-**Summary:** Trezor urged CryptoBilis buyers to migrate funds after receiving a credible report of a hardware implant inside a Safe 5 device.
+**Summary:** arXiv:2610.40930v1 Announce Type: new Abstract: Human preferences change over time: an established preference may remain valid over time, become uncertain as context shifts, or be explicitly revised.
 
-**Why it matters:** New development in trezor reports suspected hardware implant in safe 5 sold by cryptobilis.
+**Why it matters:** Effective personalization requires conversational AI to adapt its response strategy to evolving preferences rather than relying on passive memory retrieval.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-10-30-trezor-reports-suspected-hardware-implant-432196](https://www.theblock.co/news/ecosystems/2026-10-30-trezor-reports-suspected-hardware-implant-432196) | Source: The Block
+**Link:** [https://arxiv.org/abs/2610.40930](https://arxiv.org/abs/2610.40930) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Final Countdown to Midterm Elections, Tech Stocks Tank
+### 5. Exact Theory and Optimal Stepsizes for Stochastic Gradient Descent in Smooth Convex Minimization
 
-**Summary:** The news doesn’t stop when markets close.
+**Summary:** This work considers the design of stepsize schedules for stochastic gradient descent in smooth convex optimization.
 
-**Why it matters:** Hosts David Gura, Lisa Mateo and Nathan Hager bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York.
+**Why it matters:** Throughout, we assume that gradient noise is conditionally zero-mean with bounded variance.
 
-**Link:** [https://www.bloomberg.com/news/videos/2026-10-31/bloomberg-this-weekend-10-31-2026-video](https://www.bloomberg.com/news/videos/2026-10-31/bloomberg-this-weekend-10-31-2026-video) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2610.42048v1](http://arxiv.org/abs/2610.42048v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Homebrewed SLMs: Autoregressive and Masked Diffusion Language Models Built at Home for Portuguese
+### 1. TradeWar: A Benchmark for Execution-Grounded Trade Negotiation with Adaptive LLM Agents
 
-**Summary:** Building a language model of one's own no longer requires a data centre.
+**Summary:** Multi-turn negotiation remains a challenging problem for large language model (LLM) agents.
 
-**Why it matters:** This tutorial trains one from scratch, tokenizer included, on one consumer GPU, and shows how to tell whether it is good for the tasks of a specialist domain.
+**Why it matters:** While LLMs can conduct natural-language dialogue, existing benchmarks predominantly assess only agreement rates, overlooking whether negotiated commitments actually create value once executed.
 
-**Link:** [http://arxiv.org/abs/2610.40533v1](http://arxiv.org/abs/2610.40533v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. NEOPIC: A Neural Operator Framework for Particle-based Kinetic Plasma Simulations
-
-**Summary:** We introduce NEOPIC, a framework for learning the field operator in particle-based methods applied to kinetic plasma simulations.
-
-**Why it matters:** Its key novelty is a neural operator that acts directly on the empirical measure of the particles, rather than on a grid, and is evaluated at the particle positions.
-
-**Link:** [http://arxiv.org/abs/2610.40528v1](http://arxiv.org/abs/2610.40528v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Numerical Integration on Bounded Domains via Learned Reflected Diffusions
-
-**Summary:** We study high-dimensional integration on bounded convex domains.
-
-**Why it matters:** Given a non-negative integrand $r$, the goal is to estimate $Z=_{D}r(x)\, dx$ on $D R^d$.
-
-**Link:** [http://arxiv.org/abs/2610.40499v1](http://arxiv.org/abs/2610.40499v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Testimony from Timelines: Evidence-Grounded Significance Testing of Temporal Clinical Hypotheses
-
-**Summary:** Ask a language model whether sales tend to dip after a product recall, or whether one side effect tends to follow another after a vaccine, and it answers in a fluent sentence that reads like a finding, with no test behind it.
-
-**Why it matters:** Assertions about how events unfold across many cases fill the Web, and each is a temporal hypothesis that only a significance test over the right records can settle.
-
-**Link:** [http://arxiv.org/abs/2610.40619v1](http://arxiv.org/abs/2610.40619v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.42004v1](http://arxiv.org/abs/2610.42004v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. PIVOT: Progressive Intervention via Online Teacher Correction
+### 2. SecPO: Principled Adversarial Training for Prompt Injection Security
 
-**Summary:** Reinforcement learning from verifiable rewards (RLVR) is limited by sparse outcome-level feedback on hard reasoning tasks: when all rollouts in a group fail, rewards provide no learning signal.
+**Summary:** Recognized as a top threat to AI agents, prompt injection allows instructions from untrusted data (email, documents, websites) to manipulate the agent's operation.
 
-**Why it matters:** Stronger teachers can provide additional guidance, but this raises a central question: how can such signals be incorporated into RLVR to support successful rollouts while remaining learnable for the s
+**Why it matters:** The existing best-defended LLM, Meta-SecAlign, is trained with the DPO loss but still suffers from attack success rates (ASRs) approaching 100% under adaptive prompt injections.
 
-**Link:** [http://arxiv.org/abs/2610.40576v1](http://arxiv.org/abs/2610.40576v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2610.41998v1](http://arxiv.org/abs/2610.41998v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 3. Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions
+
+**Summary:** Multimodal Large Language Models (MLLMs) have achieved impressive performance across a wide range of reasoning tasks, yet it remains unclear whether their internal representations and decision criteria align with the latent structure of human cogniti
+
+**Why it matters:** In this work, we propose a novel framework to align MLLMs with the multidimensional mental representations underlying human similarity judgements.
+
+**Link:** [http://arxiv.org/abs/2610.41951v1](http://arxiv.org/abs/2610.41951v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 4. Steering Vectors as a Training Signal in LLM Post-Training
+
+**Summary:** arXiv:2610.40998v1 Announce Type: new Abstract: Steering vectors (SVs) are residual-stream directions that shift the behavior of LLMs when added to hidden states at inference time.
+
+**Why it matters:** While prior work has mainly used SVs as post-hoc controls, we ask whether the same directions can also guide parameter updates during post-training.
+
+**Link:** [https://arxiv.org/abs/2610.40998](https://arxiv.org/abs/2610.40998) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak
+
+**Summary:** arXiv:2610.40926v1 Announce Type: new Abstract: Automated red teaming trains an attacker large language model (LLM) to elicit harmful responses from a victim LLM, but reinforcement learning can collapse attackers onto a narrow set of prompts when att
+
+**Why it matters:** Such a collapse of attack diversity can bias safety evaluation toward repeatedly testing near-duplicate attack patterns rather than the underlying harmful intents.
+
+**Link:** [https://arxiv.org/abs/2610.40926](https://arxiv.org/abs/2610.40926) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-01. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-02. Items are ranked by automated relevance scoring; verify before acting.*
