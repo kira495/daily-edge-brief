@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-04
+# Daily Edge Brief — 2026-11-05
 
 ## TL;DR
 
-- arXiv:2611.00796v1 Announce Type: new Abstract: Post training for large reasoning models remains insufficient on challenging problems, whose correct trajectories are hard to sample. [Reasoning]
-- Finite element method (FEM) solvers are foundational to scientific and engineering simulation, yet their susceptibility to efficiency attacks remains largely unexplored. 
-- arXiv:2611.00515v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in dynamic financial trading, yet real-time trading benchmarks mainly evaluate agents by cumulative returns and risk-adjusted performance. [LLM]
-- arXiv:2611.00555v1 Announce Type: new Abstract: Does the level of test-time processing effort affect a language model's computational capability? [LLM] [Reasoning] [DeFi]
-- arXiv:2611.00638v1 Announce Type: new Abstract: Electrochemistry is central to solving many modern-day challenges, including energy storage systems for a sustainable future, and its advancement relies heavily on the data from past findings. [LLM] [Multimodal]
-- A zero-knowledge virtual machine (zkVM) lets an untrusted prover convince a verifier that a program, typically Rust compiled to RISC-V, ran correctly. 
+- arXiv:2611.05835v1 Announce Type: new Abstract: Firms using large language models under fixed budgets must decide which model to call and whether to retry a failed task. [LLM]
+- In this work, we evaluate a simple inference-time scaling approach based on turn-level best-of-N sampling () for large language model (LLM) agents on complex, long-horizon tasks. [LLM] [Scaling]
+- Under stochastic decoding, a single context can elicit many different answers from a language model. [LLM]
+- The web cannot tell whether a request comes from a person or from a program. 
+- arXiv:2611.05616v1 Announce Type: new Abstract: Training on large datasets motivates selecting which examples receive expensive training computation. 
+- arXiv:2611.05729v1 Announce Type: new Abstract: With scalable Laplacian solvers now available, the next frontier is to exploit them more effectively for high-quality hypergraph partitioning. [Security]
 
 ## AI Research
 
-### 1. Steer, Don't Tell: Breaking Reasoning Plateaus with Reachability-Aligned Self-Distillation
+### 1. Pathwise-Budgeted LLM Routing: Online Allocation with K-Bit Tail-Cost Learning
 
-**Summary:** arXiv:2611.00796v1 Announce Type: new Abstract: Post training for large reasoning models remains insufficient on challenging problems, whose correct trajectories are hard to sample.
+**Summary:** arXiv:2611.05835v1 Announce Type: new Abstract: Firms using large language models under fixed budgets must decide which model to call and whether to retry a failed task.
 
-**Why it matters:** Though prior works address this difficulty by integrating supervised fine tuning on expert trajectories with reinforcement learning, such external experts are not always available.
+**Why it matters:** Because a call's charge is revealed only after completion, one long response can exhaust the remaining budget and leave later tasks unserved.
 
-**Link:** [https://arxiv.org/abs/2611.00796](https://arxiv.org/abs/2611.00796) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 2. CloakFEM: Agentic FEM Code Generation for Red-Teaming Computational Resource Exhaustion
-
-**Summary:** Finite element method (FEM) solvers are foundational to scientific and engineering simulation, yet their susceptibility to efficiency attacks remains largely unexplored.
-
-**Why it matters:** An adversary can craft syntactically valid and runnable FEM programs that complete successfully while forcing excessive computational work, enabling computational denial-of-service (DoS) attacks.
-
-**Link:** [http://arxiv.org/abs/2611.04356v1](http://arxiv.org/abs/2611.04356v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. AStockArena: Beyond Returns, Can We Entrust Real Capital to the Decisions of Financial Agents?
-
-**Summary:** arXiv:2611.00515v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in dynamic financial trading, yet real-time trading benchmarks mainly evaluate agents by cumulative returns and risk-adjusted performance.
-
-**Why it matters:** Such outcome metrics cannot show whether trades are faithfully reported, supported by available evidence, and consistent with account states.
-
-**Link:** [https://arxiv.org/abs/2611.00515](https://arxiv.org/abs/2611.00515) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.05835](https://arxiv.org/abs/2611.05835) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Distinguishing among reasoning levels of GPT 5.5 Pro via a grammar lens benchmark
+### 2. On Turn-Level Best-of-N Sampling for Scaling LLM Agents
 
-**Summary:** arXiv:2611.00555v1 Announce Type: new Abstract: Does the level of test-time processing effort affect a language model's computational capability?
+**Summary:** In this work, we evaluate a simple inference-time scaling approach based on turn-level best-of-N sampling () for large language model (LLM) agents on complex, long-horizon tasks.
 
-**Why it matters:** A formal grammar-lens benchmark method, derived from the theory of computation, generates novel data at specified levels, each successively more computationally powerful than the levels below.
+**Why it matters:** We instantiate this using a generator-selector framework with two LLMs; at each turn, a generator model generates $N$ candidate actions and a selector model selects one of them, which is then executed
 
-**Link:** [https://arxiv.org/abs/2611.00555](https://arxiv.org/abs/2611.00555) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.06868v1](http://arxiv.org/abs/2611.06868v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 5. ElectroChemLLM: A Multimodal LLM Pipeline for High-Fidelity Electrochemical Informatics
+### 3. Context--Answer Metamodels: Forecasting LLM Activations Before the First Answer Token
 
-**Summary:** arXiv:2611.00638v1 Announce Type: new Abstract: Electrochemistry is central to solving many modern-day challenges, including energy storage systems for a sustainable future, and its advancement relies heavily on the data from past findings.
+**Summary:** Under stochastic decoding, a single context can elicit many different answers from a language model.
 
-**Why it matters:** Existing automated pipelines are limited by text-only architectures, context fragmentation, and numerical hallucinations - collectively preventing accurate, large-scale curation of property databases.
+**Why it matters:** Characterizing this variation typically requires many expensive autoregressive rollouts, each revealing only one realization.
 
-**Link:** [https://arxiv.org/abs/2611.00638](https://arxiv.org/abs/2611.00638) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.06837v1](http://arxiv.org/abs/2611.06837v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Clear Human Web: Where a Person Vouches for Every Client
+
+**Summary:** The web cannot tell whether a request comes from a person or from a program.
+
+**Why it matters:** Sites have checked the network address and puzzles in its place, and both have given way: automated traffic exceeds human traffic, and puzzles are solved for pay and by agents.
+
+**Link:** [http://arxiv.org/abs/2611.06286v1](http://arxiv.org/abs/2611.06286v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. LACS: Distribution-Sensitive Label-Agnostic Confidence Selection for Dynamic Data Pruning
+
+**Summary:** arXiv:2611.05616v1 Announce Type: new Abstract: Training on large datasets motivates selecting which examples receive expensive training computation.
+
+**Why it matters:** Fixed quotas determine the amount of pruning in advance, while absolute confidence cutoffs depend on the score scale.
+
+**Link:** [https://arxiv.org/abs/2611.05616](https://arxiv.org/abs/2611.05616) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Proving the Wrong Program: Miscompilations as a Threat to zkVM Guarantees
+### 1. RESHPart: Feedback-Reshaped Spectral Embedding for Hypergraph Partitioning
 
-**Summary:** A zero-knowledge virtual machine (zkVM) lets an untrusted prover convince a verifier that a program, typically Rust compiled to RISC-V, ran correctly.
+**Summary:** arXiv:2611.05729v1 Announce Type: new Abstract: With scalable Laplacian solvers now available, the next frontier is to exploit them more effectively for high-quality hypergraph partitioning.
 
-**Why it matters:** The proof covers the compiled binary, so a miscompilation can make a correct zkVM produce a valid proof of a computation that differs from the developer's source.
+**Why it matters:** In this work, we revisit spectral hypergraph partitioning from the perspective of spectral embedding geometry.
 
-**Link:** [http://arxiv.org/abs/2611.04701v1](http://arxiv.org/abs/2611.04701v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.05729](https://arxiv.org/abs/2611.05729) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 2. SenTrojan: Revealing Analog Hardware Trojan Attacks on Sensors
+
+**Summary:** Sensors bridge the physical and digital worlds, making their integrity critical to cyber-physical system security.
+
+**Why it matters:** Existing sensor attacks largely exploit unintended and sensor-specific physical vulnerabilities, limiting their generalizability and motivating a different threat model, i.e., whether an adversary can
+
+**Link:** [http://arxiv.org/abs/2611.06103v1](http://arxiv.org/abs/2611.06103v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 3. When Are Two SAE Latents the Same Feature?
+
+**Summary:** arXiv:2611.05655v1 Announce Type: new Abstract: Comparing sparse autoencoders (SAEs) requires connecting feature correspondence, differences between whole dictionaries, and uncertainty from finite evaluation data.
+
+**Why it matters:** We develop a framework that connects these tasks through an energy-weighted optimal-transport plan under a specified similarity geometry.
+
+**Link:** [https://arxiv.org/abs/2611.05655](https://arxiv.org/abs/2611.05655) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling`
+
+
+### 4. Overview of the NTCIR-19 SciClaimEval Task: Cross-modal Claim Verification in Scientific Papers
+
+**Summary:** arXiv:2611.06090v1 Announce Type: new Abstract: This paper presents an overview of SciClaimEval, a pilot task at NTCIR-19 on verifying scientific claims against the tables and figures of the papers in which they appear.
+
+**Why it matters:** Our dataset pairs authentic claims from 180 papers in machine learning, natural language processing, and medicine with contrastive versions of their tables and figures, one supporting the claim and on
+
+**Link:** [https://arxiv.org/abs/2611.06090](https://arxiv.org/abs/2611.06090) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. DeFi Explained
+### 5. Adapting Qwen3 to Tajik from 0.6B to 8B: Lower Text Loss Did Not Mean Better Understanding
 
-**Summary:** DeFi 201 explains decentralized finance as a connected protocol system.
+**Summary:** arXiv:2611.06062v1 Announce Type: new Abstract: Small LoRA adapters trained on Tajik news and books lowered Qwen3's Tajik text loss at every size we tried, from 0.6B to 8B, by 0.60 to 1.45 nats per token, but none of them improved Tajik reading compr
 
-**Why it matters:** It follows how DEXs and AMMs, liquidity pools, lending markets, yield aggregators, oracles, derivatives and DAO governance fit together, and where composability creates systemic risk.
+**Why it matters:** On Belebele the 1.7B and 8B adapters left accuracy unchanged and the 4B adapter lowered it by 3.7 points; at 0.6B the score rose by 4.2 points but sits near chance and coincides with a change in which
 
-**Link:** [https://www.theblock.co/learn/defi/defi-explained-432391](https://www.theblock.co/learn/defi/defi-explained-432391) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Ethereum Layer 2 Aztec gets Tierra V6 upgrade to support faster private apps
-
-**Summary:** Aztec Foundation has rolled out Tierra V6, saying it fixes earlier security issues and doubles the speed of private transaction proof generation.
-
-**Why it matters:** New development in ethereum layer 2 aztec gets tierra v6 upgrade to support faster private apps.
-
-**Link:** [https://www.theblock.co/news/defi/2026-11-03-ethereum-l2-aztec-tierra-v6-upgrade-private-apps-432399](https://www.theblock.co/news/defi/2026-11-03-ethereum-l2-aztec-tierra-v6-upgrade-private-apps-432399) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Liquid restores 1:1 Bitcoin backing, but wallet refills remain manual
-
-**Summary:** SideSwap reports full L-BTC backing, while customer payouts still depend on its own Bitcoin wallet and manual refills.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/liquid-restores-11-bitcoin-backing-but-wallet-refills-remain-manual/](https://cryptoslate.com/liquid-restores-11-bitcoin-backing-but-wallet-refills-remain-manual/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2611.06062](https://arxiv.org/abs/2611.06062) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
-
-
-### 5. Bitcoin investors could pay the price as the Federal Reserve tightens bank lending rules
-
-**Summary:** The Fed&#039;s November 2 survey shows tougher approvals alongside stronger nonbank demand, with no evidence of forced Bitcoin sales.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/bitcoin-investors-could-pay-the-price-as-the-federal-reserve-tightens-bank-lending-rules/](https://cryptoslate.com/bitcoin-investors-could-pay-the-price-as-the-federal-reserve-tightens-bank-lending-rules/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. GUILD: Guided Iterative Data Collection for Imitation Learning
+### 1. AI-Driven SaaS Platform Integration: AI Express for Unified Generative AI Services with Pay-As-You-Go Credit Systems and Scalable Microservice Architecture
 
-**Summary:** Imitation learning policies in robotics are trained on datasets collected through costly real-world teleoperation.
+**Summary:** arXiv:2611.05389v1 Announce Type: new Abstract: Generative AI is currently fragmented, with separate subscriptions required for text generation, image synthesis, and code assistance, leading to high costs and workflow disruptions.
 
-**Why it matters:** Often, the data-collection process is unguided, relying on the teleoperator's intuition, resulting in data that contributes little to overall policy performance.
+**Why it matters:** AI Express is a SaaS platform that consolidates these capabilities into a unified pay-as-you-go service.
 
-**Link:** [http://arxiv.org/abs/2611.05368v1](http://arxiv.org/abs/2611.05368v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Humanized but Still True? Auditing Facts and Detection in AI-Text Humanizers
-
-**Summary:** arXiv:2611.00359v1 Announce Type: new Abstract: AI "humanizers" rewrite machine-generated text so that detectors classify it as human-written.
-
-**Why it matters:** Public leaderboards score evasion and embedding similarity, but not whether checkable details survive.
-
-**Link:** [https://arxiv.org/abs/2611.00359](https://arxiv.org/abs/2611.00359) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.05389](https://arxiv.org/abs/2611.05389) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. False Reassurance in LLM Severe-Weather Guidance: A Replayable Evaluation Against Real NWS Alerts
+### 2. Navigating Disagreement Among Criteria for Evaluating Explanation Faithfulness
 
-**Summary:** An LLM assistant that cannot see official severe-weather alerts may tell users that conditions are calm while a warning is active.
+**Summary:** Faithfulness requires that algorithmic explanations accurately reflect the model's behavior.
 
-**Why it matters:** We call this false reassurance and measure it by replaying 117 frozen cases built from real U.S.
+**Why it matters:** Yet existing operationalizations of faithfulness can disagree about whether the same explanation is faithful, leaving developers and auditors to choose among conflicting evaluations.
 
-**Link:** [http://arxiv.org/abs/2611.05290v1](http://arxiv.org/abs/2611.05290v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Averaging Collusion Breaks Traceability in Personalized Neural Audio Watermarking
-
-**Summary:** Personalized neural audio watermarking systems embed user-specific payloads into audio to trace the user associated with a leaked or misused copy.
-
-**Why it matters:** Existing evaluations mainly assume access to a single personalized copy, but real-world distribution may expose multiple copies of the same recording.
-
-**Link:** [http://arxiv.org/abs/2611.04400v1](http://arxiv.org/abs/2611.04400v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.06846v1](http://arxiv.org/abs/2611.06846v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Random Is Almost Enough? Stable and Low-Cost Benchmark Compression via BestRand
+### 3. Thermally Conditioned Time-Series Forecasting of Grain Growth in Polycrystalline Materials
 
-**Summary:** arXiv:2611.00883v1 Announce Type: new Abstract: Benchmark compression reduces the often prohibitive time and cost of model evaluation by evaluating models on a small benchmark subset that closely matches full-benchmark results.
+**Summary:** Grain growth during heat treatment strongly affects the microstructure of polycrystalline materials and, consequently, their mechanical properties.
 
-**Why it matters:** To quantify estimation error, we derive an accurate analytical approximation to the error distribution when estimating full-benchmark scores from a subset, showing that most subsets yield small errors
+**Why it matters:** Although numerical methods such as front-tracking or front-capturing simulations can accurately describe grain growth, their high computational cost limits their use for long or non-isothermal thermal
 
-**Link:** [https://arxiv.org/abs/2611.00883](https://arxiv.org/abs/2611.00883) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.06843v1](http://arxiv.org/abs/2611.06843v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Microstructure`
+
+
+### 4. Beyond accuracy: what AI assurance needs to establish in public services
+
+**Summary:** Public bodies increasingly rely on AI-produced evidence, including classifications, summaries and assessments.
+
+**Why it matters:** These outputs can inform policy decisions and service delivery, making their reliability a matter of public accountability.
+
+**Link:** [http://arxiv.org/abs/2611.06655v1](http://arxiv.org/abs/2611.06655v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. FedSharp: Byzantine Robust Decentralized Federated Learning Under Noisy Channel
+
+**Summary:** arXiv:2611.05546v1 Announce Type: new Abstract: Decentralized federated learning (DFL) eliminates the central aggregation server but remains vulnerable to data heterogeneity, Byzantine attacks, and channel noise.
+
+**Why it matters:** We show that noise accumulates as models propagate across nodes, becoming increasingly significant as the learning rate decays.
+
+**Link:** [https://arxiv.org/abs/2611.05546](https://arxiv.org/abs/2611.05546) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security` `Rates`
 
 
 ## Deep Cuts
 
-### 1. Aligning Language Models with General Preferences: An Empirical Study of Direct Nash Optimization
+### 1. When to Ask, When to Answer: Strategic Clarification for Ambiguous Reference Resolution in Dialogue
 
-**Summary:** Direct Nash Optimization (DNO) aligns a language model to a general preference function by approximating the Nash equilibrium of a two-player preference game.
+**Summary:** arXiv:2611.05517v1 Announce Type: new Abstract: For humans, referential disambiguation is a collaborative process involving clarification questions asked when they will meaningfully change the outcome.
 
-**Why it matters:** Its practical variant, DNO-Prct, iterates on-policy sampling, LLM-based rating of the samples together with a teacher's gold response, large-margin preference-pair selection and a DPO-style contrastiv
+**Why it matters:** However, large language models (LLMs) have been shown to be biased toward premature answering, preferring definite single-turn responses over more clarification exchanges.
 
-**Link:** [http://arxiv.org/abs/2611.05373v1](http://arxiv.org/abs/2611.05373v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.05517](https://arxiv.org/abs/2611.05517) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Adversarial Speculative Reasoning Improves Long Horizon Agents
-
-**Summary:** Speculative decoding has been treated purely as a systems optimization that speeds up large language model decoding without changing the model behavior.
-
-**Why it matters:** Under this view, the growing effort to train better draft models has been focused solely on acceptance rate.
-
-**Link:** [http://arxiv.org/abs/2611.05345v1](http://arxiv.org/abs/2611.05345v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. Whose Effect Is It? How Objectives Inflate Learned Subspace Interventions
+### 2. Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis
 
-**Summary:** Interpretability often locates concepts by copying part of a language model's state from one input into another (activation patching).
+**Summary:** arXiv:2611.05720v1 Announce Type: new Abstract: Search can help LLM agents correct mistakes, but their starting conditions may shape which evidence they find and use.
 
-**Why it matters:** A larger output change counts as stronger evidence that this part carries the concept.
+**Why it matters:** Drawing on cognitive-bias paradigms, we develop a controlled search harness to examine result order, records of prior work, and initial hypotheses while holding each question and document collection f
 
-**Link:** [http://arxiv.org/abs/2611.05033v1](http://arxiv.org/abs/2611.05033v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.05720](https://arxiv.org/abs/2611.05720) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Right Tool, Wrong Parameters: Defending LLM Agents Against Parameter Poisoning
+### 3. CounterFactual Retrieval for Evidence-Aware Individual Animal Identification
 
-**Summary:** Indirect Prompt Injection (IPI) poses a critical threat to LLM agents.
+**Summary:** Automated identification of individual animals is moving from small curated studies toward shared benchmarks and reusable foundation models.
 
-**Why it matters:** Existing defenses largely focus on whether an injection induces a new tool invocation or unintended action.
+**Why it matters:** This progress is useful, but current evaluation leaves the evidence behind a match unresolved, i.e., high retrieval accuracy does not show whether a model used animal features or identity-correlated s
 
-**Link:** [http://arxiv.org/abs/2611.04673v1](http://arxiv.org/abs/2611.04673v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings
-
-**Summary:** arXiv:2611.00172v1 Announce Type: new Abstract: Embedding models underpin virtually every modern AI system, from search engines to recommendation systems.
-
-**Why it matters:** Despite shared mathematical foundations, research on embedding models remains fragmented by modality: the communities develop largely in isolation, seldom exchanging insights.
-
-**Link:** [https://arxiv.org/abs/2611.00172](https://arxiv.org/abs/2611.00172) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.06864v1](http://arxiv.org/abs/2611.06864v1) | Source: arXiv
 
 **Confidence:** MED
 
 
+### 4. CompressionBench: How can your coding agents compress LLMs?
+
+**Summary:** Recursive self-improvement requires AI systems to improve the models and infrastructure used by subsequent systems.
+
+**Why it matters:** LLM compression offers a concrete efficiency objective: retain a pretrained model's behavior within a smaller model storage budget.
+
+**Link:** [http://arxiv.org/abs/2611.06858v1](http://arxiv.org/abs/2611.06858v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 5. Route First, See Later: Enabling Vision Agents to Reason Scientifically by Separating Routing Policy from Action Spaces
+
+**Summary:** Scientific image-analysis workflows require agents to select among diverse capabilities like description, detection, counting, and segmentation.
+
+**Why it matters:** Current multi-tool architectures conflate intent interpretation with visual execution, masking whether a failure arises from flawed reasoning (misrouting) or failed perception (invalid tool execution)
+
+**Link:** [http://arxiv.org/abs/2611.06760v1](http://arxiv.org/abs/2611.06760v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-05. Items are ranked by automated relevance scoring; verify before acting.*
