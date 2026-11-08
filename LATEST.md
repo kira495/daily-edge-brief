@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-07
+# Daily Edge Brief — 2026-11-08
 
 ## TL;DR
 
-- Coding agents are among the most economically consequential deployments of LLMs to date, making reliable evaluation increasingly important. [LLM] [Scaling]
-- Humanoid robots are typically trained as solitary agents, leaving them unable to coordinate physically with human partners who naturally anticipate and adjust to one another. [Robotics]
-- Much of human culture is tacit and is typically learned through situated social interaction. [LLM]
-- LLM agents can exploit web vulnerabilities fast enough that patching may come too late. [LLM] [Security]
-- Neural networks are likely to be among the most consequential artefacts in human history. [DeFi]
-- Non-qualified buyers face a 300,000-ruble annual cap per intermediary and testing, while Moscow Exchange plans a December pilot. 
+- Multi-modal large language models (MLLMs) with impressive perception and understanding capabilities will enable a range of downstream applications. [LLM]
+- Mapping behavioral intelligence in malware analysis reports to ATT&CK techniques supports threat analysis and defense, but reliable identification remains challenging. [LLM] [Reasoning]
+- AI-Scientists arrived, but a world for them to grow in did not. 
+- ML code should run where researchers choose, not where it was first written. 
+- To interpret a direction in a language model's residual stream, we can look for text that strongly activates it. [LLM] [Scaling]
+- The dated comparison pairs a reserve rebound with shrinking dollar-token circulation, leaving the link to Bitcoin buying unestablished. [Rates]
 
 ## AI Research
 
-### 1. Benchmarks as Software: Terminal-Bench and the Case for Continuous Benchmarks
+### 1. ProQuant: Progressive Quantization-aware Training for Edge MLLMs
 
-**Summary:** Coding agents are among the most economically consequential deployments of LLMs to date, making reliable evaluation increasingly important.
+**Summary:** Multi-modal large language models (MLLMs) with impressive perception and understanding capabilities will enable a range of downstream applications.
 
-**Why it matters:** Yet even benchmarks that are carefully validated at release can become stale.
+**Why it matters:** However, their substantial computational and memory requirements hinder the real-world implementation, particularly for resource-constrained edge devices.
 
-**Link:** [http://arxiv.org/abs/2611.08417v1](http://arxiv.org/abs/2611.08417v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 2. Social Humanoid: Socially Responsive Human-Humanoid Interaction
-
-**Summary:** Humanoid robots are typically trained as solitary agents, leaving them unable to coordinate physically with human partners who naturally anticipate and adjust to one another.
-
-**Why it matters:** To bridge this gap, we present Social Humanoid, a hierarchical system that generates and executes socially responsive whole-body motion on a 29-DoF Unitree G1 conditioned on a human partner's motion.
-
-**Link:** [http://arxiv.org/abs/2611.08407v1](http://arxiv.org/abs/2611.08407v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 3. Cultural Adaptation within Repeated Social Interactions
-
-**Summary:** Much of human culture is tacit and is typically learned through situated social interaction.
-
-**Why it matters:** As LLMs are deployed as interactive agents across diverse communities, assessing their cultural competence demands moving beyond existing question-answering approaches, shifting from what they know to
-
-**Link:** [http://arxiv.org/abs/2611.08334v1](http://arxiv.org/abs/2611.08334v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.08216v1](http://arxiv.org/abs/2611.08216v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. A Gingerbread House for LLM Agents: Source-Planned Honeypots That Lure Autonomous Attackers into an Isolated Shadow
+### 2. MEvince: Knowledge-Constrained LLM Reasoning for Technique Identification from Malware Reports
 
-**Summary:** LLM agents can exploit web vulnerabilities fast enough that patching may come too late.
+**Summary:** Mapping behavioral intelligence in malware analysis reports to ATT&CK techniques supports threat analysis and defense, but reliable identification remains challenging.
 
-**Why it matters:** Deception against such agents has mostly lured them away from a real target that stays reachable.
+**Why it matters:** Supporting evidence is often scattered across long, heterogeneous reports, while closely related techniques share behavioral cues and differ only in subtle but decisive details.
 
-**Link:** [http://arxiv.org/abs/2611.07611v1](http://arxiv.org/abs/2611.07611v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.07486v1](http://arxiv.org/abs/2611.07486v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety
+### 3. Scientist World: Grow a Research World for AI-Scientists
 
-**Summary:** Neural networks are likely to be among the most consequential artefacts in human history.
+**Summary:** AI-Scientists arrived, but a world for them to grow in did not.
 
-**Why it matters:** As these systems become more capable and autonomous, their potential to cause societal harm also grows, making AI safety one of the defining challenges of our time.
+**Why it matters:** Human scientists take theirs for granted $-$ centuries of open problems and shared ideas, waiting in the scientific literature.
 
-**Link:** [http://arxiv.org/abs/2611.08438v1](http://arxiv.org/abs/2611.08438v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.08478v1](http://arxiv.org/abs/2611.08478v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED
+
+
+### 4. XStack: A Benchmark for ML Repo Migration
+
+**Summary:** ML code should run where researchers choose, not where it was first written.
+
+**Why it matters:** Today, machine learning code mainly lives in two ecosystems, PyTorch on NVIDIA GPUs and JAX on Google TPUs.
+
+**Link:** [http://arxiv.org/abs/2611.08472v1](http://arxiv.org/abs/2611.08472v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Towards interpreting any residual stream direction by scaling activation inversion
+
+**Summary:** To interpret a direction in a language model's residual stream, we can look for text that strongly activates it.
+
+**Why it matters:** But when such text is found by scanning a corpus, it is limited to what that corpus contains.
+
+**Link:** [http://arxiv.org/abs/2611.08465v1](http://arxiv.org/abs/2611.08465v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. Moscow Exchange sets Dec. 1 to launch Bitcoin and Ethereum trading
+### 1. Stablecoin contraction forces Bitcoin drop despite Fed reserve gains
 
-**Summary:** Non-qualified buyers face a 300,000-ruble annual cap per intermediary and testing, while Moscow Exchange plans a December pilot.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/moscow-exchange-sets-dec-1-to-launch-bitcoin-and-ethereum-trading/](https://cryptoslate.com/moscow-exchange-sets-dec-1-to-launch-bitcoin-and-ethereum-trading/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 2. Strive’s bitcoin gains drive $509 million Q3 profit as BTC buying ramps up
-
-**Summary:** Strive’s bitcoin stash reached 43,124 BTC as its shares continued to slide despite a profitable third quarter.
-
-**Why it matters:** New development in strive’s bitcoin gains drive $509 million q3 profit as btc buying ramps up.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-06-strives-bitcoin-gains-509-million-q3-profit-btc-buying-ramps-up-435907](https://www.theblock.co/news/business/2026-11-06-strives-bitcoin-gains-509-million-q3-profit-btc-buying-ramps-up-435907) | Source: The Block
-
-**Confidence:** MED
-
-
-### 3. Bitcoin erases post-election gains as Wall Street selloff triggers over $1 billion in crypto liquidations
-
-**Summary:** Bitcoin fell 6% to $75,700 and ether 7% as a Nasdaq selloff hit crypto, triggering $1.03 billion in liquidations.
-
-**Why it matters:** New development in bitcoin erases post-election gains as wall street selloff triggers over $1 billion in crypto liquidations.
-
-**Link:** [https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434](https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Anchorage Digital seeks CFTC swap dealer registration for crypto options business
-
-**Summary:** Anchorage Digital has applied for CFTC swap dealer registration and plans to offer European-style bitcoin and ether options if approved.
-
-**Why it matters:** New development in anchorage digital seeks cftc swap dealer registration for crypto options business.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-05-anchorage-digital-seeks-cftc-swap-dealer-registration-for-crypto-options-business-434437](https://www.theblock.co/news/business/2026-11-05-anchorage-digital-seeks-cftc-swap-dealer-registration-for-crypto-options-business-434437) | Source: The Block
-
-**Confidence:** MED
-
-
-### 5. EIP-8037 state-gas rules force Ethereum dApps to rewrite billing
-
-**Summary:** A November 6 appeal asks projects to test gas assumptions and report repair options that could shape Glamsterdam’s specifications.
+**Summary:** The dated comparison pairs a reserve rebound with shrinking dollar-token circulation, leaving the link to Bitcoin buying unestablished.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/eip-8037-state-gas-rules-force-ethereum-dapps-to-rewrite-billing/](https://cryptoslate.com/eip-8037-state-gas-rules-force-ethereum-dapps-to-rewrite-billing/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/stablecoin-contraction-forces-bitcoin-drop-despite-fed-reserve-gains/](https://cryptoslate.com/stablecoin-contraction-forces-bitcoin-drop-despite-fed-reserve-gains/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-## Markets / Tech / Finance
-
-### 1. 2026.45: Falling Leaves (and Stocks)
-
-**Summary:** The best Stratechery content from the week of November 2, 2026, including AI on the ballot, a Google state of the union, and China.
-
-**Why it matters:** New development in 2026.45.
-
-**Link:** [https://stratechery.com/2026/falling-leaves-and-stocks/](https://stratechery.com/2026/falling-leaves-and-stocks/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 2. The Gold Rush in AI4Math, II: What are signatures of AI-assisted Proofs?
+### 2. Nigeria’s central bank introduces stablecoin licensing rules, bans algorithmic versions
 
-**Summary:** The growing use of AI in mathematics raises a question: can we detect AI involvement in proofs, separately from AI assistance with writing?
+**Summary:** Nigeria's central bank issued new virtual asset regulations requiring stablecoin issuers and other service providers to obtain local licenses.
 
-**Why it matters:** Historical arXiv papers, recent papers disclosing substantive AI use, and manuscripts released by OpenAI provide a rich empirical basis for studying this question.
+**Why it matters:** New development in nigeria’s central bank introduces stablecoin licensing rules, bans algorithmic versions.
 
-**Link:** [http://arxiv.org/abs/2611.08412v1](http://arxiv.org/abs/2611.08412v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/regulation/2026-11-06-nigerias-central-bank-introduces-stablecoin-licensing-rules-bans-algorithmic-versions-435867](https://www.theblock.co/news/regulation/2026-11-06-nigerias-central-bank-introduces-stablecoin-licensing-rules-bans-algorithmic-versions-435867) | Source: The Block
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Stealthy Malicious Interference Detection in UAV Formations: A Power-Domain Signaling Game Approach
+### 3. Semiconductor: Definition, Types, Examples, and Applications
 
-**Summary:** Reliable intra-swarm communication is fundamental to cooperative sensing, control, and mission execution in unmanned aerial vehicle (UAV) swarms.
+**Summary:** Aug 8, 2025 · What is a semiconductor.
 
-**Why it matters:** In open low-altitude shared-spectrum environments, coexisting UAVs may cause benign interference through spectrum reuse and signal leakage, while jamming UAVs may deliberately degrade critical intra-s
+**Why it matters:** What is it used for.
 
-**Link:** [http://arxiv.org/abs/2611.07977v1](http://arxiv.org/abs/2611.07977v1) | Source: arXiv
+**Link:** [https://www.sciencefacts.net/semiconductor.html](https://www.sciencefacts.net/semiconductor.html) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. An Interview With Intuit CEO Sasan Goodarzi About Accounting and AI
+### 4. Bitcoin ETFs flip negative for 2026 after $1.28 billion outflow week, worst since June
 
-**Summary:** An interview with Intuit CEO Sasan Goodarzi about the working for one of tech's oldest software companies, and how Intuit is leaning into the AI paradigm shift.
+**Summary:** BlackRock's IBIT accounted for 98% of Friday's outflows, with $403 million leaving the industry-leading fund.
 
-**Why it matters:** New development in an interview with intuit ceo sasan goodarzi about accounting and ai.
+**Why it matters:** New development in bitcoin etfs flip negative for 2026 after $1.28 billion outflow week, worst since june.
 
-**Link:** [https://stratechery.com/2026/an-interview-with-intuit-ceo-sasan-goodarzi-about-accounting-and-ai/](https://stratechery.com/2026/an-interview-with-intuit-ceo-sasan-goodarzi-about-accounting-and-ai/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984](https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984) | Source: The Block
 
 **Confidence:** MED
 
 
-### 5. AI on the Ballot
+### 5. Elliptic says Binance hackers swapped stolen tokens for $124M in bitcoin, exchange plans more withdrawal reopenings
 
-**Summary:** Data Centers were on the ballot, and they lost in a major way; what does it mean if American opposition to building is permanent?
+**Summary:** Elliptic says little of the stolen crypto has likely been cashed out, while $2.85 billion remains frozen.
 
-**Why it matters:** New development in ai on the ballot.
+**Why it matters:** New development in elliptic says binance hackers swapped stolen tokens for $124m in bitcoin, exchange plans more withdrawal reopenings.
 
-**Link:** [https://stratechery.com/2026/ai-on-the-ballot/](https://stratechery.com/2026/ai-on-the-ballot/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930](https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. How Do Building Codes Affect the Price of Housing?
+
+**Summary:** A great deal of effort has gone into understanding the regulatory burden on housing construction, and the extent to which it contributes to high housing prices.
+
+**Why it matters:** New development in how do building codes affect the price of housing?.
+
+**Link:** [https://www.construction-physics.com/p/how-do-building-codes-affect-the](https://www.construction-physics.com/p/how-do-building-codes-affect-the) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 2. NV Access | Download NVDA
+
+**Summary:** Purchase support for NVDA, and get the help you need when you need it via the phone or your preferred online option (eg Google …
+
+**Why it matters:** New development in nv access | download nvda.
+
+**Link:** [https://www.nvaccess.org/download/](https://www.nvaccess.org/download/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 3. MEXC sees $126 million outflows as US targets exchange over $16.7 billion in suspected illicit transactions
+
+**Summary:** FinCEN’s order starts 30 days after Federal Register publication and gives covered institutions limited discretion over unsolicited crypto receipts.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/mexc-sees-126-million-outflows-as-us-targets-exchange-over-16-7-billion-in-suspected-illicit-transactions/](https://cryptoslate.com/mexc-sees-126-million-outflows-as-us-targets-exchange-over-16-7-billion-in-suspected-illicit-transactions/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Higher wages don’t have to mean higher inflation. That could matter for Bitcoin
+
+**Summary:** Preliminary Q3 productivity outpaced hourly compensation, offering a cost counterpoint while inflation keeps the Fed cautious.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/higher-wages-dont-have-to-mean-higher-inflation-that-could-matter-for-bitcoin/](https://cryptoslate.com/higher-wages-dont-have-to-mean-higher-inflation-that-could-matter-for-bitcoin/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. AI Slump Revives Asia’s Forgotten Trades From China to India
+
+**Summary:** The unraveling of the AI trade after the US midterm elections is forcing investors to rethink their Asia playbook, reviving demand for out-of-favor Chinese and Indian stocks as well as companies poised to benefit from easing inflation and trade tensi
+
+**Why it matters:** New development in ai slump revives asia’s forgotten trades from china to india.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-11-08/ai-slump-revives-asia-s-forgotten-trades-from-china-to-india](https://www.bloomberg.com/news/articles/2026-11-08/ai-slump-revives-asia-s-forgotten-trades-from-china-to-india) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. The Power of Meta Access in the Software of the Future --- Demonstrated on LLM Chat UIs and Chat AI
+### 1. Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing
 
-**Summary:** Chat remains the default surface for many large language model (LLM) tasks, even as agentic tools such as OpenCode excel at coding and automation.
+**Summary:** Vision-Language-Action models (VLAs) enable general-purpose embodied intelligence, but their performance is brittle under distribution shift, where unanticipated failures can damage equipment or endanger people.
 
-**Why it matters:** Yet the model sees the current dialogue but not the workspace around it.
+**Why it matters:** Deploying VLAs in real-world systems therefore requires a runtime monitor that is timely, calibrated, and informative while being efficient enough to run on the edge.
 
-**Link:** [http://arxiv.org/abs/2611.08428v1](http://arxiv.org/abs/2611.08428v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.08425v1](http://arxiv.org/abs/2611.08425v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. StepBack: Step-Level Error-Localized Resampling for Efficient Test-Time Reasoning
-
-**Summary:** Self-consistency (SC) is a widely used decoding strategy for improving chain-of-thought reasoning, but it requires sampling many complete reasoning trajectories with a preset budget.
-
-**Why it matters:** Its efficient variants reduce the cost mainly by stopping full-trajectory sampling early or distributing the number of samples across questions.
-
-**Link:** [http://arxiv.org/abs/2611.08403v1](http://arxiv.org/abs/2611.08403v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `Robotics` `Multimodal`
 
 
-### 3. Spectral and Subspace Dynamics of LoRA in Supervised Fine-Tuning and Reinforcement Learning
+### 2. Learning a patient world model for health system simulation in intensive care
 
-**Summary:** Low-rank adaptation (LoRA) is commonly used in both supervised fine-tuning (SFT) and reinforcement learning (RL), often under similar optimizer settings.
+**Summary:** Designing healthcare strategies requires anticipating their clinical and operational consequences before implementation, a task that often relies on health system simulation.
 
-**Why it matters:** Yet, how the different dynamics of the two stages manifest in the low-rank increment that LoRA optimizes remains unclear.
+**Why it matters:** Such a simulation necessitates modeling how patient states evolve and generate care demands.
 
-**Link:** [http://arxiv.org/abs/2611.08414v1](http://arxiv.org/abs/2611.08414v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.08392v1](http://arxiv.org/abs/2611.08392v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model
-
-**Summary:** Multimodal language models can simulate different observers, yet it remains unclear how assigned perspectives reshape their internal representations and whether these changes govern their judgements.
-
-**Why it matters:** Here, we investigate the representational geometry of persona-conditioned visual interestingness in Qwen3-VL-8B-Instruct.
-
-**Link:** [http://arxiv.org/abs/2611.08262v1](http://arxiv.org/abs/2611.08262v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Terminal-style Mathematical Modeling Bench: The First Agentic and Verifiable Benchmark for Mathematical Modeling
+### 3. Adversarial Training with Large Step Sizes: Implicit Bias, Optimization, and Sharpness
 
-**Summary:** Mathematical modeling turns an open-ended real-world problem into assumptions, a model, a solution, and a defended recommendation, and its answers matter only if they are both close to a credible reference and physically feasible; existing benchmarks
+**Summary:** Adversarial Training (AT) is an important method for improving model robustness.
 
-**Why it matters:** We introduce TB-MathModel (the Terminal-style Mathematical Modeling Bench), the first benchmark to make complete contest-style modeling problems agent
+**Why it matters:** We study the dynamics of deterministic Gradient Descent (GD) in AT.
 
-**Link:** [http://arxiv.org/abs/2611.08237v1](http://arxiv.org/abs/2611.08237v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.08457v1](http://arxiv.org/abs/2611.08457v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
+
+
+### 4. Data-driven discovery of intrinsic Lie point symmetries of differential equation systems
+
+**Summary:** Discovering continuous symmetries directly from differential-equation data can reveal geometric structure for model reduction and scientific machine learning without symbolic determining equations or a closed-form representation of the governing syst
+
+**Why it matters:** We formulate intrinsic Lie point-symmetry discovery as an operator-theoretic problem on sampled jet-space data.
+
+**Link:** [http://arxiv.org/abs/2611.08421v1](http://arxiv.org/abs/2611.08421v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Module-Aware Optimization for Graph Neural Networks
+
+**Summary:** Different optimizers impose different geometries on parameter updates.
+
+**Why it matters:** Adaptive methods such as Adam and AdamW use coordinate-wise updates, while matrix-aware optimizers such as Muon utilize weight-matrix structure through orthogonalized updates.
+
+**Link:** [http://arxiv.org/abs/2611.08379v1](http://arxiv.org/abs/2611.08379v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-07. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-08. Items are ranked by automated relevance scoring; verify before acting.*
