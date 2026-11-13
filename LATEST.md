@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-12
+# Daily Edge Brief — 2026-11-13
 
 ## TL;DR
 
-- Privacy concerns have been raised in Large Language Models (LLM) inference when models are deployed in Cloud Service Providers (CSP). [LLM] [Regulation]
-- Business process automation runs the same Standard Operating Procedure (SOP) again and again on new inputs. [LLM] [Reasoning]
-- Energy-based models (EBMs) define a distribution through a scalar energy, $p_θ(x)(-E_θ(x))$, and are usually presented as one model family among many. [DeFi]
-- Retrieval-augmented systems often retrieve passages that are accurate and relevant but state the answer at a coarser level of granularity than the question requires. [LLM] [DeFi]
-- Foundation models trained on large unlabeled corpora develop emergent capabilities, tasks that go beyond the training objective. [Multimodal]
-- Bitcoin is facing a fresh liquidity squeeze as mounting losses among recent buyers threaten to derail its recovery. 
+- On-device inference requires kernels that make effective use of local accelerators. [Scaling]
+- Decision models answer a question with a typed output, such as a choice among options with a probability for each, so one model can choose an agent's actions, evaluate actions already taken, or score every action to teach a policy with reinforcement  [LLM]
+- Reinforcement learning with verifiable rewards (RLVR) typically relies on a verifier that can reliably judge whether sampled solutions are correct. 
+- Oral exams are compelling because (1) students can be asked to provide their reasoning for an answer and (2) their interactive nature permits follow-up questions to resolve ambiguous answers. [LLM] [Reasoning]
+- Remasking allows diffusion language models to revisit generated text, but effective correction requires knowing when and what to revise. [LLM]
+- Structured Electronic Health Records (EHR) models typically treat each clinical concept as a dataset-specific token, discarding the natural-language semantics associated with the event. [LLM] [Security]
 
 ## AI Research
 
-### 1. MOAI: Module-Optimizing Architecture for non-interactive secure transformer Inference
+### 1. Metal Sandbox: Isolated Execution and Command Scheduling for GPU Coding Agents on Apple Silicon
 
-**Summary:** Privacy concerns have been raised in Large Language Models (LLM) inference when models are deployed in Cloud Service Providers (CSP).
+**Summary:** On-device inference requires kernels that make effective use of local accelerators.
 
-**Why it matters:** Homomorphic encryption (HE) offers a promising solution by enabling secure inference directly over encrypted inputs.
+**Why it matters:** Efficient training and evaluation of models that generate Apple Metal kernels benefit from native macOS tools and concurrent agent sessions.
 
-**Link:** [http://arxiv.org/abs/2611.13641v1](http://arxiv.org/abs/2611.13641v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.17294v1](http://arxiv.org/abs/2611.17294v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 2. ReTrace: Distilling Tool-Using Agents into Planner-Free Workflows
+### 2. Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents
 
-**Summary:** Business process automation runs the same Standard Operating Procedure (SOP) again and again on new inputs.
+**Summary:** Decision models answer a question with a typed output, such as a choice among options with a probability for each, so one model can choose an agent's actions, evaluate actions already taken, or score every action to teach a policy with reinforcement 
 
-**Why it matters:** Large Language Model (LLM) agents can follow an SOP written in natural language, but they call an LLM to choose every step of every run, which adds latency and cost at scale.
+**Why it matters:** Prior work has studied them mainly as actors, judging their usefulness by how well they act.
 
-**Link:** [http://arxiv.org/abs/2611.14492v1](http://arxiv.org/abs/2611.14492v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.17167v1](http://arxiv.org/abs/2611.17167v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Negative-Only Policy Optimization for One-Sided Verifiable Rewards
+
+**Summary:** Reinforcement learning with verifiable rewards (RLVR) typically relies on a verifier that can reliably judge whether sampled solutions are correct.
+
+**Why it matters:** However, in many realistic settings, complete verification is generally unavailable, while cheap checks can only falsify failures.
+
+**Link:** [http://arxiv.org/abs/2611.17287v1](http://arxiv.org/abs/2611.17287v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Scalable Conversational Assessment: Chat-Based Exams with a Two-Agent LLM Pipeline
+
+**Summary:** Oral exams are compelling because (1) students can be asked to provide their reasoning for an answer and (2) their interactive nature permits follow-up questions to resolve ambiguous answers.
+
+**Why it matters:** But oral exams scale poorly.
+
+**Link:** [http://arxiv.org/abs/2611.17220v1](http://arxiv.org/abs/2611.17220v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. An Energy-Based Perspective on Machine Learning
+### 5. Learning When Diffusion Language Models Should Regenerate
 
-**Summary:** Energy-based models (EBMs) define a distribution through a scalar energy, $p_θ(x)(-E_θ(x))$, and are usually presented as one model family among many.
+**Summary:** Remasking allows diffusion language models to revisit generated text, but effective correction requires knowing when and what to revise.
 
-**Why it matters:** This tutorial has a broader goal: beyond introducing EBMs, it uses them as a single lens that connects the different aspects of machine learning.
+**Why it matters:** Our diagnosis on Sudoku reveals two gaps.
 
-**Link:** [http://arxiv.org/abs/2611.14383v1](http://arxiv.org/abs/2611.14383v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.17320v1](http://arxiv.org/abs/2611.17320v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. CLADE: Category-Level Answering from Deficient Evidence in Retrieval-Augmented Language Models
-
-**Summary:** Retrieval-augmented systems often retrieve passages that are accurate and relevant but state the answer at a coarser level of granularity than the question requires.
-
-**Why it matters:** For example, a question may ask which specific disease a drug treats (familial hyperlipidemia), while the retrieved passage mentions the broader disease family (hyperlipidemia).
-
-**Link:** [http://arxiv.org/abs/2611.14355v1](http://arxiv.org/abs/2611.14355v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. Emergent Biological Capabilities in a Foundation Model for Molecular Interactions
-
-**Summary:** Foundation models trained on large unlabeled corpora develop emergent capabilities, tasks that go beyond the training objective.
-
-**Why it matters:** We extend this paradigm to multimodal biology with Bonbon, a foundation model for molecular interactions trained on approximately 3.2 trillion tokens of paired protein-ligand sequences.
-
-**Link:** [http://arxiv.org/abs/2611.14504v1](http://arxiv.org/abs/2611.14504v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Bitcoin faces $70,000 test as $14.2 billion stablecoin contraction exposes demand weakness
+### 1. Evaluating Pretrained Language Semantics for Structured EHR Prediction Tasks
 
-**Summary:** Bitcoin is facing a fresh liquidity squeeze as mounting losses among recent buyers threaten to derail its recovery.
+**Summary:** Structured Electronic Health Records (EHR) models typically treat each clinical concept as a dataset-specific token, discarding the natural-language semantics associated with the event.
 
-**Why it matters:** Stablecoin supply has contracted by $14.2 billion over the past month, its sharpest decline since June 2022, while Bitcoin&#039;s apparent demand has fallen by 284,000 BTC, approaching levels last see
+**Why it matters:** As a result, relationships between concepts must largely be learned from EHR co-occurrence, without directly exploiting any prior semantic knowledge.
 
-**Link:** [https://cryptoslate.com/bitcoin-faces-70000-test-as-14-2-billion-stablecoin-contraction-exposes-demand-weakness/](https://cryptoslate.com/bitcoin-faces-70000-test-as-14-2-billion-stablecoin-contraction-exposes-demand-weakness/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2611.17053v1](http://arxiv.org/abs/2611.17053v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Ethlabs proposes advancing Ethereum’s post-quantum to 2027, citing AI acceleration
-
-**Summary:** The group said it aims to make Ethereum post-AI by 2027 as well, resistant to cryptographic risks that AI development is bringing.
-
-**Why it matters:** New development in ethlabs proposes advancing ethereum’s post-quantum to 2027, citing ai acceleration.
-
-**Link:** [https://www.theblock.co/news/defi/2026-11-12-ethlabs-proposes-ethereum-post-quantum-2027-438494](https://www.theblock.co/news/defi/2026-11-12-ethlabs-proposes-ethereum-post-quantum-2027-438494) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 3. Bitcoin traders raise odds of sub-$70,000 Christmas, Bitmine reports $6.3 billion annual net loss, and more
+### 2. Solana treasury Forward Industries flashes a 30% SOL discount, with a catch
 
-**Summary:** In today's newsletter, bitcoin 'ripe for a squeeze' as traders raise odds of sub-$70,000 Christmas; Bitmine reports $6.3 billion annual net loss as ether falls 44%; and more.
-
-**Why it matters:** New development in bitcoin traders raise odds of sub-$70,000 christmas, bitmine reports $6.3 billion annual net loss, and more.
-
-**Link:** [https://www.theblock.co/newsletters/the-daily/2026-11-11-bitcoin-outlook-christmas-bitmine-net-loss-more-crypto-news-438430](https://www.theblock.co/newsletters/the-daily/2026-11-11-bitcoin-outlook-christmas-bitmine-net-loss-more-crypto-news-438430) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. BitMine posts $2.8B quarterly profit driven by Ethereum gains, but yearly net loss surpasses $6B
-
-**Summary:** The November 10 filing implies a June–August profit driven by unrealized crypto gains, alongside $17.557 million in operating cash outflow.
+**Summary:** Forward’s November 9 snapshot shows a 16.8% discount on its in-the-money share count, while the broadest count includes conditional warrants.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/bitmine-posts-2-8b-quarterly-profit-but-yearly-net-loss-surpasses-6b/](https://cryptoslate.com/bitmine-posts-2-8b-quarterly-profit-but-yearly-net-loss-surpasses-6b/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 5. Ethereum - The complete guide from ethereum.org
-
-**Summary:** 2 days ago · Ethereum is a decentralized platform for resilient apps and infrastructure.
-
-**Why it matters:** Control your money, data, and identity, with …
-
-**Link:** [https://ethereum.org/](https://ethereum.org/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-## Markets / Tech / Finance
-
-### 1. Anthropic's IPO roadshow video
-
-**Summary:** Anthropic&#x27;s IPO roadshow video Anthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works.
-
-**Why it matters:** The section on "Approach to compute" with co-founder Tom Brown is particularly interesting, describing how Anthropic train and serve Claude across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs.
-
-**Link:** [https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/](https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. An Interview With Roblox CEO David Baszucki About Aggregating Play
-
-**Summary:** An interview with Roblox CEO David Baszucki about how AI is transforming game creation, and why that opens up huge opportunities to both enable developers and make Roblox both an Aggregator and a platform.
-
-**Why it matters:** New development in an interview with roblox ceo david baszucki about aggregating play.
-
-**Link:** [https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/](https://stratechery.com/2026/an-interview-with-roblox-ceo-david-baszucki-about-aggregating-play/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 3. ai infrastructure - TechCrunch
-
-**Summary:** 6 days ago · Amazon and Google are winning the AI capex race — but what’s the prize?
-
-**Why it matters:** New development in ai infrastructure - techcrunch.
-
-**Link:** [https://techcrunch.com/tag/ai-infrastructure/](https://techcrunch.com/tag/ai-infrastructure/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 4. ‘Milestone quarter’: Solana Company reports Q3 revenue growth driven by staking rewards
-
-**Summary:** The digital asset treasury firm posted $3.4 million in quarterly revenue, compared with $697,000 in the same period last year.
-
-**Why it matters:** New development in ‘milestone quarter’.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-11-solana-company-reports-q3-revenue-growth-438448](https://www.theblock.co/news/business/2026-11-11-solana-company-reports-q3-revenue-growth-438448) | Source: The Block
+**Link:** [https://cryptoslate.com/solana-treasury-forward-industries-flashes-a-30-sol-discount-with-a-catch/](https://cryptoslate.com/solana-treasury-forward-industries-flashes-a-30-sol-discount-with-a-catch/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. Ai Infrastructure News & Analysis — The Information
+### 3. iTrustCapital | The #1 Crypto IRA Platform for Bitcoin & Digital Assets
 
-**Summary:** Sep 2, 2026 · Ai Infrastructure The Information’s in-depth reporting about Ai Infrastructure.
+**Summary:** Open a Crypto IRA with iTrustCapital to buy Bitcoin, Ethereum, gold and silver in a tax-advantaged retirement account.
 
-**Why it matters:** Follow this topic to get the latest updates from The …
+**Why it matters:** Start …
 
-**Link:** [/rebates/welcome?url=https://www.theinformation.com/topics/ai-infrastructure&murl=https://theinformation123.pxf.io/c/2003851/3131827/33489?sharedid=bing&u=https%3a%2f%2fwww.theinformation.com%2ftopics%2fai-infrastructure&subId1=&id=theinformation&name=theinformation&ra=$25&hash=6327d55fde563ec8cb6b0cafe4f9b7cc9d61be11484d8d72aec2ff5e5f98ccfb&network=ImpactRadius&pid=bingweb&exp=ERROR&expe=NOREWARDSCOOKIE&pig=9833516AD85B4C2EB53A40CB7F3DE81B](/rebates/welcome?url=https://www.theinformation.com/topics/ai-infrastructure&murl=https://theinformation123.pxf.io/c/2003851/3131827/33489?sharedid=bing&u=https%3a%2f%2fwww.theinformation.com%2ftopics%2fai-infrastructure&subId1=&id=theinformation&name=theinformation&ra=$25&hash=6327d55fde563ec8cb6b0cafe4f9b7cc9d61be11484d8d72aec2ff5e5f98ccfb&network=ImpactRadius&pid=bingweb&exp=ERROR&expe=NOREWARDSCOOKIE&pig=9833516AD85B4C2EB53A40CB7F3DE81B) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-## Deep Cuts
-
-### 1. Location Matters: Sparse Latent-Variance Attacks for Face Privacy against Diffusion Personalization
-
-**Summary:** Text-to-image diffusion models can learn and reproduce an individual's identity from only a few reference photos, creating risks of unauthorized and misleading content generation.
-
-**Why it matters:** Proactive defenses address this risk by adding adversarial perturbations to facial images before release, thereby disrupting identity acquisition during downstream personalization.
-
-**Link:** [http://arxiv.org/abs/2611.14254v1](http://arxiv.org/abs/2611.14254v1) | Source: arXiv
+**Link:** [https://www.itrustcapital.com/](https://www.itrustcapital.com/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 2. GARD: Gradient-Guided Adversarial Representation Defense against Backdoors in Multimodal Contrastive Learning Models
+### 4. Bitcoin falls to 12-week low, Strategy and Metaplanet to lose MSCI index membership, and more
 
-**Summary:** Multimodal contrastive learning models such as CLIP are vulnerable to backdoor attacks with diverse trigger structures, ranging from localized patches to globally distributed perturbations, with recent attacks increasingly optimizing these triggers i
+**Summary:** In today's newsletter, bitcoin falls to 12-week low as Jensen Huang's exit from Nvidia rattles markets; Strategy, Metaplanet to lose MSCI index membership on Nov.
 
-**Why it matters:** Existing post-hoc defenses based on clean fine-tuning may leave backdoors active, while trigger-inversion methods depend on accurately estimating the attack target and trigger.
+**Why it matters:** 30; and more.
 
-**Link:** [http://arxiv.org/abs/2611.14143v1](http://arxiv.org/abs/2611.14143v1) | Source: arXiv
+**Link:** [https://www.theblock.co/newsletters/the-daily/2026-11-12-bitcoin-12-week-low-strategy-metaplanet-msci-more-crypto-news-439049](https://www.theblock.co/newsletters/the-daily/2026-11-12-bitcoin-12-week-low-strategy-metaplanet-msci-more-crypto-news-439049) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Scaling` `Multimodal`
-
-
-### 3. Introducing Our Smallest, Most Efficient Model: Muse Ember
-
-**Summary:** Introducing Our Smallest, Most Efficient Model: Muse Ember Meta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Ember, which they describe as: [...] our smallest and most efficient model designed for complex reasoning executi
-
-**Why it matters:** For shorter pr
-
-**Link:** [https://simonwillison.net/2026/Nov/10/muse-ember/](https://simonwillison.net/2026/Nov/10/muse-ember/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations
+### 5. Andreessen Horowitz, DeFi Education Fund push back against Illinois crypto tax
 
-**Summary:** LLM agents are increasingly used for open-ended, data-driven scientific discovery, yet most of them evaluate hypotheses pointwise, testing an empirical claim $h$ only against its complement $ h$.
+**Summary:** Crypto industry heavyweights are banding together to challenge Illinois over its controversial crypto tax.
 
-**Why it matters:** When evidence rejects $h$, the agent learns that one explanation is unlikely but not which alternative the evidence supports.
+**Why it matters:** New development in andreessen horowitz, defi education fund push back against illinois crypto tax.
 
-**Link:** [http://arxiv.org/abs/2611.14514v1](http://arxiv.org/abs/2611.14514v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/regulation/2026-11-12-andreessen-horowitz-defi-education-fund-push-back-against-illinois-crypto-tax-438573](https://www.theblock.co/news/regulation/2026-11-12-andreessen-horowitz-defi-education-fund-push-back-against-illinois-crypto-tax-438573) | Source: The Block
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Markets / Tech / Finance
+
+### 1. Internalizing Investment Mandates: A Neurosymbolic RL Approach to Portfolio Allocation
+
+**Summary:** Institutional portfolios operate under investment policy statements that specify asset allocation constraints, often conditioned on market regime information.
+
+**Why it matters:** Deep reinforcement learning has been shown to optimize financial performance but typically does not enforce rule compliance, making it unsuitable for real-world deployment.
+
+**Link:** [http://arxiv.org/abs/2611.17329v1](http://arxiv.org/abs/2611.17329v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 2. Discovering Effective Agent Memory Designs through Program Evolution
+
+**Summary:** Program evolution provides a promising approach to discover agent memory designs and study the choices underlying their effectiveness.
+
+**Why it matters:** We introduce MAPE, a framework that evolves whole memory programs from minimal seeds through a standardized lifecycle interface and an iterative diagnosis-proposal loop.
+
+**Link:** [http://arxiv.org/abs/2611.17068v1](http://arxiv.org/abs/2611.17068v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 3. GRID-MRI: Resilience Assessment of Power Systems under Coordinated Cyber-Physical Attacks
+
+**Summary:** The increasing penetration of inverter-based resources and growing cyber-physical interdependencies expose electrical power systems to disturbances that challenge conventional resilience assessments.
+
+**Why it matters:** Existing approaches often evaluate resilience dimensions independently, overlooking the non-additive effects of coordinated disruptions and the influence of exogenous stressors.
+
+**Link:** [http://arxiv.org/abs/2611.17094v1](http://arxiv.org/abs/2611.17094v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Data Archive for 2D and 3D Electrical Impedance Tomography with moderate conductivity contrast phantoms
+
+**Summary:** This document describes open Electrical Impedance Tomography (EIT) measurement data that were collected from biomedical imaging inspired phantoms with moderate conductivity contrasts.
+
+**Why it matters:** The data were collected with the KIT4 and KIT5 EIT measurement devices at the University of Eastern Finland, and are intended for EIT image reconstruction algorithm development and testing.
+
+**Link:** [http://arxiv.org/abs/2611.17225v1](http://arxiv.org/abs/2611.17225v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Signed Dyadic Path Encoding for Efficient Non-Interactive Private Decision Tree Evaluation over TFHE
+
+**Summary:** Private decision-tree evaluation lets a server classify a client's encrypted query without learning the input.
+
+**Why it matters:** In the non-interactive, path-based setting over TFHE, the server returns a single encrypted prediction by aggregating per-path comparison outcomes, and the standard per-leaf formulation pays one progr
+
+**Link:** [http://arxiv.org/abs/2611.16818v1](http://arxiv.org/abs/2611.16818v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+## Deep Cuts
+
+### 1. Anonymous in Name Only: A Critical Review and a Reidentification Exercise on the European Commission's Anonymization Measures for Google Search Data under Article 6(11) of the DMA
+
+**Summary:** In July 2026, the European Commission (EC) set out the anonymization measures Alphabet must implement to share Google Search data with competing search engines under Article 6(11) of the Digital Markets Act.
+
+**Why it matters:** As the first concrete illustration of how the EC operationalizes anonymization under the EU digital rulebook, this methodology could become a regulatory benchmark.
+
+**Link:** [http://arxiv.org/abs/2611.17012v1](http://arxiv.org/abs/2611.17012v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Classical Energies Learn to Reason 1,000x Faster than Looped Models
+
+**Summary:** Looped models have emerged as a prominent paradigm for reasoning, with successes on simple reasoning puzzles such as Sudoku-Extreme and Maze-Unique.
+
+**Why it matters:** However, these models can be unstable, slow to train, and use many parameters and FLOPs to solve simple puzzles.
+
+**Link:** [http://arxiv.org/abs/2611.17309v1](http://arxiv.org/abs/2611.17309v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. Goal Encoding in LLMs
+
+**Summary:** We investigate whether and how LLMs encode goals: internal neural representations that precede and guide action, and that are flexible enough to be realized through many different execution paths.
+
+**Why it matters:** We construct a coding setting with multiple sub-tasks that allows us to evaluate goal-seeking behavior and the selection of sub-goals.
+
+**Link:** [http://arxiv.org/abs/2611.17297v1](http://arxiv.org/abs/2611.17297v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Comparative Analysis of Agent Evaluation Frameworks: Stability, Detection, and Discovery in Enterprise Analytics Agents
+### 4. Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery
 
-**Summary:** Deploying LLM-based analytics agents in enterprise settings requires evaluation frameworks that can reliably detect failures across complex, multi-tool workflows.
+**Summary:** Modern automated heuristic discovery (AHD) systems increasingly rival hand-crafted heuristics by leveraging Large Language Models (LLMs) to iteratively mutate and refine solutions.
 
-**Why it matters:** We present a three-phase comparative study of three evaluation frameworks, each representing a distinct evaluation paradigm (trace-based LLM judging, text-only LLM judging with red-teaming, and determ
+**Why it matters:** A natural assumption is that more powerful and more expensive models consistently yield better heuristics.
 
-**Link:** [http://arxiv.org/abs/2611.14493v1](http://arxiv.org/abs/2611.14493v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.17241v1](http://arxiv.org/abs/2611.17241v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 5. CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts
+
+**Summary:** Enforcement defenses against prompt injection, such as CaMeL, Progent, IPIGuard and DRIFT, ask the agent's own model to write a security artifact (a program, a privilege policy, a dependency graph or a constraint list) that code then enforces.
+
+**Why it matters:** We ask whether small language model (SLM) agents can be trusted to write these artifacts.
+
+**Link:** [http://arxiv.org/abs/2611.17115v1](http://arxiv.org/abs/2611.17115v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-13. Items are ranked by automated relevance scoring; verify before acting.*
