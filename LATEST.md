@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-14
+# Daily Edge Brief — 2026-11-15
 
 ## TL;DR
 
-- arXiv:2611.14997v1 Announce Type: new Abstract: When people face a hard problem, they often restate it in a clearer way before solving it. [LLM]
-- arXiv:2611.14794v1 Announce Type: new Abstract: Proof-step verification rewrites a solver's answer into typed steps and uses LLM judges to certify or decline. [LLM] [Reasoning]
-- arXiv:2611.14889v1 Announce Type: new Abstract: When we judge that our reasoning was defective, it seems plausible that we should abandon the conclusion it produced. [Reasoning]
-- arXiv:2611.14942v1 Announce Type: new Abstract: Does multimodal training shape how a language model thinks, even when the input is text only? [LLM] [Reasoning] [Robotics] [Multimodal]
-- arXiv:2611.14949v1 Announce Type: new Abstract: Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver conf [LLM]
-- DOJ&#039;s Nov. 
+- How multimodal language models should encode visual input remains up for debate. [LLM] [Multimodal]
+- LLM-based peer review is now used at production scale, but its evaluation remains limited. [LLM]
+- Attributing short LLM-generated texts to a specific source remains challenging for existing multi-bit watermarking methods, which often require long generations or costly decoding to recover payloads reliably. [LLM] [Regulation]
+- Interactive video-to-video applications require real-time generation while maintaining long-range temporal consistency. 
+- We introduce GeoWorld, a controllable and continuously evolving geographic environment platform for LLM agents, and LiveGeo, a benchmark for evaluating reliable decision-making in real-world geographic environments using GeoWorld. [LLM]
+- His Nov. 
 
 ## AI Research
 
-### 1. Same Task, Different Statement: When and How Reformulation Helps LLM Problem Solving
+### 1. Unbundling Multimodal Vision Encoding
 
-**Summary:** arXiv:2611.14997v1 Announce Type: new Abstract: When people face a hard problem, they often restate it in a clearer way before solving it.
+**Summary:** How multimodal language models should encode visual input remains up for debate.
 
-**Why it matters:** We study whether the same habit helps large language models by rewriting the statement of a problem.
+**Why it matters:** Most models use a pretrained vision encoder, while some recent recipes train the encoder from scratch with the language model or remove it entirely.
 
-**Link:** [https://arxiv.org/abs/2611.14997](https://arxiv.org/abs/2611.14997) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17334v1](http://arxiv.org/abs/2611.17334v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 2. Auditing AI peer reviewers: a benchmark on real scientific papers
+
+**Summary:** LLM-based peer review is now used at production scale, but its evaluation remains limited.
+
+**Why it matters:** We introduce a benchmark that injects objective, localisable errors of four types (general issues, mathematics, numerics, citations) at three severity levels into real papers and measures each reviewe
+
+**Link:** [http://arxiv.org/abs/2611.17052v1](http://arxiv.org/abs/2611.17052v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. When Is Proof-Step Verification Worth Its Cost? Operating Requirements of Certify-or-Decline Verification for Open-Weight Mathematical Reasoning
+### 3. Look It Up: Multi-bit LLM Watermarking via Codebook Search
 
-**Summary:** arXiv:2611.14794v1 Announce Type: new Abstract: Proof-step verification rewrites a solver's answer into typed steps and uses LLM judges to certify or decline.
+**Summary:** Attributing short LLM-generated texts to a specific source remains challenging for existing multi-bit watermarking methods, which often require long generations or costly decoding to recover payloads reliably.
 
-**Why it matters:** We evaluate this pipeline on open-weight models across GPQA, AIME-2025, and a MATH-500 subset.
+**Why it matters:** We propose a codebook-based watermarking scheme that maps an $n$-bit payload to a longer $u$-bit codeword and embeds it during generation through token-level logit biasing.
 
-**Link:** [https://arxiv.org/abs/2611.14794](https://arxiv.org/abs/2611.14794) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.16890v1](http://arxiv.org/abs/2611.16890v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Can an AI Agent Be Epistemically Akratic? Higher-Order Evidence & the Limits of Self-Correction
-
-**Summary:** arXiv:2611.14889v1 Announce Type: new Abstract: When we judge that our reasoning was defective, it seems plausible that we should abandon the conclusion it produced.
-
-**Why it matters:** This thought has special force for AI agents built to assess and correct their own work.
-
-**Link:** [https://arxiv.org/abs/2611.14889](https://arxiv.org/abs/2611.14889) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 4. Emergent Vision-Shaped Thinking in Text-Only Reasoning through Multimodal Training
+### 4. Consistent Video-to-Video Translation via Explicit Correspondences
 
-**Summary:** arXiv:2611.14942v1 Announce Type: new Abstract: Does multimodal training shape how a language model thinks, even when the input is text only?
+**Summary:** Interactive video-to-video applications require real-time generation while maintaining long-range temporal consistency.
 
-**Why it matters:** We test this with targeted causal ablations across 10 multimodal configurations from 6 model families, with matched text-only backbones and cross-family transfer controls.
+**Why it matters:** However, recent methods achieve speed by restricting attention to a fixed-length causal window.
 
-**Link:** [https://arxiv.org/abs/2611.14942](https://arxiv.org/abs/2611.14942) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17298v1](http://arxiv.org/abs/2611.17298v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics` `Multimodal`
+**Confidence:** MED
 
 
-### 5. RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving
+### 5. LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds
 
-**Summary:** arXiv:2611.14949v1 Announce Type: new Abstract: Identifying and solving partial differential equations (PDEs) from sampled solution data often requires substantial expert effort in equation discovery, coefficient estimation, and numerical solver conf
+**Summary:** We introduce GeoWorld, a controllable and continuously evolving geographic environment platform for LLM agents, and LiveGeo, a benchmark for evaluating reliable decision-making in real-world geographic environments using GeoWorld.
 
-**Why it matters:** Can large language model (LLM) agents automate this workflow accurately and efficiently?
+**Why it matters:** Unlike existing evaluations that largely reason and plan over fixed geographic states, GeoWorld is grounded in real-world geographic structure and allows external world states to evolve along their ow
 
-**Link:** [https://arxiv.org/abs/2611.14949](https://arxiv.org/abs/2611.14949) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17267v1](http://arxiv.org/abs/2611.17267v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. US courts target $1.2B in stolen Binance funds, yet victims face a new hurdle
+### 1. Peter Schiff argues Bitcoin may fall below $16,500 by year-end if $50,000 breaks next
 
-**Summary:** DOJ&#039;s Nov.
+**Summary:** His Nov.
 
-**Why it matters:** 12 release reports seizure or restraint authority within more than $2.7 billion frozen, without a return timetable.
+**Why it matters:** 14 call extends earlier $20,000 warnings while Bitcoin and Ethereum traded above the conditions he identified.
 
-**Link:** [https://cryptoslate.com/binance-funds-theft-us-court-orders-cover-over-1-2-billion-with-return-unresolved/](https://cryptoslate.com/binance-funds-theft-us-court-orders-cover-over-1-2-billion-with-return-unresolved/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 2. Semiconductor | Definition, Examples, Types, Uses, Materials, Devices ...
-
-**Summary:** Oct 26, 2026 · Semiconductor, any of a class of crystalline solids intermediate in electrical conductivity between a conductor and an …
-
-**Why it matters:** New development in semiconductor | definition, examples, types, uses, materials, devices ....
-
-**Link:** [https://www.britannica.com/science/semiconductor](https://www.britannica.com/science/semiconductor) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Nuclear energy | Definition, Sources, Uses, & Facts | Britannica
-
-**Summary:** Oct 17, 2026 · Nuclear energy, energy that is released in significant amounts in processes that affect atomic nuclei, the dense cores of …
-
-**Why it matters:** New development in nuclear energy | definition, sources, uses, & facts | britannica.
-
-**Link:** [https://www.britannica.com/science/nuclear-energy](https://www.britannica.com/science/nuclear-energy) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Tether-backed Twenty One Capital reports $1.09 billion Q3 net income on bitcoin gains
-
-**Summary:** Twenty One Capital reported $1.09 billion in Q3 net income, driven by Bitcoin gains, while posting a $4.8 million operating loss.
-
-**Why it matters:** New development in tether-backed twenty one capital reports $1.09 billion q3 net income on bitcoin gains.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-13-tether-backed-twenty-one-capital-reports-1-09-billion-q3-net-income-on-bitcoin-gains-439711](https://www.theblock.co/news/business/2026-11-13-tether-backed-twenty-one-capital-reports-1-09-billion-q3-net-income-on-bitcoin-gains-439711) | Source: The Block
+**Link:** [https://cryptoslate.com/peter-schiff-argues-bitcoin-may-fall-below-16500-by-year-end-if-50000-breaks-next/](https://cryptoslate.com/peter-schiff-argues-bitcoin-may-fall-below-16500-by-year-end-if-50000-breaks-next/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 5. Ethereum and Layer 1s Explained
+### 2. From $6 to $6.9 million: Two dormant Bitcoin addresses wake up to move 100 BTC after more than 16 years
 
-**Summary:** Ethereum 101 explains how Ethereum made blockchains programmable.
+**Summary:** Two Bitcoin whale addresses moved 100 BTC worth $6.89 million after more than 16 years of dormancy on Friday.
 
-**Why it matters:** It covers smart contracts, accounts and the EVM, ETH and gas fees, Proof of Stake, network upgrades, and how alternative Layer 1s trade off security, decentralization and scalability.
+**Why it matters:** New development in from $6 to $6.9 million.
 
-**Link:** [https://www.theblock.co/learn/campus/ethereum-and-layer-1s-explained-435883](https://www.theblock.co/learn/campus/ethereum-and-layer-1s-explained-435883) | Source: The Block
+**Link:** [https://www.theblock.co/news/markets/2026-11-13-from-6-to-6-9-million-two-dormant-bitcoin-addresses-wake-up-to-move-100-btc-after-more-than-16-years-439698](https://www.theblock.co/news/markets/2026-11-13-from-6-to-6-9-million-two-dormant-bitcoin-addresses-wake-up-to-move-100-btc-after-more-than-16-years-439698) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED
+
+
+### 3. Solana’s “retired” validators still vote with 15% of active stake
+
+**Summary:** A November 14 cross-check found 31 program-retired identities still voting, while smaller validators’ ability to replace Foundation support remains unresolved.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/solanas-retired-validators-still-vote-with-15-of-active-stake/](https://cryptoslate.com/solanas-retired-validators-still-vote-with-15-of-active-stake/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 4. Bitcoin drops below $64,000 as bullish bets get wiped out over the weekend
+
+**Summary:** CoinGecko showed BTC near $65,500 on the afternoon of Nov.
+
+**Why it matters:** 14, while Newhedge recorded long-liquidation events below $66,000.
+
+**Link:** [https://cryptoslate.com/bitcoin-drops-below-66000-as-bullish-bets-get-wiped-out/](https://cryptoslate.com/bitcoin-drops-below-66000-as-bullish-bets-get-wiped-out/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Crypto’s Slow-Motion Selloff Leaves Traders Weary and Hopeless
+
+**Summary:** Bitcoin’s latest selloff is testing the resolve of some of the cryptocurrency market’s most committed investors, as a succession of setbacks pushes prices toward their lowest levels of the year and major sources of demand weaken.
+
+**Why it matters:** New development in crypto’s slow-motion selloff leaves traders weary and hopeless.
+
+**Link:** [https://www.bloomberg.com/news/articles/2026-11-15/crypto-s-slow-motion-selloff-leaves-traders-weary-and-hopeless](https://www.bloomberg.com/news/articles/2026-11-15/crypto-s-slow-motion-selloff-leaves-traders-weary-and-hopeless) | Source: Bloomberg Markets
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets
+### 1. Sharp Tech on Video: Nvidia After Jensen Huang, Ominous News for American AI, D.C. Gets Its Revenge
 
-**Summary:** arXiv:2611.14544v1 Announce Type: new Abstract: Digitizing handwritten chess scoresheets has been studied as a handwriting-recognition problem: read the move in each box and check that it is legal.
+**Summary:** Sharp Tech is, for the first time, available on video.
 
-**Why it matters:** This framing misses the errors that matter most.
+**Why it matters:** You have three ways to consume it: YouTube, Spotify, and here on Stratechery
 
-**Link:** [https://arxiv.org/abs/2611.14544](https://arxiv.org/abs/2611.14544) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Leaderboard Hacking: Preference-Based Model Evaluations are Vulnerable to Manipulation
-
-**Summary:** arXiv:2611.14769v1 Announce Type: new Abstract: Arena-style rankings of language models are a widely used evaluation framework in online leaderboards, research papers, and model evaluation in production.
-
-**Why it matters:** These rankings aim to realistically assess model performance using pairwise comparisons of anonymous models on user prompts, aggregating votes via the Bradley-Terry model to produce the final ranking.
-
-**Link:** [https://arxiv.org/abs/2611.14769](https://arxiv.org/abs/2611.14769) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `Robotics`
-
-
-### 3. Science Prediction Universe
-
-**Summary:** arXiv:2611.15049v1 Announce Type: new Abstract: Humanity has long sought to explain natural phenomena.
-
-**Why it matters:** Reliable prediction of experimental outcomes is a central test of our understanding of the processes that produce them.
-
-**Link:** [https://arxiv.org/abs/2611.15049](https://arxiv.org/abs/2611.15049) | Source: cs.AI updates on arXiv.org
+**Link:** [https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/](https://stratechery.com/2026/sharp-tech-on-video-nvidia-after-jensen-huang-ominous-news-for-american-ai-d-c-gets-its-revenge/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. How to Defeat a Mafia (of Size 1)
+### 2. Reading List 11/14/2026
 
-**Summary:** The game "Mafia'' is a social deduction game where $n$ players attempt to uncover a covert coalition of $m$ players among the $n$.
+**Summary:** A Brooklyn building collapse, BAAJA&#8217;s odds of passing, reusing old memory in new phones, a nationwide aircraft ground stop, and more.
 
-**Why it matters:** Typically, $d=1$ of the non-coalition players are labelled ``Detective'' and have special abilities.
+**Why it matters:** New development in reading list 11/14/2026.
 
-**Link:** [http://arxiv.org/abs/2611.16496v1](http://arxiv.org/abs/2611.16496v1) | Source: arXiv
+**Link:** [https://www.construction-physics.com/p/reading-list-11142026](https://www.construction-physics.com/p/reading-list-11142026) | Source: Construction Physics
+
+**Confidence:** MED
+
+
+### 3. Technology as a Search Problem
+
+**Summary:** One of my ongoing research interests is understanding the nature of technological progress: How does new technology come into the world and improve over time?
+
+**Why it matters:** New development in technology as a search problem.
+
+**Link:** [https://www.construction-physics.com/p/technology-as-a-search-problem](https://www.construction-physics.com/p/technology-as-a-search-problem) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 5. 2026.46: The End of Jensen
+### 4. Crypto’s $168 million election: 78 winners, 13 newcomers and one costly defeat
 
-**Summary:** The best Stratechery content from the week of November 9, 2026, including the shocking demise of Jensen Huang; enterprise, consumer and Intel; and professional basketbal.
+**Summary:** Crypto super PACs backed 78 candidates who have won seats in Congress.
 
-**Why it matters:** New development in 2026.46.
+**Why it matters:** Just 13 of them will enter Congress for the first time.
 
-**Link:** [https://stratechery.com/2026/the-end-of-jensen/](https://stratechery.com/2026/the-end-of-jensen/) | Source: Stratechery by Ben Thompson
+**Link:** [https://cryptoslate.com/cryptos-168-million-election-78-winners-13-newcomers-and-one-costly-defeat/](https://cryptoslate.com/cryptos-168-million-election-78-winners-13-newcomers-and-one-costly-defeat/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Home | Federal Premium
+
+**Summary:** High-performance steel shotshells designed for waterfowl hunting, offering superior patterns and reliable performance.
+
+**Why it matters:** New development in home | federal premium.
+
+**Link:** [https://www.federalpremium.com/](https://www.federalpremium.com/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. EvoX: Rethinking the Agent Harness as a Runtime Policy
+### 1. When Both Sides Adapt: The Challenges of Evaluating Interactive LLM Systems
 
-**Summary:** arXiv:2611.15006v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly interact with tools and environments, yet plausible model decisions do not always translate into successful execution due to tool-call mismatches, interrup
+**Summary:** In interactive systems where users engage with LLMs, users are adaptive and, after observing LLM responses, can change their prompting strategy, as well as the type and difficulty of subsequent tasks.
 
-**Why it matters:** We present EvoX, a Rust-based, multi-model agent runtime guided by The Second Policy, which views the harness as an Operational Policy complementing the foundation model's Semantic Policy.
+**Why it matters:** Thus model responses can influence the set of prompts on which the model is subsequently evaluated.
 
-**Link:** [https://arxiv.org/abs/2611.15006](https://arxiv.org/abs/2611.15006) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17239v1](http://arxiv.org/abs/2611.17239v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Cleaning an Agent's History Hurts When the World Still Holds the Error
-
-**Summary:** arXiv:2611.14654v1 Announce Type: new Abstract: Tool-using language-model agents accumulate histories of their own mistakes, and a system that compacts, repairs or hands off such a history decides what it says about those mistakes while their effects
-
-**Why it matters:** Prior work cleans the history at a fixed world, where showing a corrected step and saying it is done move together.
-
-**Link:** [https://arxiv.org/abs/2611.14654](https://arxiv.org/abs/2611.14654) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. When Should Semantic Priors Enter Partially-Identified Causal Discovery?
+### 2. MALNISI-Infused Graph Construction and Weighted Contrastive Loss based GAT for Unsupervised Representation Learning in HSI
 
-**Summary:** arXiv:2611.14736v1 Announce Type: new Abstract: Observational causal discovery often leaves causal di- rections unresolved or unstable.
+**Summary:** Hyperspectral images (HSI) possess discriminating spectral characteristics with respect to land utilization due to high-dimensional information.
 
-**Why it matters:** Large language mod- els (LLMs) can provide semantic information to resolve these directions, but incorrect proposals can exclude the true causal graph and invalidate downstream inference.
+**Why it matters:** Recently, unsupervised representation learning using graph neural networks has unveiled these utilization-specific complex spectral relations.
 
-**Link:** [https://arxiv.org/abs/2611.14736](https://arxiv.org/abs/2611.14736) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17199v1](http://arxiv.org/abs/2611.17199v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. MuEdit: An efficient multi-task editing method towards inter-domain knowledge conflicts
-
-**Summary:** arXiv:2611.14910v1 Announce Type: new Abstract: Large language models (LLMs) require frequent knowledge updates across heterogeneous domains, but existing editing methods fail when applied sequentially to multi-task settings.
-
-**Why it matters:** We trace this collapse to inter-domain null-space misalignment: heterogeneous tasks induce distinct Jacobian geometries, causing their common null space to shrink dramatically and leaving insufficient
-
-**Link:** [https://arxiv.org/abs/2611.14910](https://arxiv.org/abs/2611.14910) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Termination Lag: Coding Agents Solve Early but Stop Late
+### 3. Cortex-FL: Agent-Mediated Collaboration for Federated Learning
 
-**Summary:** arXiv:2611.14960v1 Announce Type: new Abstract: Coding agents can solve a task well before they stop working on it.
+**Summary:** Federated learning (FL) enables independent data owners to train models collaboratively without centralizing raw data.
 
-**Why it matters:** We characterize termination lag--the number of steps between an agent's first correct patch and the end of its run--across five models, two agent frameworks, and three SWE-bench datasets by recording 
+**Why it matters:** However, identifying collaborators, preparing training tasks, and coordinating execution and incentives hinder its practical adoption by organizations without specialized expertise.
 
-**Link:** [https://arxiv.org/abs/2611.14960](https://arxiv.org/abs/2611.14960) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.17186v1](http://arxiv.org/abs/2611.17186v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Linking Rapid Learning to Compositional Structure in Neural Networks: Evidence from Additive Analogies in Meta-Learned Parameter Spaces
+
+**Summary:** Humans can learn rapidly from limited experience, while neural networks typically require extensive training.
+
+**Why it matters:** In this work, we investigate what properties of a neural network can enable it to learn rapidly.
+
+**Link:** [http://arxiv.org/abs/2611.17314v1](http://arxiv.org/abs/2611.17314v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 5. Programming Quantum Circuit Parameters with Large Language Models
+
+**Summary:** Large language models (LLMs) have recently demonstrated the ability to generate parameters for variational quantum circuits without conventional optimization.
+
+**Why it matters:** However, the conditions under which this approach is effective remain unclear.
+
+**Link:** [http://arxiv.org/abs/2611.17246v1](http://arxiv.org/abs/2611.17246v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-14. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-15. Items are ranked by automated relevance scoring; verify before acting.*
