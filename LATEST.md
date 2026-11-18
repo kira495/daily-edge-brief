@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-17
+# Daily Edge Brief — 2026-11-18
 
 ## TL;DR
 
-- Weight-space programming removes the thinking loops of a small reasoning model by a rank-one edit W' = W + u v^T of an MLP output matrix, where u is a loop direction and v is the solution of a sparse Linear Program (LP) over the neuron activations. [Reasoning] [DeFi]
-- Grading student responses is costly and time-consuming. [LLM] [Reasoning]
-- Visual agents answer questions about ultra-high-resolution photos by zooming into the relevant regions. 
-- Large language model (LLM) applications increasingly act as agents that select and invoke external tools. [LLM]
-- Problem: When a party supports claims about a private dataset by disclosing a sample, auditors cannot tell whether it was drawn at random or "cherry-picked" to hide flaws in the rest of the data. [Regulation]
-- The Flowering protocol of Delavenne, Medevielle and Roussel (ISIT 2025, arXiv:2501.14337) and its generalization by Delavenne and Lallemand (CANS 2025, arXiv:2508.10510) are Interactive Oracle Proofs of Proximity (IOPPs) for codes on graphs with Reed 
+- arXiv:2611.21766v1 Announce Type: new Abstract: Practitioners choose among LLM alignment methods largely by trial and error. [LLM] [DeFi]
+- Generative Artificial Intelligence is transforming the role of natural language in computational systems. [LLM] [Reasoning] [DeFi]
+- arXiv:2611.21688v1 Announce Type: new Abstract: Tool-using agents rely on execution harnesses to organize and schedule tool operations. 
+- Safety benchmarks for computer-use agents (CUAs) place the harm either in the intent of the task or on a single screen: a malicious instruction, an injected command, a phishing page. 
+- arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of co [LLM] [Reasoning] [Multimodal]
+- GPUs are the main platform for large-scale machine learning and power the largest supercomputers. [Security] [Regulation]
 
 ## AI Research
 
-### 1. Just sort it! A note on the LP behind rank-one anti-loop edits
+### 1. Margin Dynamics for Large Language Model Alignment
 
-**Summary:** Weight-space programming removes the thinking loops of a small reasoning model by a rank-one edit W' = W + u v^T of an MLP output matrix, where u is a loop direction and v is the solution of a sparse Linear Program (LP) over the neuron activations.
+**Summary:** arXiv:2611.21766v1 Announce Type: new Abstract: Practitioners choose among LLM alignment methods largely by trial and error.
 
-**Why it matters:** We investigate whether the LP is needed.
+**Why it matters:** We provide a theoretical foundation: each pairwise method defines a vector field on the probability simplex that governs how the model redistributes mass between preferred and dispreferred completions
 
-**Link:** [http://arxiv.org/abs/2611.21432v1](http://arxiv.org/abs/2611.21432v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.21766](https://arxiv.org/abs/2611.21766) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning` `DeFi`
-
-
-### 2. Rubric-Based AES with LLM Ensembles: Scoring of Student Responses in Critical Online Reasoning Using Ensembles of LLMs
-
-**Summary:** Grading student responses is costly and time-consuming.
-
-**Why it matters:** Moreover, human annotators are prone to bias, fatigue, and rater drift, which further limits grading reliability.
-
-**Link:** [http://arxiv.org/abs/2611.21422v1](http://arxiv.org/abs/2611.21422v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization
+### 2. Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI
 
-**Summary:** Visual agents answer questions about ultra-high-resolution photos by zooming into the relevant regions.
+**Summary:** Generative Artificial Intelligence is transforming the role of natural language in computational systems.
 
-**Why it matters:** However, existing agents often answer from common sense instead of reading the evidence.
+**Why it matters:** In classical Natural Language Processing (NLP), language was treated as an object of computation: something to analyse, classify, translate, or generate.
 
-**Link:** [http://arxiv.org/abs/2611.21605v1](http://arxiv.org/abs/2611.21605v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.23106v1](http://arxiv.org/abs/2611.23106v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 3. DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
+
+**Summary:** arXiv:2611.21688v1 Announce Type: new Abstract: Tool-using agents rely on execution harnesses to organize and schedule tool operations.
+
+**Why it matters:** The same task and resource description can conceal runtime conditions that reverse the latency ordering of valid execution plans.
+
+**Link:** [https://arxiv.org/abs/2611.21688](https://arxiv.org/abs/2611.21688) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents
+### 4. SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway
 
-**Summary:** Large language model (LLM) applications increasingly act as agents that select and invoke external tools.
+**Summary:** Safety benchmarks for computer-use agents (CUAs) place the harm either in the intent of the task or on a single screen: a malicious instruction, an injected command, a phishing page.
 
-**Why it matters:** The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers.
+**Why it matters:** An agent that checks the task and each screen in isolation can pass them, so they do not test whether it combines facts seen on different screens.
 
-**Link:** [http://arxiv.org/abs/2611.21577v1](http://arxiv.org/abs/2611.21577v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.22971v1](http://arxiv.org/abs/2611.22971v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 5. Verifiable Random Sampling of Private Data Without a Trusted Single Party
+### 5. Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents
 
-**Summary:** Problem: When a party supports claims about a private dataset by disclosing a sample, auditors cannot tell whether it was drawn at random or "cherry-picked" to hide flaws in the rest of the data.
+**Summary:** arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of co
 
-**Why it matters:** Solution: The data holder commits to the hashes of every item in its dataset and registers the commitment with independent servers.
+**Why it matters:** Naturally, one might assume that models with more thinking power would make higher-quality purchasing decisions.
 
-**Link:** [http://arxiv.org/abs/2611.21222v1](http://arxiv.org/abs/2611.21222v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.22033](https://arxiv.org/abs/2611.22033) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. A counterexample to the soundness of the Flowering IOPP for codes on graphs
+### 1. Dissecting the GPU Load/Store Unit and Exposing Its Security Risks
 
-**Summary:** The Flowering protocol of Delavenne, Medevielle and Roussel (ISIT 2025, arXiv:2501.14337) and its generalization by Delavenne and Lallemand (CANS 2025, arXiv:2508.10510) are Interactive Oracle Proofs of Proximity (IOPPs) for codes on graphs with Reed
+**Summary:** GPUs are the main platform for large-scale machine learning and power the largest supercomputers.
 
-**Why it matters:** Similarly to FRI for Reed-Solomon codes, the graph is recursively cut into isomorphic subgraphs and the word is folded along the cuts.
+**Why it matters:** Their load/store units (LSUs) often determine kernel performance and have been exploited in prior attacks.
 
-**Link:** [http://arxiv.org/abs/2611.21396v1](http://arxiv.org/abs/2611.21396v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.23022v1](http://arxiv.org/abs/2611.23022v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 2. On Formal Counterfactual Explanations
+
+**Summary:** arXiv:2611.22010v1 Announce Type: new Abstract: Counterfactual explanations are often seen as counterfactual conditionals under closest-world semantics, requiring one to reason over all minimally distant counterexamples.
+
+**Why it matters:** In contrast, formal XAI typically relies on feature-based abductive explanations (AXps) and contrastive explanations (CXps), which admit efficient computation and a minimal hitting-set duality.
+
+**Link:** [https://arxiv.org/abs/2611.22010](https://arxiv.org/abs/2611.22010) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Optimal Dynamic Fees for L2s: A Vault Approach
+### 3. Coinbase expands onchain crypto loans to New York via Morpho
 
-**Summary:** Layer 2 (L2) blockchains incur costs when posting data to Layer 1 (L1) and charge users fees intended to recover those costs.
+**Summary:** Coinbase has expanded its onchain crypto loan product to New York residents, with BTC, ETH and SOL as the supported collateral.
 
-**Why it matters:** We model this mechanism as a *vault*: user fees increase its balance, L1 posting costs reduce it, and surplus and deficit accumulate over time.
+**Why it matters:** New development in coinbase expands onchain crypto loans to new york via morpho.
 
-**Link:** [http://arxiv.org/abs/2611.20838v1](http://arxiv.org/abs/2611.20838v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842](https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle
-
-**Summary:** Reinforcement learning from verifiable rewards inherits whatever its verifier gets wrong.
-
-**Why it matters:** Outside mathematics and code the verifier is a proxy, a rubric, a learned judge or a hand-written checker, and its distance from the true objective is never measured, so a rising reward cannot be told
-
-**Link:** [http://arxiv.org/abs/2611.21538v1](http://arxiv.org/abs/2611.21538v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
 
 
-### 4. PQC Migration: End-to-End Performance Profiling of Post Quantum Cryptographic Algorithms in mTLS
+### 4. Anchorage, Kalshi Prime let institutions use custodied bitcoin as margin
 
-**Summary:** Emerging quantum computers threaten to break the classical key exchange algorithms.
+**Summary:** Anchorage clients can pledge bitcoin and stablecoins held at its federally chartered bank as margin on Kalshi Prime's CFTC-regulated venue.
 
-**Why it matters:** To safeguard against these threats, migration to new quantum-safe algorithms is underway and expected to be expedited.
+**Why it matters:** New development in anchorage, kalshi prime let institutions use custodied bitcoin as margin.
 
-**Link:** [http://arxiv.org/abs/2611.21206v1](http://arxiv.org/abs/2611.21206v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/business/2026-11-17-anchorage-digital-kalshi-prime-hodl-margining-bitcoin-collateral-442568](https://www.theblock.co/news/business/2026-11-17-anchorage-digital-kalshi-prime-hodl-margining-bitcoin-collateral-442568) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. CoinGecko secures Solana Foundation backing and eyes crypto trading
+
+**Summary:** The company outlines wider data coverage and market intelligence, while its proposed trading capabilities lack launch and operating details.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading/](https://cryptoslate.com/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. DeFi Development Corp. adds 9,482 SOL as CHAD dividend streak hits 31 days
-
-**Summary:** DeFi Development added 9,482 SOL last week, lifting its Solana treasury to about 2.62 million tokens in its 10th straight week of growth.
-
-**Why it matters:** New development in defi development corp. adds 9,482 sol as chad dividend streak hits 31 days.
-
-**Link:** [https://www.theblock.co/news/markets/2026-11-16-defi-development-solana-treasury-2-62-million-sol-441361](https://www.theblock.co/news/markets/2026-11-16-defi-development-solana-treasury-2-62-million-sol-441361) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. The CYBER-BRIDGE project: An AI-Powered Platform for Cross-Border Cybersecurity, Compliance and Forensics in the EU
+### 1. A Hybrid Exact-Heuristic Solver for the Integrated Passenger and Parcel Transportation Problem
 
-**Summary:** Cross-border cyber attacks on European SMEs and critical-infrastructure operators expose a structural cyber-resilience gap: cybersecurity (threat sharing, detection, response), compliance (framework assessment, certification) and digital forensics (c
+**Summary:** arXiv:2611.22043v1 Announce Type: new Abstract: We describe the solver we submitted to the second round of the SOICT 2026 contest on the Integrated Passenger and Parcel Transportation problem, a selective pickup-and-delivery routing problem with time
 
-**Why it matters:** The EU-funded CYBER-BRIDGE project integrates the three domains under one archit
+**Why it matters:** The solver is a single-file, standard-library Python program that combines (i) a constant-time insertion test based on latest-arrival slack, (ii) greedy insertion, local search and an Adaptive Large N
 
-**Link:** [http://arxiv.org/abs/2611.21497v1](http://arxiv.org/abs/2611.21497v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Regulation`
-
-
-### 2. Taking Time Out of TOCTOU: From Race Reproduction to Security Discovery
-
-**Summary:** Time-of-check-to-time-of-use (TOCTOU) races are hard to reproduce and lost races can make vulnerable programs look fixed.
-
-**Why it matters:** We present Chronos, a framework that separates intervention timing from verdict evidence and builds reusable one-trial security regression oracles from declared races for deterministic reproduction, c
-
-**Link:** [http://arxiv.org/abs/2611.21214v1](http://arxiv.org/abs/2611.21214v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.22043](https://arxiv.org/abs/2611.22043) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. datasette-maplibre 0.1a0
+### 2. Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents
 
-**Summary:** Release: datasette-maplibre 0.1a0 The first new Datasette geospatial plugin in quite a while!
+**Summary:** AI agents increasingly collaborate across organizational boundaries, invoking tools and interacting with agents operated by independent entities.
 
-**Why it matters:** This one combines the excellent MapLibre GL library with OpenFreeMap, the free vector map server operated by Zsolt Ero (you should sponsor Zsolt on
+**Why it matters:** Although existing agent frameworks support planning and coordination, they lack a common mechanism for verifying cross-organizational agent identity, execution integrity, and authorization.
 
-**Link:** [https://simonwillison.net/2026/Nov/15/datasette-maplibre/](https://simonwillison.net/2026/Nov/15/datasette-maplibre/) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2611.23202v1](http://arxiv.org/abs/2611.23202v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+
+
+### 3. Honest Brokers in AI Regulation: How Public Comments Introduce Evidence to Regulators
+
+**Summary:** arXiv:2611.21948v1 Announce Type: new Abstract: The regulation of Artificial Intelligence is susceptible to various forms of capture by industry actors that hold undue influence over the policymaking process, due in part to their information advantag
+
+**Why it matters:** In the following paper, we investigate the roles of public commenters in providing evidence to potential regulation in the USA.
+
+**Link:** [https://arxiv.org/abs/2611.21948](https://arxiv.org/abs/2611.21948) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. When Lower Harm Misleads: Auditing Concept Corrections
+
+**Summary:** arXiv:2611.22084v1 Announce Type: new Abstract: An expert who corrects a concept prediction, such as a BI-RADS descriptor in breast ultrasound, expects the diagnosis to improve.
+
+**Why it matters:** Objectives that reduce the harm of such corrections are judged by harm and accuracy, yet harm also falls when a model responds less to every correction or starts from a worse uncorrected prediction, t
+
+**Link:** [https://arxiv.org/abs/2611.22084](https://arxiv.org/abs/2611.22084) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. Obituaries
+### 5. A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts
 
-**Summary:** The demise of Jensen Huang was the end of a great many things, including Nvidia's long-term prospects, the AI bubble, and the exceptional way in which the U.S.
+**Summary:** arXiv:2611.21914v1 Announce Type: new Abstract: In data streams, labels often arrive late or only for some instances, class prevalence drifts, and rare classes vanish from short windows.
 
-**Why it matters:** viewed itself in the world.
+**Why it matters:** Standard evaluation then confuses a degraded decision boundary with a change in prevalence, and is biased when labels are delayed or selected by the model.
 
-**Link:** [https://stratechery.com/2026/obituaries/](https://stratechery.com/2026/obituaries/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 5. Clampdown on China Chip Loophole; Nvidia Earnings Countdown
-
-**Summary:** Selling pressure on US technology stocks eased ahead of Nvidia Corp.’s much-anticipated results that could prove as pivotal for the company as for the broader artificial-intelligence trade.
-
-**Why it matters:** Nvidia’s earnings arrive at a time when the world’s most important chipmaker is facing what may be the greatest upheaval in its history.
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-11-17/the-opening-trade-11-17-2026-video](https://www.bloomberg.com/news/videos/2026-11-17/the-opening-trade-11-17-2026-video) | Source: Bloomberg Markets
+**Link:** [https://arxiv.org/abs/2611.21914](https://arxiv.org/abs/2611.21914) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent
+### 1. Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation
 
-**Summary:** Continual reinforcement learning requires adaptation to changing conditions while preserving performance under previously encountered dynamics.
+**Summary:** arXiv:2611.21964v1 Announce Type: new Abstract: Simulators based on partial differential equations (PDEs) are widely used to model physical systems, but generating and interpreting PDE solver code with large language models (LLMs) remains challenging
 
-**Why it matters:** It was investigated whether specialists generated by evolutionary search can provide a reusable memory when combined with environment detection and failure-driven search.
+**Why it matters:** Scientific simulation code is a useful testbed for LLM scientific reasoning because (1) one system can be represented by code, equations, natural language, and numerical trajectories and (2) code can 
 
-**Link:** [http://arxiv.org/abs/2611.21598v1](http://arxiv.org/abs/2611.21598v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.21964](https://arxiv.org/abs/2611.21964) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents
-
-**Summary:** We introduce SciResearch-Eval, an interactive benchmark of scientific judgment built on a standard laboratory problem: measuring a material's thermal properties by heating it and fitting a heat-conduction simulator.
-
-**Why it matters:** An agent designs its own experiments, uses a supplied simulator that may be under-resolved or physically wrong, and reports each property with a 95% interval.
-
-**Link:** [http://arxiv.org/abs/2611.21541v1](http://arxiv.org/abs/2611.21541v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models
+### 2. CrisisBench: an evaluation suite for crisis counseling AI
 
-**Summary:** Long-horizon manipulation tasks require a robot to perform a sequence of physical interactions with its environment, typically combining several different skills.
+**Summary:** arXiv:2611.21622v1 Announce Type: new Abstract: Background: Crisis helplines are essential to mental health systems but are often understaffed and underfunded.
 
-**Why it matters:** Planning such behaviors efficiently is challenging: given a library of parameterized skills, solutions lie in a vast hybrid space of skill sequences and their parameters, and evaluating each candidate
+**Why it matters:** LLMs could support counselors, but existing benchmarks do not capture the escalation, risk assessment, and de-escalation central to crisis conversations, while privacy restrictions limit use of real t
 
-**Link:** [http://arxiv.org/abs/2611.21517v1](http://arxiv.org/abs/2611.21517v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.21622](https://arxiv.org/abs/2611.21622) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 4. Beyond Job Titles: Interpreting Early-Career Job Advertisements with Sparse Autoencoders and Semantic Clustering
-
-**Summary:** Job titles and job descriptions alone provide limited insight into how technical roles differ in a changing job market.
-
-**Why it matters:** To assess how such roles differ in their work and industry applications, we design and compare two methods based on deep learning and transformer representations using 36,081 early-career job postings
-
-**Link:** [http://arxiv.org/abs/2611.21586v1](http://arxiv.org/abs/2611.21586v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Rates`
 
 
-### 5. Embedding Cosine Measures Text Length Before It Measures Homogenization
+### 3. MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering
 
-**Summary:** Mean pairwise cosine similarity between transformer embeddings is a standard measure of whether online discourse is converging under generative AI.
+**Summary:** arXiv:2611.21644v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) excel in vision-language tasks; yet, whether they maintain consistent understanding of information-rich visuals (InfoVis) when the surface language changes remai
 
-**Why it matters:** When the embeddings are mean-pooled outputs of an encoder never trained for sentence similarity, this measure mostly tracks text length.
+**Why it matters:** To quantify this capability, we introduce MInfoVisQA, a parallel benchmark with 8,960 QA configurations derived from 128 seed instances across 24 languages.
 
-**Link:** [http://arxiv.org/abs/2611.21519v1](http://arxiv.org/abs/2611.21519v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.21644](https://arxiv.org/abs/2611.21644) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. Consistency Is Not Correction: Separating Confidence, Abstention, and Recovery in LLM Agents
+
+**Summary:** arXiv:2611.21651v1 Announce Type: new Abstract: A controller that resamples an answer, escalates to a larger model, or abstains is usually justified by a confidence signal.
+
+**Why it matters:** Three claims about such a signal do not follow from one another: it ranks answers (discrimination), it supports withholding some of them (selective prediction), and it changes an answer for the better
+
+**Link:** [https://arxiv.org/abs/2611.21651](https://arxiv.org/abs/2611.21651) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. Latent Fact Composition under Next-Token Training
+
+**Summary:** arXiv:2611.21921v1 Announce Type: new Abstract: Controlled studies of latent two-hop reasoning train transformers to predict only the answer, whereas language models are trained to predict every token.
+
+**Why it matters:** We ask whether a model trained on every token learns to answer two-hop questions whose intermediate entity appears in no two-hop training example.
+
+**Link:** [https://arxiv.org/abs/2611.21921](https://arxiv.org/abs/2611.21921) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-18. Items are ranked by automated relevance scoring; verify before acting.*
