@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-18
+# Daily Edge Brief — 2026-11-19
 
 ## TL;DR
 
-- arXiv:2611.21766v1 Announce Type: new Abstract: Practitioners choose among LLM alignment methods largely by trial and error. [LLM] [DeFi]
-- Generative Artificial Intelligence is transforming the role of natural language in computational systems. [LLM] [Reasoning] [DeFi]
-- arXiv:2611.21688v1 Announce Type: new Abstract: Tool-using agents rely on execution harnesses to organize and schedule tool operations. 
-- Safety benchmarks for computer-use agents (CUAs) place the harm either in the intent of the task or on a single screen: a malicious instruction, an injected command, a phishing page. 
-- arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of co [LLM] [Reasoning] [Multimodal]
-- GPUs are the main platform for large-scale machine learning and power the largest supercomputers. [Security] [Regulation]
+- Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks. [LLM]
+- User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. 
+- Neural networks trained on the same task develop related weight-space structures, yet remain distinguishable after learning. 
+- Identifying high-impact attack paths in cyber-physical power systems is critical for improving grid resilience. [LLM] [Reasoning]
+- Explainable AI (XAI) is frequently applied to high-stakes tabular data, yet the field relies heavily on feature attribution methods. 
+- Stablecoins can move value continuously across programmable networks, and Web3 wallets can authorize those transfers with cryptographic signatures, but neither capability, standing alone, establishes a complete commercial transaction. [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. Margin Dynamics for Large Language Model Alignment
+### 1. PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents
 
-**Summary:** arXiv:2611.21766v1 Announce Type: new Abstract: Practitioners choose among LLM alignment methods largely by trial and error.
+**Summary:** Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks.
 
-**Why it matters:** We provide a theoretical foundation: each pairwise method defines a vector field on the probability simplex that governs how the model redistributes mass between preferred and dispreferred completions
+**Why it matters:** To uncover these vulnerabilities at scale, automated red-teaming methods often leverage reinforcement learning (RL) to generate attacks that achieve high attack success rates (ASR).
 
-**Link:** [https://arxiv.org/abs/2611.21766](https://arxiv.org/abs/2611.21766) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.24362v1](http://arxiv.org/abs/2611.24362v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI
-
-**Summary:** Generative Artificial Intelligence is transforming the role of natural language in computational systems.
-
-**Why it matters:** In classical Natural Language Processing (NLP), language was treated as an object of computation: something to analyse, classify, translate, or generate.
-
-**Link:** [http://arxiv.org/abs/2611.23106v1](http://arxiv.org/abs/2611.23106v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. DeltaHarness: Self-Evolving Harnesses for Resource-Adaptive Tool Execution
+### 2. On Evaluating User Simulators for Interactive Agents
 
-**Summary:** arXiv:2611.21688v1 Announce Type: new Abstract: Tool-using agents rely on execution harnesses to organize and schedule tool operations.
+**Summary:** User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored.
 
-**Why it matters:** The same task and resource description can conceal runtime conditions that reverse the latency ordering of valid execution plans.
+**Why it matters:** In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior.
 
-**Link:** [https://arxiv.org/abs/2611.21688](https://arxiv.org/abs/2611.21688) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.24892v1](http://arxiv.org/abs/2611.24892v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway
+### 3. Learning Trajectories Leave Decodable Traces in Neural Network Weight Space and Internal Representations
 
-**Summary:** Safety benchmarks for computer-use agents (CUAs) place the harm either in the intent of the task or on a single screen: a malicious instruction, an injected command, a phishing page.
+**Summary:** Neural networks trained on the same task develop related weight-space structures, yet remain distinguishable after learning.
 
-**Why it matters:** An agent that checks the task and each screen in isolation can pass them, so they do not test whether it combines facts seen on different screens.
+**Why it matters:** Do these differences merely reflect alternative solutions, or do they preserve information about individual learning histories?
 
-**Link:** [http://arxiv.org/abs/2611.22971v1](http://arxiv.org/abs/2611.22971v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.24782v1](http://arxiv.org/abs/2611.24782v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents
+### 4. LLM-Guided Cyber-Physical Attack Path Identification in Smart Grids
 
-**Summary:** arXiv:2611.22033v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as autonomous shopping agents that process multimodal product listings (consisting of visual and text data) and recommend purchases on behalf of co
+**Summary:** Identifying high-impact attack paths in cyber-physical power systems is critical for improving grid resilience.
 
-**Why it matters:** Naturally, one might assume that models with more thinking power would make higher-quality purchasing decisions.
+**Why it matters:** Existing methods typically rely on either structural topology analysis or simulation-based cascading-failure models.
 
-**Link:** [https://arxiv.org/abs/2611.22033](https://arxiv.org/abs/2611.22033) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.24765v1](http://arxiv.org/abs/2611.24765v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Overlooked and Underutilized: Prototypes are the Missing Piece in Tabular XAI
+
+**Summary:** Explainable AI (XAI) is frequently applied to high-stakes tabular data, yet the field relies heavily on feature attribution methods.
+
+**Why it matters:** While these approaches offer technical transparency, evaluating dozens of isolated features demands excessive cognitive effort from non-expert users.
+
+**Link:** [http://arxiv.org/abs/2611.24831v1](http://arxiv.org/abs/2611.24831v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Dissecting the GPU Load/Store Unit and Exposing Its Security Risks
+### 1. ChainIT Transaction Truth: Stablecoins, Web3 Wallets, and Multi-Rail Commerce. A Zero-Trust Control Plane for Verified Identity, Organizational Authority, Runtime Compliance, Secure Wallet Execution, and Immutable Settlement Evidence
 
-**Summary:** GPUs are the main platform for large-scale machine learning and power the largest supercomputers.
+**Summary:** Stablecoins can move value continuously across programmable networks, and Web3 wallets can authorize those transfers with cryptographic signatures, but neither capability, standing alone, establishes a complete commercial transaction.
 
-**Why it matters:** Their load/store units (LSUs) often determine kernel performance and have been exploited in prior attacks.
+**Why it matters:** A blockchain may prove that a transaction satisfied protocol rules, and a wallet may prove that sufficient signing authority existed; neither proves who initiated the transaction, for which legal enti
 
-**Link:** [http://arxiv.org/abs/2611.23022v1](http://arxiv.org/abs/2611.23022v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.24659v1](http://arxiv.org/abs/2611.24659v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 2. On Formal Counterfactual Explanations
-
-**Summary:** arXiv:2611.22010v1 Announce Type: new Abstract: Counterfactual explanations are often seen as counterfactual conditionals under closest-world semantics, requiring one to reason over all minimally distant counterexamples.
-
-**Why it matters:** In contrast, formal XAI typically relies on feature-based abductive explanations (AXps) and contrastive explanations (CXps), which admit efficient computation and a minimal hitting-set duality.
-
-**Link:** [https://arxiv.org/abs/2611.22010](https://arxiv.org/abs/2611.22010) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
 
 
-### 3. Coinbase expands onchain crypto loans to New York via Morpho
+### 2. Playing the SMR Game with Existential Honesty
 
-**Summary:** Coinbase has expanded its onchain crypto loan product to New York residents, with BTC, ETH and SOL as the supported collateral.
+**Summary:** State machine replication protocols are usually proven secure in the honest-Byzantine setting, which requires an honest supermajority of validators.
 
-**Why it matters:** New development in coinbase expands onchain crypto loans to new york via morpho.
+**Why it matters:** Deployed systems offer no such guarantee: validators participate for profit and may deviate from the protocol whenever doing so increases their gains.
 
-**Link:** [https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842](https://www.theblock.co/news/business/2026-11-17-coinbase-borrow-new-york-morpho-442842) | Source: The Block
+**Link:** [http://arxiv.org/abs/2611.24586v1](http://arxiv.org/abs/2611.24586v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Anchorage, Kalshi Prime let institutions use custodied bitcoin as margin
-
-**Summary:** Anchorage clients can pledge bitcoin and stablecoins held at its federally chartered bank as margin on Kalshi Prime's CFTC-regulated venue.
-
-**Why it matters:** New development in anchorage, kalshi prime let institutions use custodied bitcoin as margin.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-17-anchorage-digital-kalshi-prime-hodl-margining-bitcoin-collateral-442568](https://www.theblock.co/news/business/2026-11-17-anchorage-digital-kalshi-prime-hodl-margining-bitcoin-collateral-442568) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. CoinGecko secures Solana Foundation backing and eyes crypto trading
+### 3. Bitwise offloads 23.7M XRP while silently stacking 126M more
 
-**Summary:** The company outlines wider data coverage and market intelligence, while its proposed trading capabilities lack launch and operating details.
+**Summary:** Third-quarter disclosures show how much XRP Bitwise sold for cash, while November’s net outflow estimates leave the settlement method open.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading/](https://cryptoslate.com/coingecko-secures-solana-foundation-backing-and-eyes-crypto-trading/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/bitwise-offloads-23-7m-xrp-while-silently-stacking-126m-more/](https://cryptoslate.com/bitwise-offloads-23-7m-xrp-while-silently-stacking-126m-more/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED
+
+
+### 4. Ethereum price today, ETH to USD live price, marketcap and chart ...
+
+**Summary:** Ethereum is a decentralized open-source blockchain system that features its own cryptocurrency, Ether.
+
+**Why it matters:** ETH works as a platform for …Read more
+
+**Link:** [https://coinmarketcap.com/currencies/ethereum/](https://coinmarketcap.com/currencies/ethereum/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Open Source`
+
+
+### 5. Ethereum - Wikipedia
+
+**Summary:** Development was funded by an online public crowd sale from July to August 2014, in which participants bought the Ethereum value …Read more
+
+**Why it matters:** New development in ethereum - wikipedia.
+
+**Link:** [https://en.wikipedia.org/wiki/Ethereum](https://en.wikipedia.org/wiki/Ethereum) | Source: DuckDuckGo
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. A Hybrid Exact-Heuristic Solver for the Integrated Passenger and Parcel Transportation Problem
+### 1. Training-free motion statistics match self-supervised behavior encoders
 
-**Summary:** arXiv:2611.22043v1 Announce Type: new Abstract: We describe the solver we submitted to the second round of the SOICT 2026 contest on the Integrated Passenger and Parcel Transportation problem, a selective pickup-and-delivery routing problem with time
+**Summary:** Self-supervised encoders for animal behavior are often trained on, or fed, hand-built movement features.
 
-**Why it matters:** The solver is a single-file, standard-library Python program that combines (i) a constant-time insertion test based on latest-arrival slack, (ii) greedy insertion, local search and an Adaptive Large N
+**Why it matters:** We ask whether they beat those ingredients when compared fairly.
 
-**Link:** [https://arxiv.org/abs/2611.22043](https://arxiv.org/abs/2611.22043) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.24792v1](http://arxiv.org/abs/2611.24792v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation, and Accountability Architecture for Cross-Organization Autonomous AI Agents
-
-**Summary:** AI agents increasingly collaborate across organizational boundaries, invoking tools and interacting with agents operated by independent entities.
-
-**Why it matters:** Although existing agent frameworks support planning and coordination, they lack a common mechanism for verifying cross-organizational agent identity, execution integrity, and authorization.
-
-**Link:** [http://arxiv.org/abs/2611.23202v1](http://arxiv.org/abs/2611.23202v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. Honest Brokers in AI Regulation: How Public Comments Introduce Evidence to Regulators
+### 2. Chebyshev Polynomial Zonotope Abstractions for Certified Reachability of Learning-Enabled Systems
 
-**Summary:** arXiv:2611.21948v1 Announce Type: new Abstract: The regulation of Artificial Intelligence is susceptible to various forms of capture by industry actors that hold undue influence over the policymaking process, due in part to their information advantag
+**Summary:** arXiv:2611.23246v1 Announce Type: new Abstract: Nearly all current methods for computing reachable sets of nonlinear dynamics propagate them with truncated Taylor expansions plus rigorous remainders.
 
-**Why it matters:** In the following paper, we investigate the roles of public commenters in providing evidence to potential regulation in the USA.
+**Why it matters:** The expansion is pointwise: once its argument is a whole set rather than a point, one polynomial must stay accurate across that set, and it reaches only as far as its disc of convergence.
 
-**Link:** [https://arxiv.org/abs/2611.21948](https://arxiv.org/abs/2611.21948) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. When Lower Harm Misleads: Auditing Concept Corrections
-
-**Summary:** arXiv:2611.22084v1 Announce Type: new Abstract: An expert who corrects a concept prediction, such as a BI-RADS descriptor in breast ultrasound, expects the diagnosis to improve.
-
-**Why it matters:** Objectives that reduce the harm of such corrections are judged by harm and accuracy, yet harm also falls when a model responds less to every correction or starts from a worse uncorrected prediction, t
-
-**Link:** [https://arxiv.org/abs/2611.22084](https://arxiv.org/abs/2611.22084) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.23246](https://arxiv.org/abs/2611.23246) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts
+### 3. Exploring Parkinson's Diagnosis Using Machine Learning Techniques
 
-**Summary:** arXiv:2611.21914v1 Announce Type: new Abstract: In data streams, labels often arrive late or only for some instances, class prevalence drifts, and rare classes vanish from short windows.
+**Summary:** arXiv:2611.23248v1 Announce Type: new Abstract: In recent years, machine learning (ML) techniques have emerged as promising tools for accurate and timely diagnosis of Parkinson's disease (PD) which is an incurable neurodegenerative disorder.
 
-**Why it matters:** Standard evaluation then confuses a degraded decision boundary with a change in prevalence, and is biased when labels are delayed or selected by the model.
+**Why it matters:** This study explores the integration of ML algorithms and PD diagnosis, highlighting their potential applications in various aspects of the disease.
 
-**Link:** [https://arxiv.org/abs/2611.21914](https://arxiv.org/abs/2611.21914) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.23248](https://arxiv.org/abs/2611.23248) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Nvidia Earnings; Office Convergence; OS Wars, AI Edition
+
+**Summary:** Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.
+
+**Why it matters:** New development in nvidia earnings; office convergence; os wars, ai edition.
+
+**Link:** [https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. The PSF end-of-year fundraiser
+
+**Summary:** The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community.
+
+**Why it matters:** If your company or your work benefits from Python, please consider donating this year!
+
+**Link:** [https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/](https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation
+### 1. AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents
 
-**Summary:** arXiv:2611.21964v1 Announce Type: new Abstract: Simulators based on partial differential equations (PDEs) are widely used to model physical systems, but generating and interpreting PDE solver code with large language models (LLMs) remains challenging
+**Summary:** Prompt injection is the dominant unsolved security risk for LLM agents, and the community now agrees that robustness must be measured against adaptive attackers rather than fixed benchmark injections.
 
-**Why it matters:** Scientific simulation code is a useful testbed for LLM scientific reasoning because (1) one system can be represented by code, equations, natural language, and numerical trajectories and (2) code can 
+**Why it matters:** Many adaptive red teamers exist, and most are built to maximize attack success rate (ASR).
 
-**Link:** [https://arxiv.org/abs/2611.21964](https://arxiv.org/abs/2611.21964) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.24313v1](http://arxiv.org/abs/2611.24313v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. CrisisBench: an evaluation suite for crisis counseling AI
-
-**Summary:** arXiv:2611.21622v1 Announce Type: new Abstract: Background: Crisis helplines are essential to mental health systems but are often understaffed and underfunded.
-
-**Why it matters:** LLMs could support counselors, but existing benchmarks do not capture the escalation, risk assessment, and de-escalation central to crisis conversations, while privacy restrictions limit use of real t
-
-**Link:** [https://arxiv.org/abs/2611.21622](https://arxiv.org/abs/2611.21622) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
-### 3. MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering
+### 2. Conserved Verdicts, Drifting Commitments: Identifying Harmful Overthinking
 
-**Summary:** arXiv:2611.21644v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) excel in vision-language tasks; yet, whether they maintain consistent understanding of information-rich visuals (InfoVis) when the surface language changes remai
+**Summary:** arXiv:2611.21946v1 Announce Type: new Abstract: A reasoning model that has reached a correct answer can lose it by continuing to think.
 
-**Why it matters:** To quantify this capability, we introduce MInfoVisQA, a parallel benchmark with 8,960 QA configurations derived from 128 seed instances across 24 languages.
+**Why it matters:** Deciding whether to stop means comparing two probabilities at the same point of a chain: that the answer the model would give if stopped now is correct (its commitment), and that the answer it will fi
 
-**Link:** [https://arxiv.org/abs/2611.21644](https://arxiv.org/abs/2611.21644) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.21946](https://arxiv.org/abs/2611.21946) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 4. Consistency Is Not Correction: Separating Confidence, Abstention, and Recovery in LLM Agents
+### 3. WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web
 
-**Summary:** arXiv:2611.21651v1 Announce Type: new Abstract: A controller that resamples an answer, escalates to a larger model, or abstains is usually justified by a confidence signal.
+**Summary:** arXiv:2611.21978v1 Announce Type: new Abstract: Large language models are moving from isolated assistants toward autonomous agents that can plan, use tools, and coordinate with others, motivating an emerging Agentic Web of independently developed age
 
-**Why it matters:** Three claims about such a signal do not follow from one another: it ranks answers (discrimination), it supports withholding some of them (selective prediction), and it changes an answer for the better
+**Why it matters:** Realizing this vision requires agent behavior to move across creators, hosts, and runtimes without coupling publication to a particular execution environment or transferring authority over user resour
 
-**Link:** [https://arxiv.org/abs/2611.21651](https://arxiv.org/abs/2611.21651) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.21978](https://arxiv.org/abs/2611.21978) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Latent Fact Composition under Next-Token Training
+### 4. KV-LTM: Persistent Per-Session KV Caches as Long-Term Memory for Personal Assistants
 
-**Summary:** arXiv:2611.21921v1 Announce Type: new Abstract: Controlled studies of latent two-hop reasoning train transformers to predict only the answer, whereas language models are trained to predict every token.
+**Summary:** arXiv:2611.21998v1 Announce Type: new Abstract: Personal assistants accumulate months of conversations, but today's long-term memory stacks put derivation or selection between a question and its evidence.
 
-**Why it matters:** We ask whether a model trained on every token learns to answer two-hop questions whose intermediate entity appears in no two-hop training example.
+**Why it matters:** In a system-level comparison on LongMemEval, two commercial assistants scored well below the same model reading the history offline [1], consistent with, but not isolating, content loss between write 
 
-**Link:** [https://arxiv.org/abs/2611.21921](https://arxiv.org/abs/2611.21921) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.21998](https://arxiv.org/abs/2611.21998) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
+
+
+### 5. Can You Undo It? Reversibility Classes for AI Agent Actions
+
+**Summary:** arXiv:2611.22075v1 Announce Type: new Abstract: Tool-using AI agents change files, databases, access rights and public information, yet permission to call a tool does not establish whether a mistake can be undone.
+
+**Why it matters:** We present Reversibility Classes, a declared five-level vocabulary with argument-sensitive rules, conservative defaults and an explicit prior-state capture contract.
+
+**Link:** [https://arxiv.org/abs/2611.22075](https://arxiv.org/abs/2611.22075) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-18. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-19. Items are ranked by automated relevance scoring; verify before acting.*
