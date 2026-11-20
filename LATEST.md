@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-19
+# Daily Edge Brief — 2026-11-20
 
 ## TL;DR
 
-- Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks. [LLM]
-- User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. 
-- Neural networks trained on the same task develop related weight-space structures, yet remain distinguishable after learning. 
-- Identifying high-impact attack paths in cyber-physical power systems is critical for improving grid resilience. [LLM] [Reasoning]
-- Explainable AI (XAI) is frequently applied to high-stakes tabular data, yet the field relies heavily on feature attribution methods. 
-- Stablecoins can move value continuously across programmable networks, and Web3 wallets can authorize those transfers with cryptographic signatures, but neither capability, standing alone, establishes a complete commercial transaction. [DeFi] [Regulation]
+- Long-term agents accumulate large external memory stores as interactions unfold, increasing the costs of storage, retrieval, and response generation. 
+- Complex applications may inherit security vulnerabilities from their dependencies, though a vulnerable dependency does not necessarily endanger the application. [LLM] [Reasoning] [DeFi] [Regulation]
+- arXiv:2611.23678v1 Announce Type: new Abstract: Autonomous agents that run ML experiments are usually judged by the best score they reach. [LLM]
+- arXiv:2611.23824v1 Announce Type: new Abstract: Reinforcement learning from terminal answer rewards enables search-augmented language models to interleave reasoning and retrieval without step-level annotations, yet outcome supervision assigns identic [LLM] [Reasoning]
+- arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions. [LLM]
+- When an artificial intelligence agent pays with a stablecoin, the commerce protocol can specify the merchant, order, amount, and facilitator. [DeFi]
 
 ## AI Research
 
-### 1. PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents
+### 1. MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management
 
-**Summary:** Large language model (LLM) agents routinely interact with untrusted external data, exposing them to indirect prompt injection (IPI) attacks that hijack agents into executing attacker-chosen tasks.
+**Summary:** Long-term agents accumulate large external memory stores as interactions unfold, increasing the costs of storage, retrieval, and response generation.
 
-**Why it matters:** To uncover these vulnerabilities at scale, automated red-teaming methods often leverage reinforcement learning (RL) to generate attacks that achieve high attack success rates (ASR).
+**Why it matters:** Efficiency is constrained by two coupled factors: a growing record count increases retrieval overhead, while longer retrieved contexts increase prefill computation and decoding-time attention costs.
 
-**Link:** [http://arxiv.org/abs/2611.24362v1](http://arxiv.org/abs/2611.24362v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.26427v1](http://arxiv.org/abs/2611.26427v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis
+
+**Summary:** Complex applications may inherit security vulnerabilities from their dependencies, though a vulnerable dependency does not necessarily endanger the application.
+
+**Why it matters:** Existing tools flag dependencies associated with public vulnerabilities, and more advanced ones analyze the call graph to assess whether the vulnerable code is reachable.
+
+**Link:** [http://arxiv.org/abs/2611.26131v1](http://arxiv.org/abs/2611.26131v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Regulation`
+
+
+### 3. Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance, and Failure Metrics
+
+**Summary:** arXiv:2611.23678v1 Announce Type: new Abstract: Autonomous agents that run ML experiments are usually judged by the best score they reach.
+
+**Why it matters:** That score says nothing about how it was reached: whether the agent stayed within the files it was allowed to edit, whether failed trials were kept or silently dropped, and whether each keep or discar
+
+**Link:** [https://arxiv.org/abs/2611.23678](https://arxiv.org/abs/2611.23678) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. On Evaluating User Simulators for Interactive Agents
+### 4. Evidence-Based Credit Assignment for Search-Augmented Language Models
 
-**Summary:** User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored.
+**Summary:** arXiv:2611.23824v1 Announce Type: new Abstract: Reinforcement learning from terminal answer rewards enables search-augmented language models to interleave reasoning and retrieval without step-level annotations, yet outcome supervision assigns identic
 
-**Why it matters:** In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior.
+**Why it matters:** This limitation is especially severe when all sampled rollouts for a question fail, collapsing group-centered outcome advantages to zero even when traje
 
-**Link:** [http://arxiv.org/abs/2611.24892v1](http://arxiv.org/abs/2611.24892v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Learning Trajectories Leave Decodable Traces in Neural Network Weight Space and Internal Representations
-
-**Summary:** Neural networks trained on the same task develop related weight-space structures, yet remain distinguishable after learning.
-
-**Why it matters:** Do these differences merely reflect alternative solutions, or do they preserve information about individual learning histories?
-
-**Link:** [http://arxiv.org/abs/2611.24782v1](http://arxiv.org/abs/2611.24782v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. LLM-Guided Cyber-Physical Attack Path Identification in Smart Grids
-
-**Summary:** Identifying high-impact attack paths in cyber-physical power systems is critical for improving grid resilience.
-
-**Why it matters:** Existing methods typically rely on either structural topology analysis or simulation-based cascading-failure models.
-
-**Link:** [http://arxiv.org/abs/2611.24765v1](http://arxiv.org/abs/2611.24765v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.23824](https://arxiv.org/abs/2611.23824) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Overlooked and Underutilized: Prototypes are the Missing Piece in Tabular XAI
+### 5. Moving Generality from Model to Modeler: LLM Agents for PHM on a Deployment-Style Benchmark
 
-**Summary:** Explainable AI (XAI) is frequently applied to high-stakes tabular data, yet the field relies heavily on feature attribution methods.
+**Summary:** arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions.
 
-**Why it matters:** While these approaches offer technical transparency, evaluating dozens of isolated features demands excessive cognitive effort from non-expert users.
+**Why it matters:** Should generality instead reside in the agent that builds a model for each new task?
 
-**Link:** [http://arxiv.org/abs/2611.24831v1](http://arxiv.org/abs/2611.24831v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.25252](https://arxiv.org/abs/2611.25252) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. ChainIT Transaction Truth: Stablecoins, Web3 Wallets, and Multi-Rail Commerce. A Zero-Trust Control Plane for Verified Identity, Organizational Authority, Runtime Compliance, Secure Wallet Execution, and Immutable Settlement Evidence
+### 1. Signed but Unbound: The Authority Gap Between Agent Commerce Mandates and Crypto Wallet Signatures
 
-**Summary:** Stablecoins can move value continuously across programmable networks, and Web3 wallets can authorize those transfers with cryptographic signatures, but neither capability, standing alone, establishes a complete commercial transaction.
+**Summary:** When an artificial intelligence agent pays with a stablecoin, the commerce protocol can specify the merchant, order, amount, and facilitator.
 
-**Why it matters:** A blockchain may prove that a transaction satisfied protocol rules, and a wallet may prove that sufficient signing authority existed; neither proves who initiated the transaction, for which legal enti
+**Why it matters:** The token contract enforces the fields the wallet signs.
 
-**Link:** [http://arxiv.org/abs/2611.24659v1](http://arxiv.org/abs/2611.24659v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.25821v1](http://arxiv.org/abs/2611.25821v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Playing the SMR Game with Existential Honesty
-
-**Summary:** State machine replication protocols are usually proven secure in the honest-Byzantine setting, which requires an honest supermajority of validators.
-
-**Why it matters:** Deployed systems offer no such guarantee: validators participate for profit and may deviate from the protocol whenever doing so increases their gains.
-
-**Link:** [http://arxiv.org/abs/2611.24586v1](http://arxiv.org/abs/2611.24586v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Bitwise offloads 23.7M XRP while silently stacking 126M more
+### 2. Ark buys $90 million worth of Anthropic shares on debut, trims Ethereum and Solana staking ETF holdings
 
-**Summary:** Third-quarter disclosures show how much XRP Bitwise sold for cash, while November’s net outflow estimates leave the settlement method open.
+**Summary:** Ark Invest bought nearly 1 million Anthropic shares and trimmed its Ethereum and Solana staking ETF holdings.
 
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+**Why it matters:** New development in ark buys $90 million worth of anthropic shares on debut, trims ethereum and solana staking etf holdings.
 
-**Link:** [https://cryptoslate.com/bitwise-offloads-23-7m-xrp-while-silently-stacking-126m-more/](https://cryptoslate.com/bitwise-offloads-23-7m-xrp-while-silently-stacking-126m-more/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/markets/2026-11-20-ark-buys-90-million-worth-of-anthropic-shares-on-debut-trims-ethereum-and-solana-staking-etf-holdings-444226](https://www.theblock.co/news/markets/2026-11-20-ark-buys-90-million-worth-of-anthropic-shares-on-debut-trims-ethereum-and-solana-staking-etf-holdings-444226) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Ethereum price today, ETH to USD live price, marketcap and chart ...
+### 3. Causal Overtaking in Fair Transaction Ordering
 
-**Summary:** Ethereum is a decentralized open-source blockchain system that features its own cryptocurrency, Ether.
+**Summary:** Fair transaction ordering protocols aim to mitigate front-running using replica-local arrival orders, but prior work often assumes a single submission origin for each responsive transaction.
 
-**Why it matters:** ETH works as a platform for …Read more
+**Why it matters:** We identify causal overtaking, in which corrupted replicas observe a target and submit identical signed copies of a responsive transaction through multiple client entries.
 
-**Link:** [https://coinmarketcap.com/currencies/ethereum/](https://coinmarketcap.com/currencies/ethereum/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2611.26100v1](http://arxiv.org/abs/2611.26100v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Open Source`
+**Confidence:** MED
 
 
-### 5. Ethereum - Wikipedia
+### 4. PostgreSQL 19 Released
 
-**Summary:** Development was funded by an online public crowd sale from July to August 2014, in which participants bought the Ethereum value …Read more
+**Summary:** PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerabi
 
-**Why it matters:** New development in ethereum - wikipedia.
+**Why it matters:** This release was definitely w
 
-**Link:** [https://en.wikipedia.org/wiki/Ethereum](https://en.wikipedia.org/wiki/Ethereum) | Source: DuckDuckGo
+**Link:** [https://simonwillison.net/2026/Nov/19/postgresql-19/](https://simonwillison.net/2026/Nov/19/postgresql-19/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Security` `DeFi`
+
+
+### 5. Bitcoin finance protocol Hashi goes live on Sui mainnet
+
+**Summary:** Hashi is processing bitcoin deposits on Sui mainnet, with hBTC used for Fluid loans and HoneyB vaults on Upshift.
+
+**Why it matters:** New development in bitcoin finance protocol hashi goes live on sui mainnet.
+
+**Link:** [https://www.theblock.co/news/defi/2026-11-19-bitcoin-finance-protocol-hashi-goes-live-on-sui-mainnet-443608](https://www.theblock.co/news/defi/2026-11-19-bitcoin-finance-protocol-hashi-goes-live-on-sui-mainnet-443608) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Training-free motion statistics match self-supervised behavior encoders
+### 1. {\phi}TD: Distributional Reinforcement Learning using Characteristic Functions
 
-**Summary:** Self-supervised encoders for animal behavior are often trained on, or fed, hand-built movement features.
+**Summary:** arXiv:2611.25208v1 Announce Type: new Abstract: Distributional Reinforcement Learning methods aim to learn the entire distribution of returns, yet current algorithmic approaches are limited to a narrow class of distributions.
 
-**Why it matters:** We ask whether they beat those ingredients when compared fairly.
+**Why it matters:** We propose $$TD, a method to overcome this limitation by computing the loss in the frequency domain.
 
-**Link:** [http://arxiv.org/abs/2611.24792v1](http://arxiv.org/abs/2611.24792v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Chebyshev Polynomial Zonotope Abstractions for Certified Reachability of Learning-Enabled Systems
-
-**Summary:** arXiv:2611.23246v1 Announce Type: new Abstract: Nearly all current methods for computing reachable sets of nonlinear dynamics propagate them with truncated Taylor expansions plus rigorous remainders.
-
-**Why it matters:** The expansion is pointwise: once its argument is a whole set rather than a point, one polynomial must stay accurate across that set, and it reaches only as far as its disc of convergence.
-
-**Link:** [https://arxiv.org/abs/2611.23246](https://arxiv.org/abs/2611.23246) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.25208](https://arxiv.org/abs/2611.25208) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Exploring Parkinson's Diagnosis Using Machine Learning Techniques
+### 2. Density Feedback Control for Transferability of Generative Sparse Adversarial Attacks
 
-**Summary:** arXiv:2611.23248v1 Announce Type: new Abstract: In recent years, machine learning (ML) techniques have emerged as promising tools for accurate and timely diagnosis of Parkinson's disease (PD) which is an incurable neurodegenerative disorder.
+**Summary:** arXiv:2611.25001v1 Announce Type: new Abstract: Generator-based sparse adversarial attacks train encoder--decoder networks to produce transferable sparse perturbations for black-box robustness evaluation.
 
-**Why it matters:** This study explores the integration of ML algorithms and PD diagnosis, highlighting their potential applications in various aspects of the disease.
+**Why it matters:** Their perturbation density, however, is set only indirectly by a fixed sparsity coefficient whose mapping to density is unknown and shifts during training, so reaching a target density requires re-tun
 
-**Link:** [https://arxiv.org/abs/2611.23248](https://arxiv.org/abs/2611.23248) | Source: cs.LG updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.25001](https://arxiv.org/abs/2611.25001) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. Nvidia Earnings; Office Convergence; OS Wars, AI Edition
-
-**Summary:** Nvidia's earnings were boring, and also a statement as to why Jensen Huang probably isn't coming back; then, Microsoft and Anthropic ship dueling operating system updates.
-
-**Why it matters:** New development in nvidia earnings; office convergence; os wars, ai edition.
-
-**Link:** [https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/](https://stratechery.com/2026/nvidia-earnings-office-convergence-os-wars-ai-edition/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. The PSF end-of-year fundraiser
+### 3. Fast and Memory-Light Evaluation of Density-Based Clusterings with the DISCO Index in R
 
-**Summary:** The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community.
+**Summary:** arXiv:2611.25114v1 Announce Type: new Abstract: DISCO is a recent internal cluster validity index for density-based clustering that, unlike earlier indices, also evaluates the quality of noise labels.
 
-**Why it matters:** If your company or your work benefits from Python, please consider donating this year!
+**Why it matters:** The discoCVI package makes DISCO available in R.
 
-**Link:** [https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/](https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2611.25114](https://arxiv.org/abs/2611.25114) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. No-Harm-Jury A Jury-Based Multi-Dimensional Harm Evaluation Framework for Medical AI Responses
+
+**Summary:** arXiv:2611.24972v1 Announce Type: new Abstract: We present No-Harm-Jury, a jury-based automated evaluation framework that scores AI-generated medical responses across seven conceptually distinct harm dimensions using a panel of five diverse language 
+
+**Why it matters:** Responses generated by Ministral-14B on 3,000 questions drawn from PubMedQA, MedQA, and MedMCQA are scored by five jurors across dimensions of informational, social, psychological, autonomy, economic,
+
+**Link:** [https://arxiv.org/abs/2611.24972](https://arxiv.org/abs/2611.24972) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. GEOHunter: Mapping a Generative Engine Optimization Network in the Wild
+
+**Summary:** Generative engines synthesize retrieved web pages into answers, recommendations, and rankings.
+
+**Why it matters:** Generative engine optimization (GEO) services sell visibility in these answers by publishing promotional articles on user-generated-content (UGC) platforms for paying clients.
+
+**Link:** [http://arxiv.org/abs/2611.26564v1](http://arxiv.org/abs/2611.26564v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents
+### 1. Process-Knowledge-Guided Latent Diffusion for Generative Design of Porous Architectures: A Case Study in Aerosol Jet Printing
 
-**Summary:** Prompt injection is the dominant unsolved security risk for LLM agents, and the community now agrees that robustness must be measured against adaptive attackers rather than fixed benchmark injections.
+**Summary:** arXiv:2611.25264v1 Announce Type: new Abstract: Printed porous layouts interleave functional material with open channels, and the layout that uses the material best depends on how the process settings shape the deposit.
 
-**Why it matters:** Many adaptive red teamers exist, and most are built to maximize attack success rate (ASR).
+**Why it matters:** Generative models propose layouts quickly, but a generator that does not receive the process setting samples from the same distribution at every setting, even when the process-dependent score ranks ca
 
-**Link:** [http://arxiv.org/abs/2611.24313v1](http://arxiv.org/abs/2611.24313v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.25264](https://arxiv.org/abs/2611.25264) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. Conserved Verdicts, Drifting Commitments: Identifying Harmful Overthinking
-
-**Summary:** arXiv:2611.21946v1 Announce Type: new Abstract: A reasoning model that has reached a correct answer can lose it by continuing to think.
-
-**Why it matters:** Deciding whether to stop means comparing two probabilities at the same point of a chain: that the answer the model would give if stopped now is correct (its commitment), and that the answer it will fi
-
-**Link:** [https://arxiv.org/abs/2611.21946](https://arxiv.org/abs/2611.21946) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
 
 
-### 3. WebAgents: Unbundling Agent Creation, Hosting, and Execution for an Agent-Native Web
+### 2. Cross-Question Reliable Reinforcement Learning
 
-**Summary:** arXiv:2611.21978v1 Announce Type: new Abstract: Large language models are moving from isolated assistants toward autonomous agents that can plan, use tools, and coordinate with others, motivating an emerging Agentic Web of independently developed age
+**Summary:** arXiv:2611.25292v1 Announce Type: new Abstract: AI systems operating near the limits of their capabilities can maximize utility while minimizing the risk of error by abstaining or deferring questions they are not confident about to a human or a stron
 
-**Why it matters:** Realizing this vision requires agent behavior to move across creators, hosts, and runtimes without coupling publication to a particular execution environment or transferring authority over user resour
+**Why it matters:** Recently, large language models (LLMs) have been post-trained to estimate confidence in their own answers.
 
-**Link:** [https://arxiv.org/abs/2611.21978](https://arxiv.org/abs/2611.21978) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.25292](https://arxiv.org/abs/2611.25292) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. KV-LTM: Persistent Per-Session KV Caches as Long-Term Memory for Personal Assistants
+### 3. TETHER: Training-Free, Elastic, ToC-Anchored Hierarchy Extraction and Recovery in Design-Driven Long Documents
 
-**Summary:** arXiv:2611.21998v1 Announce Type: new Abstract: Personal assistants accumulate months of conversations, but today's long-term memory stacks put derivation or selection between a question and its evidence.
+**Summary:** arXiv:2611.24960v1 Announce Type: new Abstract: Converting complex documents into structured knowledge constitutes the critical infrastructure urgently required for deploying Large Language Models (LLMs) in downstream research.
 
-**Why it matters:** In a system-level comparison on LongMemEval, two commercial assistants scored well below the same model reading the history offline [1], consistent with, but not isolating, content loss between write 
+**Why it matters:** However, blind to the Table of Contents (ToC) as a macro-structure, existing bottom-up paradigms rely on localized visual cues, inducing heuristic fragility in high-entropy layouts where visual promin
 
-**Link:** [https://arxiv.org/abs/2611.21998](https://arxiv.org/abs/2611.21998) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.24960](https://arxiv.org/abs/2611.24960) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 5. Can You Undo It? Reversibility Classes for AI Agent Actions
+### 4. HireWatch: Evaluating LLM Compliance with U.S. Employment Law Under Contextual Pressure
 
-**Summary:** arXiv:2611.22075v1 Announce Type: new Abstract: Tool-using AI agents change files, databases, access rights and public information, yet permission to call a tool does not establish whether a mistake can be undone.
+**Summary:** arXiv:2611.24970v1 Announce Type: new Abstract: The deployment of large language models (LLMs) in hiring pipelines is growing, yet existing evaluations generally overlook their compliance with legal rules.
 
-**Why it matters:** We present Reversibility Classes, a declared five-level vocabulary with argument-sensitive rules, conservative defaults and an explicit prior-state capture contract.
+**Why it matters:** To fill this gap, we introduce HireWatch, an evaluation that assesses whether LLMs comply with U.S.
 
-**Link:** [https://arxiv.org/abs/2611.22075](https://arxiv.org/abs/2611.22075) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.24970](https://arxiv.org/abs/2611.24970) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Rates` `Regulation`
+
+
+### 5. Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents
+
+**Summary:** arXiv:2611.25123v1 Announce Type: new Abstract: Long-horizon LLM agents often exceed their context windows, forcing them to discard information that may be needed later.
+
+**Why it matters:** Existing context management strategies rely on summarization, masking, or structured memory, requiring decisions about what to preserve or how to retrieve it before future needs are known.
+
+**Link:** [https://arxiv.org/abs/2611.25123](https://arxiv.org/abs/2611.25123) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-19. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-20. Items are ranked by automated relevance scoring; verify before acting.*
