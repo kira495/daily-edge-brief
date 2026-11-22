@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-21
+# Daily Edge Brief — 2026-11-22
 
 ## TL;DR
 
-- Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users. [LLM] [Regulation]
-- Reinforcement learning (RL) post-training substantially improves the visual quality, text rendering, and compositional accuracy of diffusion transformers. 
-- We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. 
-- Stochastic gradient descent (SGD) is at the center of modern machine learning and is known to be statistically minimax-optimal in many regression settings, e.g., for convex Generalized Linear Models (GLMs). 
-- Reasoning capabilities in large language models have evolved from prompting-based methods to internalized model behaviors. [LLM] [Reasoning]
-- Ethereum&#039;s Glamsterdam upgrade has slipped into 2027, exposing a growing disconnect between faster development and the network&#039;s ability to meet deadlines. 
+- Decision models enable fast, confidence-aware decisions by scoring candidate answers in a single forward pass, without generating text or intermediate reasoning. [LLM] [Reasoning]
+- Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. [LLM] [Robotics] [Multimodal]
+- Attention in large language models (LLMs) scores every query against every key with a full dot product. [LLM]
+- Hallucination research in low-resource languages fragments easily: each newly named failure mode prompts its own dataset, spending scarce annotators on incomparable resources. [LLM]
+- Penetration testing in Internet of Things (IoT) environments, especially those composed of various different devices, e.g., smart plugs, smart cameras, and smart doors, presents great challenges across the phases of information gathering, attack surf [LLM]
+- The WordPress Ethereum Metamask Wallet Connect plugin auto-creates a user wallet upon registration and allows user to send Ether or … 
 
 ## AI Research
 
-### 1. Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)
+### 1. GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers
 
-**Summary:** Agents based on large language models (LLMs) can now delete files and send payments on behalf of their users.
+**Summary:** Decision models enable fast, confidence-aware decisions by scoring candidate answers in a single forward pass, without generating text or intermediate reasoning.
 
-**Why it matters:** News media reports routinely describe failures of these agents (e.g., Replit's coding agent deleting a production database), but a report often only says what went wrong and rarely (in)validates the i
+**Why it matters:** Yet reasoning can substantially improve decision quality, raising the question of whether its benefits can be retained without the cost of generating it.
 
-**Link:** [http://arxiv.org/abs/2611.26553v1](http://arxiv.org/abs/2611.26553v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. RL Post-Training in Diffusion Transformers Is Activation Steering
-
-**Summary:** Reinforcement learning (RL) post-training substantially improves the visual quality, text rendering, and compositional accuracy of diffusion transformers.
-
-**Why it matters:** Because capabilities such as rendering requested text or composing multiple objects are inherently prompt-dependent, a natural hypothesis is that improving them requires learning complex, input-depend
-
-**Link:** [http://arxiv.org/abs/2611.26627v1](http://arxiv.org/abs/2611.26627v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth
-
-**Summary:** We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution.
-
-**Why it matters:** By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods
-
-**Link:** [http://arxiv.org/abs/2611.26603v1](http://arxiv.org/abs/2611.26603v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Simple Private Noisy SGD is Minimax-Optimal under Population Strong Convexity
-
-**Summary:** Stochastic gradient descent (SGD) is at the center of modern machine learning and is known to be statistically minimax-optimal in many regression settings, e.g., for convex Generalized Linear Models (GLMs).
-
-**Why it matters:** Yet, it is unknown whether its simplest differentially private Noisy SGD counterpart fulfills similar favorable guarantees even on strongly convex losses.
-
-**Link:** [http://arxiv.org/abs/2611.26515v1](http://arxiv.org/abs/2611.26515v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. What If Chain-of-Thought Is Not Enough?
-
-**Summary:** Reasoning capabilities in large language models have evolved from prompting-based methods to internalized model behaviors.
-
-**Why it matters:** In this paper, we investigate whether the internal thinking model of an LLM can be deliberately changed and whether such a change is beneficial.
-
-**Link:** [http://arxiv.org/abs/2611.26282v1](http://arxiv.org/abs/2611.26282v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.26509v1](http://arxiv.org/abs/2611.26509v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 2. AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control
+
+**Summary:** Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives.
+
+**Why it matters:** However, existing benchmarks report only episode-level success rates, which show neither how these agents succeed nor where they fail.
+
+**Link:** [http://arxiv.org/abs/2611.26613v1](http://arxiv.org/abs/2611.26613v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
+
+
+### 3. HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs
+
+**Summary:** Attention in large language models (LLMs) scores every query against every key with a full dot product.
+
+**Why it matters:** We investigate whether this dot product must be computed completely for attention to be effective.
+
+**Link:** [http://arxiv.org/abs/2611.26363v1](http://arxiv.org/abs/2611.26363v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination
+
+**Summary:** Hallucination research in low-resource languages fragments easily: each newly named failure mode prompts its own dataset, spending scarce annotators on incomparable resources.
+
+**Why it matters:** We argue for consolidation and test it at community scale.
+
+**Link:** [http://arxiv.org/abs/2611.26336v1](http://arxiv.org/abs/2611.26336v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 5. ALIoTh: Orchestrating Multi-Agent LLMs for Autonomous IoT Penetration Testing
+
+**Summary:** Penetration testing in Internet of Things (IoT) environments, especially those composed of various different devices, e.g., smart plugs, smart cameras, and smart doors, presents great challenges across the phases of information gathering, attack surf
+
+**Why it matters:** This paper introduces ALIoTh, a multi-agent, workflow-driven penetration testing framework that integrates Large Language Models agents within a Self-Retrieval-Augmented Generation (Self-RA
+
+**Link:** [http://arxiv.org/abs/2611.25809v1](http://arxiv.org/abs/2611.25809v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
 ## Crypto / Web3
 
-### 1. Ethereum’s Glamsterdam delay reveals a troubling pattern behind its biggest network upgrades
+### 1. Ethereum Wallet Plugin — WordPress.com
 
-**Summary:** Ethereum&#039;s Glamsterdam upgrade has slipped into 2027, exposing a growing disconnect between faster development and the network&#039;s ability to meet deadlines.
+**Summary:** The WordPress Ethereum Metamask Wallet Connect plugin auto-creates a user wallet upon registration and allows user to send Ether or …
 
-**Why it matters:** On Nov.
+**Why it matters:** New development in ethereum wallet plugin — wordpress.com.
 
-**Link:** [https://cryptoslate.com/ethereums-glamsterdam-delay-reveals-a-troubling-pattern-behind-its-biggest-network-upgrades/](https://cryptoslate.com/ethereums-glamsterdam-delay-reveals-a-troubling-pattern-behind-its-biggest-network-upgrades/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 2. What is Ethereum? (A Complete Guide) | ⁦ethereum.org⁩
-
-**Summary:** Mar 31, 2025 · Ethereum is a decentralized blockchain network and software development platform, powered by the cryptocurrency …
-
-**Why it matters:** New development in what is ethereum? (a complete guide) | ⁦ethereum.org⁩.
-
-**Link:** [https://ethereum.org/what-is-ethereum/](https://ethereum.org/what-is-ethereum/) | Source: DuckDuckGo
+**Link:** [https://wordpress.com/plugins/ethereum-wallet](https://wordpress.com/plugins/ethereum-wallet) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 3. Ethereum (ETH) Blockchain Explorer
+### 2. How to Earn Ethereum Through Web Traffic Verification and Manage It ...
 
-**Summary:** Etherscan allows you to explore and search the Ethereum blockchain for transactions, addresses, tokens, prices and other activities …
+**Summary:** Apr 20, 2025 · How to earn Ethereum using Earn-Pepe.com, manage it with Cwallet, and then hold or swap it using MetaMask, while tying it all …
 
-**Why it matters:** New development in ethereum (eth) blockchain explorer.
+**Why it matters:** New development in how to earn ethereum through web traffic verification and manage it ....
 
-**Link:** [https://etherscan.io/](https://etherscan.io/) | Source: DuckDuckGo
+**Link:** [https://unmineable.wordpress.com/2025/04/20/how-to-earn-ethereum-through-web-traffic-verification-and-manage-it-like-a-pro/](https://unmineable.wordpress.com/2025/04/20/how-to-earn-ethereum-through-web-traffic-verification-and-manage-it-like-a-pro/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 4. ETHUSD — Ethereum Price Chart — TradingView
+### 3. Robotics | Definition, Components, Unimate, Applications, & Facts ...
 
-**Summary:** Ethereum — the world’s second-most famous blockchain network — is a platform for creating decentralized applications based on …
+**Summary:** 3 days ago · Robotics refers to the design, construction, and use of machines (robots) to perform tasks done traditionally by …
 
-**Why it matters:** New development in ethusd — ethereum price chart — tradingview.
+**Why it matters:** New development in robotics | definition, components, unimate, applications, & facts ....
 
-**Link:** [https://www.tradingview.com/symbols/ETHUSD/](https://www.tradingview.com/symbols/ETHUSD/) | Source: DuckDuckGo
+**Link:** [https://www.britannica.com/technology/robotics](https://www.britannica.com/technology/robotics) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
 
 
-### 5. $1,633.23 Ethereum Price (ETH/USD) Today | Live Chart - Binance
+### 4. A Bitcoin drop toward $53,000 could put $240 million in collateral at risk
 
-**Summary:** 12 hours ago · Ethereum is the second-largest cryptocurrency by market cap.
+**Summary:** An Aave borrower had nearly 90 WBTC seized Saturday, and a later snapshot shows where other loans could come under pressure.
 
-**Why it matters:** Its native currency, Ether (ETH), fuels transactions and …
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://www.binance.com/en/price/ethereum](https://www.binance.com/en/price/ethereum) | Source: DuckDuckGo
+**Link:** [https://cryptoslate.com/a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk/](https://cryptoslate.com/a-bitcoin-drop-toward-53000-could-put-240-million-in-collateral-at-risk/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Kraken says trades stand after Bitcoin sold at $24,250 Canadian
+
+**Summary:** Kraken’s Canadian-dollar Bitcoin pair hit nearly identical lows in consecutive 15-minute intervals.
+
+**Why it matters:** Other CAD pairs also posted unusually low prices.
+
+**Link:** [https://cryptoslate.com/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian/](https://cryptoslate.com/kraken-says-trades-stand-after-bitcoin-sold-at-24250-canadian/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Question, Then Affirm: Restoring Commitment Does Not Restore Refusal
+### 1. Anthropic IPO Fails to Calm AI Jitters
 
-**Summary:** We find that safeguards for image generation can be bypassed without changing what a message says.
+**Summary:** Seaport Research Partners Chief Equity Strategist Jonathan Golub tells Bloomberg This Weekend the sharp AI-driven market selloff looks overdone, arguing that demand for computing power remains strong and semiconductor earnings expectations continue t
 
-**Why it matters:** A sign stating a harmful proposition is blocked, but the same proposition phrased as a question and followed by a check mark is generated, even though the resulting image endorses the original claim.
+**Why it matters:** Speaking with hosts David Gura and Christina Ruffini, Golub says a bigger challenge is whether markets can keep financing the enormous capital needs of AI companies as investors are asked to fund hund
 
-**Link:** [http://arxiv.org/abs/2611.25929v1](http://arxiv.org/abs/2611.25929v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
-
-
-### 2. Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo
-
-**Summary:** Sharp Tech is, for the first time, available on video.
-
-**Why it matters:** You have three ways to consume it: YouTube, Spotify, and here on Stratechery
-
-**Link:** [https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/](https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/) | Source: Stratechery by Ben Thompson
+**Link:** [https://www.bloomberg.com/news/videos/2026-11-21/anthropic-ipo-fails-to-calm-ai-jitters-video](https://www.bloomberg.com/news/videos/2026-11-21/anthropic-ipo-fails-to-calm-ai-jitters-video) | Source: Bloomberg Markets
 
 **Confidence:** MED
 
 
-### 3. Quoting Ravi Vakil
+### 2. 'Raise Taxes, Cut Spending': Bill Dudley on the Debt
 
-**Summary:** Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good.
+**Summary:** As US debt costs continue to soar, former New York Fed President Bill Dudley and Kathryn Judge of Columbia Law School discuss how to address America’s fiscal crisis, and whether Treasury Secretary Scott Bessent’s efforts to bring yields under control
 
-**Why it matters:** It is all human, with no AI.
+**Why it matters:** (Source: Bloomberg)
 
-**Link:** [https://simonwillison.net/2026/Nov/20/ravi-vakil/](https://simonwillison.net/2026/Nov/20/ravi-vakil/) | Source: Simon Willison's Weblog
+**Link:** [https://www.bloomberg.com/news/videos/2026-11-21/-raise-taxes-cut-spending-bill-dudley-on-the-debt-video](https://www.bloomberg.com/news/videos/2026-11-21/-raise-taxes-cut-spending-bill-dudley-on-the-debt-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Rates` `Regulation`
+
+
+### 3. Reading List 11/21/2026
+
+**Summary:** BAAJA, rayon for missiles, US gas consumption, Cyberarmageddon, and more.
+
+**Why it matters:** New development in reading list 11/21/2026.
+
+**Link:** [https://www.construction-physics.com/p/reading-list-11212026](https://www.construction-physics.com/p/reading-list-11212026) | Source: Construction Physics
 
 **Confidence:** MED
 
 
-### 4. No randomizer option? · Issue #11 · linkzenic ... - GitHub
+### 4. Bitcoin’s $60,000 breakdown puts December Fed decision under the spotlight
 
-**Summary:** Jul 6, 2026 · Randomizer is available from the in-game 2S2H menu, but it is not shown as a separate file-select game mode.
+**Summary:** Bitcoin fell below $60,000 on Friday for the first time since July, with US spot Bitcoin funds recording withdrawals and short-term Treasury bills offering investors more than 4% a year.
 
-**Why it matters:** Open …
+**Why it matters:** That creates a problem for the Federal Reserve&#039;s December meeting: traders expect a quarter-point rate increase, while Governor Christopher Waller has argued that persistent inflation… Read the f
 
-**Link:** [https://github.com/linkzenic/2ship2harkinian-Android/issues/11](https://github.com/linkzenic/2ship2harkinian-Android/issues/11) | Source: DuckDuckGo
+**Link:** [https://cryptoslate.com/bitcoin-below-60000-fed-half-point-cpi/](https://cryptoslate.com/bitcoin-below-60000-fed-half-point-cpi/) | Source: CryptoSlate
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. ai infrastructure: Latest News & Videos, Photos about ai infrastructure ...
+### 5. Robotics: Engineering the future of intelligent machines - NSF
 
-**Summary:** 1 day ago · AI stocks led Monday’s US market sell-off, with semiconductor and infrastructure companies hit hardest, as investors …
+**Summary:** Jun 23, 2026 · Robotics technology refers to the broader engineering, software and artificial intelligence systems that make …
 
-**Why it matters:** New development in ai infrastructure.
+**Why it matters:** New development in robotics.
 
-**Link:** [https://economictimes.indiatimes.com/topic/ai-infrastructure](https://economictimes.indiatimes.com/topic/ai-infrastructure) | Source: DuckDuckGo
+**Link:** [https://www.nsf.gov/science-matters/robotics-engineering-future-intelligent-machines](https://www.nsf.gov/science-matters/robotics-engineering-future-intelligent-machines) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
 ## Deep Cuts
 
-### 1. Frontier models need only one text to unmask its human or AI author
+### 1. Quoting Levent Alpöge
 
-**Summary:** Given a single text and a simple zero-shot prompt (no web access, tools, candidate lists, or writing samples), frontier models can answer "who wrote this?" at three increasingly specific levels: (1) whether an AI or human wrote it, (2) if an AI, whic
+**Summary:** I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis.
 
-**Why it matters:** The latest models (Claude Fable 5.2, GPT-6.1 Sol, Gemini 4 Carbon) match trained detectors like Pangram while also explaining their predictions in natural language, and Opus 5.5 names the correct lab 
+**Why it matters:** In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too.
 
-**Link:** [http://arxiv.org/abs/2611.26216v1](http://arxiv.org/abs/2611.26216v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Nov/20/levent-alpoge/](https://simonwillison.net/2026/Nov/20/levent-alpoge/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal Interactions
+### 2. Active Feature Acquisition by Distilling an Oracle Teacher
 
-**Summary:** As multimodal large language models (MLLMs) become increasingly integrated into everyday life, their ability to provide safe and reliable assistance in realistic daily activities remains insufficiently explored.
+**Summary:** Acquiring every feature of an instance is often costly: a measurement can carry a monetary price, a time delay, or a privacy cost.
 
-**Why it matters:** Existing safety benchmarks primarily focus on isolated harmful requests or adversarial scenarios, overlooking the safety risks that may arise as ordinary tasks unfold.
+**Why it matters:** Active Feature Acquisition (AFA) addresses this by learning a policy that decides, per instance, which features to acquire under a budget.
 
-**Link:** [http://arxiv.org/abs/2611.26298v1](http://arxiv.org/abs/2611.26298v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning
-
-**Summary:** Videos reveal how the world changes, but rarely the actions that cause those changes.
-
-**Why it matters:** Latent action learning recovers such supervision from visual transitions, yet often learns the underlying dynamics largely from scratch.
-
-**Link:** [http://arxiv.org/abs/2611.26617v1](http://arxiv.org/abs/2611.26617v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.26598v1](http://arxiv.org/abs/2611.26598v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. SoK: Assessing the Evolution of LLM Capability in Software Vulnerability Research
+### 3. AURA: AUdio-dRiven streaming Avatar
 
-**Summary:** LLM-based agents are becoming increasingly capable at discovering, validating and patching vulnerabilities in real software, and vendors and researchers report that this is already changing how vulnerabilities are found and fixed.
+**Summary:** Current audio-driven video diffusion models can synthesize realistic talking-head videos but generally require dozens of diffusion denoising steps over multi-second video chunks, making them unsuitable for streaming applications such as voice assista
 
-**Why it matters:** These claims, however, are scattered across papers, vendor reports and disclosures and are rarely comparable.
+**Why it matters:** AURA generates video chunk by chunk with a rolling KV cache, requiring only the audio of the current chunk to start generating, rather than a multi-secon
 
-**Link:** [http://arxiv.org/abs/2611.26601v1](http://arxiv.org/abs/2611.26601v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.26540v1](http://arxiv.org/abs/2611.26540v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Cost-Aware Agentic Feature Optimization System for Fleet-Scale Ranking Models
+### 4. Bio-PM-Guided Synthetic IMU Generation
 
-**Summary:** Large Web platforms operate large fleets of ranking models, each selecting features from a shared pool of tens of thousands.
+**Summary:** Collecting and labeling inertial measurement unit (IMU) data for human activity recognition (HAR) is expensive, and models trained on one group of subjects often fail to generalize to unseen individuals.
 
-**Why it matters:** We present an end-to-end agentic system that optimizes features across the fleet under resource constraints shared across models and those set per model, such as feature pipeline cost and serving thro
+**Why it matters:** Even with balanced data, classifiers struggle to distinguish dynamically similar activity classes and benefit from targeted augmentation.
 
-**Link:** [http://arxiv.org/abs/2611.26531v1](http://arxiv.org/abs/2611.26531v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.26607v1](http://arxiv.org/abs/2611.26607v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Represented but misread: Post-training changes how language models read out what they represent
+
+**Summary:** Does post-training change what a language model represents, or how this representation is read out into an answer?
+
+**Why it matters:** We compared linear probes with the models' own answers, analyzed with signal detection theory, in six open-weight base models and their post-trained versions.
+
+**Link:** [http://arxiv.org/abs/2611.26584v1](http://arxiv.org/abs/2611.26584v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-21. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-22. Items are ranked by automated relevance scoring; verify before acting.*
