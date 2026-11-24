@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-23
+# Daily Edge Brief — 2026-11-24
 
 ## TL;DR
 
-- arXiv:2611.26940v1 Announce Type: new Abstract: Artificial Intelligence (AI) systems are increasingly deployed in safety-critical applications, yet existing AI safety frameworks primarily define, categorize, or govern AI risk rather than proposing im [DeFi] [Regulation]
-- Transformer performance scales with depth, but layer count merely counts the opportunities for sequential computation: layers could still behave as nearly independent refinements that barely depend on one another. 
-- Individualized treatment rules (ITRs) recommend treatment decisions based on individual characteristics and can improve treatment outcomes beyond traditional one-size-fits-all strategies. [DeFi]
-- arXiv:2611.26870v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed in socially consequential settings, where they must distinguish between normative reasoning (what should happen) and descriptive reasoning (what is [LLM] [Reasoning]
-- arXiv:2611.26998v1 Announce Type: new Abstract: We study reward fidelity in an adversarial reinforcement-learning loop for red-teaming financial-services language-model guardrails. [LLM]
-- arXiv:2611.26986v1 Announce Type: new Abstract: A circle and a quartic superellipse have the same homology, but their defining equations have degrees two and four, respectively. [DeFi]
+- LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. [LLM] [Reasoning]
+- Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence. [LLM] [Reasoning]
+- The post-training of pretrained large language models, including supervised finetuning (SFT), direct preference optimization (DPO), and reinforcement learning with verifiable reward (RLVR), is very sensitive to the learning rate, and tuning it throug [LLM]
+- Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision. 
+- Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions of the question. [LLM]
+- Text-to-SQL systems often return queries that execute successfully but answer the wrong question. [DeFi]
 
 ## AI Research
 
-### 1. CENTRY: A Probabilistic Latent-State Model for Continual AI Risk Estimation, Monitoring, and Regulation
+### 1. Can Latent Reasoning Drive LLM Outputs Without a Trace?
 
-**Summary:** arXiv:2611.26940v1 Announce Type: new Abstract: Artificial Intelligence (AI) systems are increasingly deployed in safety-critical applications, yet existing AI safety frameworks primarily define, categorize, or govern AI risk rather than proposing im
+**Summary:** LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior.
 
-**Why it matters:** This paper proposes CENTRY, a probabilistic framework that enables continual risk estimation, monitoring, and
+**Why it matters:** However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer.
 
-**Link:** [https://arxiv.org/abs/2611.26940](https://arxiv.org/abs/2611.26940) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 2. Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together
-
-**Summary:** Transformer performance scales with depth, but layer count merely counts the opportunities for sequential computation: layers could still behave as nearly independent refinements that barely depend on one another.
-
-**Why it matters:** We study how transformers develop functional depth during pretraining, introducing an exact inclusion-exclusion decomposition that isolates the connected component, i.e., the computation that appears 
-
-**Link:** [http://arxiv.org/abs/2611.27911v1](http://arxiv.org/abs/2611.27911v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. FairITR: Fairness-Aware Learning of Multicategory Individualized Treatment Rules
-
-**Summary:** Individualized treatment rules (ITRs) recommend treatment decisions based on individual characteristics and can improve treatment outcomes beyond traditional one-size-fits-all strategies.
-
-**Why it matters:** However, similar to other commonly used algorithmic decision-making methods, ITRs without considering model fairness may result in unfair decisions across groups defined by sensitive attributes, such 
-
-**Link:** [http://arxiv.org/abs/2611.27894v1](http://arxiv.org/abs/2611.27894v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Beyond Demographic Discrimination: Benchmarking Normative-Descriptive Calibration in LLMs
-
-**Summary:** arXiv:2611.26870v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed in socially consequential settings, where they must distinguish between normative reasoning (what should happen) and descriptive reasoning (what is
-
-**Why it matters:** Most fairness benchmarks evaluate demographic discrimination under a single reasoning objective, and none we know of tests whether a model treats the same item differently when asked to describe an ou
-
-**Link:** [https://arxiv.org/abs/2611.26870](https://arxiv.org/abs/2611.26870) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.31015v1](http://arxiv.org/abs/2611.31015v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Reward Integrity in Adversarial Reinforcement Learning for LLM Guardrail Red-Teaming
+### 2. Beyond Self-Consistency: Recursive Self-Improvement at Test Time
 
-**Summary:** arXiv:2611.26998v1 Announce Type: new Abstract: We study reward fidelity in an adversarial reinforcement-learning loop for red-teaming financial-services language-model guardrails.
+**Summary:** Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence.
 
-**Why it matters:** Apparent wins can arise when an attack omits prescribed personally identifiable information (PII), or when a reward judge credits a response that did not break the targeted policy.
+**Why it matters:** Current test-time methods pursue this goal on unlabeled questions, primarily relying on self-consistency: they generate independent solutions and use majority voting to select an answer or construct t
 
-**Link:** [https://arxiv.org/abs/2611.26998](https://arxiv.org/abs/2611.26998) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.30965v1](http://arxiv.org/abs/2611.30965v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Precision-Aware Learning Rate Transfer Across Block Count in LLM Post-Training
+
+**Summary:** The post-training of pretrained large language models, including supervised finetuning (SFT), direct preference optimization (DPO), and reinforcement learning with verifiable reward (RLVR), is very sensitive to the learning rate, and tuning it throug
+
+**Why it matters:** In this work, we propose TipSweep, a method to transfer the learning rate across the number of trainable transformer blocks.
+
+**Link:** [http://arxiv.org/abs/2611.31166v1](http://arxiv.org/abs/2611.31166v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences
+
+**Summary:** Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision.
+
+**Why it matters:** Resistance status also leaves a measurable trace in cell morphology, and whole-genome sequencing of clinical isolates is increasingly available, which raises the question of whether colony appearance 
+
+**Link:** [http://arxiv.org/abs/2611.31132v1](http://arxiv.org/abs/2611.31132v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model
+
+**Summary:** Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions of the question.
+
+**Why it matters:** We present DKnown-Jev-2, an article-level answer evidence classifier designed for evidence integration across multiple paragraphs.
+
+**Link:** [http://arxiv.org/abs/2611.31056v1](http://arxiv.org/abs/2611.31056v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Distributional Algebro-Geometric Persistence (dAGP): Wasserstein-Stable Polynomial-Relation Signatures
+### 1. Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL
 
-**Summary:** arXiv:2611.26986v1 Announce Type: new Abstract: A circle and a quartic superellipse have the same homology, but their defining equations have degrees two and four, respectively.
+**Summary:** Text-to-SQL systems often return queries that execute successfully but answer the wrong question.
 
-**Why it matters:** We study this algebraic distinction for point-cloud distributions.
+**Why it matters:** Detecting these errors at deployment is hard because execution correctness is defined against a gold query, which exists only in labeled data.
 
-**Link:** [https://arxiv.org/abs/2611.26986](https://arxiv.org/abs/2611.26986) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.31190v1](http://arxiv.org/abs/2611.31190v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings
+### 2. BTCS sold more Ethereum than it has left to repay $43.8 million in debt
 
-**Summary:** Cathie Wood's Ark Invest has bought 1.64 million shares in Anthropic, worth $145.9 million, since its Thursday IPO.
+**Summary:** The sale repaid $43.8 million on Aave, while a separate pool exit paused fees on Imperium’s withdrawn capital.
 
-**Why it matters:** New development in ark buys $146 million in anthropic shares last week, trims ethereum and solana staking etf holdings.
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://www.theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866](https://www.theblock.co/news/business/2026-11-23-ark-buys-146-million-worth-anthropic-since-debut-444866) | Source: The Block
+**Link:** [https://cryptoslate.com/btcs-sold-more-ethereum-than-it-has-left-to-repay-43-8-million-in-debt/](https://cryptoslate.com/btcs-sold-more-ethereum-than-it-has-left-to-repay-43-8-million-in-debt/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. PCC: Proof-Carrying Credentials for Enhanced Anonymity and Post-Quantum Delegation
+### 3. DeFi Development extends Solana buying streak to 11 straight weeks, SOL treasury hits 2.62 million
 
-**Summary:** Delegatable Anonymous Credentials (DACs) support anonymous exercise of authority delegated through intermediaries, as in DeFi credit delegation.
+**Summary:** DeFi Development added about 5,180 SOL, lifting its Solana treasury to 2.62 million SOL in its 11th straight week of buying since Sept.
 
-**Why it matters:** Existing DACs require holders to possess and process chain-shaped lineage material for presentation.
+**Why it matters:** 14.
 
-**Link:** [http://arxiv.org/abs/2611.27250v1](http://arxiv.org/abs/2611.27250v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-11-23-defi-development-dfdv-solana-treasury-11-consecutive-weeks-444950](https://www.theblock.co/news/markets/2026-11-23-defi-development-dfdv-solana-treasury-11-consecutive-weeks-444950) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. Cross-Linguistic Distinctive-Feature Constraints on Segmental Triphones: Evidence for Contrastive Dispersion
-
-**Summary:** arXiv:2611.26837v1 Announce Type: new Abstract: Natural speech reflects articulatory and perceptual constraints, yet how these pressures shape consecutive segment transitions across languages remains underexplored.
-
-**Why it matters:** We analyze adjacent distinctive-feature distances in token-weighted segmental triphones across 17 Universal Dependencies corpora spanning nine language families, transcribed into IPA and mapped to 24 
-
-**Link:** [https://arxiv.org/abs/2611.26837](https://arxiv.org/abs/2611.26837) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
-### 5. Proactive Defense Benchmark against Deepfake Generation
+### 4. Date when ETH mainnet will have >1,000 tx/s? - metaculus.com
 
-**Summary:** Despite the proliferation of proactive defenses against deepfakes, the lack of a unified evaluation protocol precludes fair comparison and masks critical vulnerabilities.
+**Summary:** There's a limit on the gas used by each block, so Ethereum could process a large number of simple transactions (such as …
 
-**Why it matters:** To bridge this gap, we present the first comprehensive benchmark that systematically assesses disruption, robustness, and transferability encompassing pixel, perceptual, and identity metrics.
+**Why it matters:** New development in date when eth mainnet will have >1,000 tx/s? - metaculus.com.
 
-**Link:** [http://arxiv.org/abs/2611.27253v1](http://arxiv.org/abs/2611.27253v1) | Source: arXiv
+**Link:** [https://www.metaculus.com/questions/7251/date-when-eth-mainnet-will-have-1000-txs/](https://www.metaculus.com/questions/7251/date-when-eth-mainnet-will-have-1000-txs/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. Ethereum consensus mechanism - metaculus.com
+
+**Summary:** Sep 14, 2022 · Metaculus is an online forecasting platform and aggregation engine working to improve human …
+
+**Why it matters:** New development in ethereum consensus mechanism - metaculus.com.
+
+**Link:** [https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/](https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Your Camera Can Hear You: Side-Channel Acoustic Eavesdropping via Android Camera2 Metadata
+### 1. The Privacy Cost of Writing an Audit Receipt Before Its Context Is Known
 
-**Summary:** To prevent motion sensors from acting as covert microphones, Android 12+ caps SensorManager gyroscope and accelerometer rates at 200 Hz by default, requires HIGH_SAMPLING_RATE_SENSORS for higher rates, and throttles sensors back to 200 Hz when the mi
+**Summary:** An audit recorder must permit exact recovery with a small private index before it knows which questions a future reader will ask.
 
-**Why it matters:** We show that Android's Camera2 subsystem bypasses these defenses.
+**Why it matters:** A recursion on question partitions generates the decision trees, their eventwise costs and the price equations.
 
-**Link:** [http://arxiv.org/abs/2611.27964v1](http://arxiv.org/abs/2611.27964v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.31122v1](http://arxiv.org/abs/2611.31122v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Hypergraph Structural Entropy-Enhanced Hierarchy-Aware Semi-Supervised Graph Classification
-
-**Summary:** arXiv:2611.27043v1 Announce Type: new Abstract: Semi-supervised graph classification aims to learn graph-level representations by leveraging a large number of unlabeled graphs alongside a small set of labeled ones, effectively mitigating the issue of
-
-**Why it matters:** Despite significant progress by various semi-supervised learning strategies, complex relationships among graph vertices beyond pairwise edges, especially hierarchical structures, remain underexplored 
-
-**Link:** [https://arxiv.org/abs/2611.27043](https://arxiv.org/abs/2611.27043) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Auditable Financial Knowledge Graphs: Schema-Driven Construction and Intrinsic Quality Evaluation
+### 2. Matching Under Metric Privacy
 
-**Summary:** Financial documents combine narrative disclosures, accounting metrics, corporate structures, management commentary, and time-dependent facts, making them difficult to represent using conventional chunk-based retrieval-augmented generation systems.
+**Summary:** We study how to represent and randomize points in $d$-dimensional Euclidean space to obtain accurate bipartite matchings under metric privacy.
 
-**Why it matters:** This paper presents an auditable, schema-driven methodology for constructing temporal financial knowledge graphs from page-delimited documents parsed using a general purpose document intelligence serv
+**Why it matters:** Given $n$ private and $n$ public points, we analyze local mechanisms that randomize each private point or its distances to the public points.
 
-**Link:** [http://arxiv.org/abs/2611.27835v1](http://arxiv.org/abs/2611.27835v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.31208v1](http://arxiv.org/abs/2611.31208v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Right Numbers, Wrong Story: When LLMs Narrate Financial Changes Beyond Their Inputs
+### 3. From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV
 
-**Summary:** arXiv:2611.26968v1 Announce Type: new Abstract: A financial report drafted by an LLM can state every number correctly but still go beyond its input, adding judgments and causes that no one supplied.
+**Summary:** A central challenge in Fully Homomorphic Encryption (FHE) is the selection of ciphertext moduli, which depends on accurately estimating noise growth during homomorphic evaluation.
 
-**Why it matters:** We call these additions unsupported framing and find them far more often in LLM drafts than in reports written by proInput facts Revenue +3% Higher prices 10-K filings Revenue increased 3% on higher p
+**Why it matters:** Choosing excessively large moduli reduces the efficiency and scalability of the scheme, whereas underestimating noise can result in decryption failures and potential security vulnerabilities.
 
-**Link:** [https://arxiv.org/abs/2611.26968](https://arxiv.org/abs/2611.26968) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. Cross-Attack Robust Aggregation for Federated Learning
-
-**Summary:** arXiv:2611.26731v1 Announce Type: new Abstract: Federated learning (FL) lets resource-constrained IoT and edge devices train a shared model without exchanging raw data, but compromised or faulty devices can poison the global model.
-
-**Why it matters:** Existing robust aggregators each fail in some regime: naive averaging (FedAvg) collapses under high-magnitude attacks, whereas distance- and statistics-based defenses (Krum, median, trimmed mean) sacr
-
-**Link:** [https://arxiv.org/abs/2611.26731](https://arxiv.org/abs/2611.26731) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-## Deep Cuts
-
-### 1. MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution
-
-**Summary:** arXiv:2611.26806v1 Announce Type: new Abstract: Medical agents built on large language models (LLMs) have advanced rapidly, yet most stay fixed once deployed and do not keep using their experience to improve later attempts.
-
-**Why it matters:** As a result, the same kind of error can recur across patients.
-
-**Link:** [https://arxiv.org/abs/2611.26806](https://arxiv.org/abs/2611.26806) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Your Judge Inherits Your Prompt: In-Context Label Bias in an LLM-as-Judge Is Directional, Not Symmetric
-
-**Summary:** arXiv:2611.26881v1 Announce Type: new Abstract: LLM-as-judge has become a standard way to score open-ended model outputs, yet the judge is itself a frozen language model steered by a few in-context examples, and such models are known to absorb the la
-
-**Why it matters:** We ask whether this label bias reaches an LLM judge used inside a multimodal (video question answering) evaluation pipeline, and what form it takes.
-
-**Link:** [https://arxiv.org/abs/2611.26881](https://arxiv.org/abs/2611.26881) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 3. Do Senior Agents Do Their Job? Measuring Role Integrity in How LLM Agents Use Subordinate Material
-
-**Summary:** arXiv:2611.27139v1 Announce Type: new Abstract: Multi-agent LLM systems increasingly divide long tasks among subagents whose reports a senior agent turns into the final answer.
-
-**Why it matters:** Such a division of labor pays off only if each agent, and above all the senior agent, carries out the duties of its role.
-
-**Link:** [https://arxiv.org/abs/2611.27139](https://arxiv.org/abs/2611.27139) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks
-
-**Summary:** Benchmarks for AI-based coding agents are a staple of the current AI landscape, because they are the leading way to measure the performance of LLMs.
-
-**Why it matters:** Their scores guide business and research decisions.
-
-**Link:** [http://arxiv.org/abs/2611.27860v1](http://arxiv.org/abs/2611.27860v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
-### 5. BinXSight: Fast Binary Program Summarization via Hierarchical Modular Decomposition
-
-**Summary:** Binary code summarization (BCS) is crucial in fields such as cybersecurity.
-
-**Why it matters:** Particularly, program-level BCS can quickly provide a comprehensive overview of an entire stripped binary without in-depth manual reverse engineering.
-
-**Link:** [http://arxiv.org/abs/2611.27816v1](http://arxiv.org/abs/2611.27816v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.30499v1](http://arxiv.org/abs/2611.30499v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
+### 4. The Individual Exception
+
+**Summary:** Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.
+
+**Why it matters:** New development in the individual exception.
+
+**Link:** [https://stratechery.com/2026/the-individual-exception/](https://stratechery.com/2026/the-individual-exception/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. Select Styling Specimens
+
+**Summary:** Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: <img alt="The same select box in Chrome, Safari, and Firefox, Chrome is white
+
+**Why it matters:** Safari is grey with no border.
+
+**Link:** [https://simonwillison.net/2026/Nov/22/select-styling/](https://simonwillison.net/2026/Nov/22/select-styling/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+## Deep Cuts
+
+### 1. RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+
+**Summary:** Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence.
+
+**Why it matters:** Yet unlike software engineering, where massive executable environments power post-training, robotics remains constrained by small, manual benchmarks and in-distribution evaluation.
+
+**Link:** [http://arxiv.org/abs/2611.31002v1](http://arxiv.org/abs/2611.31002v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Robotics`
+
+
+### 2. Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills
+
+**Summary:** Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions.
+
+**Why it matters:** An agent builds a skill's arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution.
+
+**Link:** [http://arxiv.org/abs/2611.30932v1](http://arxiv.org/abs/2611.30932v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents
+
+**Summary:** LLM agents act through tool calls: the model writes the arguments of a call as JSON, a guard decides whether the call may run, and an executor runs it.
+
+**Why it matters:** The same bytes are parsed several times, by the provider, gateways, SDKs, frameworks, the guard, and the executor.
+
+**Link:** [http://arxiv.org/abs/2611.30624v1](http://arxiv.org/abs/2611.30624v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Reinforcement Learning Unlearns Corrupted SFT Reasoning
+
+**Summary:** arXiv:2611.26756v1 Announce Type: new Abstract: We show that reinforcement learning (RL) in reasoning tasks can succeed even when the supervised fine-tuning (SFT) data is severely corrupted.
+
+**Why it matters:** In a mathematical reasoning dataset (GSM8K), we systematically corrupt training trajectories across 361 configurations by injecting realistic error types, varying error locations, trace-answer consist
+
+**Link:** [https://arxiv.org/abs/2611.26756](https://arxiv.org/abs/2611.26756) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports
+
+**Summary:** arXiv:2611.26833v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized domains remains challenging, particularly for technical documents such as Portuguese well drilling reports, where annotated data are scarce and domai
+
+**Why it matters:** Although Low-Rank Adaptation (LoRA) is widely used for parameter-efficient adaptation, its scaling after training remains insufficiently explored.
+
+**Link:** [https://arxiv.org/abs/2611.26833](https://arxiv.org/abs/2611.26833) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-23. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-24. Items are ranked by automated relevance scoring; verify before acting.*
