@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-24
+# Daily Edge Brief — 2026-11-25
 
 ## TL;DR
 
-- LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior. [LLM] [Reasoning]
-- Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence. [LLM] [Reasoning]
-- The post-training of pretrained large language models, including supervised finetuning (SFT), direct preference optimization (DPO), and reinforcement learning with verifiable reward (RLVR), is very sensitive to the learning rate, and tuning it throug [LLM]
-- Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision. 
-- Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions of the question. [LLM]
-- Text-to-SQL systems often return queries that execute successfully but answer the wrong question. [DeFi]
+- Reasoning models become long-horizon agents through reinforcement learning or, more cheaply, through fine-tuning on a stronger teacher's trajectories, which contain the teacher's chain-of-thought as well as its actions. [Reasoning]
+- Large language models (LLMs) can generate parallel programs, but their correctness and performance depend strongly on the instructions that guide generation. [LLM]
+- Speculative decoding accelerates large language model (LLM) generation using a lightweight draft. [LLM] [Scaling]
+- Can randomly parameterized neural environments supply useful experience for learning a reinforcement learning algorithm? 
+- Large language model (LLM) agents rely on external memory to retain and reuse information across interactions. [LLM]
+- Solving systems of multivariate polynomial equations over finite fields is a central problem in algebraic cryptanalysis, commonly approached using Gröbner basis algorithms. [DeFi]
 
 ## AI Research
 
-### 1. Can Latent Reasoning Drive LLM Outputs Without a Trace?
+### 1. CoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies
 
-**Summary:** LLMs typically solve complex tasks with chain-of-thought (CoT) reasoning, which is also the main tool for monitoring them for misaligned behavior.
+**Summary:** Reasoning models become long-horizon agents through reinforcement learning or, more cheaply, through fine-tuning on a stronger teacher's trajectories, which contain the teacher's chain-of-thought as well as its actions.
 
-**Why it matters:** However, standard transformers can also solve tasks with complete latent reasoning (CLR), carrying out the whole task internally and outputting only the final answer.
+**Why it matters:** The standard fine-tuning approach imitates both, yet the strongest teachers are closed models whose chain-of-thought is hidden behind an API.
 
-**Link:** [http://arxiv.org/abs/2611.31015v1](http://arxiv.org/abs/2611.31015v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33148v1](http://arxiv.org/abs/2611.33148v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Beyond Self-Consistency: Recursive Self-Improvement at Test Time
-
-**Summary:** Large language models (LLMs) that continue improving after deployment (e.g., recursive self-improvement) offer a promising path toward general intelligence.
-
-**Why it matters:** Current test-time methods pursue this goal on unlabeled questions, primarily relying on self-consistency: they generate independent solutions and use majority voting to select an answer or construct t
-
-**Link:** [http://arxiv.org/abs/2611.30965v1](http://arxiv.org/abs/2611.30965v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. Precision-Aware Learning Rate Transfer Across Block Count in LLM Post-Training
+### 2. MetaFORGE: A Meta-Learning Framework for Harness Optimization in Automated Code Generation for Parallel Computing
 
-**Summary:** The post-training of pretrained large language models, including supervised finetuning (SFT), direct preference optimization (DPO), and reinforcement learning with verifiable reward (RLVR), is very sensitive to the learning rate, and tuning it throug
+**Summary:** Large language models (LLMs) can generate parallel programs, but their correctness and performance depend strongly on the instructions that guide generation.
 
-**Why it matters:** In this work, we propose TipSweep, a method to transfer the learning rate across the number of trainable transformer blocks.
+**Why it matters:** We present {MetaFORGE}, an execution-grounded meta-learning framework that iteratively optimizes persistent natural-language skill specifications for MPI C code generation.
 
-**Link:** [http://arxiv.org/abs/2611.31166v1](http://arxiv.org/abs/2611.31166v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33119v1](http://arxiv.org/abs/2611.33119v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences
+### 3. LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training
 
-**Summary:** Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision.
+**Summary:** Speculative decoding accelerates large language model (LLM) generation using a lightweight draft.
 
-**Why it matters:** Resistance status also leaves a measurable trace in cell morphology, and whole-genome sequencing of clinical isolates is increasingly available, which raises the question of whether colony appearance 
+**Why it matters:** Existing methods evaluate complete recipes under different training configurations, leaving component effects, interactions, and composition benefits unclear.
 
-**Link:** [http://arxiv.org/abs/2611.31132v1](http://arxiv.org/abs/2611.31132v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33004v1](http://arxiv.org/abs/2611.33004v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
+### 4. GREMLIN: Generating Random Environments for Meta-Learning with Interacting Networks
+
+**Summary:** Can randomly parameterized neural environments supply useful experience for learning a reinforcement learning algorithm?
+
+**Why it matters:** We investigate this question using DiscoRL's rule-discovery framework, replacing human-designed training games with sixteen selected neural environments.
+
+**Link:** [http://arxiv.org/abs/2611.33101v1](http://arxiv.org/abs/2611.33101v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model
+### 5. Leto: Utility-Centric Agent Memory
 
-**Summary:** Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions of the question.
+**Summary:** Large language model (LLM) agents rely on external memory to retain and reuse information across interactions.
 
-**Why it matters:** We present DKnown-Jev-2, an article-level answer evidence classifier designed for evidence integration across multiple paragraphs.
+**Why it matters:** Existing memory systems treat memory as a record of the past and evaluate it by fidelity to the conversation.
 
-**Link:** [http://arxiv.org/abs/2611.31056v1](http://arxiv.org/abs/2611.31056v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33005v1](http://arxiv.org/abs/2611.33005v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ## Crypto / Web3
 
-### 1. Know When to Abstain: Conformal Confidence Estimation for Text-to-SQL
+### 1. On the solving degree and complexity of Gröbner Basis computation over finite fields
 
-**Summary:** Text-to-SQL systems often return queries that execute successfully but answer the wrong question.
+**Summary:** Solving systems of multivariate polynomial equations over finite fields is a central problem in algebraic cryptanalysis, commonly approached using Gröbner basis algorithms.
 
-**Why it matters:** Detecting these errors at deployment is hard because execution correctness is defined against a gold query, which exists only in labeled data.
+**Why it matters:** The complexity of Gröbner basis computation depends on the algorithm employed and is governed by the solving degree, defined as the maximum degree of the polynomials processed during the computation.
 
-**Link:** [http://arxiv.org/abs/2611.31190v1](http://arxiv.org/abs/2611.31190v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.32456v1](http://arxiv.org/abs/2611.32456v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. BTCS sold more Ethereum than it has left to repay $43.8 million in debt
+### 2. Ethereum treasury firm BTCS sells $43.8 million in ETH to cut Aave debt, CEO says ‘we do not take this lightly’
 
-**Summary:** The sale repaid $43.8 million on Aave, while a separate pool exit paused fees on Imperium’s withdrawn capital.
+**Summary:** Nasdaq-listed BTCS sold 27,300 ETH during Friday's crypto rout to slash decentralized debt and curb collateral liquidation risk.
+
+**Why it matters:** New development in ethereum treasury firm btcs sells $43.8 million in eth to cut aave debt, ceo says ‘we do not take this lightly’.
+
+**Link:** [https://www.theblock.co/news/business/2026-11-24-ethereum-treasury-firm-btcs-sells-43-8-million-eth-cut-aave-debt-ceo-says-we-do-not-take-this-lightly-445562](https://www.theblock.co/news/business/2026-11-24-ethereum-treasury-firm-btcs-sells-43-8-million-eth-cut-aave-debt-ceo-says-we-do-not-take-this-lightly-445562) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. VanEck is dropping Gemini from nearly $1 billion in Bitcoin, Ethereum and Solana ETFs
+
+**Summary:** Coinbase Custody will stay with all three funds, whose termination filings name no replacement for Gemini Clearing.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/btcs-sold-more-ethereum-than-it-has-left-to-repay-43-8-million-in-debt/](https://cryptoslate.com/btcs-sold-more-ethereum-than-it-has-left-to-repay-43-8-million-in-debt/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-etfs/](https://cryptoslate.com/vaneck-is-dropping-gemini-from-nearly-1-billion-in-bitcoin-ethereum-and-solana-etfs/) | Source: CryptoSlate
 
-**Confidence:** MED
-
-
-### 3. DeFi Development extends Solana buying streak to 11 straight weeks, SOL treasury hits 2.62 million
-
-**Summary:** DeFi Development added about 5,180 SOL, lifting its Solana treasury to 2.62 million SOL in its 11th straight week of buying since Sept.
-
-**Why it matters:** 14.
-
-**Link:** [https://www.theblock.co/news/markets/2026-11-23-defi-development-dfdv-solana-treasury-11-consecutive-weeks-444950](https://www.theblock.co/news/markets/2026-11-23-defi-development-dfdv-solana-treasury-11-consecutive-weeks-444950) | Source: The Block
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Date when ETH mainnet will have >1,000 tx/s? - metaculus.com
+### 4. AgentBank: Banking on Blockchain Agentic Payments
 
-**Summary:** There's a limit on the gas used by each block, so Ethereum could process a large number of simple transactions (such as …
+**Summary:** AI agents increasingly pay for data and computation through protocols such as x402 and AP2, but individually funded wallets idle and require asset transfers for every payment.
 
-**Why it matters:** New development in date when eth mainnet will have >1,000 tx/s? - metaculus.com.
+**Why it matters:** We present AgentBank, a smart-contract banking layer that lets agents spend bank liabilities under owner-issued mandates and on-chain spending limits.
 
-**Link:** [https://www.metaculus.com/questions/7251/date-when-eth-mainnet-will-have-1000-txs/](https://www.metaculus.com/questions/7251/date-when-eth-mainnet-will-have-1000-txs/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2611.32389v1](http://arxiv.org/abs/2611.32389v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Ethereum consensus mechanism - metaculus.com
+### 5. Bitcoin miner CleanSpark swings to $987 million annual loss as BTC production declines
 
-**Summary:** Sep 14, 2022 · Metaculus is an online forecasting platform and aggregation engine working to improve human …
+**Summary:** CleanSpark's annual revenue fell 25% as the bitcoin miner continues to shift toward AI infrastructure.
 
-**Why it matters:** New development in ethereum consensus mechanism - metaculus.com.
+**Why it matters:** New development in bitcoin miner cleanspark swings to $987 million annual loss as btc production declines.
 
-**Link:** [https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/](https://www.metaculus.com/questions/7971/ethereum-consensus-mechanism/) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/news/business/2026-11-24-bitcoin-miner-cleanspark-swings-987-million-annual-loss-btc-production-declines-446061](https://www.theblock.co/news/business/2026-11-24-bitcoin-miner-cleanspark-swings-987-million-annual-loss-btc-production-declines-446061) | Source: The Block
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Markets / Tech / Finance
 
-### 1. The Privacy Cost of Writing an Audit Receipt Before Its Context Is Known
+### 1. Sound Distributed Runtime Verification under Incomplete Evidence
 
-**Summary:** An audit recorder must permit exact recovery with a small private index before it knows which questions a future reader will ask.
+**Summary:** Distributed runtime verification often requires combining evidence from several nodes to check properties that cannot be evaluated locally.
 
-**Why it matters:** A recursion on question partitions generates the decision trees, their eventwise costs and the price equations.
+**Why it matters:** However, when messages are delayed, lost, or deliberately suppressed, the verifier may not know whether a violation occurred or whether the relevant evidence is missing.
 
-**Link:** [http://arxiv.org/abs/2611.31122v1](http://arxiv.org/abs/2611.31122v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.32868v1](http://arxiv.org/abs/2611.32868v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 2. Spoofing Wireless Sensing with Metasurfase-based Physical Deepfakes
+
+**Summary:** Wireless communication networks are expanding from mere information transfer to sensing: in the Integrated Sensing and Communication paradigm, existing infrastructure and signals are reused to capture physical information about the surroundings of de
+
+**Why it matters:** From a security perspective, wireless sensing inherently trusts physical observations of the radio environment.
+
+**Link:** [http://arxiv.org/abs/2611.32386v1](http://arxiv.org/abs/2611.32386v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Scaling` `Regulation`
+
+
+### 3. OmniAct: One Policy, One Million Embodiments
+
+**Summary:** A single policy that controls diverse robots must not only transfer task knowledge across embodiments, but also adapt its behavior to each robot's capabilities.
+
+**Why it matters:** Existing approaches facilitate transfer through shared action representations, but these representations do not necessarily capture how differences in robot morphology should shape manipulation strate
+
+**Link:** [http://arxiv.org/abs/2611.33158v1](http://arxiv.org/abs/2611.33158v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. The Reliability Function of Error-Correcting Output Codes with Noisy Binary Classifiers
+
+**Summary:** Error-correcting output coding (ECOC) builds a multi-class classifier from binary classifiers.
+
+**Why it matters:** We study the excess error rate of ECOC over the Bayes (MAP) classifier when each binary classifier outputs a posterior estimate whose log-odds is corrupted by Gaussian noise.
+
+**Link:** [http://arxiv.org/abs/2611.33068v1](http://arxiv.org/abs/2611.33068v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 2. Matching Under Metric Privacy
+### 5. PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers
 
-**Summary:** We study how to represent and randomize points in $d$-dimensional Euclidean space to obtain accurate bipartite matchings under metric privacy.
+**Summary:** Identity brokers such as Keycloak, Vault, and Dex translate authentication proofs from an upstream identity provider into sessions for downstream services.
 
-**Why it matters:** Given $n$ private and $n$ public points, we analyze local mechanisms that randomize each private point or its distances to the public points.
+**Why it matters:** Due to their central role in authentication and trust mediation, a single vulnerability in a broker compromises every downstream service behind it.
 
-**Link:** [http://arxiv.org/abs/2611.31208v1](http://arxiv.org/abs/2611.31208v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33015v1](http://arxiv.org/abs/2611.33015v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. From Dependent Ciphertexts to Sharp Bounds for Polynomial Evaluation in BGV
-
-**Summary:** A central challenge in Fully Homomorphic Encryption (FHE) is the selection of ciphertext moduli, which depends on accurately estimating noise growth during homomorphic evaluation.
-
-**Why it matters:** Choosing excessively large moduli reduces the efficiency and scalability of the scheme, whereas underestimating noise can result in decryption failures and potential security vulnerabilities.
-
-**Link:** [http://arxiv.org/abs/2611.30499v1](http://arxiv.org/abs/2611.30499v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. The Individual Exception
-
-**Summary:** Jensen Huang has been granted an exception from managerial oversight; in the age of AI, he won't be the last.
-
-**Why it matters:** New development in the individual exception.
-
-**Link:** [https://stratechery.com/2026/the-individual-exception/](https://stratechery.com/2026/the-individual-exception/) | Source: Stratechery by Ben Thompson
-
-**Confidence:** MED
-
-
-### 5. Select Styling Specimens
-
-**Summary:** Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: <img alt="The same select box in Chrome, Safari, and Firefox, Chrome is white
-
-**Why it matters:** Safari is grey with no border.
-
-**Link:** [https://simonwillison.net/2026/Nov/22/select-styling/](https://simonwillison.net/2026/Nov/22/select-styling/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security` `DeFi`
 
 
 ## Deep Cuts
 
-### 1. RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments
+### 1. One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens
 
-**Summary:** Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence.
+**Summary:** Conversational AI systems trained on large-scale web corpora inevitably encode the cultural values and interactional norms embedded in their training data, yet our understanding of how deployed LLMs reflect or reinforce culture-specific social expect
 
-**Why it matters:** Yet unlike software engineering, where massive executable environments power post-training, robotics remains constrained by small, manual benchmarks and in-distribution evaluation.
+**Why it matters:** This study examined how supportive versus challenging chatbot interaction styles shape user experience and continuance intention, and whether people-pleasing tendency (PPT) moderates these effects acr
 
-**Link:** [http://arxiv.org/abs/2611.31002v1](http://arxiv.org/abs/2611.31002v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Robotics`
-
-
-### 2. Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills
-
-**Summary:** Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions.
-
-**Why it matters:** An agent builds a skill's arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution.
-
-**Link:** [http://arxiv.org/abs/2611.30932v1](http://arxiv.org/abs/2611.30932v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.32939v1](http://arxiv.org/abs/2611.32939v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents
+### 2. Red-Teaming a Sovereign LLM, Its Reasoning and Its Training Stages
 
-**Summary:** LLM agents act through tool calls: the model writes the arguments of a call as JSON, a guard decides whether the call may run, and an executor runs it.
+**Summary:** Open-weight large language models (LLMs) are increasingly deployed for applications with sensitive information.
 
-**Why it matters:** The same bytes are parsed several times, by the provider, gateways, SDKs, frameworks, the guard, and the executor.
+**Why it matters:** We investigate whether confidentiality instructions in system prompt can protect such information.
 
-**Link:** [http://arxiv.org/abs/2611.30624v1](http://arxiv.org/abs/2611.30624v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.32710v1](http://arxiv.org/abs/2611.32710v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 3. Temporal Conditioning for Human Behavioral Cloning in Chess
+
+**Summary:** Behavioral cloning models in chess typically predict human moves from board states while ignoring temporal inputs such as the remaining clock.
+
+**Why it matters:** However, time pressure is a major determinant of human decision-making quality, and temporal state is a missing dimension of human behavioral modeling.
+
+**Link:** [http://arxiv.org/abs/2611.33106v1](http://arxiv.org/abs/2611.33106v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation in LLM Judges
+
+**Summary:** While Large Language Models (LLMs) are increasingly deployed as automated evaluators in evaluation and training pipelines, their judgements are often affected by systematic biases that conflict with human preferences.
+
+**Why it matters:** Although prior work has identified various biases and proposed methods for detecting and mitigating them, less attention has been paid to using human preferences to inform bias identification and miti
+
+**Link:** [http://arxiv.org/abs/2611.33065v1](http://arxiv.org/abs/2611.33065v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Reinforcement Learning Unlearns Corrupted SFT Reasoning
+### 5. Hybrid AI for AI-Native RAN Control: A Functional Perspective
 
-**Summary:** arXiv:2611.26756v1 Announce Type: new Abstract: We show that reinforcement learning (RL) in reasoning tasks can succeed even when the supervised fine-tuning (SFT) data is severely corrupted.
+**Summary:** AI-native radio access network (RAN) control involves interdependent decisions across network entities, protocol layers, and timescales.
 
-**Why it matters:** In a mathematical reasoning dataset (GSM8K), we systematically corrupt training trajectories across 361 configurations by injecting realistic error types, varying error locations, trace-answer consist
+**Why it matters:** Understanding how AI and conventional methods can jointly support these decisions requires a common basis for comparing their functional roles.
 
-**Link:** [https://arxiv.org/abs/2611.26756](https://arxiv.org/abs/2611.26756) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.33035v1](http://arxiv.org/abs/2611.33035v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Rethinking Full-Weight LoRA with Domain and Task Adapter Scaling for Question Answering over Portuguese Well Drilling Reports
-
-**Summary:** arXiv:2611.26833v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized domains remains challenging, particularly for technical documents such as Portuguese well drilling reports, where annotated data are scarce and domai
-
-**Why it matters:** Although Low-Rank Adaptation (LoRA) is widely used for parameter-efficient adaptation, its scaling after training remains insufficiently explored.
-
-**Link:** [https://arxiv.org/abs/2611.26833](https://arxiv.org/abs/2611.26833) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-24. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-25. Items are ranked by automated relevance scoring; verify before acting.*
