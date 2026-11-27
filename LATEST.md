@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-26
+# Daily Edge Brief — 2026-11-27
 
 ## TL;DR
 
-- arXiv:2611.31611v1 Announce Type: new Abstract: Designing linear solvers for discretized partial differential equations requires problem-specific expertise. 
-- arXiv:2611.31475v1 Announce Type: new Abstract: Spatial reasoning agents increasingly rely on external tools, such as 3D reconstruction, segmentation, and geometric computation, to answer questions that a multimodal large language model (MLLM) cannot [LLM] [Reasoning] [Multimodal]
-- Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? [Reasoning]
-- arXiv:2611.31427v1 Announce Type: new Abstract: LLM agents operate through harnesses that define system prompts, action formats, feedback loops, and resource constraints. [LLM] [DeFi]
-- Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. [LLM] [Reasoning]
-- arXiv:2611.33424v1 Announce Type: new Abstract: Concept drift detection is a fundamental component of data stream learning, yet its empirical evaluation remains based on loosely defined protocols, ambiguous alarm semantics, and inconsistent metrics. [DeFi]
+- arXiv:2611.33676v1 Announce Type: new Abstract: Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention. [LLM]
+- arXiv:2611.33712v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly being explored for automated engineering design. [LLM]
+- arXiv:2611.33823v1 Announce Type: new Abstract: Masked diffusion models (MDMs) have shown strong performance on structured reasoning tasks such as Sudoku, Trip Planning, and Countdown. [LLM] [Reasoning]
+- Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additional speed-selection module at deployment. [Reasoning] [DeFi] [Multimodal]
+- Language models think in words; then multimodal models might think in images. [LLM] [Reasoning] [Multimodal]
+- My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). [Security]
 
 ## AI Research
 
-### 1. Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs
+### 1. Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents
 
-**Summary:** arXiv:2611.31611v1 Announce Type: new Abstract: Designing linear solvers for discretized partial differential equations requires problem-specific expertise.
+**Summary:** arXiv:2611.33676v1 Announce Type: new Abstract: Recent advances in LLM-assisted theorem proving and program verification have attracted widespread attention.
 
-**Why it matters:** We present a multi-agent framework, in which language-model agents propose, critique, implement, and evaluate solver configurations assembled from Krylov methods, preconditioners, block factorizations
+**Why it matters:** Beyond determining whether a proposition is true, LLM agents must produce evidence that can be independently checked by humans or formal verification tools.
 
-**Link:** [https://arxiv.org/abs/2611.31611](https://arxiv.org/abs/2611.31611) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.33676](https://arxiv.org/abs/2611.33676) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents
+### 2. PowerFix: Physics-Guided Iterative Repair for LLM-Assisted Power Converter Design
 
-**Summary:** arXiv:2611.31475v1 Announce Type: new Abstract: Spatial reasoning agents increasingly rely on external tools, such as 3D reconstruction, segmentation, and geometric computation, to answer questions that a multimodal large language model (MLLM) cannot
+**Summary:** arXiv:2611.33712v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly being explored for automated engineering design.
 
-**Why it matters:** Tool access, however, shifts the bottleneck to orchestration: the agent must decide which tools to call, in what order, and how to interpret their outputs, yet a stateless agent repeats the same mista
+**Why it matters:** However, repairing power-converter designs that fail engineering validation remains challenging: the system must identify physical causes, locate responsible design variables, and resolve violations w
 
-**Link:** [https://arxiv.org/abs/2611.31475](https://arxiv.org/abs/2611.31475) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2611.33712](https://arxiv.org/abs/2611.33712) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models
+
+**Summary:** arXiv:2611.33823v1 Announce Type: new Abstract: Masked diffusion models (MDMs) have shown strong performance on structured reasoning tasks such as Sudoku, Trip Planning, and Countdown.
+
+**Why it matters:** MDMs introduce a freedom in the order in which tokens may be unmasked, and to exercise this freedom for good accuracy, early decoding strategies relied on signals of confidence or the downstream impac
+
+**Link:** [https://arxiv.org/abs/2611.33823](https://arxiv.org/abs/2611.33823) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies
+
+**Summary:** Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additional speed-selection module at deployment.
+
+**Why it matters:** Several offline speedup methods have focused on identifying segments that require less precision and assigning predefined speedup factors to the segments.
+
+**Link:** [http://arxiv.org/abs/2611.34864v1](http://arxiv.org/abs/2611.34864v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `DeFi` `Multimodal`
+
+
+### 5. Can image generation help visual reasoning? An empirical study
+
+**Summary:** Language models think in words; then multimodal models might think in images.
+
+**Why it matters:** We test whether a generated helper improves the answer to a visual question.
+
+**Link:** [http://arxiv.org/abs/2611.34935v1](http://arxiv.org/abs/2611.34935v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 3. Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models
-
-**Summary:** Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out?
-
-**Why it matters:** The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code.
-
-**Link:** [http://arxiv.org/abs/2611.34813v1](http://arxiv.org/abs/2611.34813v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training
-
-**Summary:** arXiv:2611.31427v1 Announce Type: new Abstract: LLM agents operate through harnesses that define system prompts, action formats, feedback loops, and resource constraints.
-
-**Why it matters:** A model may possess the knowledge needed to solve a task yet fail to express that knowledge through a particular harness.
-
-**Link:** [https://arxiv.org/abs/2611.31427](https://arxiv.org/abs/2611.31427) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 5. Diverse Alternative Reasoning Traces for Hard Math Problems
-
-**Summary:** Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier.
-
-**Why it matters:** For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling.
-
-**Link:** [http://arxiv.org/abs/2611.34928v1](http://arxiv.org/abs/2611.34928v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
 ## Crypto / Web3
 
-### 1. Yet Another Concept Drift Benchmark? A Principled Framework for Evaluating Drift Detectors
+### 1. The New York Times warns photographers not to update Photoshop over AI features
 
-**Summary:** arXiv:2611.33424v1 Announce Type: new Abstract: Concept drift detection is a fundamental component of data stream learning, yet its empirical evaluation remains based on loosely defined protocols, ambiguous alarm semantics, and inconsistent metrics.
+**Summary:** My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough).
 
-**Why it matters:** We propose a principled benchmark grounded in an explicit formulation of drift observability and alarm semantics.
+**Why it matters:** At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs
 
-**Link:** [https://arxiv.org/abs/2611.33424](https://arxiv.org/abs/2611.33424) | Source: cs.LG updates on arXiv.org
+**Link:** [https://simonwillison.net/2026/Nov/26/hn-50651685/](https://simonwillison.net/2026/Nov/26/hn-50651685/) | Source: Simon Willison's Weblog
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation
-
-**Summary:** Merging RDF serializations creates ordering conflicts and misses semantic ones.
-
-**Why it matters:** We describe and evaluate a three-way merge in which the schema defines a conflict: set algebra combines canonical triples, and a slot is contended only where a SHACL shape bounds its cardinality and b
-
-**Link:** [http://arxiv.org/abs/2611.34870v1](http://arxiv.org/abs/2611.34870v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 3. Tokenisation is not in APX
+### 2. Poisoning Attacks to Local Differential Privacy Protocols for Dynamic Graphs
 
-**Summary:** In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class.
+**Summary:** With the increasing adoption of privacy-preserving techniques in dynamic graph analysis, local differential privacy (LDP) has become a fundamental paradigm for protecting user data in decentralized environments.
 
-**Why it matters:** We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets.
+**Why it matters:** However, despite its strong privacy guarantees, LDP-based dynamic graph protocols remain vulnerable to data poisoning attacks through malicious data injection.
 
-**Link:** [http://arxiv.org/abs/2611.34938v1](http://arxiv.org/abs/2611.34938v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.34340v1](http://arxiv.org/abs/2611.34340v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Fuel as Identity: Authenticating Inter-Satellite Laser Links after Total Key Compromise
+### 3. Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth
 
-**Summary:** Optical inter-satellite links form the backbone of entire constellations in low Earth orbit, yet their security rests on keys alone.
+**Summary:** Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as ECDSA.
 
-**Why it matters:** When an attacker obtains every key of a satellite, no secret is left to authenticate it again.
+**Why it matters:** Migrating these systems to post-quantum cryptography introduces practical costs beyond cryptographic security, including larger transactions, higher computational costs and faster ledger growth.
 
-**Link:** [http://arxiv.org/abs/2611.34470v1](http://arxiv.org/abs/2611.34470v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.34229v1](http://arxiv.org/abs/2611.34229v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE
+### 4. Node Differential Privacy via Node-Stable Graph Projections
 
-**Summary:** Lattice-based cryptography can be used to construct a variety of post-quantum cryptographic schemes, ranging from standard cryptographic primitives such as digital signatures and encryption, to fully homomorphic encryption (FHE).
+**Summary:** Node-differentially private algorithms enable learning on network-structured datasets in which records reflect interactions among individuals.
 
-**Why it matters:** However, the verification of correct lattice computations remains relatively expensive, particularly for computationally intensive FHE operations and for resource-constrained environments such as on-c
+**Why it matters:** They protect the privacy of each individual's information, including all their associated records.
 
-**Link:** [http://arxiv.org/abs/2611.34417v1](http://arxiv.org/abs/2611.34417v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.33672v1](http://arxiv.org/abs/2611.33672v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. Bit Digital borrowed against Ethereum to fund AI, and now its crypto treasury is paying the price
+
+**Summary:** The sale left $50 million owed to Galaxy and 69,089 LsETH pledged while WhiteFiber’s separate bridge loan remained outstanding.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/bit-digital-borrowed-against-ethereum-to-fund-ai-and-now-its-crypto-treasury-is-paying-the-price/](https://cryptoslate.com/bit-digital-borrowed-against-ethereum-to-fund-ai-and-now-its-crypto-treasury-is-paying-the-price/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Markets / Tech / Finance
 
-### 1. Federated Learning with Uncertainty Quantification on Pseudo Label Exchange
+### 1. P-FedSkill: A Personalized Federated Skill Learning Framework under Task Heterogeneity
 
-**Summary:** arXiv:2611.33395v1 Announce Type: new Abstract: In this work, we investigate federated stochastic operator learning for stochastic partial differential equations (SPDEs), with an emphasis on heterogeneous client data distributions and uncertainty qua
+**Summary:** arXiv:2611.33707v1 Announce Type: new Abstract: Skill learning has become an important way to improve agent performance.
 
-**Why it matters:** Federated learning enables clients to collaboratively train models without exchanging their original solution data, but conventional federated averaging can suffer significant performance degradation 
+**Why it matters:** However, agent trajectories often contain sensitive information and cannot be shared across clients, hindering collaborative skill learning.
 
-**Link:** [https://arxiv.org/abs/2611.33395](https://arxiv.org/abs/2611.33395) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. FERRETS: A Scalable Symbolic Transform for Time Series Classification
-
-**Summary:** arXiv:2611.33249v1 Announce Type: new Abstract: Dictionary methods for time series build bags of symbolic words from subsequences, but the accurate ones scale poorly.
-
-**Why it matters:** Against other families of methods, their accuracy no longer pays for their cost.
-
-**Link:** [https://arxiv.org/abs/2611.33249](https://arxiv.org/abs/2611.33249) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning
-
-**Summary:** arXiv:2611.33168v1 Announce Type: new Abstract: In this paper, we study the effect of participation variability on per-round Byzantine vulnerability.
-
-**Why it matters:** We formalise Dynamic Participation Exposure (DPE), a phenomenon in which the global Byzantine fraction remains below an aggregation rule's tolerance threshold, while a participating client set violate
-
-**Link:** [https://arxiv.org/abs/2611.33168](https://arxiv.org/abs/2611.33168) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security` `Rates`
-
-
-### 4. The Bundesrat corpus: A dataset of political discourse in the German Federal Council
-
-**Summary:** arXiv:2611.33173v1 Announce Type: new Abstract: The Bundesrat is Germany's second legislative chamber and a constitutional veto player within its political system.
-
-**Why it matters:** The members of the Bundesrat are delegates of state governments.
-
-**Link:** [https://arxiv.org/abs/2611.33173](https://arxiv.org/abs/2611.33173) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 5. SoK: When FL Clients Cannot Train -- Delegated Federated Learning for IoT
-
-**Summary:** Federated learning (FL) assumes that a client can perform the computation required to produce its own contribution.
-
-**Why it matters:** This assumption is often unrealistic for resource-constrained Internet of Things (IoT) devices, motivating designs that delegate some or all client-side training to more capable parties.
-
-**Link:** [http://arxiv.org/abs/2611.34876v1](http://arxiv.org/abs/2611.34876v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.33707](https://arxiv.org/abs/2611.33707) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-## Deep Cuts
+### 2. Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands
 
-### 1. How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches
+**Summary:** arXiv:2611.33322v1 Announce Type: new Abstract: A language model can name a brand without classifying it correctly.
 
-**Summary:** Agent patches are larger than developers', which is widely read as over-editing.
+**Why it matters:** This study measures these outcomes separately for 1,000 B2B SaaS brands across 333 product categories.
 
-**Why it matters:** But patch size does not say whether the extra edits are needed, what they are, or where they come from.
+**Link:** [https://arxiv.org/abs/2611.33322](https://arxiv.org/abs/2611.33322) | Source: cs.AI updates on arXiv.org
 
-**Link:** [http://arxiv.org/abs/2611.34875v1](http://arxiv.org/abs/2611.34875v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL
+### 3. When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions
 
-**Summary:** Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient.
+**Summary:** arXiv:2611.33428v1 Announce Type: new Abstract: Assistants that answer from supplied reference material often receive material that covers some parts of a user's question and not others.
 
-**Why it matters:** A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories.
+**Why it matters:** Existing evaluations of insufficient context mostly score one answer per question, and often treat partially sufficient context as simply insufficient.
 
-**Link:** [http://arxiv.org/abs/2611.34777v1](http://arxiv.org/abs/2611.34777v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.33428](https://arxiv.org/abs/2611.33428) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video
+
+**Summary:** How an object deforms when it hits the ground reveals what it is made of.
+
+**Why it matters:** From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward p
+
+**Link:** [http://arxiv.org/abs/2611.34894v1](http://arxiv.org/abs/2611.34894v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach
+### 5. Robotics - Wikipedia
 
-**Summary:** arXiv:2611.31610v1 Announce Type: new Abstract: Frontier models like GPT-6 Astra are increasingly able to do substantial reasoning without a monitorable chain of thought, chains of thought are becoming less legible, and are often monitored asynchrono
+**Summary:** Robotics usually combines four aspects of design work: a power source (e.g.
 
-**Why it matters:** With the future of chain of thought monitoring unclear, it may be necessary to design LLMs with monitorability in mind.
+**Why it matters:** a battery), mechanical construction, a control system …
 
-**Link:** [https://arxiv.org/abs/2611.31610](https://arxiv.org/abs/2611.31610) | Source: cs.AI updates on arXiv.org
+**Link:** [https://en.wikipedia.org/wiki/Robotics](https://en.wikipedia.org/wiki/Robotics) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+## Deep Cuts
+
+### 1. Put the World Back: Timestamps Matter in Time Series Reasoning
+
+**Summary:** Large language models (LLMs) are increasingly applied to time series reasoning.
+
+**Why it matters:** However, current evaluations often give models events in chronological order and already matched to the time series.
+
+**Link:** [http://arxiv.org/abs/2611.34848v1](http://arxiv.org/abs/2611.34848v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Constructing physical mechanisms with artificial intelligence
+### 2. Gradient TD($λ$) for Non-Linear Function Approximation
 
-**Summary:** arXiv:2611.31653v1 Announce Type: new Abstract: Mechanisms recur across the sciences: the equation for heat in a solid also describes molecular diffusion or a Brownian particle.
+**Summary:** Temporal difference (TD) learning is central to reinforcement learning.
 
-**Why it matters:** A mechanism is rarely written in one equation; its operation, boundaries, parameters and closures are stated at different steps of a derivation, where methods that read text or fit formulas miss it.
+**Why it matters:** Many methods use semi-gradient TD, which may diverge, or develop algorithms with mean-squared Bellman or TD-error objectives that are difficult to analyze.
 
-**Link:** [https://arxiv.org/abs/2611.31653](https://arxiv.org/abs/2611.31653) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.34826v1](http://arxiv.org/abs/2611.34826v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Geophysics-informed invertible operator network for Bayesian geophysical inversion
+### 3. Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on Native-Resolution Agentic Inputs
 
-**Summary:** arXiv:2611.33178v1 Announce Type: new Abstract: Geophysical inverse problems are inherently ill-posed because of sparse observations and measurement noise.
+**Summary:** Vision-language agents act on native-resolution renders of multi-element pages, where one perturbed photo or a few altered text strokes can redirect the decision.
 
-**Why it matters:** Classical sampling-based Bayesian inference methods, such as Markov chain Monte Carlo (MCMC), are computationally prohibitive because they require many forward simulations.
+**Why it matters:** Any content provider can craft such a perturbation on the open model behind the agent, so a plug-in purifier is the natural first line of defense.
 
-**Link:** [https://arxiv.org/abs/2611.33178](https://arxiv.org/abs/2611.33178) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2611.34181v1](http://arxiv.org/abs/2611.34181v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
+
+
+### 4. FlashProve-Next: Verifiable Inference for Production LLM APIs
+
+**Summary:** Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget.
+
+**Why it matters:** Existing approaches either trust hardware or third parties, or re-prove every layer of an integer surrogate at high cost while diverging from native floating-point serving.
+
+**Link:** [http://arxiv.org/abs/2611.33741v1](http://arxiv.org/abs/2611.33741v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics
+
+**Summary:** arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results.
+
+**Why it matters:** Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library.
+
+**Link:** [https://arxiv.org/abs/2611.33165](https://arxiv.org/abs/2611.33165) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-26. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-27. Items are ranked by automated relevance scoring; verify before acting.*
