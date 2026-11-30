@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-29
+# Daily Edge Brief — 2026-11-30
 
 ## TL;DR
 
-- Text-to-Image (T2I) models turn short text descriptions into images, and the leading models now produce images of comparable visual quality. 
-- Initialization determines the optimization "fate" of a model, going far beyond just setting the scale of its weights. 
-- Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models. [LLM]
-- Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate sup [LLM] [Security]
-- We introduce a common scoring system based on token readouts to evaluate weight, activation and output-based model diffing methods for backdoor detection in fine-tuning processes. 
-- Bitcoin faces its steepest USDT liquidity contraction in four years as Ethereum&#039;s supply of the stablecoin continues to shrink. 
+- Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters. [LLM]
+- Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. [LLM]
+- Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly. [LLM] [Reasoning]
+- Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity. 
+- Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. [DeFi]
+- Smart contract vulnerabilities pose serious security risks to decentralized applications. [LLM] [Security] [DeFi] [Regulation]
 
 ## AI Research
 
-### 1. Probing Visual Idiosyncrasies in Text-to-Image Models
+### 1. SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy
 
-**Summary:** Text-to-Image (T2I) models turn short text descriptions into images, and the leading models now produce images of comparable visual quality.
+**Summary:** Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters.
 
-**Why it matters:** Whether their outputs still carry model-specific characteristics matters for attribution, for model comparison beyond aggregate quality, and for evaluations that assume anonymity.
+**Why it matters:** Existing methods either consolidate this experience into a single shared Skill or maintain a library of Skills, each revised with feedback from the tasks that invoke it.
 
-**Link:** [http://arxiv.org/abs/2611.34843v1](http://arxiv.org/abs/2611.34843v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Transferring Architecture as an Optimization Prior
-
-**Summary:** Initialization determines the optimization "fate" of a model, going far beyond just setting the scale of its weights.
-
-**Why it matters:** It establishes a fundamental initial geometry over the input data, dictating certain aspects such as which examples are considered close and which representations gradient descent will naturally refin
-
-**Link:** [http://arxiv.org/abs/2611.34816v1](http://arxiv.org/abs/2611.34816v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?
-
-**Summary:** Many languages of instruction in low- and middle-income countries (LMICs) are poorly represented in the data used to train language models.
-
-**Why it matters:** Before these models can support early-grade literacy in such languages, we need to know whether they hold the linguistic knowledge of each language that literacy teaching relies on.
-
-**Link:** [http://arxiv.org/abs/2611.34823v1](http://arxiv.org/abs/2611.34823v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.37670v1](http://arxiv.org/abs/2611.37670v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models
+### 2. Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
 
-**Summary:** Emotionally supportive interactions require large language models not only to avoid overtly harmful content, but also to recognize vulnerability-related risk, regulate their relational stance, preserve user agency, and provide context-appropriate sup
+**Summary:** Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk.
 
-**Why it matters:** Existing safety benchmarks often measure isolated violations, leaving unclear what underlying response competence their scores represent.
+**Why it matters:** In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness.
 
-**Link:** [http://arxiv.org/abs/2611.34819v1](http://arxiv.org/abs/2611.34819v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Security`
-
-
-### 5. Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection
-
-**Summary:** We introduce a common scoring system based on token readouts to evaluate weight, activation and output-based model diffing methods for backdoor detection in fine-tuning processes.
-
-**Why it matters:** We also improve existing weight and activation based methods by incorporating the $J$-lens and its refinement, the $J{+}{+}$-lens.
-
-**Link:** [http://arxiv.org/abs/2611.34758v1](http://arxiv.org/abs/2611.34758v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-## Crypto / Web3
+### 3. Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule
 
-### 1. Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink
+**Summary:** Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly.
 
-**Summary:** Bitcoin faces its steepest USDT liquidity contraction in four years as Ethereum&#039;s supply of the stablecoin continues to shrink.
+**Why it matters:** The core of legal decision-making is the mapping of case facts to the elements of an applicable legal provision, a step that prior benchmarks neglect.
 
-**Why it matters:** Data from CryptoQuant shows that the combined supply of Tether&#039;s USDT on Ethereum and Tron fell by $8.1 billion, or 4.4%, in the 60 days through Nov.
+**Link:** [http://arxiv.org/abs/2611.37706v1](http://arxiv.org/abs/2611.37706v1) | Source: arXiv
 
-**Link:** [https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/](https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/) | Source: CryptoSlate
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 4. Agentic Commerce and Cart Construction
+
+**Summary:** Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.
+
+**Why it matters:** New development in agentic commerce and cart construction.
+
+**Link:** [https://stratechery.com/2026/agentic-commerce-and-cart-construction/](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 2. Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost
+### 5. Bench the Weights: Can AI Agents Debug Neural Networks?
 
-**Summary:** When you sell a share in a staking Ethereum ETF, the buyer pays for it even if some of the ETH backing the fund is still committed to validating transactions on the network.
+**Summary:** Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents.
 
-**Why it matters:** You can leave the investment while those coins keep earning rewards, because selling a share transfers your interest to another investor without… Read the full story on CryptoSlateUnderstand the crypt
+**Why it matters:** We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space.
 
-**Link:** [https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/](https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/) | Source: CryptoSlate
-
-**Confidence:** MED
-
-
-### 3. &Open Home
-
-**Summary:** &Open is redefining business gifting by curating relationships from better gifting experiences.
-
-**Why it matters:** With solutions for employees, …
-
-**Link:** [https://andopen.co/](https://andopen.co/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2611.37936v1](http://arxiv.org/abs/2611.37936v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Tether buys $10 million of Bitdeer shares as stock hovers near all-time low
+## Crypto / Web3
 
-**Summary:** USDT issuer Tether spent about $10 million earlier this week to acquire 3.72 million Bitdeer Class A ordinary shares.
+### 1. LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale
 
-**Why it matters:** New development in tether buys $10 million of bitdeer shares as stock hovers near all-time low.
+**Summary:** Smart contract vulnerabilities pose serious security risks to decentralized applications.
 
-**Link:** [https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554](https://www.theblock.co/news/business/2026-11-27-tether-buys-10-million-of-bitdeer-shares-as-stock-hovers-near-all-time-low-447554) | Source: The Block
+**Why it matters:** Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial.
 
-**Confidence:** MED
+**Link:** [http://arxiv.org/abs/2611.37105v1](http://arxiv.org/abs/2611.37105v1) | Source: arXiv
 
-
-### 5. FEDERAL | English meaning - Cambridge Dictionary
-
-**Summary:** FEDERAL definition: 1.
-
-**Why it matters:** relating to the central government, and not to the government of a region, of some countries….
-
-**Link:** [https://dictionary.cambridge.org/dictionary/english/federal](https://dictionary.cambridge.org/dictionary/english/federal) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi` `Regulation`
 
 
-## Markets / Tech / Finance
+### 2. Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift
 
-### 1. Tether burned 4 billion USDT. Global circulation fell by 491 million that day
+**Summary:** Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion.
 
-**Summary:** DefiLlama counted 8.16 billion fewer circulating USDT across all chains in the 30 days through Nov.
+**Why it matters:** New development in bitmine adds 7,640 eth as tom lee warns ai threats could speed blockchain shift.
 
-**Why it matters:** 26.
+**Link:** [https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095](https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095) | Source: The Block
 
-**Link:** [https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/](https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 2. Reading List 11/28/2026
+### 3. Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum
 
-**Summary:** Prefab startup Boxabl&#8217;s struggles, Asian electricity demand, SpaceX&#8217;s &#8220;Starmind&#8221; satellite constellation, Anthropic&#8217;s internal compute use, and more.
+**Summary:** Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.
 
-**Why it matters:** New development in reading list 11/28/2026.
+**Why it matters:** New development in cryptographer says forthcoming anthropic result does not appear to affect bitcoin or ethereum.
 
-**Link:** [https://www.construction-physics.com/p/reading-list-11282026](https://www.construction-physics.com/p/reading-list-11282026) | Source: Construction Physics
+**Link:** [https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) | Source: The Block
 
 **Confidence:** MED
 
 
-### 3. Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT
+### 4. What Is Robotics? | Definition from TechTarget
 
-**Summary:** Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.
+**Summary:** Sep 4, 2024 · Robotics is a branch of engineering and computer science that involves the conception, design, manufacture and …
 
-**Why it matters:** New development in russian venture capitalist revealed as multibillion-dollar stakeholder in tether.
+**Why it matters:** New development in what is robotics? | definition from techtarget.
 
-**Link:** [https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607](https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607) | Source: The Block
+**Link:** [https://www.techtarget.com/whatis/definition/robotics](https://www.techtarget.com/whatis/definition/robotics) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. The Russian billionaire with a secret stake in Tether
-
-**Summary:** Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant
-
-**Why it matters:** New development in the russian billionaire with a secret stake in tether.
-
-**Link:** [https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1) | Source: UK homepage
-
-**Confidence:** MED | **Tags:** `Regulation`
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
 
 
-### 5. ROBOTS: Your Guide to the World of Robotics
+### 5. CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years
 
-**Summary:** The world's largest catalog of robots, drones, and self-driving cars, with thousands of photos, videos, tech specs, news, and …Read more
+**Summary:** Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.
 
-**Why it matters:** New development in robots.
+**Why it matters:** New development in cz-backed yzi labs sent more capital to robotics startups than crypto firms over the last two years.
 
-**Link:** [https://robotsguide.com/](https://robotsguide.com/) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626](https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Robotics`
 
 
+## Markets / Tech / Finance
+
+### 1. Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image
+
+**Summary:** Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure.
+
+**Why it matters:** Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references.
+
+**Link:** [http://arxiv.org/abs/2611.37929v1](http://arxiv.org/abs/2611.37929v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Neurosymbolic disaster assessment from satellite imagery
+
+**Summary:** After disasters, responders use satellite imagery to quickly assess damage and guide response at scale.
+
+**Why it matters:** As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads.
+
+**Link:** [http://arxiv.org/abs/2611.37905v1](http://arxiv.org/abs/2611.37905v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning
+
+**Summary:** A primary difference between reinforcement and supervised learning is that rewards are generally sparse in both space and time: few actions yield high reward (spatial sparsity), and rewards may only be provided after temporally extended sequences of 
+
+**Why it matters:** How these factors impact policy learning dynamics is undertheorized, especially because it is difficult to design a theoretical setting interesting enough to capture relevant phenomenology, but simple
+
+**Link:** [http://arxiv.org/abs/2611.37882v1](http://arxiv.org/abs/2611.37882v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 4. Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance
+
+**Summary:** There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions.
+
+**Why it matters:** ASR systems consistently perform less well with spontaneous speech compared with planned speech.
+
+**Link:** [http://arxiv.org/abs/2611.37690v1](http://arxiv.org/abs/2611.37690v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. What is Robotics? - Michigan Technological University
+
+**Summary:** Robotics combines computer science, engineering, and technology to design, construct, and utilize machines that are programmed …
+
+**Why it matters:** New development in what is robotics? - michigan technological university.
+
+**Link:** [https://www.mtu.edu/academics/robotics/what/](https://www.mtu.edu/academics/robotics/what/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+
+
 ## Deep Cuts
 
-### 1. When the Proxy Is Wrong: Mismatch-Corrected Bandits for Adaptive Data Sampling
+### 1. Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation
 
-**Summary:** Data allocation methods often use a small proxy model to select training data for a larger target model.
+**Summary:** Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay.
 
-**Why it matters:** However, this proxy can rank data differently from the target, leading to suboptimal training performance.
+**Why it matters:** Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but unfunny outputs can still score highly under current evaluation paradig
 
-**Link:** [http://arxiv.org/abs/2611.34707v1](http://arxiv.org/abs/2611.34707v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.37881v1](http://arxiv.org/abs/2611.37881v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision
+
+**Summary:** Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, wh
+
+**Why it matters:** We propose Apprentice, a three-stage framework that trains a unified visual game agent across diverse games, leveraging lightweight programmatic experts th
+
+**Link:** [http://arxiv.org/abs/2611.37849v1](http://arxiv.org/abs/2611.37849v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+
+
+### 3. REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank
+
+**Summary:** Best-of-N selection scores N candidates with a reward model, requiring N full forward passes.
+
+**Why it matters:** Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation.
+
+**Link:** [http://arxiv.org/abs/2611.37705v1](http://arxiv.org/abs/2611.37705v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding
+### 4. The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning
 
-**Summary:** Poetry-to-video generation requires more than translating text into visual scenes.
+**Summary:** Practitioners adapting 7B-scale language models on consumer 8 GB GPUs routinely iterate through synthetic data generation, 4-bit QLoRA fine-tuning, and pairwise LLM-as-a-Judge evaluation.
 
-**Why it matters:** Poetic language is highly compressed, often depends on historical and cultural knowledge, and frequently conveys meaning through metaphor, imagery, and other non-literal expressions.
+**Why it matters:** Through a forensic audit of a 10-checkpoint Chinese CS domain-adaptation pipeline (Qwen2.5-7B-Instruct) and a 24,170-chunk retrieval upgrade (bge-small to bge-large), we uncover a compound Resolution 
 
-**Link:** [http://arxiv.org/abs/2611.34690v1](http://arxiv.org/abs/2611.34690v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.37140v1](http://arxiv.org/abs/2611.37140v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. Full Structure Recovery of Linearized Reed-Solomon Codes
-
-**Summary:** Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent decoding capabilities, making them potentially interesting candidates for post-quantum code-based 
-
-**Why it matters:** Previous works have investigated the underlying geometric structure of LRS codes, identifying geometric invariants that distinguish them from random codes.
-
-**Link:** [http://arxiv.org/abs/2611.34835v1](http://arxiv.org/abs/2611.34835v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs
+### 5. DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection
 
-**Summary:** A watermark lets the provider of a language model recognise the text its model wrote, which matters more as generated text becomes hard to tell from human writing: provenance underpins academic integrity, the fight against misinformation and new regu
+**Summary:** Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI).
 
-**Why it matters:** Providers have started to watermark the text of their models, and to explain how their watermarks work.
+**Why it matters:** These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs.
 
-**Link:** [http://arxiv.org/abs/2611.34505v1](http://arxiv.org/abs/2611.34505v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 5. AgentLens: Graph-guided Security Auditing for LLM-based Agents
-
-**Summary:** LLM-based agents are emerging as a key paradigm for automating software engineering by coupling LLM-driven decision-making with external tools, files, APIs, and execution environments.
-
-**Why it matters:** However, weaknesses in agent implementations and insecure interactions between the agent and external resources can lead to severe consequences, including remote code execution, arbitrary file access,
-
-**Link:** [http://arxiv.org/abs/2611.34380v1](http://arxiv.org/abs/2611.34380v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.37071v1](http://arxiv.org/abs/2611.37071v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-30. Items are ranked by automated relevance scoring; verify before acting.*
