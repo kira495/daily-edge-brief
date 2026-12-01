@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-11-30
+# Daily Edge Brief — 2026-12-02
 
 ## TL;DR
 
-- Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters. [LLM]
-- Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. [LLM]
-- Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly. [LLM] [Reasoning]
-- Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity. 
-- Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. [DeFi]
-- Smart contract vulnerabilities pose serious security risks to decentralized applications. [LLM] [Security] [DeFi] [Regulation]
+- arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. [LLM] [Scaling]
+- arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and elimin [LLM] [Security]
+- arXiv:2611.35608v1 Announce Type: new Abstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a severe bottleneck. [LLM] [Multimodal]
+- arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. [LLM] [Reasoning]
+- arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. [LLM] [Reasoning]
+- Stablecoins and pegged coins are integrated deep into DeFi: pledged as collateral in lending markets, paired on AMMs, reached through vaults that lend to those markets, and held in the reserves of other coins. [DeFi]
 
 ## AI Research
 
-### 1. SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy
+### 1. From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions
 
-**Summary:** Skill self-evolution enables large language model (LLM) agents to accumulate reusable procedural knowledge from execution experience without updating parameters.
+**Summary:** arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs.
 
-**Why it matters:** Existing methods either consolidate this experience into a single shared Skill or maintain a library of Skills, each revised with feedback from the tasks that invoke it.
+**Why it matters:** Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs.
 
-**Link:** [http://arxiv.org/abs/2611.37670v1](http://arxiv.org/abs/2611.37670v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.35233](https://arxiv.org/abs/2611.35233) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks
-
-**Summary:** Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk.
-
-**Why it matters:** In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness.
-
-**Link:** [http://arxiv.org/abs/2611.37917v1](http://arxiv.org/abs/2611.37917v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 3. Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule
+### 2. Prompt Optimization Makes Reward Hacking Legible
 
-**Summary:** Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly.
+**Summary:** arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and elimin
 
-**Why it matters:** The core of legal decision-making is the mapping of case facts to the elements of an applicable legal provision, a step that prior benchmarks neglect.
+**Why it matters:** We propose using prompt optimization -- methods which increase an LLM's reward by updating its instructions rather than its weights -- to make learned strategies easier to monitor and edit.
 
-**Link:** [http://arxiv.org/abs/2611.37706v1](http://arxiv.org/abs/2611.37706v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.35282](https://arxiv.org/abs/2611.35282) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 3. Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation
+
+**Summary:** arXiv:2611.35608v1 Announce Type: new Abstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a severe bottleneck.
+
+**Why it matters:** Manual marking is slow, prone to inter- and intra-rater noise and cognitive biases, and rarely leaves time for individualized formative feedback beyond bare rubric labels.
+
+**Link:** [https://arxiv.org/abs/2611.35608](https://arxiv.org/abs/2611.35608) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Multimodal`
+
+
+### 4. GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects
+
+**Summary:** arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification.
+
+**Why it matters:** Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions.
+
+**Link:** [https://arxiv.org/abs/2611.35635](https://arxiv.org/abs/2611.35635) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. Agentic Commerce and Cart Construction
+### 5. Alphabet-Sequence Analogical Reasoning Across Large Language Models
 
-**Summary:** Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.
+**Summary:** arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models.
 
-**Why it matters:** New development in agentic commerce and cart construction.
+**Why it matters:** In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per mo
 
-**Link:** [https://stratechery.com/2026/agentic-commerce-and-cart-construction/](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) | Source: Stratechery by Ben Thompson
+**Link:** [https://arxiv.org/abs/2611.35158](https://arxiv.org/abs/2611.35158) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 5. Bench the Weights: Can AI Agents Debug Neural Networks?
-
-**Summary:** Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents.
-
-**Why it matters:** We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space.
-
-**Link:** [http://arxiv.org/abs/2611.37936v1](http://arxiv.org/abs/2611.37936v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale
+### 1. When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi
 
-**Summary:** Smart contract vulnerabilities pose serious security risks to decentralized applications.
+**Summary:** Stablecoins and pegged coins are integrated deep into DeFi: pledged as collateral in lending markets, paired on AMMs, reached through vaults that lend to those markets, and held in the reserves of other coins.
 
-**Why it matters:** Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial.
+**Why it matters:** When such a coin loses its peg, these connections carry the loss to parties who never held it, and make it larger.
 
-**Link:** [http://arxiv.org/abs/2611.37105v1](http://arxiv.org/abs/2611.37105v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security` `DeFi` `Regulation`
-
-
-### 2. Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift
-
-**Summary:** Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion.
-
-**Why it matters:** New development in bitmine adds 7,640 eth as tom lee warns ai threats could speed blockchain shift.
-
-**Link:** [https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095](https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum
-
-**Summary:** Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today.
-
-**Why it matters:** New development in cryptographer says forthcoming anthropic result does not appear to affect bitcoin or ethereum.
-
-**Link:** [https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079](https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. What Is Robotics? | Definition from TechTarget
-
-**Summary:** Sep 4, 2024 · Robotics is a branch of engineering and computer science that involves the conception, design, manufacture and …
-
-**Why it matters:** New development in what is robotics? | definition from techtarget.
-
-**Link:** [https://www.techtarget.com/whatis/definition/robotics](https://www.techtarget.com/whatis/definition/robotics) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
-
-
-### 5. CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years
-
-**Summary:** Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.
-
-**Why it matters:** New development in cz-backed yzi labs sent more capital to robotics startups than crypto firms over the last two years.
-
-**Link:** [https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626](https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-## Markets / Tech / Finance
-
-### 1. Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image
-
-**Summary:** Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure.
-
-**Why it matters:** Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references.
-
-**Link:** [http://arxiv.org/abs/2611.37929v1](http://arxiv.org/abs/2611.37929v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Neurosymbolic disaster assessment from satellite imagery
-
-**Summary:** After disasters, responders use satellite imagery to quickly assess damage and guide response at scale.
-
-**Why it matters:** As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads.
-
-**Link:** [http://arxiv.org/abs/2611.37905v1](http://arxiv.org/abs/2611.37905v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning
-
-**Summary:** A primary difference between reinforcement and supervised learning is that rewards are generally sparse in both space and time: few actions yield high reward (spatial sparsity), and rewards may only be provided after temporally extended sequences of 
-
-**Why it matters:** How these factors impact policy learning dynamics is undertheorized, especially because it is difficult to design a theoretical setting interesting enough to capture relevant phenomenology, but simple
-
-**Link:** [http://arxiv.org/abs/2611.37882v1](http://arxiv.org/abs/2611.37882v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.41377v1](http://arxiv.org/abs/2611.41377v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 4. Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance
+### 2. Subexponential-Time Provers for Sparse #SAT
 
-**Summary:** There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions.
+**Summary:** The classical sum-check protocol for #SAT has a polynomial-time verifier, but the standard honest prover runs in exponential time.
 
-**Why it matters:** ASR systems consistently perform less well with spontaneous speech compared with planned speech.
+**Why it matters:** The recent subexponential-time algorithms for #SAT on bounded-width CNF formulae raise a natural question: can an honest prover exploit these algorithms without sacrificing efficient, information-theo
 
-**Link:** [http://arxiv.org/abs/2611.37690v1](http://arxiv.org/abs/2611.37690v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.41330v1](http://arxiv.org/abs/2611.41330v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 3. Deterministic Runtime-Adaptive CAN Routing Diversity for Replay Attack Mitigation
+
+**Summary:** Controller Area Network (CAN) remains the dominant in-vehicle communication protocol for real-time control, but its broadcast architecture and lack of native authentication or freshness protection make replay and spoofing attacks feasible once bus ac
+
+**Why it matters:** This paper proposes a deterministic runtime-adaptive routing overlay that introduces logical route diversity without modifying the CAN physical layer or arbitration mechanism.
+
+**Link:** [http://arxiv.org/abs/2611.41232v1](http://arxiv.org/abs/2611.41232v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. What is Robotics? - Michigan Technological University
+### 4. Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses
 
-**Summary:** Robotics combines computer science, engineering, and technology to design, construct, and utilize machines that are programmed …
+**Summary:** Coinbase says Anthropic's lattice cryptography research tests NIST post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum.
 
-**Why it matters:** New development in what is robotics? - michigan technological university.
+**Why it matters:** New development in coinbase, bitget and more react to anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses.
 
-**Link:** [https://www.mtu.edu/academics/robotics/what/](https://www.mtu.edu/academics/robotics/what/) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317](https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED
+
+
+### 5. Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more
+
+**Summary:** In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe World Liberty Financial; and more.
+
+**Why it matters:** New development in bitcoin, ethereum appear safe from anthropic result, td cowen sees democrats probing world liberty, and more.
+
+**Link:** [https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147](https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147) | Source: The Block
+
+**Confidence:** MED
+
+
+## Markets / Tech / Finance
+
+### 1. What AI Cannot Solve: Rethinking the Foundations of Cryptography
+
+**Summary:** Recent advances in artificial intelligence (AI) are challenging the computational hardness assumptions underlying modern cryptography.
+
+**Why it matters:** Unlike conventional improvements in computing power, AI may accelerate the discovery of fundamentally new mathematical techniques and cryptanalytic algorithms.
+
+**Link:** [http://arxiv.org/abs/2611.41407v1](http://arxiv.org/abs/2611.41407v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. RelicBOM:Recovering SBOM Components from ELF Binaries Under Incomplete Reference Coverage
+
+**Summary:** Regulations increasingly require Software Bills of Materials (SBOMs), but SBOM generators read manifests and package databases that deployed binaries rarely retain.
+
+**Why it matters:** Tools that identify components in binaries instead match them against a reference, such as features compiled from known libraries or a catalogue of product names, and cannot report a component that th
+
+**Link:** [http://arxiv.org/abs/2611.41599v1](http://arxiv.org/abs/2611.41599v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner
+
+**Summary:** arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning.
+
+**Why it matters:** It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU.
+
+**Link:** [https://arxiv.org/abs/2611.35069](https://arxiv.org/abs/2611.35069) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Customer Segmentation and Purchase Prediction Using Explainable AI
+
+**Summary:** arXiv:2611.35373v1 Announce Type: new Abstract: Customer segmentation can reveal differences in observed purchasing behavior without necessarily improving individual-level prediction.
+
+**Why it matters:** We investigate this distinction using a single simulated cohort of 10,000 customer records generated from fitted class-conditional Gaussian mixtures.
+
+**Link:** [https://arxiv.org/abs/2611.35373](https://arxiv.org/abs/2611.35373) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Security Fix Dynamics: the Case of the Linux Kernel
+
+**Summary:** If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed.
+
+**Why it matters:** Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rate changed in 2026 as AI tools came into wid
+
+**Link:** [http://arxiv.org/abs/2611.41856v1](http://arxiv.org/abs/2611.41856v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Deep Cuts
 
-### 1. Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation
+### 1. ForecastBench-Sim: Forecasting Simulated Worlds
 
-**Summary:** Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay.
+**Summary:** arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark.
 
-**Why it matters:** Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but unfunny outputs can still score highly under current evaluation paradig
+**Why it matters:** Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfactual events.
 
-**Link:** [http://arxiv.org/abs/2611.37881v1](http://arxiv.org/abs/2611.37881v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.35160](https://arxiv.org/abs/2611.35160) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision
-
-**Summary:** Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, wh
-
-**Why it matters:** We propose Apprentice, a three-stage framework that trains a unified visual game agent across diverse games, leveraging lightweight programmatic experts th
-
-**Link:** [http://arxiv.org/abs/2611.37849v1](http://arxiv.org/abs/2611.37849v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank
+### 2. Silicon Formalism: Rules, Standards, and Judge AI
 
-**Summary:** Best-of-N selection scores N candidates with a reward model, requiring N full forward passes.
+**Summary:** arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S.
 
-**Why it matters:** Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation.
+**Why it matters:** federal judges, this time with GPT-5 as the decision-maker.
 
-**Link:** [http://arxiv.org/abs/2611.37705v1](http://arxiv.org/abs/2611.37705v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2611.35183](https://arxiv.org/abs/2611.35183) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Rates`
+
+
+### 3. TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair
+
+**Summary:** arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts.
+
+**Why it matters:** Existing safety methods rely on endpoint filtering or global trajectory steering overunstructured signals, leading to over-censorship, poor generalization, and failure on compositional harms.
+
+**Link:** [https://arxiv.org/abs/2611.35485](https://arxiv.org/abs/2611.35485) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning
+### 4. Verifying $\varepsilon$-Differential Privacy Bit by Bit
 
-**Summary:** Practitioners adapting 7B-scale language models on consumer 8 GB GPUs routinely iterate through synthetic data generation, 4-bit QLoRA fine-tuning, and pairwise LLM-as-a-Judge evaluation.
+**Summary:** We propose a symbolic execution method for verifying $$-differential privacy of randomized programs that use IEEE 754 floating-point arithmetic.
 
-**Why it matters:** Through a forensic audit of a 10-checkpoint Chinese CS domain-adaptation pipeline (Qwen2.5-7B-Instruct) and a 24,170-chunk retrieval upgrade (bge-small to bge-large), we uncover a compound Resolution 
+**Why it matters:** In contrast to existing approaches, which reason over the real numbers, our method computes the exact floating-point support of the output distribution and the rational probability mass of each output
 
-**Link:** [http://arxiv.org/abs/2611.37140v1](http://arxiv.org/abs/2611.37140v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.41787v1](http://arxiv.org/abs/2611.41787v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection
+### 5. Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy Enforcement, Cryptographic Identity and Isolation
 
-**Summary:** Production large language model (LLM) agent systems increasingly combine multiple defenses to mitigate indirect prompt injection (IPI).
+**Summary:** Agentic AI systems couple language-model reasoning with tools, credentials and data, so a security failure can become an executed action rather than a wrong answer.
 
-**Why it matters:** These defenses may inspect untrusted text, restrict tool use, or sanitize tool outputs.
+**Why it matters:** We present a layered architecture in which the agent only proposes actions and an external control plane decides, verifying identity, evaluating policy and contextual risk, and checking attestation be
 
-**Link:** [http://arxiv.org/abs/2611.37071v1](http://arxiv.org/abs/2611.37071v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2611.41714v1](http://arxiv.org/abs/2611.41714v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
+**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-11-30. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-02. Items are ranked by automated relevance scoring; verify before acting.*
