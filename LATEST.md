@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-04
+# Daily Edge Brief — 2026-12-05
 
 ## TL;DR
 
-- Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. [LLM] [Multimodal]
-- Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. [LLM] [DeFi] [Scaling] [Multimodal]
-- In Robotic Mobile Fulfillment Systems (RMFS), joint optimization of order assignment and rack selection (JOARS) is critical to picking efficiency. [LLM] [Robotics]
-- Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs. [LLM] [DeFi]
-- Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name. [LLM]
-- Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. [DeFi]
+- AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. [Reasoning]
+- Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. 
+- For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. [Robotics]
+- Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. [LLM] [Regulation]
+- We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. 
+- Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. [DeFi]
 
 ## AI Research
 
-### 1. MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs
+### 1. Agentic Geometric Perception
 
-**Summary:** Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs.
+**Summary:** AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.
 
-**Why it matters:** Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties.
+**Why it matters:** We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evid
 
-**Link:** [http://arxiv.org/abs/2612.06157v1](http://arxiv.org/abs/2612.06157v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06322v1](http://arxiv.org/abs/2612.06322v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
-
-
-### 2. USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education
-
-**Summary:** Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration.
-
-**Why it matters:** We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs.
-
-**Link:** [http://arxiv.org/abs/2612.06141v1](http://arxiv.org/abs/2612.06141v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi` `Scaling` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 3. A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS
+### 2. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
 
-**Summary:** In Robotic Mobile Fulfillment Systems (RMFS), joint optimization of order assignment and rack selection (JOARS) is critical to picking efficiency.
+**Summary:** Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps.
 
-**Why it matters:** However, dynamic order volumes and workstation capacities give rise to distinct picking demand scenarios, while most existing methods are designed for a specific scenario and lack generalizability.
+**Why it matters:** Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting.
 
-**Link:** [http://arxiv.org/abs/2612.06025v1](http://arxiv.org/abs/2612.06025v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06318v1](http://arxiv.org/abs/2612.06318v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 4. Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade
-
-**Summary:** Components that decide what an LLM application may say are ordinary software and need tests, but their correct behaviour is defined by meaning, so no specification lists their inputs.
-
-**Why it matters:** We report a case study of testing one such component: the matcher in Rapport, a spoken simulated psychiatric patient, which decides which of the patient's memories a student's question is about.
-
-**Link:** [http://arxiv.org/abs/2612.05991v1](http://arxiv.org/abs/2612.05991v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED
 
 
-### 5. SoK: Mapping LLM Agent Guardrails Against Real-World Incidents
+### 3. RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
 
-**Summary:** Runtime defenses for LLM agents, commonly called guardrails, are usually surveyed by the threat they name.
+**Summary:** For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task.
 
-**Why it matters:** That framing obscures what each mechanism actually inspects and leaves real-world failures outside the comparison.
+**Why it matters:** While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a 
 
-**Link:** [http://arxiv.org/abs/2612.06023v1](http://arxiv.org/abs/2612.06023v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06297v1](http://arxiv.org/abs/2612.06297v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs
+
+**Summary:** Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment.
+
+**Why it matters:** Regulation increasingly requires watermarking of LLM-generated text, which changes how the model selects tokens and thereby alters the signals that UQ methods rely on.
+
+**Link:** [http://arxiv.org/abs/2612.06243v1](http://arxiv.org/abs/2612.06243v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 5. Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
+
+**Summary:** We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined.
+
+**Why it matters:** Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density
+
+**Link:** [http://arxiv.org/abs/2612.06305v1](http://arxiv.org/abs/2612.06305v1) | Source: arXiv
+
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Revisiting Machine Learning for Koopman Operator Methods
+### 1. Linear? Representation? Hypothesis?
 
-**Summary:** Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data.
+**Summary:** Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims.
 
-**Why it matters:** Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation.
+**Why it matters:** Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each.
 
-**Link:** [http://arxiv.org/abs/2612.06148v1](http://arxiv.org/abs/2612.06148v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Point Clustering Encoders
-
-**Summary:** Learning expressive and transferable representations from unstructured 3D data remains a fundamental challenge.
-
-**Why it matters:** Existing backbones rely on symmetric U-Net architectures with large parametric decoders and feature skip connections.
-
-**Link:** [http://arxiv.org/abs/2612.06017v1](http://arxiv.org/abs/2612.06017v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06321v1](http://arxiv.org/abs/2612.06321v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Not Affected, Says Who? An Empirical Study of the Transparency and Verifiability of Vulnerability Exploitability eXchange (VEX) Claims
+### 2. XBOM-based Cross-Layer Context Discovery for Cloud Continuum Security
 
-**Summary:** Context: Software suppliers publish Vulnerability Exploitability eXchange (VEX) documents: machine-readable software artifacts that tell downstream tools a product is not affected by a known vulnerability.
+**Summary:** Security orchestration in the cloud continuum requires a current, machine-processable view of resources and their dependencies.
 
-**Why it matters:** Scanners and pipelines act on them automatically, so their quality decides which vulnerabilities engineers see.
+**Why it matters:** Open Command and Control (OpenC2) standardizes commands sent to cyber-defense functions, but it does not define a general mechanism for discovering the heterogeneous context in which those functions o
 
-**Link:** [http://arxiv.org/abs/2612.06042v1](http://arxiv.org/abs/2612.06042v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.05880v1](http://arxiv.org/abs/2612.05880v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 3. datasette-graphql 3.1a0
+
+**Summary:** Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the a
+
+**Why it matters:** #97 <l
+
+**Link:** [https://simonwillison.net/2026/Dec/3/datasette-graphql/](https://simonwillison.net/2026/Dec/3/datasette-graphql/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+### 4. Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000
+
+**Summary:** Twenty One has acquired 521.14 BTC across four purchases since mid-November.
+
+**Why it matters:** New development in twenty one capital leapfrogs metaplanet as second-largest bitcoin treasury as btc sinks to $48,000.
+
+**Link:** [https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750](https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 5. HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding
+
+**Summary:** Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified.
+
+**Why it matters:** In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations.
+
+**Link:** [http://arxiv.org/abs/2612.06227v1](http://arxiv.org/abs/2612.06227v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Security`
 
 
-### 4. RECOON - Research Environment for Cyber Offensive Operations on Networks
-
-**Summary:** Cyber Ranges, usually known as digital twins for Cybersecurity used to learn and practice, are currently in their automation and integration era.
-
-**Why it matters:** The use of safe environments for Pentesting playgrounds is the optimal approach when referring to the Ethical Hacking learning process to avoid damage or interruption of real services.
-
-**Link:** [http://arxiv.org/abs/2612.05992v1](http://arxiv.org/abs/2612.05992v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Open Source` `Regulation`
-
-
-### 5. Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice
-
-**Summary:** Major blockchain networks are accelerating their transition to quantum-resistant cryptography, with several developers targeting security upgrades in 2027.
-
-**Why it matters:** On Dec.
-
-**Link:** [https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/](https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
 ## Markets / Tech / Finance
 
-### 1. Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds
+### 1. Multi-View Representation Learning for Regional Opportunity Spaces and Industrial Path Development
 
-**Summary:** Singular value shrinkage with adaptive weights underlies many low-rank image denoising methods.
+**Summary:** Regional opportunities for industrial development arise when local conditions favor particular economic activities.
 
-**Why it matters:** Existing analyses of these methods establish monotone descent or convergence to stationary points, but no convergence rate.
+**Why it matters:** These conditions depend in part on a region's existing industry profile and on the economic relationships among its activities.
 
-**Link:** [http://arxiv.org/abs/2612.06100v1](http://arxiv.org/abs/2612.06100v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?
-
-**Summary:** Static snapshots of clinical trial registries omit how a record evolved to its current state.
-
-**Why it matters:** To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials.gov trial-quarters from the registry versions posted by each quarter end, and p
-
-**Link:** [http://arxiv.org/abs/2612.06081v1](http://arxiv.org/abs/2612.06081v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06239v1](http://arxiv.org/abs/2612.06239v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Quoting Matthew Prince
+### 2. Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs
 
-**Summary:** Do not ignore this.
+**Summary:** GPUs have emerged as the preferred platform for FHE acceleration.
 
-**Why it matters:** Do not underestimate it.
+**Why it matters:** However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support.
 
-**Link:** [https://simonwillison.net/2026/Dec/3/matthew-prince/](https://simonwillison.net/2026/Dec/3/matthew-prince/) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2612.06132v1](http://arxiv.org/abs/2612.06132v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Algorithmic Amplification on X before National Elections in Europe
-
-**Summary:** Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections.
-
-**Why it matters:** Here, we focus on understanding the default ``For You'' feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and
-
-**Link:** [http://arxiv.org/abs/2612.06041v1](http://arxiv.org/abs/2612.06041v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
+**Confidence:** MED
 
 
-### 5. Preference-guided Pareto enhancement for complementary low-light object detection
+### 3. Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns
 
-**Summary:** Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information.
+**Summary:** Sharp Tech is available on video.
 
-**Why it matters:** We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided 
+**Why it matters:** You have three ways to consume it: YouTube, Spotify, and here on Stratechery
 
-**Link:** [http://arxiv.org/abs/2612.06155v1](http://arxiv.org/abs/2612.06155v1) | Source: arXiv
+**Link:** [https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/](https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 4. An Interview With AWS CEO Matt Garman About AWS’s Past and Future
+
+**Summary:** An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.
+
+**Why it matters:** New development in an interview with aws ceo matt garman about aws’s past and future.
+
+**Link:** [https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/](https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/) | Source: Stratechery by Ben Thompson
+
+**Confidence:** MED
+
+
+### 5. Why Did Big Pharmaceutical Companies Abandon Antibiotics?
+
+**Summary:** Antibiotics are one of the most important medical discoveries of the 20th century.
+
+**Why it matters:** New development in why did big pharmaceutical companies abandon antibiotics?.
+
+**Link:** [https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) | Source: Construction Physics
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents
+### 1. What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages
 
-**Summary:** Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive
+**Summary:** Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated.
 
-**Why it matters:** We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts.
+**Why it matters:** We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution.
 
-**Link:** [http://arxiv.org/abs/2612.06137v1](http://arxiv.org/abs/2612.06137v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Decodable, Not Transferable: Latent Actions Across Worlds
-
-**Summary:** Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions.
-
-**Why it matters:** For these latents to serve as reusable action representations, however, their semantics must remain consistent across changes in visual context and environment.
-
-**Link:** [http://arxiv.org/abs/2612.06101v1](http://arxiv.org/abs/2612.06101v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06303v1](http://arxiv.org/abs/2612.06303v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization
+### 2. PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers
 
-**Summary:** Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment.
+**Summary:** Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs).
 
-**Why it matters:** Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts.
+**Why it matters:** IF benchmarks use different constraint vocabularies (e.g.
 
-**Link:** [http://arxiv.org/abs/2612.06059v1](http://arxiv.org/abs/2612.06059v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably
-
-**Summary:** Reinforcement learning from verifiable rewards (RLVR) can substantially improve the task performance of language and vision-language agents.
-
-**Why it matters:** Yet outcome gains do not reveal the quality of an agent's visible reasoning.
-
-**Link:** [http://arxiv.org/abs/2612.06002v1](http://arxiv.org/abs/2612.06002v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 5. Emergent Symbols or Reasoning Shortcuts?
-
-**Summary:** Can large language models truly form symbolic representations on their own during reasoning?
-
-**Why it matters:** Recent research provides a positive answer on a simple task.
-
-**Link:** [http://arxiv.org/abs/2612.06114v1](http://arxiv.org/abs/2612.06114v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.06258v1](http://arxiv.org/abs/2612.06258v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 3. Rethinking Text Simplification Evaluation as Preference Learning
+
+**Summary:** Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, reading levels, or edit quality.
+
+**Why it matters:** We instead formulate simplification evaluation as a preference learning problem and introduce the SIMPLE Score (SImplicity Metric via Preference LEarning), a reference-free learned metric that jointly
+
+**Link:** [http://arxiv.org/abs/2612.06254v1](http://arxiv.org/abs/2612.06254v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. NetHack+: A Configurable Environment for Long-Horizon Agent Research
+
+**Summary:** NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents.
+
+**Why it matters:** A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game.
+
+**Link:** [http://arxiv.org/abs/2612.06161v1](http://arxiv.org/abs/2612.06161v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security` `Scaling`
+
+
+### 5. Self-Reinforcing Creativity in Diffusion Generative Models
+
+**Summary:** Creativity is commonly understood as the production of content that is both novel and meaningful.
+
+**Why it matters:** While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited.
+
+**Link:** [http://arxiv.org/abs/2612.06302v1](http://arxiv.org/abs/2612.06302v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-04. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-05. Items are ranked by automated relevance scoring; verify before acting.*
