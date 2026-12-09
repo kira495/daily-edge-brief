@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-08
+# Daily Edge Brief — 2026-12-09
 
 ## TL;DR
 
-- On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. 
-- Offline reinforcement learning trains an agent from a fixed record of past experience. 
-- Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers. [LLM] [Security] [Multimodal]
-- We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. 
-- A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). 
-- Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. 
+- Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. [LLM] [Robotics] [Multimodal]
+- arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. [LLM] [DeFi]
+- arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether  [LLM]
+- arXiv:2612.11792v1 Announce Type: new Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. [Reasoning] [Multimodal]
+- arXiv:2612.12138v1 Announce Type: new Abstract: Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. [LLM] [Reasoning]
+- Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. 
 
 ## AI Research
 
-### 1. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+### 1. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
 
-**Summary:** On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints.
+**Summary:** Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures.
 
-**Why it matters:** Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps.
+**Why it matters:** Furthermore, the scarcity of robotics data constrains conventional interpretability methods.
 
-**Link:** [http://arxiv.org/abs/2612.11717v1](http://arxiv.org/abs/2612.11717v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.13645v1](http://arxiv.org/abs/2612.13645v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining
-
-**Summary:** Offline reinforcement learning trains an agent from a fixed record of past experience.
-
-**Why it matters:** When part of that record must later be deleted, the target is the agent that retraining on the remaining data alone would produce.
-
-**Link:** [http://arxiv.org/abs/2612.11626v1](http://arxiv.org/abs/2612.11626v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
 
 
-### 3. Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs
+### 2. PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing
 
-**Summary:** Recent work has shown that frozen large language models (LLMs) can correct their own predictions by re-executing a block of their own layers.
+**Summary:** arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review.
 
-**Why it matters:** Prior methods exploit this recursive structure at inference time, either by searching for the right block to repeat or by training a router to select one.
+**Why it matters:** Yet this routine desk screening has no benchmark.
 
-**Link:** [http://arxiv.org/abs/2612.11435v1](http://arxiv.org/abs/2612.11435v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.11746](https://arxiv.org/abs/2612.11746) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Security` `Multimodal`
-
-
-### 4. The complexity of classical shadows and minimal quantum cryptography
-
-**Summary:** We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions.
-
-**Why it matters:** This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly sampla
-
-**Link:** [http://arxiv.org/abs/2612.11168v1](http://arxiv.org/abs/2612.11168v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 5. Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders
+### 3. Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents
 
-**Summary:** A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1).
+**Summary:** arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether 
 
-**Why it matters:** Neural decoders are judged by average error rates, which cannot show whether they keep this promise.
+**Why it matters:** Each such step pays for the generation and then parses the text back into a choice.
 
-**Link:** [http://arxiv.org/abs/2612.11630v1](http://arxiv.org/abs/2612.11630v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.11744](https://arxiv.org/abs/2612.11744) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models
+
+**Summary:** arXiv:2612.11792v1 Announce Type: new Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate.
+
+**Why it matters:** Existing evidence for this expectation is confounded: most methods fine-tune instruct models, build their traces by distilling from a stronger teacher or synthesizing from annotations, and evaluate on
+
+**Link:** [https://arxiv.org/abs/2612.11792](https://arxiv.org/abs/2612.11792) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+
+
+### 5. LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints
+
+**Summary:** arXiv:2612.12138v1 Announce Type: new Abstract: Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark.
+
+**Why it matters:** But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deployment.
+
+**Link:** [https://arxiv.org/abs/2612.12138](https://arxiv.org/abs/2612.12138) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR
+### 1. datasette 1.0a48
 
-**Summary:** Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout.
+**Summary:** Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values.
 
-**Why it matters:** In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accu
+**Why it matters:** There's a video demo in the PR.
 
-**Link:** [http://arxiv.org/abs/2612.11646v1](http://arxiv.org/abs/2612.11646v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Dec/9/datasette/](https://simonwillison.net/2026/Dec/9/datasette/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-### 2. Quantum Advantage for All-or-nothing Oblivious Transfer
+### 2. dbshare.town publishes SQLite databases via AT Protocol and Bluesky
 
-**Summary:** All-or-nothing (Rabin) oblivious transfer lets a sender transmit a bit $x$ that the receiver obtains with probability $p$, while the sender does not learn whether it arrived.
+**Summary:** dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network.
 
-**Why it matters:** We prove that this primitive cannot be implemented with unconditional security, even approximately, and that for perfectly correct protocols at $p=1/2$ quantum protocols nevertheless outperform all cl
+**Why it matters:** AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports
 
-**Link:** [http://arxiv.org/abs/2612.11461v1](http://arxiv.org/abs/2612.11461v1) | Source: arXiv
+**Link:** [https://simonwillison.net/2026/Dec/9/dbshare-town/](https://simonwillison.net/2026/Dec/9/dbshare-town/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
+### 3. GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin
+
+**Summary:** The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct.
+
+**Why it matters:** 31, selling roughly 3,858 BTC for $328.7 million.
+
+**Link:** [https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Crypto’s Quantum Selloff
+
+**Summary:** Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024.
+
+**Why it matters:** BTC has now lost nearly half of its value year-to-date.
+
+**Link:** [https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615](https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615) | Source: The Block
+
+**Confidence:** MED
+
+
+### 5. Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’
+
+**Summary:** Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.
+
+**Why it matters:** New development in ethereum foundation and bitmine back dc policy group as quantum fears put ethereum in ‘war mode’.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585](https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585) | Source: The Block
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Learning One Decision Tree Across Survival Prediction Horizons
-
-**Summary:** Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without
-
-**Why it matters:** We compare horizon-specific trees with a common-partition tree at matched per-tree size.
-
-**Link:** [http://arxiv.org/abs/2612.11676v1](http://arxiv.org/abs/2612.11676v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 4. BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI
-
-**Summary:** The structural connectome (SC) is a graph of white-matter connections between atlas-defined brain regions.
-
-**Why it matters:** It is altered across neurological and psychiatric disorders, making it a promising biomarker.
-
-**Link:** [http://arxiv.org/abs/2612.11648v1](http://arxiv.org/abs/2612.11648v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 5. Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support
-
-**Summary:** Retrieval-augmented generation can leverage historical support cases for emotional-support response generation.
-
-**Why it matters:** Yet semantic similarity between complete cases is only an indirect retrieval objective: event and topic overlap may dominate without explicitly ensuring that the retrieved case addresses the same cogn
-
-**Link:** [http://arxiv.org/abs/2612.11526v1](http://arxiv.org/abs/2612.11526v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
 ## Markets / Tech / Finance
 
-### 1. Absence and Presence of Noise-Robust Quantum Learning Advantage
+### 1. iOS and AI, The App Inversion, AI Abstraction
 
-**Summary:** Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation.
+**Summary:** Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.
 
-**Why it matters:** Whether constant-depth local sources under fixed-rate independent depolarization sustain a superpolynomial sample advantage at polynomial quantum copy cost, and whether it admits polynomial-time postp
+**Why it matters:** New development in ios and ai, the app inversion, ai abstraction.
 
-**Link:** [http://arxiv.org/abs/2612.11662v1](http://arxiv.org/abs/2612.11662v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
-
-**Summary:** Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality.
-
-**Why it matters:** We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybri
-
-**Link:** [http://arxiv.org/abs/2612.11710v1](http://arxiv.org/abs/2612.11710v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling` `Multimodal`
-
-
-### 3. Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd
-
-**Summary:** The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny.
-
-**Why it matters:** Then, the New York Times makes a smart purchase.
-
-**Link:** [https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) | Source: Stratechery by Ben Thompson
+**Link:** [https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/](https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 4. AutoZone Delivers Strongest Beat Since 2024 as Gas Prices Fall
+### 2. Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)
 
-**Summary:** AutoZone Inc.
+**Summary:** To estimate the annual proportion of abstracts classified as containing AI-generated text in rheumatology journals from 2021 to 2026, and to compare first-, second- and third-quartile journals.
 
-**Why it matters:** delivered the strongest earnings beat in two years as softening gasoline prices eased pressure on budget-conscious consumers.
+**Why it matters:** We analyzed a stratified random sample of 3,150 English abstracts of at least 150 words, of any publication type, entering PubMed between 1 January 2021 and 1 December 2026 in 15 MEDLINE-indexed rheum
 
-**Link:** [https://www.bloomberg.com/news/articles/2026-12-08/autozone-delivers-strongest-beat-since-2024-as-gas-prices-fall](https://www.bloomberg.com/news/articles/2026-12-08/autozone-delivers-strongest-beat-since-2024-as-gas-prices-fall) | Source: Bloomberg Markets
+**Link:** [http://arxiv.org/abs/2612.13497v1](http://arxiv.org/abs/2612.13497v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 3. When Early Offline Evaluation Rejects Better Conversion Models
+
+**Summary:** Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving.
+
+**Why it matters:** Such comparisons favor the model with lower average logits on the pending conversions.
+
+**Link:** [http://arxiv.org/abs/2612.13650v1](http://arxiv.org/abs/2612.13650v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Trafigura to hand $8bn to traders as profits hit record
+### 4. The matching rule makes the ranking: an evaluation of file carving and deleted-file recovery tools with a preregistered analysis
 
-**Summary:** Earnings at Swiss trading company soar after Middle East conflict raises volatility in energy and metals markets
+**Summary:** An evaluation of file recovery tools must decide when a file counts as recovered: byte for byte, as the start of an output, by a share of its bytes, or as soon as part of it decodes.
 
-**Why it matters:** New development in trafigura to hand $8bn to traders as profits hit record.
+**Why it matters:** Published evaluations each fix one rule.
 
-**Link:** [https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1](https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1) | Source: UK homepage
+**Link:** [http://arxiv.org/abs/2612.13225v1](http://arxiv.org/abs/2612.13225v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. The Datasette JSON API (Datasette Advent Day 8)
+
+**Summary:** The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data.
+
+**Why it matters:** Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.
+
+**Link:** [https://simonwillison.net/2026/Dec/8/the-datasette-json-api/](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. What Learned KV-Cache Compensation Actually Repairs
+### 1. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
 
-**Summary:** Methods that compress the key-value (KV) cache of a pretrained Transformer keep some past tokens and discard the rest, and many add a compact compensation for the discarded tokens, such as their mean key and value.
+**Summary:** As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents.
 
-**Why it matters:** Training-free compensations help little, and the learned ones we designed help only if all compressed layers are calibrated together against the full model's predictions; fitted layer by layer, they g
+**Why it matters:** Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon ta
 
-**Link:** [http://arxiv.org/abs/2612.11620v1](http://arxiv.org/abs/2612.11620v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift
-
-**Summary:** Memory-augmented web agents reuse knowledge from past trajectories, but changes to interfaces and workflows can make this knowledge stale and misleading.
-
-**Why it matters:** We introduce WebArena-Drift, a controlled diagnostic benchmark that changes UI elements and workflow transitions while preserving task feasibility.
-
-**Link:** [http://arxiv.org/abs/2612.11614v1](http://arxiv.org/abs/2612.11614v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.13675v1](http://arxiv.org/abs/2612.13675v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?
+### 2. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
 
-**Summary:** Most scientific discoveries begin with abduction -- identifying an anomaly and then formulating a hypothesis to explain it.
+**Summary:** AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf.
 
-**Why it matters:** Humans observe such anomalies most naturally through vision, as when the positron was discovered in a cloud-chamber photograph.
+**Why it matters:** Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them.
 
-**Link:** [http://arxiv.org/abs/2612.11521v1](http://arxiv.org/abs/2612.11521v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Security`
 
 
-### 4. Syntheto: Optimizing the Utility of Differentially Private Synthetic Text with Pipeline Search
+### 3. Training Language Models to Orchestrate Their Own Exploration
 
-**Summary:** Differentially private (DP) synthetic text enables data sharing and LLM development on private data while providing a formal privacy guarantee to data owners.
+**Summary:** LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning.
 
-**Why it matters:** A rich line of work has developed algorithms for DP computations and data synthesis, and practitioners carefully construct data synthesis pipelines to maximize the utility of synthesized data while sa
+**Why it matters:** However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring ne
 
-**Link:** [http://arxiv.org/abs/2612.11466v1](http://arxiv.org/abs/2612.11466v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.13552v1](http://arxiv.org/abs/2612.13552v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
+
+
+### 4. Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
+
+**Summary:** A web vulnerability scanner cannot find flaws in functionality it never visits.
+
+**Why it matters:** In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strateg
+
+**Link:** [http://arxiv.org/abs/2612.13578v1](http://arxiv.org/abs/2612.13578v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
+
+
+### 5. One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents
+
+**Summary:** Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks.
+
+**Why it matters:** However, attackers can poison this memory through ordinary inputs such as emails or web pages, tampering with stored knowledge and persistently steering the agent's later answers and actions.
+
+**Link:** [http://arxiv.org/abs/2612.13381v1](http://arxiv.org/abs/2612.13381v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
-
-**Summary:** Speech-driven 3D facial animation is a one-to-many problem.
-
-**Why it matters:** Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely.
-
-**Link:** [http://arxiv.org/abs/2612.11716v1](http://arxiv.org/abs/2612.11716v1) | Source: arXiv
-
-**Confidence:** MED
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-08. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-09. Items are ranked by automated relevance scoring; verify before acting.*
