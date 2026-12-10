@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-09
+# Daily Edge Brief — 2026-12-10
 
 ## TL;DR
 
-- Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. [LLM] [Robotics] [Multimodal]
-- arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. [LLM] [DeFi]
-- arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether  [LLM]
-- arXiv:2612.11792v1 Announce Type: new Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. [Reasoning] [Multimodal]
-- arXiv:2612.12138v1 Announce Type: new Abstract: Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. [LLM] [Reasoning]
-- Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. 
+- arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. [LLM] [Scaling]
+- arXiv:2612.14010v1 Announce Type: new Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. 
+- Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. [LLM]
+- Multimodal models typically require a dedicated encoder and alignment training for each new modality. [Reasoning] [Robotics] [Multimodal]
+- arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. 
+- arXiv:2612.14442v1 Announce Type: new Abstract: End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generation. 
 
 ## AI Research
 
-### 1. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+### 1. ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum
 
-**Summary:** Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures.
+**Summary:** arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses.
 
-**Why it matters:** Furthermore, the scarcity of robotics data constrains conventional interpretability methods.
+**Why it matters:** Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency.
 
-**Link:** [http://arxiv.org/abs/2612.13645v1](http://arxiv.org/abs/2612.13645v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.13901](https://arxiv.org/abs/2612.13901) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics` `Multimodal`
-
-
-### 2. PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing
-
-**Summary:** arXiv:2612.11746v1 Announce Type: cross Abstract: Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review.
-
-**Why it matters:** Yet this routine desk screening has no benchmark.
-
-**Link:** [https://arxiv.org/abs/2612.11746](https://arxiv.org/abs/2612.11746) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
 
 
-### 3. Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents
+### 2. Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?
 
-**Summary:** arXiv:2612.11744v1 Announce Type: new Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether 
+**Summary:** arXiv:2612.14010v1 Announce Type: new Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them.
 
-**Why it matters:** Each such step pays for the generation and then parses the text back into a choice.
+**Why it matters:** However, whether autonomous evolution can achieve Recursive Harness Improvement (RHI), where each generation becomes a better harness improver than its predecessor, remains unclear.
 
-**Link:** [https://arxiv.org/abs/2612.11744](https://arxiv.org/abs/2612.11744) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.14010](https://arxiv.org/abs/2612.14010) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Can Language Models Learn from Failures Alone at Test Time?
+
+**Summary:** Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems.
+
+**Why it matters:** Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward.
+
+**Link:** [http://arxiv.org/abs/2612.15433v1](http://arxiv.org/abs/2612.15433v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models
+### 4. OmniSyntax: Code as a Unified Multimodal Representation for Agents
 
-**Summary:** arXiv:2612.11792v1 Announce Type: new Abstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate.
+**Summary:** Multimodal models typically require a dedicated encoder and alignment training for each new modality.
 
-**Why it matters:** Existing evidence for this expectation is confounded: most methods fine-tune instruct models, build their traces by distilling from a stronger teacher or synthesizing from annotations, and evaluate on
+**Why it matters:** We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs.
 
-**Link:** [https://arxiv.org/abs/2612.11792](https://arxiv.org/abs/2612.11792) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.15424v1](http://arxiv.org/abs/2612.15424v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
+**Confidence:** MED | **Tags:** `Reasoning` `Robotics` `Multimodal`
 
 
-### 5. LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints
+### 5. Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels
 
-**Summary:** arXiv:2612.12138v1 Announce Type: new Abstract: Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark.
+**Summary:** arXiv:2612.13761v1 Announce Type: new Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation.
 
-**Why it matters:** But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct, discarding information that bears directly on deployment.
+**Why it matters:** Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data.
 
-**Link:** [https://arxiv.org/abs/2612.12138](https://arxiv.org/abs/2612.12138) | Source: cs.CL updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.13761](https://arxiv.org/abs/2612.13761) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. datasette 1.0a48
+### 1. CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation
 
-**Summary:** Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values.
+**Summary:** arXiv:2612.14442v1 Announce Type: new Abstract: End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generation.
 
-**Why it matters:** There's a video demo in the PR.
+**Why it matters:** Although pre-trained speech encoders provide strong acoustic representations, they often contain less semantic knowledge than text encoders trained on large-scale text data.
 
-**Link:** [https://simonwillison.net/2026/Dec/9/datasette/](https://simonwillison.net/2026/Dec/9/datasette/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED
-
-
-### 2. dbshare.town publishes SQLite databases via AT Protocol and Bluesky
-
-**Summary:** dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network.
-
-**Why it matters:** AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports
-
-**Link:** [https://simonwillison.net/2026/Dec/9/dbshare-town/](https://simonwillison.net/2026/Dec/9/dbshare-town/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Scaling`
-
-
-### 3. GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin
-
-**Summary:** The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct.
-
-**Why it matters:** 31, selling roughly 3,858 BTC for $328.7 million.
-
-**Link:** [https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545](https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Crypto’s Quantum Selloff
-
-**Summary:** Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024.
-
-**Why it matters:** BTC has now lost nearly half of its value year-to-date.
-
-**Link:** [https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615](https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615) | Source: The Block
+**Link:** [https://arxiv.org/abs/2612.14442](https://arxiv.org/abs/2612.14442) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’
+### 2. Proof or Hack? Hacks are Contagious, Intelligence is Less So
 
-**Summary:** Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.
+**Summary:** AI systems are starting to solve scientific problems beyond human reach.
 
-**Why it matters:** New development in ethereum foundation and bitmine back dc policy group as quantum fears put ethereum in ‘war mode’.
+**Why it matters:** However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585](https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585) | Source: The Block
+**Link:** [http://arxiv.org/abs/2612.15466v1](http://arxiv.org/abs/2612.15466v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Security`
+
+
+### 3. Quasipolynomial-size Private Simultaneous Messages, Improved PIR and LDC
+
+**Summary:** We prove that every function $f:\{0,1\}^n\{0,1\}$ admits a multiparty private simultaneous messages (PSM) protocol in which each party holds a single input bit, with communication and randomness $n^{O( n)}$.
+
+**Why it matters:** Such protocols are also known as decomposable randomized encodings (DRE) or information-theoretic garbling schemes (Ishai and Kushilevitz, 2002; Applebaum, 2017).
+
+**Link:** [http://arxiv.org/abs/2612.15483v1](http://arxiv.org/abs/2612.15483v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets
+
+**Summary:** arXiv:2612.14317v1 Announce Type: new Abstract: Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens.
+
+**Why it matters:** We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, which we call writability.
+
+**Link:** [https://arxiv.org/abs/2612.14317](https://arxiv.org/abs/2612.14317) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
+### 5. AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages
+
+**Summary:** arXiv:2612.14539v1 Announce Type: new Abstract: We introduce AfricanHealth Lingual, a parallel scripted speech corpus for maternal health, child health, and vaccination communication in four Nigerian languages: Yoruba, Hausa, Igbo, and Nigerian Pidgi
+
+**Why it matters:** The corpus comprises 200,000 utterances totaling 546.59 hours of 16 kHz mono speech from 233 speakers, balanced at 50,000 utterances per language (~4.36 million whitespace-delimited tokens).
+
+**Link:** [https://arxiv.org/abs/2612.14539](https://arxiv.org/abs/2612.14539) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
 ## Markets / Tech / Finance
 
-### 1. iOS and AI, The App Inversion, AI Abstraction
+### 1. NAFU: A Principled Difficulty-Calibrated Framework for Adaptive Federated Unlearning
 
-**Summary:** Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.
+**Summary:** Federated unlearning (FU) enables the removal of designated data from a trained global model without retraining from scratch, a capability increasingly required by data protection regulations.
 
-**Why it matters:** New development in ios and ai, the app inversion, ai abstraction.
+**Why it matters:** Existing direct-editing FU methods are computationally lightweight but apply a uniform, request-independent intervention strength, which fails to account for the observation that unlearning difficulty
 
-**Link:** [https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/](https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2612.14720v1](http://arxiv.org/abs/2612.14720v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 2. Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)
-
-**Summary:** To estimate the annual proportion of abstracts classified as containing AI-generated text in rheumatology journals from 2021 to 2026, and to compare first-, second- and third-quartile journals.
-
-**Why it matters:** We analyzed a stratified random sample of 3,150 English abstracts of at least 150 words, of any publication type, entering PubMed between 1 January 2021 and 1 December 2026 in 15 MEDLINE-indexed rheum
-
-**Link:** [http://arxiv.org/abs/2612.13497v1](http://arxiv.org/abs/2612.13497v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 3. When Early Offline Evaluation Rejects Better Conversion Models
+### 2. Depiction Is Not Understanding: Diagnostic Evaluation of Idiom Image Generation with the IRIS Framework
 
-**Summary:** Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving.
+**Summary:** arXiv:2612.14410v1 Announce Type: new Abstract: Images generated for unfamiliar idioms may depict their literal content while providing little evidence for recovering the intended figurative meaning.
 
-**Why it matters:** Such comparisons favor the model with lower average logits on the pending conversions.
+**Why it matters:** This creates a measurement-target mismatch: generic image--text metrics may reward literal correspondence without evaluating intended-meaning recovery.
 
-**Link:** [http://arxiv.org/abs/2612.13650v1](http://arxiv.org/abs/2612.13650v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.14410](https://arxiv.org/abs/2612.14410) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
-### 4. The matching rule makes the ranking: an evaluation of file carving and deleted-file recovery tools with a preregistered analysis
+### 3. RubricShift: How Observing Outputs Changes Visual Generation Evaluation
 
-**Summary:** An evaluation of file recovery tools must decide when a file counts as recovered: byte for byte, as the start of an output, by a share of its bytes, or as soon as part of it decodes.
+**Summary:** arXiv:2612.14003v1 Announce Type: new Abstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content should be rendered.
 
-**Why it matters:** Published evaluations each fix one rule.
+**Why it matters:** Rubrics constructed from instructions and source media may therefore overlook important visual failures, even when every specified criterion is correctly evaluated.
 
-**Link:** [http://arxiv.org/abs/2612.13225v1](http://arxiv.org/abs/2612.13225v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.14003](https://arxiv.org/abs/2612.14003) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 5. The Datasette JSON API (Datasette Advent Day 8)
+### 4. Markets Test the Fed’s Resolve
 
-**Summary:** The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data.
+**Summary:** The Fed raised rates by a quarter point, but the path ahead remains uncertain.
 
-**Why it matters:** Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.
+**Why it matters:** Goldman Sachs Chief US Economist David Mericle joined Bloomberg Open Interest to weigh whether policymakers will keep hiking gradually, how cooling inflation could shape the next move, and when market
 
-**Link:** [https://simonwillison.net/2026/Dec/8/the-datasette-json-api/](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) | Source: Simon Willison's Weblog
+**Link:** [https://www.bloomberg.com/news/videos/2026-12-10/markets-test-the-fed-s-resolve-video](https://www.bloomberg.com/news/videos/2026-12-10/markets-test-the-fed-s-resolve-video) | Source: Bloomberg Markets
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. The Structure of Technological Search
+
+**Summary:** In several recent essays, as well as my Progress Conference talk, we&#8217;ve considered various angles on what I call &#8220;technological search&#8221; &#8212; looking at the process of creating some new technology as a search problem, a problem th
+
+**Why it matters:** New development in the structure of technological search.
+
+**Link:** [https://www.construction-physics.com/p/the-structure-of-technological-search](https://www.construction-physics.com/p/the-structure-of-technological-search) | Source: Construction Physics
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+### 1. Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs
 
-**Summary:** As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents.
+**Summary:** arXiv:2612.13755v1 Announce Type: new Abstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs).
 
-**Why it matters:** Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon ta
+**Why it matters:** Existing approaches either require predefined symbolic language specifications or rely on raw dialogue that lacks the abstraction needed for stable and transferable linguistic conventions.
 
-**Link:** [http://arxiv.org/abs/2612.13675v1](http://arxiv.org/abs/2612.13675v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.13755](https://arxiv.org/abs/2612.13755) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
-
-**Summary:** AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf.
-
-**Why it matters:** Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them.
-
-**Link:** [http://arxiv.org/abs/2612.13673v1](http://arxiv.org/abs/2612.13673v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Security`
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 3. Training Language Models to Orchestrate Their Own Exploration
+### 2. SeaMem: Structured Evidence Access for Long-Term Agent Memory
 
-**Summary:** LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning.
+**Summary:** arXiv:2612.13756v1 Announce Type: new Abstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts.
 
-**Why it matters:** However, we find that as generated CoT grows longer, an increasing fraction of computation is spent developing and refining approaches already pursued earlier in the same CoT, rather than exploring ne
+**Why it matters:** Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native context window with no memory system.
 
-**Link:** [http://arxiv.org/abs/2612.13552v1](http://arxiv.org/abs/2612.13552v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.13756](https://arxiv.org/abs/2612.13756) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Scaling`
-
-
-### 4. Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency
-
-**Summary:** A web vulnerability scanner cannot find flaws in functionality it never visits.
-
-**Why it matters:** In today's web applications, much of the security-critical behavior sits behind multi-step, state-dependent interactions that automated tools fail to navigate reliably, as traditional crawling strateg
-
-**Link:** [http://arxiv.org/abs/2612.13578v1](http://arxiv.org/abs/2612.13578v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Security` `Regulation`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned Memory in LLM Agents
+### 3. DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation
 
-**Summary:** Long-term memory has become a core component of large language model (LLM) agents, allowing them to carry knowledge across sessions and act on it in later tasks.
+**Summary:** Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain.
 
-**Why it matters:** However, attackers can poison this memory through ordinary inputs such as emails or web pages, tampering with stored knowledge and persistently steering the agent's later answers and actions.
+**Why it matters:** Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code.
 
-**Link:** [http://arxiv.org/abs/2612.13381v1](http://arxiv.org/abs/2612.13381v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.15364v1](http://arxiv.org/abs/2612.15364v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 4. HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs
+
+**Summary:** Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinis
+
+**Why it matters:** We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repository builds (17.24M declarations and
+
+**Link:** [http://arxiv.org/abs/2612.15368v1](http://arxiv.org/abs/2612.15368v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Open Source`
+
+
+### 5. Cooperation Bench: Tools Are Easy, People Are Hard
+
+**Summary:** An agent can get every tool call right and still fail the job.
+
+**Why it matters:** Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an a
+
+**Link:** [http://arxiv.org/abs/2612.15271v1](http://arxiv.org/abs/2612.15271v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-09. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-10. Items are ranked by automated relevance scoring; verify before acting.*
