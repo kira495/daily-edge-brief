@@ -2,237 +2,237 @@
 
 ## TL;DR
 
-- arXiv:2612.15785v1 Announce Type: new Abstract: We ask whether language models live in the same semantic world as humans, a question As One makes observable, since two players must converge on the same word with no direct communication. [LLM]
-- Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. [Regulation]
-- arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. [LLM]
-- arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. [LLM] [Reasoning]
-- arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so "check the list" sounds like a solved problem. 
-- arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules [DeFi]
+- Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. [LLM]
+- The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. [Regulation]
+- Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. [LLM] [Reasoning] [Multimodal]
+- Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. [Reasoning]
+- Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. 
+- About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com." [Security] [Regulation]
 
 ## AI Research
 
-### 1. Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One
+### 1. From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models
 
-**Summary:** arXiv:2612.15785v1 Announce Type: new Abstract: We ask whether language models live in the same semantic world as humans, a question As One makes observable, since two players must converge on the same word with no direct communication.
+**Summary:** Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words.
 
-**Why it matters:** We had three large language models, Sol, DeepSeek, and GLM-5.3, play against copies of themselves and against each other, in free-choice games and on the 83 nonidentical starting pairs from the Cazale
+**Why it matters:** We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2).
 
-**Link:** [https://arxiv.org/abs/2612.15785](https://arxiv.org/abs/2612.15785) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.17062v1](http://arxiv.org/abs/2612.17062v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead
+### 2. An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP
 
-**Summary:** Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models.
+**Summary:** The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape.
 
-**Why it matters:** We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT.
+**Why it matters:** As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats.
 
-**Link:** [http://arxiv.org/abs/2612.17284v1](http://arxiv.org/abs/2612.17284v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.16775v1](http://arxiv.org/abs/2612.16775v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation
+### 3. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
 
-**Summary:** arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications.
+**Summary:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering.
 
-**Why it matters:** However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows.
+**Why it matters:** However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.
 
-**Link:** [https://arxiv.org/abs/2612.15841](https://arxiv.org/abs/2612.15841) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.17347v1](http://arxiv.org/abs/2612.17347v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty
-
-**Summary:** arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models.
-
-**Why it matters:** However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correctness.
-
-**Link:** [https://arxiv.org/abs/2612.15896](https://arxiv.org/abs/2612.15896) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 5. A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication
+### 4. Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
 
-**Summary:** arXiv:2612.15508v1 Announce Type: new Abstract: Every production tool-calling stack validates tool names against a registry, so "check the list" sounds like a solved problem.
+**Summary:** Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer.
 
-**Why it matters:** We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry.
+**Why it matters:** When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it.
 
-**Link:** [https://arxiv.org/abs/2612.15508](https://arxiv.org/abs/2612.15508) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.17285v1](http://arxiv.org/abs/2612.17285v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 5. SoPhy: Physically Plausible Video Generation via Self-Distillation
+
+**Summary:** Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions.
+
+**Why it matters:** Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models.
+
+**Link:** [http://arxiv.org/abs/2612.17344v1](http://arxiv.org/abs/2612.17344v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification
+### 1. ‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds
 
-**Summary:** arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules
+**Summary:** About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com."
 
-**Why it matters:** We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification.
+**Why it matters:** New development in ‘gg no re’.
 
-**Link:** [https://arxiv.org/abs/2612.15625](https://arxiv.org/abs/2612.15625) | Source: cs.AI updates on arXiv.org
+**Link:** [https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network Analysis and Intrusion Detection System Using Deep Learning
-
-**Summary:** Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or specific attacks per domain, creating a large number of them.
-
-**Why it matters:** Different features, protocols and data scales are the major contributing factors towards this direction.
-
-**Link:** [http://arxiv.org/abs/2612.17175v1](http://arxiv.org/abs/2612.17175v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Security` `Regulation`
 
 
-### 3. PLINK: Verified Constraint Generation for the PLONK zkSNARK
+### 2. Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
 
-**Summary:** A zkSNARK is a cryptographic primitive that allows a prover to convince a verifier that they know some private piece of information satisfying a given mathematical relation \(\); however, zkSNARKs require that this relation \(\) is encoded as an alge
+**Summary:** Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.
 
-**Why it matters:** Such an encoding is as low-level and unintuitive as machine code, making writing the equations tedious and error-prone.
+**Why it matters:** New development in three dormant ethereum addresses wake up to move $133 million in eth after more than 10 years.
 
-**Link:** [http://arxiv.org/abs/2612.16964v1](http://arxiv.org/abs/2612.16964v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704](https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust
+### 3. Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more
 
-**Summary:** Fed Gov.
+**Summary:** In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.
 
-**Why it matters:** Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs "a solution searching for a problem."
+**Why it matters:** New development in bitcoin long liquidations near $10 billion in q4, dormant btc whale moves $28 million after 15 years, and more.
 
-**Link:** [https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916](https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916) | Source: The Block
+**Link:** [https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665](https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665) | Source: The Block
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED
 
 
-### 5. Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows
+### 4. Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says
 
-**Summary:** JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.
+**Summary:** Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.
 
-**Why it matters:** New development in bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows.
+**Why it matters:** New development in ethereum shelves non-critical upgrades to race toward quantum-safe consensus, buterin says.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729](https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729) | Source: The Block
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252](https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED
+
+
+### 5. Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?
+
+**Summary:** For much of the past two years, anyone trying to understand who was buying Bitcoin could start by looking at the data tracking the daily flows into US spot Bitcoin ETFs.
+
+**Why it matters:** The funds had become such an important source of demand that their activity often explained how the market absorbed billions of dollars&#039; worth of… Read the full story on CryptoSlateUnderstand the
+
+**Link:** [https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/](https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/) | Source: CryptoSlate
+
+**Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations
+### 1. Verifying Feedback Before Scheduling: Zero-Trust Link Adaptation under Adversarial CSI
 
-**Summary:** arXiv:2612.15578v1 Announce Type: new Abstract: Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken.
+**Summary:** Modern cellular link adaptation uses channel state information (CSI) and retransmission feedback from user equipment to select transmission parameters.
 
-**Why it matters:** However, existing audio-safety evaluations primarily measure final responses, refusal rates, or attack success, making it difficult to determine whether changes in response behavior are accompanied by
+**Why it matters:** Falsified feedback can manipulate modulation, coding, spatial rank, precoding, and resource allocation without changing the channel, threatening reliability and latency.
 
-**Link:** [https://arxiv.org/abs/2612.15578](https://arxiv.org/abs/2612.15578) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems
-
-**Summary:** arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions.
-
-**Why it matters:** Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained instances.
-
-**Link:** [https://arxiv.org/abs/2612.15677](https://arxiv.org/abs/2612.15677) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.17018v1](http://arxiv.org/abs/2612.17018v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Who explains the explanations? Correctness, Memory, Shape and Streams
+### 2. SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data
 
-**Summary:** arXiv:2612.15941v1 Announce Type: new Abstract: Explainability matters most when a decision is about to be acted on.
+**Summary:** Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients.
 
-**Why it matters:** We posit that algorithms that produce a quantity should explain it themselves.
+**Why it matters:** However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data.
 
-**Link:** [https://arxiv.org/abs/2612.15941](https://arxiv.org/abs/2612.15941) | Source: cs.LG updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.16802v1](http://arxiv.org/abs/2612.16802v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG
-
-**Summary:** arXiv:2612.15528v1 Announce Type: new Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures.
-
-**Why it matters:** Yet even with relevant context, answers may contradict, overextend, or misinterpret the supplied evidence.
-
-**Link:** [https://arxiv.org/abs/2612.15528](https://arxiv.org/abs/2612.15528) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. QuHash: A Hash-Based Incremental Set Commitment
+### 3. Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts
 
-**Summary:** We present QuHash, an incremental set commitment based on a post-quantum collision-resistant hash function.
+**Summary:** Post-quantum cryptography (PQC) migration is usually framed as a technical problem, but for organizations outside direct government mandates it is largely a governance problem.
 
-**Why it matters:** QuHash records insertions and deletions in an authenticated queue.
+**Why it matters:** Universities hold student, health and research data that stay sensitive for decades, yet U.S.
 
-**Link:** [http://arxiv.org/abs/2612.16808v1](http://arxiv.org/abs/2612.16808v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.16781v1](http://arxiv.org/abs/2612.16781v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 4. Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
+
+**Summary:** The 250-share MORE resale adds about £3,000 in annualized dividends at the current variable rate, equal to 13.9% of net proceeds.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/](https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection
+
+**Summary:** Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched.
+
+**Why it matters:** We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits.
+
+**Link:** [http://arxiv.org/abs/2612.17277v1](http://arxiv.org/abs/2612.17277v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles
+### 1. The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
 
-**Summary:** arXiv:2612.15943v1 Announce Type: new Abstract: Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reas
+**Summary:** Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks.
 
-**Why it matters:** Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them.
+**Why it matters:** In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and atta
 
-**Link:** [https://arxiv.org/abs/2612.15943](https://arxiv.org/abs/2612.15943) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.17223v1](http://arxiv.org/abs/2612.17223v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
-
-
-### 2. CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models
-
-**Summary:** arXiv:2612.16005v1 Announce Type: new Abstract: Constructing medical knowledge graphs (KGs) from textual corpora is important for clinical applications.
-
-**Why it matters:** However, existing methods present two major limitations: (1) heavy reliance on manual annotation and (2) insufficient capabilities in identifying complex medical relationships without specific trainin
-
-**Link:** [https://arxiv.org/abs/2612.16005](https://arxiv.org/abs/2612.16005) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
 
 
-### 3. Learning Acoustic Scene Decomposition
+### 2. From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
 
-**Summary:** We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener.
+**Summary:** Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges.
 
-**Why it matters:** Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audio source separation, or dereverberation, typically under single-source assumptions.
+**Why it matters:** Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplor
 
-**Link:** [http://arxiv.org/abs/2612.17263v1](http://arxiv.org/abs/2612.17263v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
-
-**Summary:** Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines.
-
-**Why it matters:** Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods.
-
-**Link:** [http://arxiv.org/abs/2612.17231v1](http://arxiv.org/abs/2612.17231v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17179v1](http://arxiv.org/abs/2612.17179v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. ASSAY: Testing Harness Edits Where the Agent Fails
+### 3. Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
 
-**Summary:** Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model.
+**Summary:** Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers.
 
-**Why it matters:** Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well.
+**Why it matters:** Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative veto strategy, which safeguards a layer if
 
-**Link:** [http://arxiv.org/abs/2612.17171v1](http://arxiv.org/abs/2612.17171v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17189v1](http://arxiv.org/abs/2612.17189v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate
+
+**Summary:** Safety evaluation typically asks whether an AI system responds safely to a harmful user input.
+
+**Why it matters:** For agents that interact with users over many turns, a response can also shape the interaction that follows.
+
+**Link:** [http://arxiv.org/abs/2612.17122v1](http://arxiv.org/abs/2612.17122v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi`
+
+
+### 5. LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11
+
+**Summary:** Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies,
+
+**Why it matters:** To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK).
+
+**Link:** [http://arxiv.org/abs/2612.17029v1](http://arxiv.org/abs/2612.17029v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
