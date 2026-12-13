@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-12
+# Daily Edge Brief — 2026-12-13
 
 ## TL;DR
 
-- Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. [LLM]
-- The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape. [Regulation]
-- Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. [LLM] [Reasoning] [Multimodal]
-- Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. [Reasoning]
-- Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. 
-- About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com." [Security] [Regulation]
+- Hosting time series diffusion models on third-party servers offers ubiquitous client access. 
+- AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. [LLM]
+- Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. 
+- On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. [Reasoning]
+- We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the eq [LLM] [Reasoning]
+- The Dec. 
 
 ## AI Research
 
-### 1. From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models
+### 1. VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation
 
-**Summary:** Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words.
+**Summary:** Hosting time series diffusion models on third-party servers offers ubiquitous client access.
 
-**Why it matters:** We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2).
+**Why it matters:** But sharing raw time series with servers raises privacy concerns.
 
-**Link:** [http://arxiv.org/abs/2612.17062v1](http://arxiv.org/abs/2612.17062v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.16803v1](http://arxiv.org/abs/2612.16803v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+
+**Summary:** AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability.
+
+**Why it matters:** However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access.
+
+**Link:** [http://arxiv.org/abs/2612.17333v1](http://arxiv.org/abs/2612.17333v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. An Industry Experience on Exploring Attack Scenario Generation for Automotive Ethernet: Focus on DoIP
+### 3. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
 
-**Summary:** The growth of connected vehicles creates a pressing need for in-vehicle cybersecurity solutions, particularly intrusion detection (IDS) and response systems, to address the evolving threat landscape.
+**Summary:** Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency.
 
-**Why it matters:** As attack techniques become more sophisticated, adaptive machine learning (ML)-based mechanisms are essential for detecting current and emerging threats.
+**Why it matters:** Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget.
 
-**Link:** [http://arxiv.org/abs/2612.16775v1](http://arxiv.org/abs/2612.16775v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17326v1](http://arxiv.org/abs/2612.17326v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 3. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
-
-**Summary:** Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering.
-
-**Why it matters:** However, existing multimodal deep research systems still exhibit shallow multimodal reasoning.
-
-**Link:** [http://arxiv.org/abs/2612.17347v1](http://arxiv.org/abs/2612.17347v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+**Confidence:** MED
 
 
-### 4. Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators
+### 4. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
 
-**Summary:** Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer.
+**Summary:** On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.
 
-**Why it matters:** When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it.
+**Why it matters:** It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning.
 
-**Link:** [http://arxiv.org/abs/2612.17285v1](http://arxiv.org/abs/2612.17285v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17319v1](http://arxiv.org/abs/2612.17319v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. SoPhy: Physically Plausible Video Generation via Self-Distillation
+### 5. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
 
-**Summary:** Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions.
+**Summary:** We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the eq
 
-**Why it matters:** Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models.
+**Why it matters:** Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model.
 
-**Link:** [http://arxiv.org/abs/2612.17344v1](http://arxiv.org/abs/2612.17344v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17241v1](http://arxiv.org/abs/2612.17241v1) | Source: arXiv
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
 ## Crypto / Web3
 
-### 1. ‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds
+### 1. Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality
 
-**Summary:** About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: "gg no re see you on x.com."
+**Summary:** The Dec.
 
-**Why it matters:** New development in ‘gg no re’.
+**Why it matters:** 11 draft reserves up to 6,144 seats for the core, and the stake behind those votes would depend on consolidation.
 
-**Link:** [https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033](https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 2. Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years
-
-**Summary:** Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.
-
-**Why it matters:** New development in three dormant ethereum addresses wake up to move $133 million in eth after more than 10 years.
-
-**Link:** [https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704](https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704) | Source: The Block
+**Link:** [https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/](https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
-### 3. Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more
+### 2. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
 
-**Summary:** In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.
+**Summary:** Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Proto
 
-**Why it matters:** New development in bitcoin long liquidations near $10 billion in q4, dormant btc whale moves $28 million after 15 years, and more.
+**Why it matters:** Unlike <a href="https://github.com/simonw/datasette-a
 
-**Link:** [https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665](https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665) | Source: The Block
-
-**Confidence:** MED
-
-
-### 4. Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says
-
-**Summary:** Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.
-
-**Why it matters:** New development in ethereum shelves non-critical upgrades to race toward quantum-safe consensus, buterin says.
-
-**Link:** [https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252](https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252) | Source: The Block
+**Link:** [https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-### 5. Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?
+### 3. datasette-auth-atproto 0.1
 
-**Summary:** For much of the past two years, anyone trying to understand who was buying Bitcoin could start by looking at the data tracking the daily flows into US spot Bitcoin ETFs.
+**Summary:** Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video.
 
-**Why it matters:** The funds had become such an important source of demand that their activity often explained how the market absorbed billions of dollars&#039; worth of… Read the full story on CryptoSlateUnderstand the
+**Why it matters:** It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.
 
-**Link:** [https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/](https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/) | Source: CryptoSlate
+**Link:** [https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED
+
+
+### 4. UK lobbies Nato to broaden definition of defence spending
+
+**Summary:** Treasury explores whether state-backed investments in military suppliers can count towards alliance’s 2035 target
+
+**Why it matters:** New development in uk lobbies nato to broaden definition of defence spending.
+
+**Link:** [https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1](https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1) | Source: UK homepage
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 5. Why Loopscale paused two Solana vaults after the Hylo attack
+
+**Summary:** One vault was designed to lend USDC against assets tied to Hylo’s Earn Pool, where the attack burned 9.86 million hyUSD.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/](https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Verifying Feedback Before Scheduling: Zero-Trust Link Adaptation under Adversarial CSI
+### 1. CAST: Composable Attack Scenarios with Traceable Labels
 
-**Summary:** Modern cellular link adaptation uses channel state information (CSI) and retransmission feedback from user equipment to select transmission parameters.
+**Summary:** Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are costly to revise once released: flawed designs cannot be regenerated under corrected conditions, alternative benign and attacker behaviours can
 
-**Why it matters:** Falsified feedback can manipulate modulation, coding, spatial rank, precoding, and resource allocation without changing the channel, threatening reliability and latency.
+**Why it matters:** We advocate providing dataset users with experiment control: the ability to revise how a dataset is generated and examine how its ground truth is derive
 
-**Link:** [http://arxiv.org/abs/2612.17018v1](http://arxiv.org/abs/2612.17018v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17030v1](http://arxiv.org/abs/2612.17030v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. 2026.50: Apple, Apps, and AI
+
+**Summary:** The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.
+
+**Why it matters:** New development in 2026.50.
+
+**Link:** [https://stratechery.com/2026/apple-apps-and-ai/](https://stratechery.com/2026/apple-apps-and-ai/) | Source: Stratechery by Ben Thompson
 
 **Confidence:** MED
 
 
-### 2. SPOT: Feature Presence Guided Gradient Inversion Attacks on Healthcare Data
+### 3. Reading List 12/12/26
 
-**Summary:** Gradient inversion attacks (GIAs) pose a serious privacy threat to federated learning (FL), as they enable an adversary to reconstruct private training data from shared gradients.
+**Summary:** Single stair opposition, the cost of maintaining old houses, the US&#8217;s compute advantage over China, Blue Origin&#8217;s fundraising, and more.
 
-**Why it matters:** However, most existing GIAs primarily focus on image data and overlook a critical privacy-sensitive application domain, i.e., clinical records of healthcare data.
+**Why it matters:** New development in reading list 12/12/26.
 
-**Link:** [http://arxiv.org/abs/2612.16802v1](http://arxiv.org/abs/2612.16802v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 3. Post-quantum cryptography readiness in higher education: Institutional governance, barriers and external prompts
-
-**Summary:** Post-quantum cryptography (PQC) migration is usually framed as a technical problem, but for organizations outside direct government mandates it is largely a governance problem.
-
-**Why it matters:** Universities hold student, health and research data that stay sensitive for decades, yet U.S.
-
-**Link:** [http://arxiv.org/abs/2612.16781v1](http://arxiv.org/abs/2612.16781v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 4. Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back
-
-**Summary:** The 250-share MORE resale adds about £3,000 in annualized dividends at the current variable rate, equal to 13.9% of net proceeds.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/](https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/) | Source: CryptoSlate
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 5. DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection
-
-**Summary:** Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched.
-
-**Why it matters:** We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page only by the edits.
-
-**Link:** [http://arxiv.org/abs/2612.17277v1](http://arxiv.org/abs/2612.17277v1) | Source: arXiv
+**Link:** [https://www.construction-physics.com/p/reading-list-121226](https://www.construction-physics.com/p/reading-list-121226) | Source: Construction Physics
 
 **Confidence:** MED
+
+
+### 4. Homepage - Federal Home Loan Bank | Des Moines
+
+**Summary:** We provide funding solutions to support mortgage lending, economic development and affordable housing.
+
+**Why it matters:** New development in homepage - federal home loan bank | des moines.
+
+**Link:** [https://www.fhlbdm.com/](https://www.fhlbdm.com/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 5. Federal News Network | Breaking Federal News & Information
+
+**Summary:** 2 days ago · As federal data moves beyond traditional IT environments, agencies must rethink how they protect sensitive information …
+
+**Why it matters:** New development in federal news network | breaking federal news & information.
+
+**Link:** [https://federalnewsnetwork.com/](https://federalnewsnetwork.com/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Rates`
 
 
 ## Deep Cuts
 
-### 1. The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+### 1. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
 
-**Summary:** Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks.
+**Summary:** All ground-state properties of a molecular system are encoded in its electron density.
 
-**Why it matters:** In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and atta
+**Why it matters:** However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales.
 
-**Link:** [http://arxiv.org/abs/2612.17223v1](http://arxiv.org/abs/2612.17223v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17340v1](http://arxiv.org/abs/2612.17340v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 2. From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
-
-**Summary:** Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges.
-
-**Why it matters:** Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplor
-
-**Link:** [http://arxiv.org/abs/2612.17179v1](http://arxiv.org/abs/2612.17179v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
-### 3. Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models
+### 2. Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
 
-**Summary:** Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers.
+**Summary:** Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digita
 
-**Why it matters:** Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative veto strategy, which safeguards a layer if
+**Why it matters:** Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beam
 
-**Link:** [http://arxiv.org/abs/2612.17189v1](http://arxiv.org/abs/2612.17189v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17314v1](http://arxiv.org/abs/2612.17314v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate
-
-**Summary:** Safety evaluation typically asks whether an AI system responds safely to a harmful user input.
-
-**Why it matters:** For agents that interact with users over many turns, a response can also shape the interaction that follows.
-
-**Link:** [http://arxiv.org/abs/2612.17122v1](http://arxiv.org/abs/2612.17122v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Scaling`
 
 
-### 5. LLM-Human Agreement in AES: A Meta-Analysis of Studies Using TOEFL11
+### 3. Random Splits Overstate Knowledge Tracing
 
-**Summary:** Reported agreement between large language model (LLM) scores and human ratings in automated essay scoring (AES) varies substantially across studies, which differ in educational contexts, writing tasks, datasets, scoring rubrics, prompting strategies,
+**Summary:** Knowledge tracing (KT) models predict whether a learner will answer the next question correctly.
 
-**Why it matters:** To improve comparability, this meta-analysis focused on studies using the TOEFL11 corpus and reporting quadratic weighted kappa (QWK).
+**Why it matters:** Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in cal
 
-**Link:** [http://arxiv.org/abs/2612.17029v1](http://arxiv.org/abs/2612.17029v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.17303v1](http://arxiv.org/abs/2612.17303v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. Which SDE Does Bridge Matching Learn from Time Series?
+
+**Summary:** Bridge-matching methods such as trajectory flow matching train neural stochastic differential equations (SDEs) on irregularly sampled time series without simulating the dynamics.
+
+**Why it matters:** They regress onto the drifts of Gaussian bridges between consecutive observations, whose noise level is a hyperparameter.
+
+**Link:** [http://arxiv.org/abs/2612.17252v1](http://arxiv.org/abs/2612.17252v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering
+
+**Summary:** We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour.
+
+**Why it matters:** Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing look-alike papers, answering from the gist instead of the sentence that answers, and sl
+
+**Link:** [http://arxiv.org/abs/2612.17191v1](http://arxiv.org/abs/2612.17191v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-12. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-13. Items are ranked by automated relevance scoring; verify before acting.*
