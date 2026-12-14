@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-13
+# Daily Edge Brief — 2026-12-15
 
 ## TL;DR
 
-- Hosting time series diffusion models on third-party servers offers ubiquitous client access. 
-- AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. [LLM]
-- Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. 
-- On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. [Reasoning]
-- We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the eq [LLM] [Reasoning]
-- The Dec. 
+- arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. [LLM] [Reasoning]
+- arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. [LLM] [Reasoning] [Multimodal]
+- Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. 
+- arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. [LLM] [Reasoning]
+- arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. [LLM] [Scaling]
+- arXiv:2612.17680v1 Announce Type: new Abstract: Contemporary learned priors for inverse imaging problems are typically defined implicitly through denoisers or score networks. [DeFi]
 
 ## AI Research
 
-### 1. VIGIL: Variance-Informed Latent Guidance for Private Time Series Generation
+### 1. PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems
 
-**Summary:** Hosting time series diffusion models on third-party servers offers ubiquitous client access.
+**Summary:** arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state.
 
-**Why it matters:** But sharing raw time series with servers raises privacy concerns.
+**Why it matters:** Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level.
 
-**Link:** [http://arxiv.org/abs/2612.16803v1](http://arxiv.org/abs/2612.16803v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
-
-**Summary:** AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability.
-
-**Why it matters:** However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access.
-
-**Link:** [http://arxiv.org/abs/2612.17333v1](http://arxiv.org/abs/2612.17333v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
-
-**Summary:** Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency.
-
-**Why it matters:** Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget.
-
-**Link:** [http://arxiv.org/abs/2612.17326v1](http://arxiv.org/abs/2612.17326v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models
-
-**Summary:** On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task.
-
-**Why it matters:** It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning.
-
-**Link:** [http://arxiv.org/abs/2612.17319v1](http://arxiv.org/abs/2612.17319v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 5. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
-
-**Summary:** We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the eq
-
-**Why it matters:** Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model.
-
-**Link:** [http://arxiv.org/abs/2612.17241v1](http://arxiv.org/abs/2612.17241v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.17799](https://arxiv.org/abs/2612.17799) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 2. Who Said What? Decomposing Modality Information in Multimodal Chain of Thought
+
+**Summary:** arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear.
+
+**Why it matters:** In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality.
+
+**Link:** [https://arxiv.org/abs/2612.17452](https://arxiv.org/abs/2612.17452) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
+
+
+### 3. A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
+
+**Summary:** Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user.
+
+**Why it matters:** While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces.
+
+**Link:** [http://arxiv.org/abs/2612.19026v1](http://arxiv.org/abs/2612.19026v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 4. LLMs as Automated Trading Strategy Generators
+
+**Summary:** arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context.
+
+**Why it matters:** Pure LLM prompting is often brittle, opaque and non-deterministic.
+
+**Link:** [https://arxiv.org/abs/2612.17405](https://arxiv.org/abs/2612.17405) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. MetaEnv: Scaling World Complexity in Tool Environment Synthesis
+
+**Summary:** arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments.
+
+**Why it matters:** Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment.
+
+**Link:** [https://arxiv.org/abs/2612.17495](https://arxiv.org/abs/2612.17495) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Scaling`
+
+
 ## Crypto / Web3
 
-### 1. Ethereum’s quantum proposal could leave smaller validators without a vote on transaction finality
+### 1. EMMA: Energy Matching on Manifolds through Ambient Perturbations
 
-**Summary:** The Dec.
+**Summary:** arXiv:2612.17680v1 Announce Type: new Abstract: Contemporary learned priors for inverse imaging problems are typically defined implicitly through denoisers or score networks.
 
-**Why it matters:** 11 draft reserves up to 6,144 seats for the core, and the stake behind those votes would depend on consolidation.
+**Why it matters:** In this work we propose a more explicit approach coined Energy Matching on Manifolds through Ambient perturbations (EMMA); a simple method for learning an explicit energy-based prior $p(x) (-{E}_(x))$
 
-**Link:** [https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/](https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2612.17680](https://arxiv.org/abs/2612.17680) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-
-**Summary:** Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Proto
-
-**Why it matters:** Unlike <a href="https://github.com/simonw/datasette-a
-
-**Link:** [https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. datasette-auth-atproto 0.1
+### 2. ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts
 
-**Summary:** Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video.
+**Summary:** Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes.
 
-**Why it matters:** It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.
+**Why it matters:** They must be detected before users interact with them, and from their deployed bytecode.
 
-**Link:** [https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2612.18628v1](http://arxiv.org/abs/2612.18628v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. UK lobbies Nato to broaden definition of defence spending
+### 3. Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem
 
-**Summary:** Treasury explores whether state-backed investments in military suppliers can count towards alliance’s 2035 target
+**Summary:** arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture.
 
-**Why it matters:** New development in uk lobbies nato to broaden definition of defence spending.
+**Why it matters:** We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.
 
-**Link:** [https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1](https://www.ft.com/content/747b20d0-83f7-4379-8106-1cbb7c410704?syn-25a6b1a6=1) | Source: UK homepage
+**Link:** [https://arxiv.org/abs/2612.17398](https://arxiv.org/abs/2612.17398) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED
 
 
-### 5. Why Loopscale paused two Solana vaults after the Hylo attack
+### 4. CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction
 
-**Summary:** One vault was designed to lend USDC against assets tied to Hylo’s Earn Pool, where the attack burned 9.86 million hyUSD.
+**Summary:** arXiv:2612.17853v1 Announce Type: new Abstract: Conformal prediction for document information extraction is typically evaluated at the token or representative-token level.
 
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+**Why it matters:** We show that such proxy-level guarantees can hide failures at the level of complete fields consumed by downstream applications: on SROIE, a LayoutLMv3-Large tagger achieves nominal token coverage at a
 
-**Link:** [https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/](https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/) | Source: CryptoSlate
+**Link:** [https://arxiv.org/abs/2612.17853](https://arxiv.org/abs/2612.17853) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin
+
+**Summary:** Casual football is organised in WhatsApp groups, where admins must read every reply to ascertain who is playing.
+
+**Why it matters:** We deploy a system that interprets messages and records sign-ups and withdrawals automatically, without asking players to install an RSVP app or to follow prescriptive protocols.
+
+**Link:** [http://arxiv.org/abs/2612.18583v1](http://arxiv.org/abs/2612.18583v1) | Source: arXiv
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. CAST: Composable Attack Scenarios with Traceable Labels
+### 1. AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset
 
-**Summary:** Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are costly to revise once released: flawed designs cannot be regenerated under corrected conditions, alternative benign and attacker behaviours can
+**Summary:** Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits.
 
-**Why it matters:** We advocate providing dataset users with experiment control: the ability to revise how a dataset is generated and examine how its ground truth is derive
+**Why it matters:** Quantum-centric supercomputing approaches such as sample-based quantum diagonalization (SQD) offer a promising alternative by combining quantum-generated samples with classical diagonalization in a re
 
-**Link:** [http://arxiv.org/abs/2612.17030v1](http://arxiv.org/abs/2612.17030v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. 2026.50: Apple, Apps, and AI
-
-**Summary:** The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.
-
-**Why it matters:** New development in 2026.50.
-
-**Link:** [https://stratechery.com/2026/apple-apps-and-ai/](https://stratechery.com/2026/apple-apps-and-ai/) | Source: Stratechery by Ben Thompson
+**Link:** [http://arxiv.org/abs/2612.18880v1](http://arxiv.org/abs/2612.18880v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Reading List 12/12/26
+### 2. RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
 
-**Summary:** Single stair opposition, the cost of maintaining old houses, the US&#8217;s compute advantage over China, Blue Origin&#8217;s fundraising, and more.
+**Summary:** Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.
 
-**Why it matters:** New development in reading list 12/12/26.
+**Why it matters:** As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science ha
 
-**Link:** [https://www.construction-physics.com/p/reading-list-121226](https://www.construction-physics.com/p/reading-list-121226) | Source: Construction Physics
+**Link:** [http://arxiv.org/abs/2612.18769v1](http://arxiv.org/abs/2612.18769v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Homepage - Federal Home Loan Bank | Des Moines
-
-**Summary:** We provide funding solutions to support mortgage lending, economic development and affordable housing.
-
-**Why it matters:** New development in homepage - federal home loan bank | des moines.
-
-**Link:** [https://www.fhlbdm.com/](https://www.fhlbdm.com/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `DeFi` `Rates`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Federal News Network | Breaking Federal News & Information
+### 3. Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning
 
-**Summary:** 2 days ago · As federal data moves beyond traditional IT environments, agencies must rethink how they protect sensitive information …
+**Summary:** arXiv:2612.17569v1 Announce Type: new Abstract: One-shot federated learning aggregates client information in a single communication round.
 
-**Why it matters:** New development in federal news network | breaking federal news & information.
+**Why it matters:** Compact feature summaries reduce transmission costs but may omit information useful for classification.
 
-**Link:** [https://federalnewsnetwork.com/](https://federalnewsnetwork.com/) | Source: DuckDuckGo
+**Link:** [https://arxiv.org/abs/2612.17569](https://arxiv.org/abs/2612.17569) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
+### 4. Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation
+
+**Summary:** arXiv:2612.17688v1 Announce Type: new Abstract: Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations.
+
+**Why it matters:** Existing methods primarily use these evaluations to improve global surrogate refinement models, yet under sparse evaluation budgets in high-dimensional spaces, this strategy often becomes ineffective,
+
+**Link:** [https://arxiv.org/abs/2612.17688](https://arxiv.org/abs/2612.17688) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design
+
+**Summary:** Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation.
+
+**Why it matters:** Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scalability to mo
+
+**Link:** [http://arxiv.org/abs/2612.18909v1](http://arxiv.org/abs/2612.18909v1) | Source: arXiv
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
+### 1. A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization
 
-**Summary:** All ground-state properties of a molecular system are encoded in its electron density.
+**Summary:** arXiv:2612.17666v1 Announce Type: new Abstract: Many sequential decision problems, such as energy system operation and inventory management, are modeled as multistage stochastic optimization (MSSO) problems.
 
-**Why it matters:** However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales.
+**Why it matters:** Standard solution methods have limitations: the extensive form (EF) grows exponentially with the number of stages and scenarios, and stochastic dual dynamic programming (SDDP) relies on convexity and 
 
-**Link:** [http://arxiv.org/abs/2612.17340v1](http://arxiv.org/abs/2612.17340v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.17666](https://arxiv.org/abs/2612.17666) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need
-
-**Summary:** Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digita
-
-**Why it matters:** Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beam
-
-**Link:** [http://arxiv.org/abs/2612.17314v1](http://arxiv.org/abs/2612.17314v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Random Splits Overstate Knowledge Tracing
+### 2. Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
 
-**Summary:** Knowledge tracing (KT) models predict whether a learner will answer the next question correctly.
+**Summary:** Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs.
 
-**Why it matters:** Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in cal
+**Why it matters:** However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models.
 
-**Link:** [http://arxiv.org/abs/2612.17303v1](http://arxiv.org/abs/2612.17303v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. Which SDE Does Bridge Matching Learn from Time Series?
-
-**Summary:** Bridge-matching methods such as trajectory flow matching train neural stochastic differential equations (SDEs) on irregularly sampled time series without simulating the dynamics.
-
-**Why it matters:** They regress onto the drifts of Gaussian bridges between consecutive observations, whose noise level is a hyperparameter.
-
-**Link:** [http://arxiv.org/abs/2612.17252v1](http://arxiv.org/abs/2612.17252v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering
-
-**Summary:** We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour.
-
-**Why it matters:** Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing look-alike papers, answering from the gist instead of the sentence that answers, and sl
-
-**Link:** [http://arxiv.org/abs/2612.17191v1](http://arxiv.org/abs/2612.17191v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.19017v1](http://arxiv.org/abs/2612.19017v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 3. TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators
+
+**Summary:** Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators.
+
+**Why it matters:** When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy.
+
+**Link:** [http://arxiv.org/abs/2612.18973v1](http://arxiv.org/abs/2612.18973v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. The Scar of RL: Membership Inference Attack for Reasoning Models
+
+**Summary:** Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models.
+
+**Why it matters:** However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, w
+
+**Link:** [http://arxiv.org/abs/2612.18954v1](http://arxiv.org/abs/2612.18954v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Reasoning` `Security`
+
+
+### 5. Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy
+
+**Summary:** Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas.
+
+**Why it matters:** The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements.
+
+**Link:** [http://arxiv.org/abs/2612.18742v1](http://arxiv.org/abs/2612.18742v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-13. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-15. Items are ranked by automated relevance scoring; verify before acting.*
