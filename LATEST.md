@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-15
+# Daily Edge Brief — 2026-12-16
 
 ## TL;DR
 
-- arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. [LLM] [Reasoning]
-- arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. [LLM] [Reasoning] [Multimodal]
-- Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. 
-- arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. [LLM] [Reasoning]
-- arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. [LLM] [Scaling]
-- arXiv:2612.17680v1 Announce Type: new Abstract: Contemporary learned priors for inverse imaging problems are typically defined implicitly through denoisers or score networks. [DeFi]
+- As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. [LLM]
+- arXiv:2612.19432v1 Announce Type: new Abstract: Corruption in public procurement is mostly detected ex-post after a contract has been awarded. [LLM] [Robotics]
+- Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. [LLM] [Reasoning] [DeFi]
+- arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. [LLM] [Reasoning]
+- arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. [LLM] [DeFi] [Multimodal]
+- On-chain analytics routinely use bytecode presence to separate Ethereum wallets from smart contracts. 
 
 ## AI Research
 
-### 1. PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems
+### 1. Interpretability (Propositional and Mechanistic) Needs Behavior
 
-**Summary:** arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state.
+**Summary:** As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions.
 
-**Why it matters:** Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level.
+**Why it matters:** We argue that, as currently practiced, attitude attributions drawn from these methods rest on insevere tests.
 
-**Link:** [https://arxiv.org/abs/2612.17799](https://arxiv.org/abs/2612.17799) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.22864v1](http://arxiv.org/abs/2612.22864v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal
+
+**Summary:** arXiv:2612.19432v1 Announce Type: new Abstract: Corruption in public procurement is mostly detected ex-post after a contract has been awarded.
+
+**Why it matters:** Yet the manipulation often takes place earlier, when eligibility requirements are tailored to the bribing firm.
+
+**Link:** [https://arxiv.org/abs/2612.19432](https://arxiv.org/abs/2612.19432) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
+
+
+### 3. The Metacognitive Anatomy of Multi-Turn Failures in LLMs
+
+**Summary:** Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt.
+
+**Why it matters:** Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy.
+
+**Link:** [http://arxiv.org/abs/2612.22939v1](http://arxiv.org/abs/2612.22939v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+
+
+### 4. Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning
+
+**Summary:** arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.
+
+**Why it matters:** Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias i
+
+**Link:** [https://arxiv.org/abs/2612.19048](https://arxiv.org/abs/2612.19048) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. Who Said What? Decomposing Modality Information in Multimodal Chain of Thought
+### 5. Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy
 
-**Summary:** arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear.
+**Summary:** arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support.
 
-**Why it matters:** In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality.
+**Why it matters:** However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels.
 
-**Link:** [https://arxiv.org/abs/2612.17452](https://arxiv.org/abs/2612.17452) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.19234](https://arxiv.org/abs/2612.19234) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
-
-**Summary:** Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user.
-
-**Why it matters:** While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces.
-
-**Link:** [http://arxiv.org/abs/2612.19026v1](http://arxiv.org/abs/2612.19026v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. LLMs as Automated Trading Strategy Generators
-
-**Summary:** arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context.
-
-**Why it matters:** Pure LLM prompting is often brittle, opaque and non-deterministic.
-
-**Link:** [https://arxiv.org/abs/2612.17405](https://arxiv.org/abs/2612.17405) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. MetaEnv: Scaling World Complexity in Tool Environment Synthesis
-
-**Summary:** arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments.
-
-**Why it matters:** Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment.
-
-**Link:** [https://arxiv.org/abs/2612.17495](https://arxiv.org/abs/2612.17495) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. EMMA: Energy Matching on Manifolds through Ambient Perturbations
+### 1. Measuring Stablecoin Activity Under Hybrid Accounts: Classification, Counting Granularity, and Out-of-Time Stability on Ethereum
 
-**Summary:** arXiv:2612.17680v1 Announce Type: new Abstract: Contemporary learned priors for inverse imaging problems are typically defined implicitly through denoisers or score networks.
+**Summary:** On-chain analytics routinely use bytecode presence to separate Ethereum wallets from smart contracts.
 
-**Why it matters:** In this work we propose a more explicit approach coined Energy Matching on Manifolds through Ambient perturbations (EMMA); a simple method for learning an explicit energy-based prior $p(x) (-{E}_(x))$
+**Why it matters:** Ethereum's Pectra upgrade (EIP-7702) lets private-key wallets attach delegation bytecode, placing the same address on opposite sides across rules.
 
-**Link:** [https://arxiv.org/abs/2612.17680](https://arxiv.org/abs/2612.17680) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts
-
-**Summary:** Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or Ponzi schemes.
-
-**Why it matters:** They must be detected before users interact with them, and from their deployed bytecode.
-
-**Link:** [http://arxiv.org/abs/2612.18628v1](http://arxiv.org/abs/2612.18628v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.22128v1](http://arxiv.org/abs/2612.22128v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem
+### 2. Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness
 
-**Summary:** arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture.
+**Summary:** arXiv:2612.19499v1 Announce Type: new Abstract: Multi-turn LLM agents rely on context management for concise prompts and prefix caching for KV-cache reuse.
 
-**Why it matters:** We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.
+**Why it matters:** However, editing historical prompts breaks prefix matching and triggers recomputation, forcing prefix-aware heuristics that retain irrelevant context---hurting quality and inflating memory.
 
-**Link:** [https://arxiv.org/abs/2612.17398](https://arxiv.org/abs/2612.17398) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.19499](https://arxiv.org/abs/2612.19499) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 3. Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing
+
+**Summary:** Auditing the quality of datasets used to train Artificial Intelligence (AI) systems is essential to ensure fairness, reliability, and regulatory compliance.
+
+**Why it matters:** Conversely, existing data readiness frameworks universally assume unrestricted access to raw data, creating a fundamental tension with privacy regulations and intellectual property constraints that pr
+
+**Link:** [http://arxiv.org/abs/2612.22355v1](http://arxiv.org/abs/2612.22355v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Automated discovery of quantum-enhanced telescopes
+
+**Summary:** Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope.
+
+**Why it matters:** At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines.
+
+**Link:** [http://arxiv.org/abs/2612.22914v1](http://arxiv.org/abs/2612.22914v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction
+### 5. Attribute-Based Zero Trust Authorization With Per-Message Policies for MQTT-Based Aircraft Cabin IoT
 
-**Summary:** arXiv:2612.17853v1 Announce Type: new Abstract: Conformal prediction for document information extraction is typically evaluated at the token or representative-token level.
+**Summary:** The ARINC 853 standard introduces Cabin Secure Media-Independent Messaging (CSMIM), an MQTT-based protocol that connects previously unconnected aircraft cabin IoT devices to a shared communication channel.
 
-**Why it matters:** We show that such proxy-level guarantees can hide failures at the level of complete fields consumed by downstream applications: on SROIE, a LayoutLMv3-Large tagger achieves nominal token coverage at a
+**Why it matters:** This shared channel makes access control essential, yet existing Zero Trust approaches for MQTT neither address CSMIM nor evaluate scalability across publishers, subscribers, and attributes.
 
-**Link:** [https://arxiv.org/abs/2612.17853](https://arxiv.org/abs/2612.17853) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.22477v1](http://arxiv.org/abs/2612.22477v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 5. Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin
-
-**Summary:** Casual football is organised in WhatsApp groups, where admins must read every reply to ascertain who is playing.
-
-**Why it matters:** We deploy a system that interprets messages and records sign-ups and withdrawals automatically, without asking players to install an RSVP app or to follow prescriptive protocols.
-
-**Link:** [http://arxiv.org/abs/2612.18583v1](http://arxiv.org/abs/2612.18583v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset
+### 1. GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention
 
-**Summary:** Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits.
+**Summary:** Modern web browsers mitigate side-channel attacks by isolating resources and restricting timing precision on shared components.
 
-**Why it matters:** Quantum-centric supercomputing approaches such as sample-based quantum diagonalization (SQD) offer a promising alternative by combining quantum-generated samples with classical diagonalization in a re
+**Why it matters:** Prior work has shown that shared GPU resources can nonetheless be leveraged for browser-based side channels.
 
-**Link:** [http://arxiv.org/abs/2612.18880v1](http://arxiv.org/abs/2612.18880v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.21982v1](http://arxiv.org/abs/2612.21982v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 2. RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
+### 2. When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode
 
-**Summary:** Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field.
+**Summary:** arXiv:2612.19407v1 Announce Type: new Abstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance.
 
-**Why it matters:** As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science ha
+**Why it matters:** We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses.
 
-**Link:** [http://arxiv.org/abs/2612.18769v1](http://arxiv.org/abs/2612.18769v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.19407](https://arxiv.org/abs/2612.19407) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. On the Limitations of Client-Side Backdoor Defenses in Federated Learning
+
+**Summary:** Backdoor attacks in federated learning (FL) have attracted extensive research, yielding an ever-growing landscape of attacks and defenses.
+
+**Why it matters:** The dominant defensive paradigm is server-side aggregation, where the server distinguishes benign from malicious updates via clustering or anomaly detection on submitted updates or model behavior.
+
+**Link:** [http://arxiv.org/abs/2612.22543v1](http://arxiv.org/abs/2612.22543v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
+
+
+### 4. Survival Is Not Enough: Trigger-Specific Federated Watermarking under Robust Aggregation
+
+**Summary:** Black-box model provenance is crucial for auditing participant contributions and protecting intellectual property in federated learning (FL).
+
+**Why it matters:** Existing FL watermarking schemes emphasize survival under server aggregation but overlook trigger specificity, allowing nearby perturbations to produce ambiguous provenance evidence.
+
+**Link:** [http://arxiv.org/abs/2612.22252v1](http://arxiv.org/abs/2612.22252v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
+
+
+### 5. Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization
+
+**Summary:** Variable neighborhood search has popularized multi-neighborhood approaches for optimization.
+
+**Why it matters:** Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls).
+
+**Link:** [http://arxiv.org/abs/2612.22803v1](http://arxiv.org/abs/2612.22803v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning
-
-**Summary:** arXiv:2612.17569v1 Announce Type: new Abstract: One-shot federated learning aggregates client information in a single communication round.
-
-**Why it matters:** Compact feature summaries reduce transmission costs but may omit information useful for classification.
-
-**Link:** [https://arxiv.org/abs/2612.17569](https://arxiv.org/abs/2612.17569) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 4. Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation
-
-**Summary:** arXiv:2612.17688v1 Announce Type: new Abstract: Multi-fidelity Bayesian optimisation (MFBO) reduces the cost of expensive black-box optimisation by exploiting inexpensive lower-fidelity evaluations.
-
-**Why it matters:** Existing methods primarily use these evaluations to improve global surrogate refinement models, yet under sparse evaluation budgets in high-dimensional spaces, this strategy often becomes ineffective,
-
-**Link:** [https://arxiv.org/abs/2612.17688](https://arxiv.org/abs/2612.17688) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security`
-
-
-### 5. Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design
-
-**Summary:** Parallel experimental design (PED) is becoming increasingly challenging as modern scientific applications combine expressive feature representations, massive candidate pools, and high-throughput experimentation.
-
-**Why it matters:** Batch Bayesian optimization (BO) methods improve decision quality through increasingly sophisticated acquisition strategies, but their computational and algorithmic complexity limits scalability to mo
-
-**Link:** [http://arxiv.org/abs/2612.18909v1](http://arxiv.org/abs/2612.18909v1) | Source: arXiv
-
-**Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization
+### 1. Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design
 
-**Summary:** arXiv:2612.17666v1 Announce Type: new Abstract: Many sequential decision problems, such as energy system operation and inventory management, are modeled as multistage stochastic optimization (MSSO) problems.
+**Summary:** arXiv:2612.19545v1 Announce Type: new Abstract: Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior.
 
-**Why it matters:** Standard solution methods have limitations: the extensive form (EF) grows exponentially with the number of stages and scenarios, and stochastic dual dynamic programming (SDDP) relies on convexity and 
+**Why it matters:** Large language models (LLMs) have advanced analog design automation, but existing methods face a fundamental trade-off: simulation-driven approaches can be applied across topologies but lack analytica
 
-**Link:** [https://arxiv.org/abs/2612.17666](https://arxiv.org/abs/2612.17666) | Source: cs.LG updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
-
-**Summary:** Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs.
-
-**Why it matters:** However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models.
-
-**Link:** [http://arxiv.org/abs/2612.19017v1](http://arxiv.org/abs/2612.19017v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators
-
-**Summary:** Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators.
-
-**Why it matters:** When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy.
-
-**Link:** [http://arxiv.org/abs/2612.18973v1](http://arxiv.org/abs/2612.18973v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. The Scar of RL: Membership Inference Attack for Reasoning Models
-
-**Summary:** Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models.
-
-**Why it matters:** However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, w
-
-**Link:** [http://arxiv.org/abs/2612.18954v1](http://arxiv.org/abs/2612.18954v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Security`
-
-
-### 5. Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy
-
-**Summary:** Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas.
-
-**Why it matters:** The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements.
-
-**Link:** [http://arxiv.org/abs/2612.18742v1](http://arxiv.org/abs/2612.18742v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.19545](https://arxiv.org/abs/2612.19545) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
+### 2. Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning
+
+**Summary:** Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before.
+
+**Why it matters:** Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor.
+
+**Link:** [http://arxiv.org/abs/2612.22921v1](http://arxiv.org/abs/2612.22921v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Operator Language Model: a world model of PDEs with the precision of numerical solvers
+
+**Summary:** Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions.
+
+**Why it matters:** Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process.
+
+**Link:** [http://arxiv.org/abs/2612.22806v1](http://arxiv.org/abs/2612.22806v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Provenance Tracing for World Models: Was This Agent Trained in My World Model?
+
+**Summary:** World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions.
+
+**Why it matters:** However, no existing mechanism can verify whether a deployed agent originated from a specific world model.
+
+**Link:** [http://arxiv.org/abs/2612.22953v1](http://arxiv.org/abs/2612.22953v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?
+
+**Summary:** arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents.
+
+**Why it matters:** As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations.
+
+**Link:** [https://arxiv.org/abs/2612.19067](https://arxiv.org/abs/2612.19067) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Scaling`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-15. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-16. Items are ranked by automated relevance scoring; verify before acting.*
