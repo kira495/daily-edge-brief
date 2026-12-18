@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-17
+# Daily Edge Brief — 2026-12-18
 
 ## TL;DR
 
-- arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. [LLM] [Reasoning] [Robotics]
-- arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. [LLM] [DeFi]
-- arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. [LLM]
-- arXiv:2612.25814v1 Announce Type: new Abstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. [Multimodal]
-- Frontier AI agents are being internally deployed at AI companies to automate AI R&D. [LLM] [Regulation]
-- A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. 
+- arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. [LLM] [Reasoning]
+- arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels. [LLM]
+- Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. 
+- Verifying whether plain text originated from a specific large language model (LLM) faces a conflict between public auditability and key secrecy: publishing a symmetric key lets adversaries scrub or spoof watermarks, whereas private detection forces c [LLM] [Regulation]
+- Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. [LLM] [Reasoning]
+- Robot imitation learning performance depends critically on the quality of demonstration data. [DeFi] [Robotics]
 
 ## AI Research
 
-### 1. Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents
+### 1. Decision-Process Cards: Rethinking How RL Claims Are Reported
 
-**Summary:** arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that.
+**Summary:** arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research.
 
-**Why it matters:** We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training.
+**Why it matters:** Yet reward gains alone do not identify the decision process being improved.
 
-**Link:** [https://arxiv.org/abs/2612.25837](https://arxiv.org/abs/2612.25837) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.27947](https://arxiv.org/abs/2612.27947) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Robotics`
-
-
-### 2. Model Specializer: An Agentic System to Democratize LLM Fine-Tuning
-
-**Summary:** arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science.
-
-**Why it matters:** However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models.
-
-**Link:** [https://arxiv.org/abs/2612.25603](https://arxiv.org/abs/2612.25603) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. Calibrating Agentic LLMs for Clinical Prediction
+### 2. Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks
 
-**Summary:** arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data.
+**Summary:** arXiv:2612.27710v1 Announce Type: new Abstract: Language-model coders that score research documentation are often validated against a few human labels.
 
-**Why it matters:** While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remain
+**Why it matters:** We ask whether agreement between two coders is matched by agreement with expert assessments.
 
-**Link:** [https://arxiv.org/abs/2612.25160](https://arxiv.org/abs/2612.25160) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.27710](https://arxiv.org/abs/2612.27710) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers
+### 3. CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis
 
-**Summary:** arXiv:2612.25814v1 Announce Type: new Abstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency.
+**Summary:** Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence.
 
-**Why it matters:** Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates generation by skipping negligible query-key pairs.
+**Why it matters:** Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support a conclusio
 
-**Link:** [https://arxiv.org/abs/2612.25814](https://arxiv.org/abs/2612.25814) | Source: cs.AI updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.29063v1](http://arxiv.org/abs/2612.29063v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED
 
 
-### 5. Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents
+### 4. ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models
 
-**Summary:** Frontier AI agents are being internally deployed at AI companies to automate AI R&D.
+**Summary:** Verifying whether plain text originated from a specific large language model (LLM) faces a conflict between public auditability and key secrecy: publishing a symmetric key lets adversaries scrub or spoof watermarks, whereas private detection forces c
 
-**Why it matters:** Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends.
+**Why it matters:** Recent zero-knowledge watermark detectors prove execution against one committed static key, leaving a Stealing---Grinding---Repudiation Trilemma unresolved.
 
-**Link:** [http://arxiv.org/abs/2612.26858v1](http://arxiv.org/abs/2612.26858v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.28856v1](http://arxiv.org/abs/2612.28856v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Regulation`
 
 
+### 5. MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge
+
+**Summary:** Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments.
+
+**Why it matters:** Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption.
+
+**Link:** [http://arxiv.org/abs/2612.28644v1](http://arxiv.org/abs/2612.28644v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ## Crypto / Web3
 
-### 1. Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026
+### 1. What Your Policy Cannot See: Robot Data Curation via Observability Estimation
 
-**Summary:** A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk.
+**Summary:** Robot imitation learning performance depends critically on the quality of demonstration data.
 
-**Why it matters:** Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as the threat drew closer.
+**Why it matters:** Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation.
 
-**Link:** [http://arxiv.org/abs/2612.26891v1](http://arxiv.org/abs/2612.26891v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.29411v1](http://arxiv.org/abs/2612.29411v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+
+
+### 2. Privacy-Preserving Stream Joins
+
+**Summary:** A growing number of cloud applications process sensitive streaming data.
+
+**Why it matters:** Yet, the existing stream processing systems lack privacy-preserving operators, particularly joins.
+
+**Link:** [http://arxiv.org/abs/2612.29270v1](http://arxiv.org/abs/2612.29270v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
+
+
+### 3. Ethereum earns top score in S&P Global blockchain risk report, Base ranks last
+
+**Summary:** S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.
+
+**Why it matters:** New development in ethereum earns top score in s&p global blockchain risk report, base ranks last.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943](https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943) | Source: The Block
 
 **Confidence:** MED
 
 
-### 2. Autonomy Levels of AI in Business Operations
+### 4. JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more
 
-**Summary:** arXiv:2612.25861v1 Announce Type: new Abstract: Problem definition: A differentiating feature of AI, compared with other information technologies, is that it forces clarity in decision rights: which operational decisions are retained by humans and wh
+**Summary:** In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.
 
-**Why it matters:** A retained decision is executed only after human approval; a delegated decision is executed and later checked by human verifiers.
+**Why it matters:** New development in jpmorgan says quantum fears turn bitcoin traders ‘extremely bearish’, justin drake warns of a more serious cryptographic attack, and more.
 
-**Link:** [https://arxiv.org/abs/2612.25861](https://arxiv.org/abs/2612.25861) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 3. Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom
-
-**Summary:** Bitcoin’s daily close was near $44,200 as Oracle rallied, and Micron’s earnings offer a test of whether a broader tech advance can reach BTC.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/](https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033](https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Tether overtakes Ethereum even as USDT shrinks
+### 5. CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT
 
-**Summary:** Tether’s USDT overtook Ethereum as the world’s second-largest cryptocurrency even as its own market value fell.
+**Summary:** CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.
 
-**Why it matters:** Bloomberg Intelligence’s Mike McGlone believes Bitcoin could be next.
+**Why it matters:** New development in cleanspark sells 7,442 btc and secures 585 mw in texas from ercot.
 
-**Link:** [https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/](https://cryptoslate.com/tether-overtakes-ethereum-as-bloomberg-strategist-warns-bitcoin-could-be-next/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953](https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953) | Source: The Block
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Ask HN: How do I stop getting dumber
-
-**Summary:** My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News.Stay curious.
-
-**Why it matters:** One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).
-
-**Link:** [https://simonwillison.net/2026/Dec/15/hn-50906511/](https://simonwillison.net/2026/Dec/15/hn-50906511/) | Source: Simon Willison's Weblog
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
+**Confidence:** MED | **Tags:** `Reasoning` `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules
+### 1. Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies
 
-**Summary:** arXiv:2612.25463v1 Announce Type: new Abstract: When do feature attributions reveal which inputs a predictor uses together?
+**Summary:** arXiv:2612.27871v1 Announce Type: new Abstract: Flow-matching vision-language-action (VLA) policies generate actions through a solver trajectory, repeatedly evaluating a conditional velocity field at its intermediate states.
 
-**Why it matters:** Under a common product distribution for background and evaluation, the connected components of the positive covariance graph of exact marginal Shapley values identify the finest additive partition.
+**Why it matters:** This raises a fundamental question for policy distillation: should a student imitate a sampled teacher action, or the field that generates it?
 
-**Link:** [https://arxiv.org/abs/2612.25463](https://arxiv.org/abs/2612.25463) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.27871](https://arxiv.org/abs/2612.27871) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 2. When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI
-
-**Summary:** Every descendant of self-replicating artificial intelligence can inherit a successful method of defeating a defense.
-
-**Why it matters:** Reports of an AI-discovered weakness in elliptic-curve cryptography illustrate this risk, although the weakness remains unconfirmed.
-
-**Link:** [http://arxiv.org/abs/2612.27093v1](http://arxiv.org/abs/2612.27093v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
 
 
-### 3. Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries
+### 2. Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values
 
-**Summary:** Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery.
+**Summary:** Do chatbots predict their users' moral beliefs more accurately when users confide in them more or feel better understood?
 
-**Why it matters:** However, nearly coincident atoms can make calibration severely ill-conditioned.
+**Why it matters:** We surveyed 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States.
 
-**Link:** [http://arxiv.org/abs/2612.26997v1](http://arxiv.org/abs/2612.26997v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.29329v1](http://arxiv.org/abs/2612.29329v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. Cross-Client Skill Poisoning in Federated Agent Systems
+### 3. SIFT: Spatio-Temporal Poisoning Defense for Heterogeneous Federated Learning
 
-**Summary:** Federated agents reuse knowledge across clients through shared skills.
+**Summary:** Currently, extensive efforts have been made to defend against poisoning attacks in Federated Learning (FL).
 
-**Why it matters:** In this paradigm, a central server uses the skills and feedback submitted by individual clients to determine how shared knowledge is distributed and skills are aggregated for each client.
+**Why it matters:** However, most existing defenses fall short in a more general and practical scenario, i.e., Non-IID FL.
 
-**Link:** [http://arxiv.org/abs/2612.26296v1](http://arxiv.org/abs/2612.26296v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.28701v1](http://arxiv.org/abs/2612.28701v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
+**Confidence:** MED | **Tags:** `Rates`
 
 
-### 5. From Macro to Micro: Intent-Aware Micro-Assessment Generation
+### 4. The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation
 
-**Summary:** Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation.
+**Summary:** arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives.
 
-**Why it matters:** This paper introduces an intent-aware micro-assessment generation framework that formulates question decomposition as a selective, fixed-cardinality set-control problem.
+**Why it matters:** We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov decision processes with known dynamics and complete, pooled outcomes.
 
-**Link:** [http://arxiv.org/abs/2612.26970v1](http://arxiv.org/abs/2612.26970v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.27533](https://arxiv.org/abs/2612.27533) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. From Claims to Context: Holistic Information Verification Requires Contextual Signals
+
+**Summary:** arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative signals on which automated fact-checking has histo
+
+**Why it matters:** We argue that the field's claim-centric default is increasingly mis-calibrated for modern online environments.
+
+**Link:** [https://arxiv.org/abs/2612.27575](https://arxiv.org/abs/2612.27575) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli
+### 1. PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents
 
-**Summary:** Deploying LLM agents for RTL debugging and verification requires diagnosing which reasoning steps succeed and which fail.
+**Summary:** arXiv:2612.27692v1 Announce Type: new Abstract: Large language models (LLMs) have enabled automating end-to-end data-science pipelines, yet robust solutions still require aligning modeling choices with the data, the evaluation metrics, and task-speci
 
-**Why it matters:** However, existing benchmarks typically evaluate a single end-to-end outcome per bug, such as patch pass rate, obscuring whether failures stem from fault localization, invariant specification, or test 
+**Why it matters:** Existing agents often lack explicit diagnostic mechanisms; instead, they rely on parametric memory or external resources that are weakly tied to the problem.
 
-**Link:** [http://arxiv.org/abs/2612.26821v1](http://arxiv.org/abs/2612.26821v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 2. Aligning scientific language-model agents at methodological decision points
-
-**Summary:** arXiv:2612.25625v1 Announce Type: new Abstract: Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for
-
-**Why it matters:** We show that this misalignment grows with realistic use.
-
-**Link:** [https://arxiv.org/abs/2612.25625](https://arxiv.org/abs/2612.25625) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.27692](https://arxiv.org/abs/2612.27692) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views
+### 2. ATHENA: A Task-agnostic Harness for Embodied Navigation Agents
 
-**Summary:** arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences betwe
+**Summary:** arXiv:2612.27944v1 Announce Type: new Abstract: Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following, object search, and locating a p
 
-**Why it matters:** It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurall
+**Why it matters:** However, prior agentic harnesses often rely on fixed workflows or task-specific modules.
 
-**Link:** [https://arxiv.org/abs/2612.25357](https://arxiv.org/abs/2612.25357) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.27944](https://arxiv.org/abs/2612.27944) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 4. Can LLMs Plan Without PDDL Post-Training?
+### 3. Do LLMs Need a Domain? Learning Action Models for Generalized Planning
 
-**Summary:** arXiv:2612.25471v1 Announce Type: new Abstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning.
+**Summary:** arXiv:2612.28069v1 Announce Type: new Abstract: In generalized planning, one program generates plans for many instances in a domain.
 
-**Why it matters:** The main driver of this improvement is the so-called post-training of reasoning models: LLMs trained with chain-of-thought supervision and reinforcement learning as a later stage of their training.
+**Why it matters:** Prior work shows that large language models (LLMs) can synthesize such programs from a few training problems and a hand-written PDDL domain model.
 
-**Link:** [https://arxiv.org/abs/2612.25471](https://arxiv.org/abs/2612.25471) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.28069](https://arxiv.org/abs/2612.28069) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+
+**Summary:** Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video.
+
+**Why it matters:** Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies.
+
+**Link:** [http://arxiv.org/abs/2612.29424v1](http://arxiv.org/abs/2612.29424v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Multimodal`
+
+
+### 5. To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+
+**Summary:** Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors.
+
+**Why it matters:** We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.
+
+**Link:** [http://arxiv.org/abs/2612.29341v1](http://arxiv.org/abs/2612.29341v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. FEAL: The First Exam for Agentic Laboratories
-
-**Summary:** arXiv:2612.25628v1 Announce Type: new Abstract: AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data.
-
-**Why it matters:** In some laboratories, agents now operate equipment and decide what to measure next.
-
-**Link:** [https://arxiv.org/abs/2612.25628](https://arxiv.org/abs/2612.25628) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-17. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-18. Items are ranked by automated relevance scoring; verify before acting.*
