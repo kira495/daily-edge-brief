@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-22
+# Daily Edge Brief — 2026-12-23
 
 ## TL;DR
 
-- In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). [LLM]
-- Large language model (LLM) agents are increasingly used to simulate social interactions. [LLM] [Reasoning]
-- Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. [LLM] [Reasoning] [DeFi] [Scaling]
-- Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). [Reasoning]
-- Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. [LLM] [Scaling]
-- Byte-level tokenizers can encode any string, but they store only some characters as whole tokens and spell the rest with fragments of their UTF-8 bytes. [Open Source]
+- LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. [LLM]
+- CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. [LLM] [Reasoning] [Regulation]
+- LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. [LLM] [Reasoning] [DeFi] [Scaling]
+- Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consi [LLM]
+- Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. [LLM] [Reasoning] [Regulation]
+- US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. [Regulation]
 
 ## AI Research
 
-### 1. LLM Agents Can Beat Commercial EDA Tool from Scratch
+### 1. Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
 
-**Summary:** In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA).
+**Summary:** LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach.
 
-**Why it matters:** While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engi
+**Why it matters:** But to what extent do LLMs already shape the choices of human researchers?
 
-**Link:** [http://arxiv.org/abs/2612.35488v1](http://arxiv.org/abs/2612.35488v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37726v1](http://arxiv.org/abs/2612.37726v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs
+### 2. Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding
 
-**Summary:** Large language model (LLM) agents are increasingly used to simulate social interactions.
+**Summary:** CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities.
 
-**Why it matters:** However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation.
+**Why it matters:** Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address them.
 
-**Link:** [http://arxiv.org/abs/2612.35473v1](http://arxiv.org/abs/2612.35473v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37424v1](http://arxiv.org/abs/2612.37424v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
 
 
-### 3. DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+### 3. FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation
 
-**Summary:** Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world.
+**Summary:** LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3.
 
-**Why it matters:** However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation.
+**Why it matters:** Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Cl
 
-**Link:** [http://arxiv.org/abs/2612.35449v1](http://arxiv.org/abs/2612.35449v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37731v1](http://arxiv.org/abs/2612.37731v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi` `Scaling`
 
 
-### 4. Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks
+### 4. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents
 
-**Summary:** Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR).
+**Summary:** Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consi
 
-**Why it matters:** A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward.
+**Why it matters:** We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBen
 
-**Link:** [http://arxiv.org/abs/2612.35406v1](http://arxiv.org/abs/2612.35406v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37536v1](http://arxiv.org/abs/2612.37536v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs
+### 5. PurpAgent: Integrating Security Reasoning into Coding Agents
 
-**Summary:** Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons.
+**Summary:** Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities.
 
-**Why it matters:** Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form.
+**Why it matters:** Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget.
 
-**Link:** [http://arxiv.org/abs/2612.35501v1](http://arxiv.org/abs/2612.35501v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37651v1](http://arxiv.org/abs/2612.37651v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Regulation`
 
 
 ## Crypto / Web3
 
-### 1. TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level
+### 1. BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million
 
-**Summary:** Byte-level tokenizers can encode any string, but they store only some characters as whole tokens and spell the rest with fragments of their UTF-8 bytes.
+**Summary:** US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds.
 
-**Why it matters:** Which characters are stored whole is a property of the vocabulary that existing tools, built around segmenting a given text, do not show.
+**Why it matters:** According to Farside Investors, Ethereum ETFs attracted $26.6 million on Dec.
 
-**Link:** [http://arxiv.org/abs/2612.35311v1](http://arxiv.org/abs/2612.35311v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Open Source`
-
-
-### 2. Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains
-
-**Summary:** We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach th
-
-**Why it matters:** Winter Solstice is based on a collection of technical constructions that provide enough security.
-
-**Link:** [http://arxiv.org/abs/2612.35465v1](http://arxiv.org/abs/2612.35465v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/](https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/) | Source: CryptoSlate
 
 **Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. FraudZero: Taxonomy-Guided Privacy-Preserving Aggregation for Cross-Institution Fraud Reporting
+### 2. Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying
 
-**Summary:** Financial institutions hold detailed fraud records but face privacy and commercial constraints when sharing them.
+**Summary:** Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.
 
-**Why it matters:** We present FraudZero, an application architecture that combines shared fraud-category definitions with verifiable distributed aggregation functions (VDAFs) for cross-institution statistical reporting.
+**Why it matters:** New development in tom lee’s bitmine reaches 5% of ethereum supply goal after 17 months of relentless buying.
 
-**Link:** [http://arxiv.org/abs/2612.34805v1](http://arxiv.org/abs/2612.34805v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Scaling` `Regulation`
-
-
-### 4. Verifiable Information-Theoretic HSS over General Adversary Structures
-
-**Summary:** Homomorphic secret sharing (HSS) is a cryptographic framework enabling clients to distribute private inputs among multiple servers.
-
-**Why it matters:** These servers subsequently evaluate a function over the shares without compromising the confidentiality of the underlying data.
-
-**Link:** [http://arxiv.org/abs/2612.34679v1](http://arxiv.org/abs/2612.34679v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 5. Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more
-
-**Summary:** In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.
-
-**Why it matters:** New development in strategy’s saylor warns against rushing bitcoin’s quantum upgrade, ethereum og moves $152 million, and more.
-
-**Link:** [https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446](https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446) | Source: The Block
+**Link:** [https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310](https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310) | Source: The Block
 
 **Confidence:** MED
+
+
+### 3. Ethereum OG moves $152 million in ETH after six years of dormancy
+
+**Summary:** The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.
+
+**Why it matters:** New development in ethereum og moves $152 million in eth after six years of dormancy.
+
+**Link:** [https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264](https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264) | Source: The Block
+
+**Confidence:** MED
+
+
+### 4. SOL Strategies borrowed millions to buy Solana and is now selling it at a fraction of the price
+
+**Summary:** At the latest disclosed sale price, a hypothetical year of gross staking rewards would be worth about 42% of the planned $2.5 million principal payment.
+
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
+
+**Link:** [https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/](https://cryptoslate.com/sol-strategies-borrowed-millions-to-buy-solana-and-is-now-selling-it-at-a-fraction-of-the-price/) | Source: CryptoSlate
+
+**Confidence:** MED
+
+
+### 5. Circle’s USDC infrastructure gives Solana an edge in funding cross-chain payments
+
+**Summary:** The source-chain wait affects payments that need a fresh standard deposit.
+
+**Why it matters:** Senders with enough USDC already in Gateway can move straight to transfer authorization.
+
+**Link:** [https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/](https://cryptoslate.com/circles-usdc-infrastructure-gives-solana-an-edge-in-funding-cross-chain-payments/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Markets / Tech / Finance
 
-### 1. The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation
+### 1. Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection
 
-**Summary:** Legal analysis requires the statute text in force on the relevant date.
+**Summary:** Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset.
 
-**Why it matters:** In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late.
+**Why it matters:** Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from
 
-**Link:** [http://arxiv.org/abs/2612.35459v1](http://arxiv.org/abs/2612.35459v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates`
-
-
-### 2. Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more
-
-**Summary:** The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks.
-
-**Why it matters:** Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 billion at an average price
-
-**Link:** [https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324](https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324) | Source: The Block
+**Link:** [http://arxiv.org/abs/2612.37660v1](http://arxiv.org/abs/2612.37660v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `Rates`
 
 
-### 3. The Dimension-Free Query Complexity of Exact Gaussian Tilting
+### 2. A Fully Black-Box Separation of Key Agreement from Ideal Secret-Key Pseudorandom Codes
 
-**Summary:** How much more expensive is exact sampling than sampling with total variation error $0.99$?
+**Summary:** A secret-key pseudorandom code (PRC) is a keyed error-correcting scheme in which any polynomial number of encodings are computationally indistinguishable from uniform.
 
-**Why it matters:** Can we sample from Gaussian tilted measures at the same cost no matter the dimension?
+**Why it matters:** Most known constructions rely on structured assumptions, such as LPN or LWE, that also imply public-key encryption (PKE), whereas Garg, Gunn, and Wang (TCC 2025) showed that black-box access to generi
 
-**Link:** [http://arxiv.org/abs/2612.35381v1](http://arxiv.org/abs/2612.35381v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37351v1](http://arxiv.org/abs/2612.37351v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 3. SITA Anonymizer: A tool for data anonymization
+
+**Summary:** The growing availability of public datasets has amplified concerns about the online exposure of personal data.
+
+**Why it matters:** In response to that, privacy regulations such as GDPR in Europe and LGPD in Brazil have established strict guidelines for the handling of personal information.
+
+**Link:** [http://arxiv.org/abs/2612.37105v1](http://arxiv.org/abs/2612.37105v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 4. Fetching and streaming user-provided URLs with safehttpx
+
+**Summary:** Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.
+
+**Why it matters:** You need to consider attacks like Server-side request forgery, where an attacker uses your server to proxy access to something they
+
+**Link:** [https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-### 4. Demand-Private Coded Caching in the Large-Cache Regime
+### 5. Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies
 
-**Summary:** How much cache memory is needed to attain the single-user cut-set bound when each user's demand must remain private from every other user?
+**Summary:** Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation.
 
-**Why it matters:** We study a server holding N independent files and serving K non-colluding users, each with normalized cache size M.
+**Why it matters:** These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race.
 
-**Link:** [http://arxiv.org/abs/2612.34606v1](http://arxiv.org/abs/2612.34606v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37735v1](http://arxiv.org/abs/2612.37735v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 5. Radiant World Founder on Fraud Allegations
-
-**Summary:** Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity frauds since Enron.
-
-**Why it matters:** But in a TV interview with Bloomberg's Francine Lacqua he's claimed that fake invoices aren't fraud, and alleged that Glencore instructed his staff to fabricate documents, a claim also made in court f
-
-**Link:** [https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video](https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video) | Source: Bloomberg Markets
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
 ## Deep Cuts
 
-### 1. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space
+### 1. VoxWM: A Self-Evolving Voxel World Model
 
-**Summary:** Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code with
+**Summary:** Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounde
 
-**Why it matters:** Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 5.9$ pp
+**Why it matters:** We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface.
 
-**Link:** [http://arxiv.org/abs/2612.35476v1](http://arxiv.org/abs/2612.35476v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37697v1](http://arxiv.org/abs/2612.37697v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED
 
 
-### 2. Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task
+### 2. ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding
 
-**Summary:** Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability.
+**Summary:** Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior.
 
-**Why it matters:** However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across disparate tasks obscure whether this discre
+**Why it matters:** Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries.
 
-**Link:** [http://arxiv.org/abs/2612.35319v1](http://arxiv.org/abs/2612.35319v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.37644v1](http://arxiv.org/abs/2612.37644v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping
+
+**Summary:** World-model planners choose a robot's actions by refining candidate action sequences over a fixed number of search rounds, and each round evaluates every candidate with the world model.
+
+**Why it matters:** However, additional rounds can keep lowering the predicted goal cost while the executed plan gets worse.
+
+**Link:** [http://arxiv.org/abs/2612.37619v1](http://arxiv.org/abs/2612.37619v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation
+
+**Summary:** We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments.
+
+**Why it matters:** AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total.
+
+**Link:** [http://arxiv.org/abs/2612.37602v1](http://arxiv.org/abs/2612.37602v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
+
+**Summary:** Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge.
+
+**Why it matters:** GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success.
+
+**Link:** [http://arxiv.org/abs/2612.37570v1](http://arxiv.org/abs/2612.37570v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity
-
-**Summary:** One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers.
-
-**Why it matters:** Current creativity benchmarks for large language models (LLMs) vary none of these factors.
-
-**Link:** [http://arxiv.org/abs/2612.35267v1](http://arxiv.org/abs/2612.35267v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 4. REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents
-
-**Summary:** AI agents execute code, commands, and API calls chosen by an LLM.
-
-**Why it matters:** Prompt injection or hallucination can steer the LLM's decisions toward malicious actions.
-
-**Link:** [http://arxiv.org/abs/2612.34437v1](http://arxiv.org/abs/2612.34437v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 5. When Text Dominates: Understanding and Designing Dual-Key Backdoors in MLLMs
-
-**Summary:** Dual-key backdoors in multimodal large language models (MLLMs) aim to elicit an attacker-chosen response only when image and text triggers appear together.
-
-**Why it matters:** We investigate whether this joint requirement can be learned with low-amplitude universal adversarial perturbations (UAPs) that limit visible image changes.
-
-**Link:** [http://arxiv.org/abs/2612.34403v1](http://arxiv.org/abs/2612.34403v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-22. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-23. Items are ranked by automated relevance scoring; verify before acting.*
