@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-25
+# Daily Edge Brief — 2026-12-26
 
 ## TL;DR
 
-- arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperfor [LLM] [Reasoning] [Open Source]
-- Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. [LLM] [Reasoning] [DeFi]
-- Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human expe [LLM] [Reasoning] [Multimodal]
-- Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. 
-- Can an agent solve the same logic puzzle from a floor plan and from a written description of it? [Reasoning] [Multimodal]
-- World models predict how a scene progresses given actions, instructions, or goals. [LLM] [DeFi]
+- arXiv:2612.40271v1 Announce Type: new Abstract: Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. 
+- arXiv:2612.40227v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. [Reasoning]
+- arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. [Robotics]
+- arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. [LLM] [Reasoning] [Multimodal]
+- arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. 
+- arXiv:2612.40103v1 Announce Type: new Abstract: Linear bandits have been extensively studied due to their broad applications and solid theoretical foundations. 
 
 ## AI Research
 
-### 1. Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics
+### 1. Certified Robustness for Deep Reinforcement Learning: A Survey
 
-**Summary:** arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperfor
+**Summary:** arXiv:2612.40271v1 Announce Type: new Abstract: Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems.
 
-**Why it matters:** We introduce MAS-Babel, an open-source library of common multi-agent architectures, and use it to compare MAS with single models on benchmarks of theoretical physics (quantum field t
+**Why it matters:** Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals.
 
-**Link:** [https://arxiv.org/abs/2612.38051](https://arxiv.org/abs/2612.38051) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.40271](https://arxiv.org/abs/2612.40271) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Open Source`
-
-
-### 2. Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
-
-**Summary:** Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text.
-
-**Why it matters:** Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.
-
-**Link:** [http://arxiv.org/abs/2612.41432v1](http://arxiv.org/abs/2612.41432v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `DeFi`
+**Confidence:** MED
 
 
-### 3. CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows
+### 2. Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution
 
-**Summary:** Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human expe
+**Summary:** arXiv:2612.40227v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers.
 
-**Why it matters:** We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints fo
+**Why it matters:** Existing frameworks rely on the Solver's majority vote for pseudo-labels; this signal often fails on hard boundary problems and trains the model on shared errors.
 
-**Link:** [http://arxiv.org/abs/2612.41332v1](http://arxiv.org/abs/2612.41332v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.40227](https://arxiv.org/abs/2612.40227) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Reasoning`
+
+
+### 3. Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves
+
+**Summary:** arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics.
+
+**Why it matters:** These traditions remain largely disconnected, particularly where an optimum is followed by declining performance.
+
+**Link:** [https://arxiv.org/abs/2612.39836](https://arxiv.org/abs/2612.39836) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 4. Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images
+
+**Summary:** arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning.
+
+**Why it matters:** In this work, we show that image quality is a key factor in understanding this discrepancy.
+
+**Link:** [https://arxiv.org/abs/2612.40152](https://arxiv.org/abs/2612.40152) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 4. Patch-Conditioned Regression Recovery from Partial Success in Coding Agents
+### 5. Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions
 
-**Summary:** Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue.
+**Summary:** arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity.
 
-**Why it matters:** Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that prev
+**Why it matters:** Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice.
 
-**Link:** [http://arxiv.org/abs/2612.41320v1](http://arxiv.org/abs/2612.41320v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.39812](https://arxiv.org/abs/2612.39812) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
-
-
-### 5. MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions
-
-**Summary:** Can an agent solve the same logic puzzle from a floor plan and from a written description of it?
-
-**Why it matters:** MurdokuBench pairs these views on 1,000 puzzles and includes 60 larger text puzzles.
-
-**Link:** [http://arxiv.org/abs/2612.41301v1](http://arxiv.org/abs/2612.41301v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Reasoning` `Multimodal`
 
 
 ## Crypto / Web3
 
-### 1. Strongly Language-Centric Causal World Models
+### 1. Hybrid Linear Bandits with Biased Offline Data
 
-**Summary:** World models predict how a scene progresses given actions, instructions, or goals.
+**Summary:** arXiv:2612.40103v1 Announce Type: new Abstract: Linear bandits have been extensively studied due to their broad applications and solid theoretical foundations.
 
-**Why it matters:** Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip.
+**Why it matters:** However, purely online algorithms often suffer from high exploration costs, while purely offline approaches critically depend on the quality of offline data.
 
-**Link:** [http://arxiv.org/abs/2612.41447v1](http://arxiv.org/abs/2612.41447v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 2. An AES Based Secured Off-Chain Storage Layer for Three Tier IoT Framework
-
-**Summary:** The three-tiered IoT-blockchain structure of Laskar et al.
-
-**Why it matters:** is able to effectively isolate the Tier 1 constrained sensing devices, the Tier 2 gateway/validator nodes that have the PBFT consensus, and the Tier 3 off-chain payload storage.
-
-**Link:** [http://arxiv.org/abs/2612.41093v1](http://arxiv.org/abs/2612.41093v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
-
-
-### 3. Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement
-
-**Summary:** Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024.
-
-**Why it matters:** We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware.
-
-**Link:** [http://arxiv.org/abs/2612.41225v1](http://arxiv.org/abs/2612.41225v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.40103](https://arxiv.org/abs/2612.40103) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 4. A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS
+### 2. Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning
 
-**Summary:** Land registry systems are critical e-government services for protecting property rights and ensuring transaction security.
+**Summary:** arXiv:2612.40257v1 Announce Type: new Abstract: Selecting an optimal transfer path, defined by which intermediate domains to visit and in what order, is crucial yet underexplored in Gradual Domain Adaptation (GDA), as it strongly influences stability
 
-**Why it matters:** Traditional centralised, database-based systems have significant disadvantages, such as a single point of failure, the risk of data manipulation, and limited auditability.
+**Why it matters:** Prior works typically fix both the number and the ordering of domains, leading to a tradeoff between adaptation efficiency and cumulative error.
 
-**Link:** [http://arxiv.org/abs/2612.40962v1](http://arxiv.org/abs/2612.40962v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.40257](https://arxiv.org/abs/2612.40257) | Source: cs.LG updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Regulation` `Robotics`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+### 3. What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval
 
-**Summary:** Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.
+**Summary:** arXiv:2612.40094v1 Announce Type: new Abstract: Conversational assistants must select useful evidence from growing interaction histories without unnecessarily increasing inference cost.
 
-**Why it matters:** In today's Datasette Advent video Alex shows how it works, its integration
+**Why it matters:** We study candidate availability, reranking, and memory representation under history-content budgets of 512--8192 tokens on LongMemEval and LoCoMo.
 
-**Link:** [https://simonwillison.net/2026/Dec/24/dbshare-town/](https://simonwillison.net/2026/Dec/24/dbshare-town/) | Source: Simon Willison's Weblog
+**Link:** [https://arxiv.org/abs/2612.40094](https://arxiv.org/abs/2612.40094) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 4. Cryptocurrency Prices, Live Charts, Market Cap, News - Crypto.com ...
+
+**Summary:** View cryptocurrency prices, market cap, live charts, trading volume, and key metrics for Bitcoin, Ethereum, XRP, Solana and 400+ …Read more
+
+**Why it matters:** New development in cryptocurrency prices, live charts, market cap, news - crypto.com ....
+
+**Link:** [https://crypto.com/en/price](https://crypto.com/en/price) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds
+
+**Summary:** arXiv:2612.39938v1 Announce Type: new Abstract: We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space.
+
+**Why it matters:** Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints.
+
+**Link:** [https://arxiv.org/abs/2612.39938](https://arxiv.org/abs/2612.39938) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production
+### 1. Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution
 
-**Summary:** arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case.
+**Summary:** arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i {N}_0$ stale operations.
 
-**Why it matters:** We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort.
+**Why it matters:** We study worst-case recovery and post-hoc fault-support attribution under budgets $K {N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality.
 
-**Link:** [https://arxiv.org/abs/2612.38007](https://arxiv.org/abs/2612.38007) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Security` `Scaling` `Regulation`
-
-
-### 2. Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent
-
-**Summary:** We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes.
-
-**Why it matters:** We prove that the optimal dimension-free anytime rate is $( t)/t$ for both deterministic and stochastic subgradients.
-
-**Link:** [http://arxiv.org/abs/2612.41420v1](http://arxiv.org/abs/2612.41420v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 3. A Privacy-Preserving Framework using Non-Interactive Proofs of Knowledge for End-to-End Secure Authentication in Open Banking
-
-**Summary:** Open Banking exposes customer-permissioned accounts to licensed third parties through application programming interfaces (APIs), yet customers often authenticate with stored passwords or bearer artifacts that impersonate their holder when stolen.
-
-**Why it matters:** NIPoK-SE is a privacy-preserving framework that removes this class of credential: the customer proves knowledge of a long-term secret with a Schnorr non-interactive proof of knowledge (NIPoK) over edw
-
-**Link:** [http://arxiv.org/abs/2612.41413v1](http://arxiv.org/abs/2612.41413v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
-
-
-### 4. Finite Groups have no Nontrivial Periodic Automorphism Towers
-
-**Summary:** We show that, up to isomorphism, the automorphism tower ${Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant.
-
-**Why it matters:** This answers a question of Simon Thomas in the negative.
-
-**Link:** [http://arxiv.org/abs/2612.41408v1](http://arxiv.org/abs/2612.41408v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints
-
-**Summary:** In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori.
-
-**Why it matters:** We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and co
-
-**Link:** [http://arxiv.org/abs/2612.41198v1](http://arxiv.org/abs/2612.41198v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.40230](https://arxiv.org/abs/2612.40230) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
+### 2. Freeze the Evidence: Bounding Sensitive-Record Exposure in Context-Dependent Release of Mobile Location Data
+
+**Summary:** An employee may share her location history with a supervisor while withholding records made at home.
+
+**Why it matters:** Which records can the supervisor obtain through repeated requests?
+
+**Link:** [http://arxiv.org/abs/2612.40818v1](http://arxiv.org/abs/2612.40818v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 3. Extended Resilience and Walsh-Support Constructions of Boolean Functions
+
+**Summary:** This article investigates how local modifications of Boolean functions affect their Walsh support and their resilience.
+
+**Why it matters:** We first analyze how small perturbations in the truth table of well-known functions, such as linear and majority functions, can produce new Walsh supports with controlled structure.
+
+**Link:** [http://arxiv.org/abs/2612.40694v1](http://arxiv.org/abs/2612.40694v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 4. Pelican brass band Christmas carols
+
+**Summary:** For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.
+
+**Why it matters:** <img alt="Screenshot of an interactive Pelican carol concert.
+
+**Link:** [https://simonwillison.net/2026/Dec/25/pelican-brass-band/](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) | Source: Simon Willison's Weblog
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 5. WIRED - The Latest in Technology, Science, Culture and Business
+
+**Summary:** Tech bros, it seems, are yearning for something bigger.
+
+**Why it matters:** A metal musician and physics professor built a quantum guitar, the sound of which is …
+
+**Link:** [https://www.wired.com/](https://www.wired.com/) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
 ## Deep Cuts
 
-### 1. Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits
+### 1. A Policy-Driven Automated Red-Teaming Framework for Large Language Models
 
-**Summary:** arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible.
+**Summary:** arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare.
 
-**Why it matters:** However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging.
+**Why it matters:** We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response as
 
-**Link:** [https://arxiv.org/abs/2612.37982](https://arxiv.org/abs/2612.37982) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.39937](https://arxiv.org/abs/2612.39937) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 2. Interpreting a multi-device brain foundation model with the Jacobian lens
+
+**Summary:** arXiv:2612.39959v1 Announce Type: new Abstract: Brain activity can be measured with a range of recording devices, e.g.~electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-inf
+
+**Why it matters:** Although these can provide complementary views of the same underlying neural processes, analysis methods have largely been developed for each device in isolation.
+
+**Link:** [https://arxiv.org/abs/2612.39959](https://arxiv.org/abs/2612.39959) | Source: cs.LG updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. Grid Optimization Foundational Models with Multi-Task Pre-Training
+
+**Summary:** arXiv:2612.39979v1 Announce Type: new Abstract: Recent research on neural grid optimization has received considerable attention due to the promise of producing solutions of reasonable accuracy at orders-of-magnitude speedup compared to classical meth
+
+**Why it matters:** The vast majority of prior work in this field considers the classical Optimal Power Flow formulation, though Transmission System Operators (TSOs) have to solve many other optimization problems when pl
+
+**Link:** [https://arxiv.org/abs/2612.39979](https://arxiv.org/abs/2612.39979) | Source: cs.LG updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Small Language Models as Autonomous Operational Agents
+### 4. State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs
 
-**Summary:** arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model.
+**Summary:** arXiv:2612.40097v1 Announce Type: new Abstract: LLM agents build on prior work, whether resuming their own tasks or collaborating with others.
 
-**Why it matters:** We ask whether an 8B model can instead hold the planning role in a production incident-response pipeline, for a domain absent from public pretraining corpora.
+**Why it matters:** Natural language offers a flexible way to carry working state across stages.
 
-**Link:** [https://arxiv.org/abs/2612.38017](https://arxiv.org/abs/2612.38017) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 3. Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows
-
-**Summary:** arXiv:2612.38231v1 Announce Type: new Abstract: Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT).
-
-**Why it matters:** It targets scientific knowledge, complex reasoning, and problem solving.
-
-**Link:** [https://arxiv.org/abs/2612.38231](https://arxiv.org/abs/2612.38231) | Source: cs.AI updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Reasoning`
-
-
-### 4. Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
-
-**Summary:** Large language model (LLM) coding agents retrieve records of earlier issues as memory.
-
-**Why it matters:** An unsuitable record can make an agent fail tasks it would solve alone.
-
-**Link:** [http://arxiv.org/abs/2612.41406v1](http://arxiv.org/abs/2612.41406v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.40097](https://arxiv.org/abs/2612.40097) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 5. Rethinking Abstraction in AI
+### 5. Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift
 
-**Summary:** arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important.
+**Summary:** arXiv:2612.40208v1 Announce Type: new Abstract: Knowledge editing for large language models is usually developed and evaluated in isolated settings.
 
-**Why it matters:** Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction.
+**Why it matters:** In multi-agent systems, role instructions and peer messages change the retrieval context, and thus edits that succeed on clean prompts can fail during interaction.
 
-**Link:** [https://arxiv.org/abs/2612.37879](https://arxiv.org/abs/2612.37879) | Source: cs.AI updates on arXiv.org
+**Link:** [https://arxiv.org/abs/2612.40208](https://arxiv.org/abs/2612.40208) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-25. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-26. Items are ranked by automated relevance scoring; verify before acting.*
