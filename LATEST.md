@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-27
+# Daily Edge Brief — 2026-12-28
 
 ## TL;DR
 
-- Hard research problems are solved over the long term. [LLM]
-- A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. [LLM] [Regulation]
-- Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. [LLM] [Scaling] [Open Source]
-- Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. 
-- Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. [LLM]
-- SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market. 
+- Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. [LLM]
+- Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. [LLM]
+- Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. [LLM]
+- MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. 
+- Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. 
+- DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens. [LLM] [DeFi]
 
 ## AI Research
 
-### 1. Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
+### 1. MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution
 
-**Summary:** Hard research problems are solved over the long term.
+**Summary:** Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.
 
-**Why it matters:** A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed.
+**Why it matters:** Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations.
 
-**Link:** [http://arxiv.org/abs/2612.41435v1](http://arxiv.org/abs/2612.41435v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41428v1](http://arxiv.org/abs/2612.41428v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses
+### 2. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
 
-**Summary:** A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools.
+**Summary:** Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.
 
-**Why it matters:** Prior work has proposed defenses for such components, but most apply to a single carrier.
+**Why it matters:** We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages.
 
-**Link:** [http://arxiv.org/abs/2612.41397v1](http://arxiv.org/abs/2612.41397v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41368v1](http://arxiv.org/abs/2612.41368v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 3. NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale
-
-**Summary:** Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates.
-
-**Why it matters:** For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming.
-
-**Link:** [http://arxiv.org/abs/2612.41334v1](http://arxiv.org/abs/2612.41334v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Open Source`
+**Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning
+### 3. CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
 
-**Summary:** Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics.
+**Summary:** Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising.
 
-**Why it matters:** The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies.
+**Why it matters:** At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE.
 
-**Link:** [http://arxiv.org/abs/2612.41298v1](http://arxiv.org/abs/2612.41298v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41338v1](http://arxiv.org/abs/2612.41338v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Distance based feature selection for microRNA-cancer classification
+
+**Summary:** MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging.
+
+**Why it matters:** We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies.
+
+**Link:** [http://arxiv.org/abs/2612.41404v1](http://arxiv.org/abs/2612.41404v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 5. Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs
+### 5. Improved Analysis of Stein Variational Gradient Descent
 
-**Summary:** Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints.
+**Summary:** Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates.
 
-**Why it matters:** To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework.
+**Why it matters:** Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, which
 
-**Link:** [http://arxiv.org/abs/2612.41272v1](http://arxiv.org/abs/2612.41272v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41400v1](http://arxiv.org/abs/2612.41400v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half
+### 1. Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
 
-**Summary:** SoFiUSD and USDGO together gained $686.7 million in 30 days, masking losses across the rest of the market.
+**Summary:** DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens.
 
 **Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/](https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-half/) | Source: CryptoSlate
+**Link:** [https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/](https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi`
+
+
+### 2. Publishing Git repos with a static site generator
+
+**Summary:** Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's "dumb protocol", which supports serving a read-only copy of a
+
+**Why it matters:** New development in publishing git repos with a static site generator.
+
+**Link:** [https://simonwillison.net/2026/Dec/27/git-repos-static/](https://simonwillison.net/2026/Dec/27/git-repos-static/) | Source: Simon Willison's Weblog
 
 **Confidence:** MED
 
 
-### 2. Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack
+### 3. Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown
 
-**Summary:** This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.
+**Summary:** Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.
 
-**Why it matters:** New development in crypto’s 12 biggest stories of 2026.
+**Why it matters:** New development in bitcoin etfs see $282 million christmas eve rebound while zcash’s fund takes the crown.
 
-**Link:** [https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061](https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061) | Source: The Block
-
-**Confidence:** MED | **Tags:** `Security` `DeFi`
-
-
-### 3. Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place
-
-**Summary:** Ethereum pools quoted about $2.71 million in USDC for 2.75 million USAT in a Dec.
-
-**Why it matters:** 25 simulation.
-
-**Link:** [https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/](https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/) | Source: CryptoSlate
+**Link:** [https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. Robotics | Definition, Components, Unimate, Applications, & Facts ...
+### 4. $1,534.87 Ethereum Price (ETH/USD) Today | Live Chart - Binance
 
-**Summary:** 6 days ago · Robotics research continues to focus on improving autonomy, adaptability, and human-robot interaction.
+**Summary:** 12 hours ago · Ethereum is used for smart contracts and decentralized applications (dApps).
 
-**Why it matters:** Advances in …Read more
+**Why it matters:** It enables activities like DeFi …
 
-**Link:** [https://www.britannica.com/technology/robotics](https://www.britannica.com/technology/robotics) | Source: DuckDuckGo
+**Link:** [https://www.binance.com/en/price/ethereum](https://www.binance.com/en/price/ethereum) | Source: DuckDuckGo
 
-**Confidence:** MED | **Tags:** `DeFi` `Robotics`
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. What is Ethereum? (A Complete Guide) | ⁦ethereum.org⁩
+### 5. Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever
 
-**Summary:** Aug 20, 2026 · Ethereum is a decentralized blockchain network and software development platform, powered by the cryptocurrency …
+**Summary:** Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.
 
-**Why it matters:** New development in what is ethereum? (a complete guide) | ⁦ethereum.org⁩.
+**Why it matters:** New development in bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever.
 
-**Link:** [https://ethereum.org/what-is-ethereum/](https://ethereum.org/what-is-ethereum/) | Source: DuckDuckGo
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880) | Source: The Block
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Top Construction Physics Posts of 2026, and Suggest a Post Idea
+### 1. Federal Reserve Bank of Dallas - Dallasfed.org
 
-**Summary:** Construction Physics is taking a brief holiday break from the normal reading list this week.
+**Summary:** As part of the nation's central bank, the Dallas Fed plays an important role in monetary policy, bank supervision and regulation, and the …
 
-**Why it matters:** New development in top construction physics posts of 2026, and suggest a post idea.
+**Why it matters:** New development in federal reserve bank of dallas - dallasfed.org.
 
-**Link:** [https://www.construction-physics.com/p/top-construction-physics-posts-of](https://www.construction-physics.com/p/top-construction-physics-posts-of) | Source: Construction Physics
+**Link:** [https://www.dallasfed.org/](https://www.dallasfed.org/) | Source: DuckDuckGo
 
-**Confidence:** MED
-
-
-### 2. Robotics: Engineering the future of intelligent machines - NSF
-
-**Summary:** Jun 23, 2026 · Robotics technology refers to the broader engineering, software and artificial intelligence systems that make these …Read more
-
-**Why it matters:** New development in robotics.
-
-**Link:** [https://www.nsf.gov/science-matters/robotics-engineering-future-intelligent-machines](https://www.nsf.gov/science-matters/robotics-engineering-future-intelligent-machines) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `Rates` `Regulation`
 
 
-### 3. What is Nuclear Energy? The Science of Nuclear Power
+### 2. NVIDIA Corporation (NVDA) - Yahoo Finance
 
-**Summary:** Nov 11, 2025 · Nuclear energy is a form of energy released from the nucleus, the core of atoms, made up of protons and …
+**Summary:** Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading …Read more
 
-**Why it matters:** New development in what is nuclear energy? the science of nuclear power.
+**Why it matters:** New development in nvidia corporation (nvda) - yahoo finance.
 
-**Link:** [https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power](https://www.iaea.org/newscenter/news/what-is-nuclear-energy-the-science-of-nuclear-power) | Source: DuckDuckGo
+**Link:** [https://finance.yahoo.com/quote/NVDA/](https://finance.yahoo.com/quote/NVDA/) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 4. Meta AI - Your AI Assistant for Images, Shopping and More
+### 3. NVIDIA Corp. (NVDA) Stock Price Today - The Wall Street Journal
 
-**Summary:** Use Meta AI to get things done.
+**Summary:** 3 days ago · View the latest NVIDIA Corp.
 
-**Why it matters:** Create AI-generated images for free, edit photos, shop, find places to go, and get answers to any …
+**Why it matters:** (NVDA) stock price, news, historical charts, analyst ratings and financial information from …Read more
 
-**Link:** [https://www.meta.ai/](https://www.meta.ai/) | Source: DuckDuckGo
+**Link:** [https://www.wsj.com/market-data/stock/nvda?msockid=2b0d6ac0a7e164e3003872fda674659e](https://www.wsj.com/market-data/stock/nvda?msockid=2b0d6ac0a7e164e3003872fda674659e) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
-### 5. Venture: Meta Quest emulator for PC VR
+### 4. NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch
 
-**Summary:** Venture is a Meta Quest emulator for PC VR.
+**Summary:** 1 day ago · NVDA | Complete NVIDIA Corp.
 
-**Why it matters:** Play the Quest games you own on your PC VR headset, on Windows and Linux.
+**Why it matters:** stock news by MarketWatch.
 
-**Link:** [https://venture-emu.org/](https://venture-emu.org/) | Source: DuckDuckGo
+**Link:** [https://www.marketwatch.com/investing/stock/nvda](https://www.marketwatch.com/investing/stock/nvda) | Source: DuckDuckGo
+
+**Confidence:** MED
+
+
+### 5. NVIDIA Corporation Common Stock (NVDA) - Nasdaq
+
+**Summary:** Discover real-time NVIDIA Corporation Common Stock (NVDA) stock prices, quotes, historical data, news, and Insights for informed …Read more
+
+**Why it matters:** New development in nvidia corporation common stock (nvda) - nasdaq.
+
+**Link:** [https://www.nasdaq.com/market-activity/stocks/nvda](https://www.nasdaq.com/market-activity/stocks/nvda) | Source: DuckDuckGo
 
 **Confidence:** MED
 
 
 ## Deep Cuts
 
-### 1. Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation
+### 1. Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It
 
-**Summary:** In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity.
+**Summary:** We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations.
 
-**Why it matters:** Recent studies have explored orthogonal regularization to mitigate this decline.
+**Why it matters:** Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious.
 
-**Link:** [http://arxiv.org/abs/2612.41191v1](http://arxiv.org/abs/2612.41191v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model
-
-**Summary:** Must a large language model (LLM) reason about every individual to simulate a society accurately?
-
-**Why it matters:** We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual.
-
-**Link:** [http://arxiv.org/abs/2612.41259v1](http://arxiv.org/abs/2612.41259v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 3. Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites
-
-**Summary:** LLMs increasingly help both write and review scientific papers.
-
-**Why it matters:** This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work?
-
-**Link:** [http://arxiv.org/abs/2612.41229v1](http://arxiv.org/abs/2612.41229v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41276v1](http://arxiv.org/abs/2612.41276v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Decomposing the Residue of Deletion Requests in Agent Memory
+### 2. Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift
 
-**Summary:** Assistants built on large language model agents keep a long-term memory of what users tell them and keep rewriting it into summaries, entity indexes and inferred conclusions.
+**Summary:** Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution.
 
-**Why it matters:** When a user asks the assistant to delete an entry, the request is honoured only if the deleted fact can no longer be recovered from what the memory retains.
+**Why it matters:** Whether this bandwidth remains suitable under distribution shift is less understood.
 
-**Link:** [http://arxiv.org/abs/2612.41075v1](http://arxiv.org/abs/2612.41075v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41253v1](http://arxiv.org/abs/2612.41253v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
+**Confidence:** MED
 
 
-### 5. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+### 3. SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction
 
-**Summary:** Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.
+**Summary:** Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling.
 
-**Why it matters:** Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and tr
+**Why it matters:** This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles.
 
-**Link:** [http://arxiv.org/abs/2612.41437v1](http://arxiv.org/abs/2612.41437v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.41157v1](http://arxiv.org/abs/2612.41157v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM` `Scaling` `Robotics` `Multimodal`
+**Confidence:** MED
+
+
+### 4. Who Promised What? Role Binding in Three-Bit Messages
+
+**Summary:** A summary can identify who confirmed a booking while leaving the reader unable to tell whether anyone declined.
+
+**Why it matters:** We study a writer that summarizes three suppliers' replies before seeing the reader's question.
+
+**Link:** [http://arxiv.org/abs/2612.41211v1](http://arxiv.org/abs/2612.41211v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Evolving Agent Expertise from Conversational Feedback
+
+**Summary:** Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve.
+
+**Why it matters:** Learning from such feedback is difficult because the signal is both weak and mixed.
+
+**Link:** [http://arxiv.org/abs/2612.41207v1](http://arxiv.org/abs/2612.41207v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-27. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-28. Items are ranked by automated relevance scoring; verify before acting.*
