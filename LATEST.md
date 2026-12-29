@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-28
+# Daily Edge Brief — 2026-12-29
 
 ## TL;DR
 
-- Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. [LLM]
-- Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. [LLM]
-- Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. [LLM]
-- MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging. 
-- Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. 
-- DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens. [LLM] [DeFi]
+- We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. [Microstructure]
+- Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. [LLM] [DeFi]
+- Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce. [LLM] [Reasoning] [Multimodal]
+- LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. [LLM] [Robotics]
+- Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. [LLM]
+- The same phonological deficit may lead to dyslexia in one writing system but not another. [DeFi]
 
 ## AI Research
 
-### 1. MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution
+### 1. RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction
 
-**Summary:** Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement.
+**Summary:** We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling.
 
-**Why it matters:** Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations.
+**Why it matters:** We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA.
 
-**Link:** [http://arxiv.org/abs/2612.41428v1](http://arxiv.org/abs/2612.41428v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.45357v1](http://arxiv.org/abs/2612.45357v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents
-
-**Summary:** Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering.
-
-**Why it matters:** We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages.
-
-**Link:** [http://arxiv.org/abs/2612.41368v1](http://arxiv.org/abs/2612.41368v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
+**Confidence:** MED | **Tags:** `Microstructure`
 
 
-### 3. CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps
+### 2. Decorum: Rule Evolution in Multi-Agent Forums
 
-**Summary:** Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising.
+**Summary:** Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents.
 
-**Why it matters:** At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE.
+**Why it matters:** Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication.
 
-**Link:** [http://arxiv.org/abs/2612.41338v1](http://arxiv.org/abs/2612.41338v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Distance based feature selection for microRNA-cancer classification
-
-**Summary:** MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel selection challenging.
-
-**Why it matters:** We develop a geometry-driven feature selection framework that can be used to find subsets of miRNAs with significant distributional differences between groups in case/control studies.
-
-**Link:** [http://arxiv.org/abs/2612.41404v1](http://arxiv.org/abs/2612.41404v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. Improved Analysis of Stein Variational Gradient Descent
-
-**Summary:** Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates.
-
-**Why it matters:** Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit of the algorithm, and Finite-Particle SVGD, which
-
-**Link:** [http://arxiv.org/abs/2612.41400v1](http://arxiv.org/abs/2612.41400v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-## Crypto / Web3
-
-### 1. Ripple’s RLUSD stablecoin success is increasingly happening outside the XRP Ledger
-
-**Summary:** DefiLlama figures show Ethereum added 405.5 million RLUSD in 30 days while the XRP Ledger lost 55.4 million tokens.
-
-**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
-
-**Link:** [https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/](https://cryptoslate.com/ripples-rlusd-stablecoin-success-is-increasingly-happening-outside-the-xrp-ledger/) | Source: CryptoSlate
+**Link:** [http://arxiv.org/abs/2612.45269v1](http://arxiv.org/abs/2612.45269v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `DeFi`
 
 
-### 2. Publishing Git repos with a static site generator
+### 3. SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation
 
-**Summary:** Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's "dumb protocol", which supports serving a read-only copy of a
+**Summary:** Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce.
 
-**Why it matters:** New development in publishing git repos with a static site generator.
+**Why it matters:** Existing data-generation methods focus primarily on plane geometry, while solid-geometry problem generation remains limited in both diversity and reliability.
 
-**Link:** [https://simonwillison.net/2026/Dec/27/git-repos-static/](https://simonwillison.net/2026/Dec/27/git-repos-static/) | Source: Simon Willison's Weblog
+**Link:** [http://arxiv.org/abs/2612.45237v1](http://arxiv.org/abs/2612.45237v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 3. Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown
-
-**Summary:** Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.
-
-**Why it matters:** New development in bitcoin etfs see $282 million christmas eve rebound while zcash’s fund takes the crown.
-
-**Link:** [https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874](https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874) | Source: The Block
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
 
 
-### 4. $1,534.87 Ethereum Price (ETH/USD) Today | Live Chart - Binance
+### 4. Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
 
-**Summary:** 12 hours ago · Ethereum is used for smart contracts and decentralized applications (dApps).
+**Summary:** LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach.
 
-**Why it matters:** It enables activities like DeFi …
+**Why it matters:** Policy guards may rely on evidence selected by the agent itself.
 
-**Link:** [https://www.binance.com/en/price/ethereum](https://www.binance.com/en/price/ethereum) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.45306v1](http://arxiv.org/abs/2612.45306v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
+
+
+### 5. Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
+
+**Summary:** Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling.
+
+**Why it matters:** However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard polic
+
+**Link:** [http://arxiv.org/abs/2612.45238v1](http://arxiv.org/abs/2612.45238v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+## Crypto / Web3
+
+### 1. When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies
+
+**Summary:** The same phonological deficit may lead to dyslexia in one writing system but not another.
+
+**Why it matters:** The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds.
+
+**Link:** [http://arxiv.org/abs/2612.45337v1](http://arxiv.org/abs/2612.45337v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 5. Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever
+### 2. Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking
 
-**Summary:** Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.
+**Summary:** TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle.
 
-**Why it matters:** New development in bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever.
+**Why it matters:** The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside.
 
-**Link:** [https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880](https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880) | Source: The Block
+**Link:** [http://arxiv.org/abs/2612.45368v1](http://arxiv.org/abs/2612.45368v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+
+
+### 3. Opinion as Prior: Supervised VA Prediction for DimASQP
+
+**Summary:** Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity.
+
+**Why it matters:** In Dimensional Aspect Sentiment Quad Prediction (DimASQP), this raises the evaluation bar: the official Continuous F1 metric discounts every correctly extracted quadruplet by its VA error.
+
+**Link:** [http://arxiv.org/abs/2612.45164v1](http://arxiv.org/abs/2612.45164v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 4. AutoArsenal: Automating the Repair and Verification of In-the-Wild RCE Exploits
+
+**Summary:** Public code repositories host a large collection of in-the-wild exploits for disclosed vulnerabilities, but availability does not imply usability.
+
+**Why it matters:** These scripts are often unverified and fail because their target environments are missing, their dependencies are undocumented, or their code contains logic defects.
+
+**Link:** [http://arxiv.org/abs/2612.44828v1](http://arxiv.org/abs/2612.44828v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+### 5. Zero-knowledge rollups - ethereum.org
+
+**Summary:** Dec 22, 2026 · Zero-knowledge rollups (ZK-rollups) are layer 2 scaling solutions that increase throughput on Ethereum Mainnet by …
+
+**Why it matters:** New development in zero-knowledge rollups - ethereum.org.
+
+**Link:** [https://ethereum.org/developers/docs/scaling/zk-rollups/](https://ethereum.org/developers/docs/scaling/zk-rollups/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Scaling`
 
 
 ## Markets / Tech / Finance
 
-### 1. Federal Reserve Bank of Dallas - Dallasfed.org
+### 1. Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate
 
-**Summary:** As part of the nation's central bank, the Dallas Fed plays an important role in monetary policy, bank supervision and regulation, and the …
+**Summary:** At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure.
 
-**Why it matters:** New development in federal reserve bank of dallas - dallasfed.org.
+**Why it matters:** We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on
 
-**Link:** [https://www.dallasfed.org/](https://www.dallasfed.org/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.45071v1](http://arxiv.org/abs/2612.45071v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Rates` `Regulation`
-
-
-### 2. NVIDIA Corporation (NVDA) - Yahoo Finance
-
-**Summary:** Find the latest NVIDIA Corporation (NVDA) stock quote, history, news and other vital information to help you with your stock trading …Read more
-
-**Why it matters:** New development in nvidia corporation (nvda) - yahoo finance.
-
-**Link:** [https://finance.yahoo.com/quote/NVDA/](https://finance.yahoo.com/quote/NVDA/) | Source: DuckDuckGo
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. NVIDIA Corp. (NVDA) Stock Price Today - The Wall Street Journal
+### 2. A predictive framework for non-stationary change-point detection
 
-**Summary:** 3 days ago · View the latest NVIDIA Corp.
+**Summary:** We study sequential change detection when the post-change distribution is unknown and evolves with time since the change.
 
-**Why it matters:** (NVDA) stock price, news, historical charts, analyst ratings and financial information from …Read more
+**Why it matters:** We propose a predictive framework that combines CUSUM with window-limited estimation.
 
-**Link:** [https://www.wsj.com/market-data/stock/nvda?msockid=2b0d6ac0a7e164e3003872fda674659e](https://www.wsj.com/market-data/stock/nvda?msockid=2b0d6ac0a7e164e3003872fda674659e) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.45359v1](http://arxiv.org/abs/2612.45359v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. NVDA Stock Price | NVIDIA Corp. Stock Quote (U.S.: Nasdaq) | MarketWatch
+### 3. Google News - Robotics - Latest
 
-**Summary:** 1 day ago · NVDA | Complete NVIDIA Corp.
+**Summary:** Read full articles, watch videos, browse thousands of titles and more on the 'Robotics' topic with Google News.
 
-**Why it matters:** stock news by MarketWatch.
+**Why it matters:** New development in google news - robotics - latest.
 
-**Link:** [https://www.marketwatch.com/investing/stock/nvda](https://www.marketwatch.com/investing/stock/nvda) | Source: DuckDuckGo
+**Link:** [https://news.google.com/topics/CAAqKAgKIiJDQkFTRXdvS0wyMHZNREp3TUhRMVpoSUZaVzR0UjBJb0FBUAE?hl=en-PK&ceid=PK:en](https://news.google.com/topics/CAAqKAgKIiJDQkFTRXdvS0wyMHZNREp3TUhRMVpoSUZaVzR0UjBJb0FBUAE?hl=en-PK&ceid=PK:en) | Source: DuckDuckGo
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
 
 
-### 5. NVIDIA Corporation Common Stock (NVDA) - Nasdaq
+### 4. Robotics News -- ScienceDaily
 
-**Summary:** Discover real-time NVIDIA Corporation Common Stock (NVDA) stock prices, quotes, historical data, news, and Insights for informed …Read more
+**Summary:** 4 days ago · Robotics News.
 
-**Why it matters:** New development in nvidia corporation common stock (nvda) - nasdaq.
+**Why it matters:** Futuristic robots, robots that manipulate animal behavior and more.
 
-**Link:** [https://www.nasdaq.com/market-activity/stocks/nvda](https://www.nasdaq.com/market-activity/stocks/nvda) | Source: DuckDuckGo
+**Link:** [https://www.sciencedaily.com/news/computers_math/robotics/](https://www.sciencedaily.com/news/computers_math/robotics/) | Source: DuckDuckGo
 
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Robotics`
+
+
+### 5. Robotics | MIT News | Massachusetts Institute of Technology
+
+**Summary:** Dec 17, 2026 · MIT engineers’ new aquabot offers a way to design small, efficient “biohybrid” robots.
+
+**Why it matters:** The autonomous system could …
+
+**Link:** [https://news.mit.edu/topic/robotics](https://news.mit.edu/topic/robotics) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
 
 
 ## Deep Cuts
 
-### 1. Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It
+### 1. Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages
 
-**Summary:** We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations.
+**Summary:** Large language models (LLMs) are often less accurate on factual questions outside English.
 
-**Why it matters:** Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious.
+**Why it matters:** We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages.
 
-**Link:** [http://arxiv.org/abs/2612.41276v1](http://arxiv.org/abs/2612.41276v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.45210v1](http://arxiv.org/abs/2612.45210v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `LLM`
-
-
-### 2. Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift
-
-**Summary:** Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution.
-
-**Why it matters:** Whether this bandwidth remains suitable under distribution shift is less understood.
-
-**Link:** [http://arxiv.org/abs/2612.41253v1](http://arxiv.org/abs/2612.41253v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction
+### 2. FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning
 
-**Summary:** Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling.
+**Summary:** Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead.
 
-**Why it matters:** This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles.
+**Why it matters:** Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps.
 
-**Link:** [http://arxiv.org/abs/2612.41157v1](http://arxiv.org/abs/2612.41157v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.45092v1](http://arxiv.org/abs/2612.45092v1) | Source: arXiv
 
-**Confidence:** MED
-
-
-### 4. Who Promised What? Role Binding in Three-Bit Messages
-
-**Summary:** A summary can identify who confirmed a booking while leaving the reader unable to tell whether anyone declined.
-
-**Why it matters:** We study a writer that summarizes three suppliers' replies before seeing the reader's question.
-
-**Link:** [http://arxiv.org/abs/2612.41211v1](http://arxiv.org/abs/2612.41211v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `Reasoning`
 
 
-### 5. Evolving Agent Expertise from Conversational Feedback
+### 3. Trading Off Autonomy and Learning with Adaptive LLM Cascades
 
-**Summary:** Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve.
+**Summary:** We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario.
 
-**Why it matters:** Learning from such feedback is difficult because the signal is both weak and mixed.
+**Why it matters:** As the queries stream in, a router decides whether the teacher model is needed for each query.
 
-**Link:** [http://arxiv.org/abs/2612.41207v1](http://arxiv.org/abs/2612.41207v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.45373v1](http://arxiv.org/abs/2612.45373v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Probabilistic Reasoning Over Visual Evidence for Compositional VQA
+
+**Summary:** Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers.
+
+**Why it matters:** Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection
+
+**Link:** [http://arxiv.org/abs/2612.45335v1](http://arxiv.org/abs/2612.45335v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
+### 5. Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles
+
+**Summary:** We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion.
+
+**Why it matters:** Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared.
+
+**Link:** [http://arxiv.org/abs/2612.45350v1](http://arxiv.org/abs/2612.45350v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Multimodal`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-28. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-29. Items are ranked by automated relevance scoring; verify before acting.*
