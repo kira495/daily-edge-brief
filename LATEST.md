@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-29
+# Daily Edge Brief — 2026-12-30
 
 ## TL;DR
 
-- We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. [Microstructure]
-- Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents. [LLM] [DeFi]
-- Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce. [LLM] [Reasoning] [Multimodal]
-- LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. [LLM] [Robotics]
-- Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. [LLM]
-- The same phonological deficit may lead to dyslexia in one writing system but not another. [DeFi]
+- arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. [LLM]
+- arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. 
+- arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. [LLM]
+- Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. [Rates] [Multimodal]
+- Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. [LLM] [Rates] [Scaling]
+- Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines. [Regulation]
 
 ## AI Research
 
-### 1. RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction
+### 1. Compositional Gender Associations in Language Models
 
-**Summary:** We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling.
+**Summary:** arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined.
 
-**Why it matters:** We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA.
+**Why it matters:** We ask whether isolated cue effects suffice to predict the realized association in a joint context.
 
-**Link:** [http://arxiv.org/abs/2612.45357v1](http://arxiv.org/abs/2612.45357v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Microstructure`
-
-
-### 2. Decorum: Rule Evolution in Multi-Agent Forums
-
-**Summary:** Recent work has found that teams of LLM agents can far outperform single agents at a wide range of tasks, yet it remains unclear what is the optimal way to organize these teams of agents.
-
-**Why it matters:** Automated multi-agent system design aims to resolve such challenges by searching over possible organizational structures and agent personas, which define communication.
-
-**Link:** [http://arxiv.org/abs/2612.45269v1](http://arxiv.org/abs/2612.45269v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `DeFi`
-
-
-### 3. SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation
-
-**Summary:** Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions remains scarce.
-
-**Why it matters:** Existing data-generation methods focus primarily on plane geometry, while solid-geometry problem generation remains limited in both diversity and reliability.
-
-**Link:** [http://arxiv.org/abs/2612.45237v1](http://arxiv.org/abs/2612.45237v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 4. Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
-
-**Summary:** LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach.
-
-**Why it matters:** Policy guards may rely on evidence selected by the agent itself.
-
-**Link:** [http://arxiv.org/abs/2612.45306v1](http://arxiv.org/abs/2612.45306v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Robotics`
-
-
-### 5. Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
-
-**Summary:** Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling.
-
-**Why it matters:** However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard polic
-
-**Link:** [http://arxiv.org/abs/2612.45238v1](http://arxiv.org/abs/2612.45238v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.41493](https://arxiv.org/abs/2612.41493) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
+
+
+### 2. Solo or Spawn: Do Coding Agents Delegate When It Pays Off?
+
+**Summary:** arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents.
+
+**Why it matters:** However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money.
+
+**Link:** [https://arxiv.org/abs/2612.41716](https://arxiv.org/abs/2612.41716) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 3. AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement
+
+**Summary:** arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates.
+
+**Why it matters:** Can LLM agents make these decisions effectively?
+
+**Link:** [https://arxiv.org/abs/2612.41495](https://arxiv.org/abs/2612.41495) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+
+**Summary:** Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.
+
+**Why it matters:** We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-C
+
+**Link:** [http://arxiv.org/abs/2612.47157v1](http://arxiv.org/abs/2612.47157v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates` `Multimodal`
+
+
+### 5. Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
+
+**Summary:** Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system.
+
+**Why it matters:** Ideally, each of these instances needs safety guardrails trained centrally on labelled data.
+
+**Link:** [http://arxiv.org/abs/2612.47121v1](http://arxiv.org/abs/2612.47121v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Rates` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies
+### 1. Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment
 
-**Summary:** The same phonological deficit may lead to dyslexia in one writing system but not another.
+**Summary:** Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines.
 
-**Why it matters:** The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds.
+**Why it matters:** However, every block's state changes must also be Merkleized: its write set is applied to an authenticated tree whose root must be included in the block, a step that lies on the critical path of block
 
-**Link:** [http://arxiv.org/abs/2612.45337v1](http://arxiv.org/abs/2612.45337v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.47003v1](http://arxiv.org/abs/2612.47003v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `DeFi`
-
-
-### 2. Securing TEE-I/O Device Firmware through Lifecycle Conformance Checking
-
-**Summary:** TEE-I/O admits PCIe devices, such as GPUs, into the trust boundary of a confidential virtual machine, and admission rests on device firmware correctly enforcing the TDISP lifecycle.
-
-**Why it matters:** The TDISP specification defines this lifecycle but not where in the firmware its state and decisions should reside.
-
-**Link:** [http://arxiv.org/abs/2612.45368v1](http://arxiv.org/abs/2612.45368v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `DeFi` `Regulation`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 3. Opinion as Prior: Supervised VA Prediction for DimASQP
+### 2. Quantum polarization in the full natural regime
 
-**Summary:** Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity.
+**Summary:** The complexity class Quantum Statistical Zero-Knowledge ($ QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance.
 
-**Why it matters:** In Dimensional Aspect Sentiment Quad Prediction (DimASQP), this raises the evaluation bar: the official Continuous F1 metric discounts every correctly extracted quadruplet by its VA error.
+**Why it matters:** The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $ QSZK$-complete problem.
 
-**Link:** [http://arxiv.org/abs/2612.45164v1](http://arxiv.org/abs/2612.45164v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.46995v1](http://arxiv.org/abs/2612.46995v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 4. AutoArsenal: Automating the Repair and Verification of In-the-Wild RCE Exploits
+### 3. Classical Verification of Quantum Sampling with Negligible Error
 
-**Summary:** Public code repositories host a large collection of in-the-wild exploits for disclosed vulnerabilities, but availability does not imply usability.
+**Summary:** We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover.
 
-**Why it matters:** These scripts are often unverified and fail because their target environments are missing, their dependencies are undocumented, or their code contains logic defects.
+**Why it matters:** Most existing protocols only verify decision problems, where the correct output is a single deterministic bit.
 
-**Link:** [http://arxiv.org/abs/2612.44828v1](http://arxiv.org/abs/2612.44828v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.46937v1](http://arxiv.org/abs/2612.46937v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED | **Tags:** `Regulation`
 
 
-### 5. Zero-knowledge rollups - ethereum.org
+### 4. Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules
 
-**Summary:** Dec 22, 2026 · Zero-knowledge rollups (ZK-rollups) are layer 2 scaling solutions that increase throughput on Ethereum Mainnet by …
+**Summary:** Security teams add exclusions to detection rules to reduce false alarms.
 
-**Why it matters:** New development in zero-knowledge rollups - ethereum.org.
+**Why it matters:** When the rules are public, an attacker can read these exclusions and may use them to avoid detection.
 
-**Link:** [https://ethereum.org/developers/docs/scaling/zk-rollups/](https://ethereum.org/developers/docs/scaling/zk-rollups/) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.46653v1](http://arxiv.org/abs/2612.46653v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Scaling`
+**Confidence:** MED | **Tags:** `Security` `Regulation`
+
+
+### 5. HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading
+
+**Summary:** Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives.
+
+**Why it matters:** However, the full-replication strategy incurs high storage overhead.
+
+**Link:** [http://arxiv.org/abs/2612.46375v1](http://arxiv.org/abs/2612.46375v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
 
 
 ## Markets / Tech / Finance
 
-### 1. Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate
+### 1. Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers
 
-**Summary:** At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure.
+**Summary:** arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent.
 
-**Why it matters:** We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on
+**Why it matters:** We investigate accent bias in English ASR across South and Southeast Asia.
 
-**Link:** [http://arxiv.org/abs/2612.45071v1](http://arxiv.org/abs/2612.45071v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.41478](https://arxiv.org/abs/2612.41478) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `DeFi`
+**Confidence:** MED | **Tags:** `Open Source`
 
 
-### 2. A predictive framework for non-stationary change-point detection
+### 2. EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation
 
-**Summary:** We study sequential change detection when the post-change distribution is unknown and evolves with time since the change.
+**Summary:** arXiv:2612.41846v1 Announce Type: new Abstract: Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections.
 
-**Why it matters:** We propose a predictive framework that combines CUSUM with window-limited estimation.
+**Why it matters:** Automatic factuality verifiers differ substantially in accuracy, latency, and failure modes, yet evaluation pipelines typically rely on a single verifier or incur verification cost before deciding whe
 
-**Link:** [http://arxiv.org/abs/2612.45359v1](http://arxiv.org/abs/2612.45359v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.41846](https://arxiv.org/abs/2612.41846) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 3. Google News - Robotics - Latest
+### 3. Russian and Brazilian draughts are solved
 
-**Summary:** Read full articles, watch videos, browse thousands of titles and more on the 'Robotics' topic with Google News.
+**Summary:** We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win.
 
-**Why it matters:** New development in google news - robotics - latest.
+**Why it matters:** For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions.
 
-**Link:** [https://news.google.com/topics/CAAqKAgKIiJDQkFTRXdvS0wyMHZNREp3TUhRMVpoSUZaVzR0UjBJb0FBUAE?hl=en-PK&ceid=PK:en](https://news.google.com/topics/CAAqKAgKIiJDQkFTRXdvS0wyMHZNREp3TUhRMVpoSUZaVzR0UjBJb0FBUAE?hl=en-PK&ceid=PK:en) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.47009v1](http://arxiv.org/abs/2612.47009v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 4. Robotics News -- ScienceDaily
-
-**Summary:** 4 days ago · Robotics News.
-
-**Why it matters:** Futuristic robots, robots that manipulate animal behavior and more.
-
-**Link:** [https://www.sciencedaily.com/news/computers_math/robotics/](https://www.sciencedaily.com/news/computers_math/robotics/) | Source: DuckDuckGo
-
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED
 
 
-### 5. Robotics | MIT News | Massachusetts Institute of Technology
+### 4. On JEPA Isotropy
 
-**Summary:** Dec 17, 2026 · MIT engineers’ new aquabot offers a way to design small, efficient “biohybrid” robots.
+**Summary:** We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality.
 
-**Why it matters:** The autonomous system could …
+**Why it matters:** By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality.
 
-**Link:** [https://news.mit.edu/topic/robotics](https://news.mit.edu/topic/robotics) | Source: DuckDuckGo
+**Link:** [http://arxiv.org/abs/2612.47036v1](http://arxiv.org/abs/2612.47036v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED
+
+
+### 5. History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing
+
+**Summary:** arXiv:2612.42193v1 Announce Type: new Abstract: A health summary can copy a measurement exactly and file it under the wrong person.
+
+**Why it matters:** We test this distinction in Chinese family health handoffs.
+
+**Link:** [https://arxiv.org/abs/2612.42193](https://arxiv.org/abs/2612.42193) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `DeFi`
 
 
 ## Deep Cuts
 
-### 1. Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages
+### 1. Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
 
-**Summary:** Large language models (LLMs) are often less accurate on factual questions outside English.
+**Summary:** Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes.
 
-**Why it matters:** We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages.
+**Why it matters:** We investigate two innovative approaches to improving ADE extraction.
 
-**Link:** [http://arxiv.org/abs/2612.45210v1](http://arxiv.org/abs/2612.45210v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.47103v1](http://arxiv.org/abs/2612.47103v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Regulation`
+
+
+### 2. When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs
+
+**Summary:** arXiv:2612.41951v1 Announce Type: new Abstract: A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence.
+
+**Why it matters:** We evaluate various Japanese-capable large language models under six inference-time reasoning and debiasing procedures on JBBQ and SOBACO.
+
+**Link:** [https://arxiv.org/abs/2612.41951](https://arxiv.org/abs/2612.41951) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 2. FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning
+### 3. The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers
 
-**Summary:** Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead.
+**Summary:** arXiv:2612.41996v1 Announce Type: new Abstract: Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass.
 
-**Why it matters:** Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps.
+**Why it matters:** Loop-aware methods can overlap early drafts or screened copies with verification.
 
-**Link:** [http://arxiv.org/abs/2612.45092v1](http://arxiv.org/abs/2612.45092v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.41996](https://arxiv.org/abs/2612.41996) | Source: cs.CL updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
 
 
-### 3. Trading Off Autonomy and Learning with Adaptive LLM Cascades
+### 4. Hy3DUniverse: Benchmarking Coding Agents for 3D Creation
 
-**Summary:** We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario.
+**Summary:** arXiv:2612.42043v1 Announce Type: new Abstract: We introduce Hy3DUniverse to explore the current limits of 3D creation by coding agents.
 
-**Why it matters:** As the queries stream in, a router decides whether the teacher model is needed for each query.
+**Why it matters:** Across Blender, Three.js and Unreal Engine, the tasks cover Individual Assets, Scene Composition and Dynamic and Interactive Content.
 
-**Link:** [http://arxiv.org/abs/2612.45373v1](http://arxiv.org/abs/2612.45373v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.42043](https://arxiv.org/abs/2612.42043) | Source: cs.CL updates on arXiv.org
+
+**Confidence:** MED
+
+
+### 5. Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation
+
+**Summary:** arXiv:2612.42150v1 Announce Type: new Abstract: This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations
+
+**Why it matters:** Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based
+
+**Link:** [https://arxiv.org/abs/2612.42150](https://arxiv.org/abs/2612.42150) | Source: cs.CL updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 4. Probabilistic Reasoning Over Visual Evidence for Compositional VQA
-
-**Summary:** Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers.
-
-**Why it matters:** Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection
-
-**Link:** [http://arxiv.org/abs/2612.45335v1](http://arxiv.org/abs/2612.45335v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Reasoning`
-
-
-### 5. Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles
-
-**Summary:** We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion.
-
-**Why it matters:** Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared.
-
-**Link:** [http://arxiv.org/abs/2612.45350v1](http://arxiv.org/abs/2612.45350v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Multimodal`
-
-
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-29. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-30. Items are ranked by automated relevance scoring; verify before acting.*
