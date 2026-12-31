@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2026-12-30
+# Daily Edge Brief — 2026-12-31
 
 ## TL;DR
 
-- arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. [LLM]
-- arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. 
-- arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. [LLM]
-- Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. [Rates] [Multimodal]
-- Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. [LLM] [Rates] [Scaling]
-- Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines. [Regulation]
+- Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. [LLM]
+- Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-spec [LLM]
+- In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). 
+- A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. 
+- When an agent solves a task after an edit to its harness, would it have succeeded anyway? [LLM]
+- Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{ sw}=N_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. 
 
 ## AI Research
 
-### 1. Compositional Gender Associations in Language Models
+### 1. Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation
 
-**Summary:** arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined.
+**Summary:** Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available.
 
-**Why it matters:** We ask whether isolated cue effects suffice to predict the realized association in a joint context.
+**Why it matters:** Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solu
 
-**Link:** [https://arxiv.org/abs/2612.41493](https://arxiv.org/abs/2612.41493) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.49083v1](http://arxiv.org/abs/2612.49083v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 2. Solo or Spawn: Do Coding Agents Delegate When It Pays Off?
+### 2. Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs
 
-**Summary:** arXiv:2612.41716v1 Announce Type: new Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagents.
+**Summary:** Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-spec
 
-**Why it matters:** However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money.
+**Why it matters:** We study three same-model agents on GSM8K and MATH.
 
-**Link:** [https://arxiv.org/abs/2612.41716](https://arxiv.org/abs/2612.41716) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.49102v1](http://arxiv.org/abs/2612.49102v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 3. Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion
+
+**Summary:** In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges).
+
+**Why it matters:** An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances of the observed variables.
+
+**Link:** [http://arxiv.org/abs/2612.49087v1](http://arxiv.org/abs/2612.49087v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement
+### 4. QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
 
-**Summary:** arXiv:2612.41495v1 Announce Type: new Abstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates.
+**Summary:** A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU.
 
-**Why it matters:** Can LLM agents make these decisions effectively?
+**Why it matters:** Most existing methods do so by backpropagating through a learned world model or a differentiable simulator.
 
-**Link:** [https://arxiv.org/abs/2612.41495](https://arxiv.org/abs/2612.41495) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.49114v1](http://arxiv.org/abs/2612.49114v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses
+
+**Summary:** When an agent solves a task after an edit to its harness, would it have succeeded anyway?
+
+**Why it matters:** We independently retest 63 apparent fixes on OfficeQA.
+
+**Link:** [http://arxiv.org/abs/2612.48915v1](http://arxiv.org/abs/2612.48915v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
-
-
-### 4. Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
-
-**Summary:** Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment.
-
-**Why it matters:** We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-C
-
-**Link:** [http://arxiv.org/abs/2612.47157v1](http://arxiv.org/abs/2612.47157v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Multimodal`
-
-
-### 5. Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
-
-**Summary:** Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system.
-
-**Why it matters:** Ideally, each of these instances needs safety guardrails trained centrally on labelled data.
-
-**Link:** [http://arxiv.org/abs/2612.47121v1](http://arxiv.org/abs/2612.47121v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Rates` `Scaling`
 
 
 ## Crypto / Web3
 
-### 1. Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment
+### 1. When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing
 
-**Summary:** Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering, and faster virtual machines.
+**Summary:** Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{ sw}=N_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$.
 
-**Why it matters:** However, every block's state changes must also be Merkleized: its write set is applied to an authenticated tree whose root must be included in the block, a step that lies on the critical path of block
+**Why it matters:** It is widely believed that the loss attains its minimum value of 1 under uniform routing.
 
-**Link:** [http://arxiv.org/abs/2612.47003v1](http://arxiv.org/abs/2612.47003v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 2. Quantum polarization in the full natural regime
-
-**Summary:** The complexity class Quantum Statistical Zero-Knowledge ($ QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance.
-
-**Why it matters:** The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $ QSZK$-complete problem.
-
-**Link:** [http://arxiv.org/abs/2612.46995v1](http://arxiv.org/abs/2612.46995v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.49105v1](http://arxiv.org/abs/2612.49105v1) | Source: arXiv
 
 **Confidence:** MED
 
 
-### 3. Classical Verification of Quantum Sampling with Negligible Error
+### 2. Multiscale Label Manifolds for Label Distribution Learning
 
-**Summary:** We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover.
+**Summary:** Label correlations are widely exploited in label distribution learning (LDL), yet the relationship between two labels can shift or even invert between broad sample groups and finer subgroups.
 
-**Why it matters:** Most existing protocols only verify decision problems, where the correct output is a single deterministic bit.
+**Why it matters:** Standard label manifolds fitted to raw label distributions cannot separate these patterns because larger between-group variations dominate within-group deviations.
 
-**Link:** [http://arxiv.org/abs/2612.46937v1](http://arxiv.org/abs/2612.46937v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.49103v1](http://arxiv.org/abs/2612.49103v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. Tuned to Fail: Attacker-Readable Blind Spots from Tuning Public Detection Rules
-
-**Summary:** Security teams add exclusions to detection rules to reduce false alarms.
-
-**Why it matters:** When the rules are public, an attacker can read these exclusions and may use them to avoid detection.
-
-**Link:** [http://arxiv.org/abs/2612.46653v1](http://arxiv.org/abs/2612.46653v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Security` `Regulation`
+**Confidence:** MED | **Tags:** `Security`
 
 
-### 5. HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading
+### 3. Context-Freeness of Lambek Grammars with Finite Atomic Assumptions
 
-**Summary:** Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives.
+**Summary:** We prove that finitely many atomic assumptions \({p_1,,p_k q}\), \(k1\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski.
 
-**Why it matters:** However, the full-replication strategy incurs high storage overhead.
+**Why it matters:** We allow recursive assumptions and also treat the calculus with brackets.
 
-**Link:** [http://arxiv.org/abs/2612.46375v1](http://arxiv.org/abs/2612.46375v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-## Markets / Tech / Finance
-
-### 1. Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers
-
-**Summary:** arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent.
-
-**Why it matters:** We investigate accent bias in English ASR across South and Southeast Asia.
-
-**Link:** [https://arxiv.org/abs/2612.41478](https://arxiv.org/abs/2612.41478) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED | **Tags:** `Open Source`
-
-
-### 2. EfficientEval: Cost-Aware Pre-Call Routing of Factuality Verifiers for Summary Evaluation
-
-**Summary:** arXiv:2612.41846v1 Announce Type: new Abstract: Offline factuality verification checks each generated summary against its source, so per-summary latency accumulates across large collections.
-
-**Why it matters:** Automatic factuality verifiers differ substantially in accuracy, latency, and failure modes, yet evaluation pipelines typically rely on a single verifier or incur verification cost before deciding whe
-
-**Link:** [https://arxiv.org/abs/2612.41846](https://arxiv.org/abs/2612.41846) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 3. Russian and Brazilian draughts are solved
-
-**Summary:** We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win.
-
-**Why it matters:** For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions.
-
-**Link:** [http://arxiv.org/abs/2612.47009v1](http://arxiv.org/abs/2612.47009v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 4. On JEPA Isotropy
-
-**Summary:** We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality.
-
-**Why it matters:** By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality.
-
-**Link:** [http://arxiv.org/abs/2612.47036v1](http://arxiv.org/abs/2612.47036v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 5. History-Dependent Event Attribution in Chinese Family Health Handoffs: A Paired Evaluation of Relational Lookup and Structured Indexing
-
-**Summary:** arXiv:2612.42193v1 Announce Type: new Abstract: A health summary can copy a measurement exactly and file it under the wrong person.
-
-**Why it matters:** We test this distinction in Chinese family health handoffs.
-
-**Link:** [https://arxiv.org/abs/2612.42193](https://arxiv.org/abs/2612.42193) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.48941v1](http://arxiv.org/abs/2612.48941v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
+### 4. A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks
+
+**Summary:** Modern mobile networks span multiple generations, network domains, and signaling protocols, making asset discovery and security assurance increasingly challenging.
+
+**Why it matters:** This paper presents a knowledge-based framework integrating telecom asset discovery, security control assessment, topology-aware risk analysis, and deterministic remediation through a shared knowledge
+
+**Link:** [http://arxiv.org/abs/2612.48555v1](http://arxiv.org/abs/2612.48555v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 5. Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum
+
+**Summary:** Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.
+
+**Why it matters:** New development in initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to ethereum.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994](https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Security`
+
+
+## Markets / Tech / Finance
+
+### 1. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs
+
+**Summary:** Changing a few pixels can be enough to flip an image classifier's prediction.
+
+**Why it matters:** Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out.
+
+**Link:** [http://arxiv.org/abs/2612.49125v1](http://arxiv.org/abs/2612.49125v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 2. RADAR: Bounded-Leakage Robust Aggregation for Federated Learning via Post-Submission Projection Sampling
+
+**Summary:** Federated learning faces a tension among client-update confidentiality, Byzantine robustness, and per-round efficiency: cryptographic aggregation conceals the signal that robust filtering requires, while robust rules that inspect plaintext updates fo
+
+**Why it matters:** We present RADAR, a role-separated framework that keeps updates masked while exposing limited structure for filtering.
+
+**Link:** [http://arxiv.org/abs/2612.48257v1](http://arxiv.org/abs/2612.48257v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 3. Passive, Active, and Hybrid Mechanisms against Adversarial Clients in Information-Theoretically Private Federated Submodel Learning
+
+**Summary:** Information-Theoretically Private Federated Submodel Learning (IT-PFSL) conceals clients' submodel access patterns from each server, but the same symmetry that enables this privacy also amplifies Byzantine damage because one malicious upload can cont
+
+**Why it matters:** The rollback-only passive baseline recovers prior states but does not remove adversarial clients; in the storage-constrained stress setting, it also loses the required clean anchor and terminates befo
+
+**Link:** [http://arxiv.org/abs/2612.48150v1](http://arxiv.org/abs/2612.48150v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption
+
+**Summary:** Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation.
+
+**Why it matters:** The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering latency and throughput.
+
+**Link:** [http://arxiv.org/abs/2612.49159v1](http://arxiv.org/abs/2612.49159v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. ROBOTS: Your Guide to the World of Robotics
+
+**Summary:** The world's largest catalog of robots, drones, and self-driving cars, with thousands of photos, videos, tech specs, news, and …
+
+**Why it matters:** New development in robots.
+
+**Link:** [https://robotsguide.com/](https://robotsguide.com/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `Robotics`
+
+
 ## Deep Cuts
 
-### 1. Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models
+### 1. PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders
 
-**Summary:** Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes.
+**Summary:** As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demand
 
-**Why it matters:** We investigate two innovative approaches to improving ADE extraction.
+**Why it matters:** However, existing auditing methods, including surface matching, black-box LLM judges, and dense representation probes, generalize poorly to unseen obfuscators or open-vocabul
 
-**Link:** [http://arxiv.org/abs/2612.47103v1](http://arxiv.org/abs/2612.47103v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `LLM` `Regulation`
-
-
-### 2. When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs
-
-**Summary:** arXiv:2612.41951v1 Announce Type: new Abstract: A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence.
-
-**Why it matters:** We evaluate various Japanese-capable large language models under six inference-time reasoning and debiasing procedures on JBBQ and SOBACO.
-
-**Link:** [https://arxiv.org/abs/2612.41951](https://arxiv.org/abs/2612.41951) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.48374v1](http://arxiv.org/abs/2612.48374v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 3. The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers
+### 2. Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget
 
-**Summary:** arXiv:2612.41996v1 Announce Type: new Abstract: Looped transformers apply shared layers repeatedly, exposing tentative predictions before the final pass.
+**Summary:** Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner.
 
-**Why it matters:** Loop-aware methods can overlap early drafts or screened copies with verification.
+**Why it matters:** In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives i
 
-**Link:** [https://arxiv.org/abs/2612.41996](https://arxiv.org/abs/2612.41996) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 4. Hy3DUniverse: Benchmarking Coding Agents for 3D Creation
-
-**Summary:** arXiv:2612.42043v1 Announce Type: new Abstract: We introduce Hy3DUniverse to explore the current limits of 3D creation by coding agents.
-
-**Why it matters:** Across Blender, Three.js and Unreal Engine, the tasks cover Individual Assets, Scene Composition and Dynamic and Interactive Content.
-
-**Link:** [https://arxiv.org/abs/2612.42043](https://arxiv.org/abs/2612.42043) | Source: cs.CL updates on arXiv.org
-
-**Confidence:** MED
-
-
-### 5. Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation
-
-**Summary:** arXiv:2612.42150v1 Announce Type: new Abstract: This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations
-
-**Why it matters:** Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based
-
-**Link:** [https://arxiv.org/abs/2612.42150](https://arxiv.org/abs/2612.42150) | Source: cs.CL updates on arXiv.org
+**Link:** [http://arxiv.org/abs/2612.49041v1](http://arxiv.org/abs/2612.49041v1) | Source: arXiv
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
+### 3. Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control
+
+**Summary:** Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language.
+
+**Why it matters:** We apply it to the behaviour of an agent and ask whether the resulting model can control the agent.
+
+**Link:** [http://arxiv.org/abs/2612.48956v1](http://arxiv.org/abs/2612.48956v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
+
+
+### 4. Loocas: a skillful small looped neural network for global weather forecasting
+
+**Summary:** A numerical weather model forecasts the atmosphere by applying the same equations again and again.
+
+**Why it matters:** Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters.
+
+**Link:** [http://arxiv.org/abs/2612.49145v1](http://arxiv.org/abs/2612.49145v1) | Source: arXiv
+
+**Confidence:** MED
+
+
+### 5. Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification
+
+**Summary:** Template-generated reasoning benchmarks can state in each question the calculation it expects.
+
+**Why it matters:** We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time.
+
+**Link:** [http://arxiv.org/abs/2612.49058v1](http://arxiv.org/abs/2612.49058v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
+
+
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-30. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2026-12-31. Items are ranked by automated relevance scoring; verify before acting.*
