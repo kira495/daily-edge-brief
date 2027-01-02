@@ -1,241 +1,241 @@
-# Daily Edge Brief — 2027-01-01
+# Daily Edge Brief — 2027-01-02
 
 ## TL;DR
 
-- A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark. 
-- Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. [LLM]
-- Language agents use world models to anticipate the consequences of actions, plan, and learn policies. 
-- Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. 
-- Sharing a gradient-boosted regression model can amount to sharing the target values (labels) on which it was trained. 
-- We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. 
+- arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. [LLM] [DeFi] [Multimodal]
+- arXiv:2612.49782v1 Announce Type: new Abstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. 
+- arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. [LLM]
+- arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested  [LLM] [Reasoning]
+- arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. 
+- Oct 16, 2026 · What's DeFi? [DeFi]
 
 ## AI Research
 
-### 1. A NetFlow Benchmark House of Cards? Cumulative Feature Ablation in Intrusion Detection
+### 1. Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs
 
-**Summary:** A field that separates attack traffic from benign traffic in flow-based network intrusion detection can also reflect the service layout or attack schedule of the benchmark.
+**Summary:** arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards.
 
-**Why it matters:** We examine how much of the reported NetFlow score survives the cumulative removal of service and protocol information, stack and application metadata, and absolute capture time.
+**Why it matters:** In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and
 
-**Link:** [http://arxiv.org/abs/2612.50347v1](http://arxiv.org/abs/2612.50347v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49306](https://arxiv.org/abs/2612.49306) | Source: cs.AI updates on arXiv.org
+
+**Confidence:** MED | **Tags:** `LLM` `DeFi` `Multimodal`
+
+
+### 2. Decision instability beyond retrieval metrics in consolidated agent memory
+
+**Summary:** arXiv:2612.49782v1 Announce Type: new Abstract: Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable.
+
+**Why it matters:** We show that retrieval preservation does not imply preservation of the decisions supported by memory.
+
+**Link:** [https://arxiv.org/abs/2612.49782](https://arxiv.org/abs/2612.49782) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+### 3. SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference
 
-**Summary:** Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior.
+**Summary:** arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.
 
-**Why it matters:** We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects.
+**Why it matters:** However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck.
 
-**Link:** [http://arxiv.org/abs/2612.51184v1](http://arxiv.org/abs/2612.51184v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49216](https://arxiv.org/abs/2612.49216) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED | **Tags:** `LLM`
 
 
-### 3. When Does Prediction Help Planning? A Survey of World Models for Language Agents
+### 4. Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices
 
-**Summary:** Language agents use world models to anticipate the consequences of actions, plan, and learn policies.
+**Summary:** arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested 
 
-**Why it matters:** It remains unclear how reliably predictive fidelity guides model selection.
+**Why it matters:** We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenario
 
-**Link:** [http://arxiv.org/abs/2612.51004v1](http://arxiv.org/abs/2612.51004v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49335](https://arxiv.org/abs/2612.49335) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED
-
-
-### 4. OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning
-
-**Summary:** Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound.
-
-**Why it matters:** Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation befo
-
-**Link:** [http://arxiv.org/abs/2612.50992v1](http://arxiv.org/abs/2612.50992v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 5. Share the Model, Share the Labels: Gradient-Boosted Trees Can Reveal Their Training Targets
+### 5. Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control
 
-**Summary:** Sharing a gradient-boosted regression model can amount to sharing the target values (labels) on which it was trained.
+**Summary:** arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior.
 
-**Why it matters:** Each leaf value is computed from an average over a group of training rows, which seems to hide the individual values.
+**Why it matters:** We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play.
 
-**Link:** [http://arxiv.org/abs/2612.50309v1](http://arxiv.org/abs/2612.50309v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49391](https://arxiv.org/abs/2612.49391) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
 ## Crypto / Web3
 
-### 1. A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes
+### 1. What is DeFi? | Benefits and Use of Decentralised Finance | ethereum.org
 
-**Summary:** We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces.
+**Summary:** Oct 16, 2026 · What's DeFi?
 
-**Why it matters:** For normalized projectors of pure distance-two quantum maximum distance separable (MDS) stabilizer codes of prime local dimension, we characterize positive conference key capacity through zero-sum sub
+**Why it matters:** DeFi is a collective term for financial products and services that are accessible to anyone who can use …
 
-**Link:** [http://arxiv.org/abs/2612.51143v1](http://arxiv.org/abs/2612.51143v1) | Source: arXiv
-
-**Confidence:** MED
-
-
-### 2. Allowable Heating Ratio: A Measurable Criterion for the Reentry Corridor of Reusable Spacecraft
-
-**Summary:** A spacecraft returning from orbit must stay within a reentry corridor, and limits on heating and load set its lower boundary.
-
-**Why it matters:** The corridor is usually drawn for new tiles.
-
-**Link:** [http://arxiv.org/abs/2612.50978v1](http://arxiv.org/abs/2612.50978v1) | Source: arXiv
+**Link:** [https://ethereum.org/defi/](https://ethereum.org/defi/) | Source: DuckDuckGo
 
 **Confidence:** MED | **Tags:** `DeFi`
 
 
-### 3. Why Satoshi was a GPU miner
+### 2. ‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets
 
-**Summary:** It is known that a large Bitcoin miner, assumed to be Satoshi Nakamoto, mined about 1.1M bitcoin right after the genesis of the Bitcoin blockchain.
+**Summary:** A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.
 
-**Why it matters:** Sergio Lerner discovered this in 2013 when he detected patterns in the nonce and extranonce values of early Bitcoin blocks that deviate from what the standard Bitcoin client software would produce.
+**Why it matters:** New development in ‘all done behind the scenes’.
 
-**Link:** [http://arxiv.org/abs/2612.50696v1](http://arxiv.org/abs/2612.50696v1) | Source: arXiv
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064](https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064) | Source: The Block
+
+**Confidence:** MED | **Tags:** `Regulation`
+
+
+### 3. Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details
+
+**Summary:** Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.
+
+**Why it matters:** New development in ethereum researcher says ai-assisted method beats standard attack on two elliptic curves, withholds details.
+
+**Link:** [https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042](https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042) | Source: The Block
 
 **Confidence:** MED
 
 
-### 4. What Was Known That Day: Point-in-Time Evaluation of Vulnerability Matching and Prioritisation
+### 4. Why an old Ethereum deposit file could cost a new validator its entire stake
 
-**Summary:** Vulnerability management tools and their evaluations read today's CVE data, whereas defenders act on what was public on the decision day.
+**Summary:** The proposed rule would skip pending deposits for new validators using 0x00 credentials, even if Ethereum already confirmed the transfer.
 
-**Why it matters:** We reconstruct daily public states for 397,612 CVEs from April 2021 to October 2026 across affected products, scores, KEV listings and exploitation evidence, marking unrecoverable states unknown.
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [http://arxiv.org/abs/2612.50666v1](http://arxiv.org/abs/2612.50666v1) | Source: arXiv
+**Link:** [https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/](https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/) | Source: CryptoSlate
 
-**Confidence:** MED | **Tags:** `Security`
+**Confidence:** MED
 
 
-### 5. Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It
+### 5. Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout
 
-**Summary:** RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026.
+**Summary:** Grayscale already expected staking rewards to escape US withholding, so any extra cash depends on what brokers previously deducted.
 
-**Why it matters:** Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November.
+**Why it matters:** Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next.
 
-**Link:** [https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979](https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979) | Source: The Block
+**Link:** [https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/](https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/) | Source: CryptoSlate
 
 **Confidence:** MED
 
 
 ## Markets / Tech / Finance
 
-### 1. Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement
+### 1. Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)
 
-**Summary:** Recent advances in physical recursive self-improvement (RSI) have demonstrated the potential of robot-use agent (RUA) to improve autonomously through physical interaction.
+**Summary:** arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop.
 
-**Why it matters:** However, systematic evaluation remains challenging because existing methods typically rely on their own frameworks.
+**Why it matters:** The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).
 
-**Link:** [http://arxiv.org/abs/2612.50975v1](http://arxiv.org/abs/2612.50975v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49312](https://arxiv.org/abs/2612.49312) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `Robotics`
-
-
-### 2. Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access
-
-**Summary:** Long-term memory systems have moved well beyond single-step retrieval, yet the retriever remains virtually the only reusable component, leaving strong mechanisms across systems unable to work together.
-
-**Why it matters:** We propose RED, a framework partitioning memory access by consumed inputs and output purpose into three independently designable, reusable units: Retrieve (R), Expand (E), and Decide (D).
-
-**Link:** [http://arxiv.org/abs/2612.51072v1](http://arxiv.org/abs/2612.51072v1) | Source: arXiv
-
-**Confidence:** MED
+**Confidence:** MED | **Tags:** `DeFi` `Rates`
 
 
-### 3. DRAMA++: Reverse-Engineering Asymmetric and Hierarchical DRAM Address Mappings
+### 2. An Integrated Framework for Quantum-Risk Assessment and Automated Migration of Cryptographic Code
 
-**Summary:** Accurate DRAM address mappings are essential for microarchitectural security and performance isolation research.
+**Summary:** Fault-tolerant quantum computers could threaten public-key cryptography based on integer factorisation and discrete logarithms.
 
-**Why it matters:** However, classical timing-based reverse-engineering tools such as DRAMA assume clean memory-level parallelism, raw physical-address linearity over GF(2), a single uniform XOR map, and flat bank equiva
+**Why it matters:** Grover's algorithm could reduce exhaustive-search complexity against symmetric-key and hash-based schemes.
 
-**Link:** [http://arxiv.org/abs/2612.50466v1](http://arxiv.org/abs/2612.50466v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Regulation`
-
-
-### 4. ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks
-
-**Summary:** The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools.
-
-**Why it matters:** However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks.
-
-**Link:** [http://arxiv.org/abs/2612.51060v1](http://arxiv.org/abs/2612.51060v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Rates` `Scaling` `Regulation`
-
-
-### 5. When Does Merging by Language Help? Translated Copies in Multilingual Retrieval Evaluation
-
-**Summary:** Dense multilingual retrievers often prefer documents in the language of the query, and corrections for this bias are often tested on translated collections, where every language holds a copy of the answer.
-
-**Why it matters:** We ask how much a result on such data depends on the copies.
-
-**Link:** [http://arxiv.org/abs/2612.51008v1](http://arxiv.org/abs/2612.51008v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.50982v1](http://arxiv.org/abs/2612.50982v1) | Source: arXiv
 
 **Confidence:** MED
+
+
+### 3. The Federal Government Should Do Cost-Benefit Analysis of Building Codes
+
+**Summary:** In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and auto
+
+**Why it matters:** New development in the federal government should do cost-benefit analysis of building codes.
+
+**Link:** [https://www.construction-physics.com/p/the-federal-government-should-do](https://www.construction-physics.com/p/the-federal-government-should-do) | Source: Construction Physics
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 4. Strategy pays $243 million to make waiting for Bitcoin’s recovery cheaper
+
+**Summary:** Strategy spent $242.6 million over Christmas week without adding any Bitcoin to its treasury, choosing to buy back some of its own preferred stock and removing nearly $30 million in potential annual dividend payments from its expenses at the current 
+
+**Why it matters:** The company ended the week of Dec.
+
+**Link:** [https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/](https://cryptoslate.com/strategy-bitcoin-preferred-stock-buyback/) | Source: CryptoSlate
+
+**Confidence:** MED | **Tags:** `Rates`
+
+
+### 5. What is Robotics? - Michigan Technological University
+
+**Summary:** Robotics is an interdisciplinary field that combines many fields to design, construct, and utilize machines programmed to replicate or …
+
+**Why it matters:** New development in what is robotics? - michigan technological university.
+
+**Link:** [https://www.mtu.edu/academics/robotics/what/](https://www.mtu.edu/academics/robotics/what/) | Source: DuckDuckGo
+
+**Confidence:** MED | **Tags:** `DeFi` `Robotics`
 
 
 ## Deep Cuts
 
-### 1. LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+### 1. Newtonometry: Benchmarking AI Agents on Applied Science
 
-**Summary:** World models that plan from images usually need an action label for every step of every episode.
+**Summary:** arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers.
 
-**Why it matters:** LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards.
+**Why it matters:** Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading.
 
-**Link:** [http://arxiv.org/abs/2612.51122v1](http://arxiv.org/abs/2612.51122v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49532](https://arxiv.org/abs/2612.49532) | Source: cs.AI updates on arXiv.org
 
 **Confidence:** MED
 
 
-### 2. Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+### 2. Progress-Aware Action Generation and Selection for Web Agents
 
-**Summary:** State tracking asks a model to answer questions about the state that a sequence of updates produces.
+**Summary:** arXiv:2612.49652v1 Announce Type: new Abstract: Despite recent advances in large language models, state-of-the-art web agents still suffer from high failure rates and lag behind human performance in diverse web environments.
 
-**Why it matters:** A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy
+**Why it matters:** We attribute this limitation to greedy reasoning without explicit awareness of task progress, i.e., which essential steps have been completed and which remain.
 
-**Link:** [http://arxiv.org/abs/2612.51117v1](http://arxiv.org/abs/2612.51117v1) | Source: arXiv
+**Link:** [https://arxiv.org/abs/2612.49652](https://arxiv.org/abs/2612.49652) | Source: cs.AI updates on arXiv.org
 
-**Confidence:** MED | **Tags:** `LLM` `Reasoning` `Multimodal`
-
-
-### 3. Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms
-
-**Summary:** Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method.
-
-**Why it matters:** Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws.
-
-**Link:** [http://arxiv.org/abs/2612.51061v1](http://arxiv.org/abs/2612.51061v1) | Source: arXiv
-
-**Confidence:** MED | **Tags:** `Robotics`
+**Confidence:** MED | **Tags:** `LLM` `Reasoning`
 
 
-### 4. From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings
+### 3. Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents
 
-**Summary:** Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs.
+**Summary:** Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks.
 
-**Why it matters:** Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations.
+**Why it matters:** Humans continuously adjust their reach by observing their hands as they approach an object.
 
-**Link:** [http://arxiv.org/abs/2612.50987v1](http://arxiv.org/abs/2612.50987v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.51095v1](http://arxiv.org/abs/2612.51095v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Multimodal`
+**Confidence:** MED | **Tags:** `LLM` `Robotics`
 
 
-### 5. Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer
+### 4. PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments
 
-**Summary:** Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces.
+**Summary:** AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs.
 
-**Why it matters:** One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops.
+**Why it matters:** We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments.
 
-**Link:** [http://arxiv.org/abs/2612.51096v1](http://arxiv.org/abs/2612.51096v1) | Source: arXiv
+**Link:** [http://arxiv.org/abs/2612.51073v1](http://arxiv.org/abs/2612.51073v1) | Source: arXiv
 
-**Confidence:** MED | **Tags:** `Reasoning`
+**Confidence:** MED
+
+
+### 5. CAWSA: Learning Robust Token-Probability Aggregation for Long-Form LLM Uncertainty
+
+**Summary:** Robust uncertainty quantification (UQ) for long-form LLM generations remains challenging, as uncertainty signals are spread across many tokens.
+
+**Why it matters:** Unsupervised methods aggregating token probabilities are effective for short-form generations, but degrade on longer outputs, where no fixed aggregation rule works well across tasks and models.
+
+**Link:** [http://arxiv.org/abs/2612.50922v1](http://arxiv.org/abs/2612.50922v1) | Source: arXiv
+
+**Confidence:** MED | **Tags:** `LLM`
 
 
 ---
-*Generated by [Daily Edge Brief](https://github.com/) on 2027-01-01. Items are ranked by automated relevance scoring; verify before acting.*
+*Generated by [Daily Edge Brief](https://github.com/) on 2027-01-02. Items are ranked by automated relevance scoring; verify before acting.*
